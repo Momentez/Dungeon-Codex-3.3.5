@@ -21,6 +21,7 @@ Database\QuestDetails.lua
 Database\Catalogue.lua
 UI\Theme.lua
 UI\MapPin.lua
+UI\EntryMapPreview.lua
 UI\Tabs.lua
 UI\MainFrame.lua
 UI\MinimapAndTracker.lua
