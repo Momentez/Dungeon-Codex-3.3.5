@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="JOURNALDEDONJON_TOGGLE" header="JOURNALDEDONJON">
+        JournalDeDonjon_Toggle()
+    </Binding>
+</Bindings>

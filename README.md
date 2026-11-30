@@ -1,1 +1,49 @@
-# Journal de donjon 3.3.5****
+# Journal de Donjon pour WoW 3.3.5a
+
+Un guide en jeu, en français, pour les 16 donjons et les 9 raids de *Wrath of the Lich King*. Cette version cible le client **3.3.5a** et son interface **30300**. Elle fonctionne sans bibliothèque d’addon externe.
+
+## Installation
+
+1. Placez le dossier `Journal-de-donjon-3.3.5` dans `World of Warcraft/Interface/AddOns/`. Si vous décompressez une archive, renommez son dossier au besoin et vérifiez que le fichier `Journal-de-donjon-3.3.5.toc` se trouve directement à l’intérieur.
+2. Relancez le client puis activez **Journal de Donjon (WotLK 3.3.5a)** dans la liste des addons à la sélection du personnage.
+3. En jeu, saisissez `/jd` ou cliquez sur l’icône de la minicarte.
+
+```text
+Interface/AddOns/Journal-de-donjon-3.3.5/
+├── Journal-de-donjon-3.3.5.toc
+├── Bindings.xml
+├── Core.lua
+├── Database/
+└── UI/
+```
+
+## Navigation
+
+- Choisissez l’extension, le type d’instance et la difficulté. Les filtres **Classic** et **Burning Crusade** sont réservés aux futures données. Les cartes indiquent le niveau de personnage conseillé et la moyenne des niveaux d’objet des pièces de butin répertoriées pour la difficulté choisie.
+- Dans **Boss & compétences**, sélectionnez une rencontre pour voir son modèle, ses phases et les sorts documentés. Survolez un sort pour afficher son infobulle et utilisez **Maj+clic** pour insérer son lien dans le chat.
+- Dans **Butin**, choisissez un boss ou l’ensemble de l’instance. Les filtres par emplacement et rôle s’appliquent à la difficulté sélectionnée. Utilisez **Ctrl+clic** sur une pièce essayable pour ouvrir la cabine.
+- Dans **Quêtes & prérequis**, les quêtes sont filtrées selon votre faction. Vous pouvez consulter les prérequis et les récompenses documentés. L’état **À prendre** désigne une quête répertoriée absente du journal et de l’historique renvoyé par le serveur. Vérifiez le niveau, les prérequis et les éventuelles rotations pour savoir si le donneur la propose.
+- Le bouton **Voir sur la carte**, sur une vignette, dans l’onglet d’entrée ou sur une quête, place une épingle lorsque la position est renseignée. Quand l’emplacement précis d’un donneur intérieur ne peut pas être déterminé, l’épingle indique l’entrée de l’instance et le précise dans son infobulle.
+
+## Commandes et raccourcis
+
+| Commande | Action |
+| --- | --- |
+| `/jd` ou `/journaldedonjon` | Ouvrir ou fermer le journal |
+| `/jd options` | Ouvrir les réglages, dont le mode Découverte et le raccourci |
+| `/jd minimap` | Afficher ou masquer le bouton de la minicarte |
+| `/jd tracker` | Activer ou désactiver le suivi en instance |
+
+Déplacez le journal par sa barre supérieure et fermez-le avec **Échap**. Faites glisser le bouton autour de la minicarte. Le clic droit le masque, et `/jd minimap` le réaffiche. Le journal assigne **Maj+J** à la première initialisation du jeu de raccourcis si cette combinaison est libre et si le journal n’a pas déjà de touche. Vous pouvez modifier l’affectation depuis **Options** ou les raccourcis Blizzard.
+
+## Découverte et suivi
+
+Le **mode Découverte**, désactivé par défaut, masque les rencontres, leurs compétences et leurs butins jusqu’à ce que le journal de combat signale une interaction avec le personnage, son groupe ou son raid. Les découvertes sont mémorisées pour le compte, y compris les rencontres observées pendant que le mode est désactivé.
+
+Le **suivi en instance** affiche les boss restants et les états de quêtes dans une instance Wrath reconnue. Il se fonde sur les combats observés pendant la session, à partir de noms d’instances français et anglais. Certains événements de victoire scriptés dépendent des signaux envoyés par le serveur. Après une reconnexion, le suivi repart des combats observés dans la nouvelle session.
+
+## Données et compatibilité
+
+Le catalogue décrit les instances et les rencontres Wrath. Les stratégies sont des résumés en français. Le butin dépend de la difficulté, et le classement par rôle reste indicatif pour les pièces polyvalentes. Les libellés de sorts et les infobulles viennent du client. L’état des quêtes dépend de la réponse du serveur et des entrées visibles du journal. Si l’état d’une quête reste inconnu, développez les catégories repliées du journal de quêtes.
+
+Les identifiants de créatures, de sorts, d’objets et de quêtes ainsi que les positions ont été recoupés avec les tables et scripts Wrath d’AzerothCore et les données de carte du client 3.3.5a. Les implémentations de serveurs peuvent varier. [Tables de référence](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/data/sql/base/db_world) · [Scripts d’instances](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/src/server/scripts) · [Données de carte 12340](https://github.com/wowgaming/client-data/releases/tag/v20.0)
