@@ -7,11 +7,11 @@
 ## SavedVariablesPerCharacter: JournalDeDonjonCharDB
 
 Core.lua
-Database/WotLK_DungeonBosses.lua
-Database/WotLK_RaidBosses.lua
-Database/WotLK_Reference.lua
-Database/WotLK_Dungeons.lua
-UI/MapPin.lua
-UI/Tabs.lua
-UI/MainFrame.lua
-UI/MinimapAndTracker.lua
+Database\WotLK_DungeonBosses.lua
+Database\WotLK_RaidBosses.lua
+Database\WotLK_Reference.lua
+Database\WotLK_Dungeons.lua
+UI\MapPin.lua
+UI\Tabs.lua
+UI\MainFrame.lua
+UI\MinimapAndTracker.lua

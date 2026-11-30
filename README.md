@@ -4,9 +4,10 @@ Un guide en jeu, en français, pour les 16 donjons et les 9 raids de *Wrath of t
 
 ## Installation
 
-1. Placez le dossier `Journal-de-donjon-3.3.5` dans `World of Warcraft/Interface/AddOns/`. Si vous décompressez une archive, renommez son dossier au besoin et vérifiez que le fichier `Journal-de-donjon-3.3.5.toc` se trouve directement à l’intérieur.
-2. Relancez le client puis activez **Journal de Donjon (WotLK 3.3.5a)** dans la liste des addons à la sélection du personnage.
-3. En jeu, saisissez `/jd` ou cliquez sur l’icône de la minicarte.
+1. Quittez complètement WoW. Ouvrez le dossier du client 3.3.5a que vous lancez et placez le dossier de l’addon dans son répertoire `Interface/AddOns/`.
+2. Vérifiez que le dossier se nomme exactement `Journal-de-donjon-3.3.5` et qu’il contient directement `Journal-de-donjon-3.3.5.toc`. Si vous avez utilisé **Code → Download ZIP** sur GitHub, renommez le dossier extrait pour retirer le suffixe `-main`. Si votre outil d’extraction crée un dossier supplémentaire, déplacez directement le dossier qui contient le fichier `.toc`.
+3. Relancez WoW. À la sélection du personnage, ouvrez **Add-ons** et cochez **Journal de Donjon (WotLK 3.3.5a)**.
+4. En jeu, saisissez `/jd` ou cliquez sur l’icône de la minicarte.
 
 ```text
 Interface/AddOns/Journal-de-donjon-3.3.5/
@@ -16,6 +17,8 @@ Interface/AddOns/Journal-de-donjon-3.3.5/
 ├── Database/
 └── UI/
 ```
+
+Si le journal est absent de la liste, vérifiez ce chemin depuis le dossier qui contient l’exécutable de WoW. Sous Windows, affichez les extensions de fichiers pour vérifier que le manifeste se termine bien par `.toc`. Si le journal est listé et activé mais que `/jd` reste sans effet, saisissez `/console scriptErrors 1` puis `/reload` pour afficher une éventuelle erreur Lua au chargement.
 
 ## Navigation
 
