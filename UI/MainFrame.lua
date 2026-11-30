@@ -65,13 +65,23 @@ local function Dropdown(parent, name, label, x, width, choices, current, select)
 end
 
 local function UpdateDifficultyChoices(frame)
-    local choices = {}
-    for _, key in ipairs(JD.Difficulties[frame.filters.kind]) do
-        choices[#choices + 1] = { value = key, label = JD.DifficultyNames[key] }
+    local filters = frame.filters
+    local choices, supported = {}, {}
+    for _, instance in ipairs(JD.Instances) do
+        if instance.expansion == filters.expansion and instance.kind == filters.kind then
+            for _, key in ipairs(instance.difficulties) do
+                supported[key] = true
+            end
+        end
+    end
+    for _, key in ipairs(JD.Difficulties[filters.kind]) do
+        if supported[key] then
+            choices[#choices + 1] = { value = key, label = JD.DifficultyNames[key] }
+        end
     end
     frame.difficultyChoices = choices
-    if not FindLabel(choices, frame.filters.difficulty) then
-        frame.filters.difficulty = choices[1].value
+    if not supported[filters.difficulty] then
+        filters.difficulty = choices[1] and choices[1].value
     end
 end
 
@@ -137,7 +147,8 @@ local function SetCard(card, instance, difficulty)
     end
     card.icon:SetTexture(icon)
     card.title:SetText(instance.name)
-    local minLevel, maxLevel = unpack(instance.levels)
+    local range = instance.levelsByDifficulty and instance.levelsByDifficulty[difficulty] or instance.levels
+    local minLevel, maxLevel = unpack(range)
     local levels = tostring(minLevel)
     if maxLevel and maxLevel ~= minLevel then
         levels = levels .. "–" .. maxLevel
@@ -188,8 +199,8 @@ local function RenderGrid(frame)
     frame.grid:UpdateScrollChildRect()
     if count == 0 then
         local message = "Aucune instance pour cette difficulté."
-        if filters.expansion ~= "wotlk" then
-            message = "Le catalogue de cette extension n’est pas encore disponible."
+        if filters.kind == "raid" and #frame.difficultyChoices == 0 then
+            message = "Aucun raid répertorié pour cette extension."
         end
         frame.empty:SetText(message)
         frame.empty:Show()
@@ -451,7 +462,12 @@ function JD:RefreshMainFrame()
     UpdateDifficultyChoices(frame)
     UIDropDownMenu_SetText(frame.expansionMenu, FindLabel(expansions, filters.expansion))
     UIDropDownMenu_SetText(frame.kindMenu, FindLabel(kinds, filters.kind))
-    UIDropDownMenu_SetText(frame.difficultyMenu, self.DifficultyNames[filters.difficulty])
+    UIDropDownMenu_SetText(frame.difficultyMenu, self.DifficultyNames[filters.difficulty] or "—")
+    if #frame.difficultyChoices == 0 then
+        UIDropDownMenu_DisableDropDown(frame.difficultyMenu)
+    else
+        UIDropDownMenu_EnableDropDown(frame.difficultyMenu)
+    end
 
     if frame.instance then
         frame.grid:Hide()

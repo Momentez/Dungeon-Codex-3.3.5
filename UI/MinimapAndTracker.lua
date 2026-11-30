@@ -10,6 +10,7 @@ local TRACKER_HEADER_HEIGHT = 46
 local variantNames = {
     ["violet-prisoner"] = "Prisonniers du fort Pourpre",
     ["argent-challenge"] = "Adversaire de la Croisade d’argent",
+    ["ring-of-law"] = "Cercle de la Loi",
 }
 
 local function PositionMinimapButton(angle)

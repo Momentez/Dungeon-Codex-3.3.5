@@ -20,7 +20,11 @@ JD.QuestStatusNames = {
     complete = "Terminée",
     unknown = "État inconnu",
 }
-JD.VariantLimits = { ["violet-prisoner"] = 2, ["argent-challenge"] = 1 }
+JD.VariantLimits = {
+    ["violet-prisoner"] = 2,
+    ["argent-challenge"] = 1,
+    ["ring-of-law"] = 1,
+}
 
 local defaults = { discovery = false, tracker = true, minimap = true }
 local events = CreateFrame("Frame")
@@ -285,7 +289,8 @@ local function getInstanceContext()
         return
     end
     if category == "party" then
-        return instance, difficulty == 2 and "h5" or "n5"
+        local heroic = difficulty == 2 and JD:MatchesDifficulty(instance, "h5")
+        return instance, heroic and "h5" or "n5"
     end
     if isDynamic and playerDifficulty == 1 and difficulty and difficulty <= 2 then
         difficulty = difficulty + 2

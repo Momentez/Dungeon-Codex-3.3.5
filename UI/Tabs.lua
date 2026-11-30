@@ -370,6 +370,9 @@ local function renderBoss(view, scroll)
     end
 
     textRow(scroll, boss.name, "title", textWidth)
+    if boss.wing then
+        textRow(scroll, boss.wing, "caption", textWidth)
+    end
     if boss.description then
         textRow(scroll, boss.description, nil, textWidth)
     end
@@ -523,7 +526,7 @@ local function renderQuestList(view, scroll, quests)
     return selectedQuest
 end
 
-local function newQuestSection(parent)
+local function newSectionRow(parent)
     local row = newTextRow(parent)
     row.label:SetFontObject("GameFontNormal")
     row.label:SetTextColor(unpack(GOLD))
@@ -535,9 +538,9 @@ local function newQuestSection(parent)
     return row
 end
 
-local function questSection(scroll, title)
+local function sectionRow(scroll, title)
     scroll.y = scroll.y + 9
-    local row = nextRow(scroll, "questSection", newQuestSection, 25)
+    local row = nextRow(scroll, "section", newSectionRow, 25)
     row.label:SetText(title)
 end
 
@@ -570,7 +573,7 @@ local function renderQuest(view, scroll, quest, hasQuests)
     end
 
     if quest.giver or quest.map then
-        questSection(scroll, "Départ de la quête")
+        sectionRow(scroll, "Départ de la quête")
         if quest.giver then
             textRow(scroll, quest.giver)
         end
@@ -579,7 +582,7 @@ local function renderQuest(view, scroll, quest, hasQuests)
         end
     end
     if quest.requirementText or (quest.prerequisites and #quest.prerequisites > 0) then
-        questSection(scroll, "Prérequis")
+        sectionRow(scroll, "Prérequis")
         for _, prerequisite in ipairs(quest.prerequisites or {}) do
             local prerequisiteStatus = JD:GetQuestStatus(prerequisite.id)
             local label = JD.QuestStatusNames[prerequisiteStatus] or "État inconnu"
@@ -590,7 +593,7 @@ local function renderQuest(view, scroll, quest, hasQuests)
         end
     end
     if quest.rewardText or (quest.rewards and #quest.rewards > 0) then
-        questSection(scroll, "Récompenses")
+        sectionRow(scroll, "Récompenses")
         if quest.rewardText then
             textRow(scroll, quest.rewardText)
         end
@@ -600,19 +603,27 @@ local function renderQuest(view, scroll, quest, hasQuests)
     end
 end
 
+local function renderEntrance(scroll, entrance, label)
+    if entrance.zoneName then
+        textRow(scroll, entrance.zoneName)
+    end
+    textRow(scroll, string.format("Coordonnées  ·  %.1f, %.1f", entrance.x * 100, entrance.y * 100), "caption")
+    showMapButton(scroll, entrance, entrance.label or label)
+end
+
 local function renderEntry(view, scroll)
     local instance = view.instance
     textRow(scroll, instance.name, "title")
     if instance.description then
         textRow(scroll, instance.description)
     end
-    if instance.entrance then
-        local entrance = instance.entrance
-        if entrance.zoneName then
-            textRow(scroll, entrance.zoneName)
+    if instance.entrances and #instance.entrances > 1 then
+        for index, entrance in ipairs(instance.entrances) do
+            sectionRow(scroll, entrance.label or ("Entrée " .. index))
+            renderEntrance(scroll, entrance, instance.name)
         end
-        textRow(scroll, string.format("Coordonnées  ·  %.1f, %.1f", entrance.x * 100, entrance.y * 100), "caption")
-        showMapButton(scroll, entrance, entrance.label or instance.name)
+    elseif instance.entrance then
+        renderEntrance(scroll, instance.entrance, instance.name)
     else
         textRow(scroll, "L’emplacement de l’entrée reste à documenter.", "caption")
     end
@@ -720,7 +731,12 @@ local function renderTabs(view, instance, difficulty, resetContent)
                 view:Render(instance, difficulty, true)
             end)
         end
+        local previousWing
         for _, boss in ipairs(bosses) do
+            if boss.wing and boss.wing ~= previousWing then
+                textRow(list, boss.wing, "caption", nil, GOLD)
+            end
+            previousWing = boss.wing
             local visible = JD:IsBossDiscovered(instance, boss)
             local selected = (isLoot and view.lootBoss == boss) or (not isLoot and view.boss == boss)
             local label = visible and boss.name or "??? - Non découvert"

@@ -1,7 +1,6 @@
 local journal = JournalDeDonjon
-local reference = journal.WotLKReference
 
-local instances = {
+journal.WotLKInstances = {
     {
         id = "utgarde-keep", mapID = 574, name = "Donjon d’Utgarde", names = {enUS = "Utgarde Keep"},
         icon = "Interface\\LFGFrame\\LFGIcon-UTGARDE", kind = "dungeon", levels = {69, 72},
@@ -165,84 +164,3 @@ local instances = {
         difficulties = {"n10", "n25", "h10", "h25"}
     },
 }
-
-local roleKeys = { "tank", "heal", "dps" }
-
--- Les difficultés suivent l’ordre déclaré pour l’instance.
-local function hasFlag(mask, index)
-    return math.floor(mask / 2 ^ (index - 1)) % 2 == 1
-end
-
-local function assembleLoot(rows, difficulties, equipmentByDifficulty)
-    local loot = {}
-    for _, row in ipairs(rows or {}) do
-        local id, mask, notes = row[1], row[2], row[3]
-        local item = reference.items[id]
-        local roles, available = {}, {}
-        for index, role in ipairs(roleKeys) do
-            if hasFlag(item[3], index) then
-                roles[#roles + 1] = role
-            end
-        end
-        for index, difficulty in ipairs(difficulties) do
-            if hasFlag(mask, index) then
-                available[#available + 1] = difficulty
-                if item[4] > 0 then
-                    equipmentByDifficulty[difficulty][id] = item[4]
-                end
-            end
-        end
-        loot[#loot + 1] = {
-            id = id, name = item[1], slot = item[2], roles = roles, itemLevel = item[4],
-            difficulties = available,
-            note = type(notes) == "string" and notes or nil,
-            difficultyNotes = type(notes) == "table" and notes or nil,
-        }
-    end
-    return loot
-end
-
-local function averageItemLevel(equipment)
-    local total, count = 0, 0
-    for _, level in pairs(equipment) do
-        total = total + level
-        count = count + 1
-    end
-    if count > 0 then
-        return math.floor(total / count + 0.5)
-    end
-end
-
-for _, instance in ipairs(instances) do
-    local equipmentByDifficulty = {}
-    local encounterReference = reference.encounters[instance.mapID]
-    for _, difficulty in ipairs(instance.difficulties) do
-        equipmentByDifficulty[difficulty] = {}
-    end
-
-    instance.expansion = "wotlk"
-    instance.bosses = journal.BossData[instance.mapID]
-    instance.quests = reference.quests[instance.mapID] or {}
-    instance.loot = assembleLoot(reference.instanceLoot[instance.mapID], instance.difficulties, equipmentByDifficulty)
-    for _, boss in ipairs(instance.bosses) do
-        local bossReference = encounterReference[boss.npcIDs[1]]
-        boss.displayID = boss.displayID or bossReference.displayID
-        boss.npcAliases = bossReference.aliases
-        if boss.npcAliases then
-            for alias in pairs(boss.npcAliases) do
-                boss.npcIDs[#boss.npcIDs + 1] = alias
-            end
-        end
-        boss.loot = assembleLoot(bossReference.loot, instance.difficulties, equipmentByDifficulty)
-    end
-
-    instance.itemLevels = {}
-    for _, difficulty in ipairs(instance.difficulties) do
-        instance.itemLevels[difficulty] = averageItemLevel(equipmentByDifficulty[difficulty])
-    end
-    instance.itemLevel = instance.itemLevels[instance.difficulties[1]]
-end
-
-journal.Instances = instances
-journal.WotLKReference = nil
-journal.BossData = nil

@@ -1,6 +1,6 @@
 # Journal de Donjon pour WoW 3.3.5a
 
-Un guide en jeu, en français, pour les 16 donjons et les 9 raids de *Wrath of the Lich King*. Cette version cible le client **3.3.5a** et son interface **30300**. Elle fonctionne sans bibliothèque d’addon externe.
+Un guide en jeu, en français, pour les donjons de **Classic**, **Burning Crusade** et **Wrath of the Lich King**, ainsi que les 9 raids de Wrath. Cette version cible le client **3.3.5a** et son interface **30300**. Elle fonctionne sans bibliothèque d’addon externe.
 
 ## Installation
 
@@ -22,11 +22,11 @@ Si le journal est absent de la liste, vérifiez ce chemin depuis le dossier qui 
 
 ## Navigation
 
-- Choisissez l’extension, le type d’instance et la difficulté. Les filtres **Classic** et **Burning Crusade** sont réservés aux futures données. Les cartes indiquent le niveau de personnage conseillé et la moyenne des niveaux d’objet des pièces de butin répertoriées pour la difficulté choisie.
+- Choisissez l’extension, le type d’instance et la difficulté. **Classic** couvre 19 cartes de donjon en Normal à cinq joueurs, dont la partie inférieure du Pic Rochenoire. **Burning Crusade** couvre 16 donjons en Normal et en Héroïque. Les cartes indiquent le niveau de personnage conseillé et la moyenne des niveaux d’objet des pièces de butin répertoriées pour la difficulté choisie.
 - Dans **Boss & compétences**, sélectionnez une rencontre pour voir son modèle, ses phases et les sorts documentés. Survolez un sort pour afficher son infobulle et utilisez **Maj+clic** pour insérer son lien dans le chat.
 - Dans **Butin**, choisissez un boss ou l’ensemble de l’instance. Les filtres par emplacement et rôle s’appliquent à la difficulté sélectionnée. Utilisez **Ctrl+clic** sur une pièce essayable pour ouvrir la cabine.
 - Dans **Quêtes et prérequis**, la liste à gauche indique l’état des quêtes de votre faction. Cliquez sur une quête pour afficher à droite sa progression, son niveau requis, son donneur, ses prérequis et ses récompenses documentés. L’état **À prendre** désigne une quête répertoriée absente du journal et de l’historique renvoyé par le serveur. Vérifiez le niveau, les prérequis et les éventuelles rotations pour savoir si le donneur la propose.
-- Le bouton **Voir sur la carte**, sur une vignette, dans l’onglet d’entrée ou sur une quête, place une épingle lorsque la position est renseignée. Quand l’emplacement précis d’un donneur intérieur ne peut pas être déterminé, l’épingle indique l’entrée de l’instance et le précise dans son infobulle.
+- Le bouton **Voir sur la carte**, sur une vignette, dans l’onglet d’entrée ou sur une quête, place une épingle lorsque la position est renseignée. Les ailes qui partagent une carte figurent dans la même fiche, et l’onglet **Entrée et carte** liste leurs accès distincts. Quand l’emplacement précis d’un donneur intérieur ne peut pas être déterminé, l’épingle indique l’entrée de l’instance et le précise dans son infobulle.
 
 ## Commandes et raccourcis
 
@@ -43,10 +43,10 @@ Déplacez le journal par sa barre supérieure et fermez-le avec **Échap**. Fait
 
 Le **mode Découverte**, désactivé par défaut, masque les rencontres, leurs compétences et leurs butins jusqu’à ce que le journal de combat signale une interaction avec le personnage, son groupe ou son raid. Les découvertes sont mémorisées pour le compte, y compris les rencontres observées pendant que le mode est désactivé.
 
-Le **suivi en instance** affiche les boss restants et les états de quêtes dans une instance Wrath reconnue. Il se fonde sur les combats observés pendant la session, à partir de noms d’instances français et anglais. Certains événements de victoire scriptés dépendent des signaux envoyés par le serveur. Après une reconnexion, le suivi repart des combats observés dans la nouvelle session.
+Le **suivi en instance** affiche les boss restants et les états de quêtes dans une instance reconnue. Il se fonde sur les combats observés pendant la session, à partir de noms d’instances français et anglais. Certains événements de victoire scriptés dépendent des signaux envoyés par le serveur. Après une reconnexion, le suivi repart des combats observés dans la nouvelle session.
 
 ## Données et compatibilité
 
-Le catalogue décrit les instances et les rencontres Wrath. Les stratégies sont des résumés en français. Le butin dépend de la difficulté, et le classement par rôle reste indicatif pour les pièces polyvalentes. Les libellés de sorts et les infobulles viennent du client. L’état des quêtes dépend de la réponse du serveur et des entrées visibles du journal. Si l’état d’une quête reste inconnu, développez les catégories repliées du journal de quêtes.
+Le catalogue décrit les instances et les rencontres du client 3.3.5a. Les stratégies sont des résumés en français. Le butin répertorie les objets des rencontres et de leurs coffres, ainsi que certains objets de zone, selon la difficulté. Le classement par rôle reste indicatif pour les pièces polyvalentes. Les libellés de sorts et les infobulles viennent du client. L’état des quêtes dépend de la réponse du serveur et des entrées visibles du journal. Si l’état d’une quête reste inconnu, développez les catégories repliées du journal de quêtes.
 
 Les identifiants de créatures, de sorts, d’objets et de quêtes ainsi que les positions ont été recoupés avec les tables et scripts Wrath d’AzerothCore et les données de carte du client 3.3.5a. Les implémentations de serveurs peuvent varier. [Tables de référence](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/data/sql/base/db_world) · [Scripts d’instances](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/src/server/scripts) · [Données de carte 12340](https://github.com/wowgaming/client-data/releases/tag/v20.0)
