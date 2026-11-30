@@ -468,51 +468,134 @@ local function renderLoot(view, scroll, bosses)
     end
 end
 
-local function renderQuests(view, scroll)
-    local quests = JD:GetQuests(view.instance, view.difficulty)
-    if #quests == 0 then
-        textRow(scroll, "Aucune quête répertoriée pour votre faction et cette difficulté.", "caption")
+local function newQuestRow(parent)
+    local row = newListRow(parent)
+    row.label:ClearAllPoints()
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 12, -8)
+    row.label:SetJustifyV("TOP")
+
+    row.status = newLabel(row, "GameFontHighlightSmall")
+    row.status:SetPoint("TOPLEFT", row.label, "BOTTOMLEFT", 0, -4)
+
+    row.accent = row:CreateTexture(nil, "ARTWORK")
+    row.accent:SetPoint("TOPLEFT", row, "TOPLEFT", 0, 0)
+    row.accent:SetPoint("BOTTOMLEFT", row, "BOTTOMLEFT", 0, 0)
+    row.accent:SetWidth(2)
+    return row
+end
+
+local function renderQuestList(view, scroll, quests)
+    local selectedQuest
+    local function pickQuest(id)
+        if view.questID ~= id then
+            view.questID = id
+            view:Render(view.instance, view.difficulty, true)
+        end
+    end
+
+    for _, quest in ipairs(quests) do
+        local selected = quest.id == view.questID
+        if selected then
+            selectedQuest = quest
+        end
+        local status = JD:GetQuestStatus(quest.id)
+        local color = STATUS_COLORS[status] or MUTED
+        local row = nextRow(scroll, "quest", newQuestRow, 48)
+        row.value, row.action = quest.id, pickQuest
+        if selected then
+            row.selected:SetTexture(0.23, 0.19, 0.12, 0.97)
+        else
+            row.selected:SetTexture(0.10, 0.12, 0.14, 0.95)
+        end
+        row.accent:SetTexture(color[1], color[2], color[3], selected and 1 or 0.6)
+        row.label:SetWidth(math.max(1, row:GetWidth() - 22))
+        row.label:SetText(quest.name)
+        row.label:SetTextColor(unpack(selected and GOLD or LIGHT))
+        row.status:SetText(JD.QuestStatusNames[status] or "État inconnu")
+        row.status:SetTextColor(unpack(color))
+        local height = math.max(48, row.label:GetStringHeight() + row.status:GetStringHeight() + 20)
+        row:SetHeight(height)
+        scroll.y = scroll.y + height - 48 + 5
+    end
+    if not selectedQuest then
+        view.questID = nil
+    end
+    return selectedQuest
+end
+
+local function newQuestSection(parent)
+    local row = newTextRow(parent)
+    row.label:SetFontObject("GameFontNormal")
+    row.label:SetTextColor(unpack(GOLD))
+    local divider = row:CreateTexture(nil, "ARTWORK")
+    divider:SetPoint("BOTTOMLEFT", row, "BOTTOMLEFT", 3, 5)
+    divider:SetPoint("BOTTOMRIGHT", row, "BOTTOMRIGHT", -3, 5)
+    divider:SetHeight(1)
+    divider:SetTexture(0.42, 0.34, 0.23, 0.8)
+    return row
+end
+
+local function questSection(scroll, title)
+    scroll.y = scroll.y + 9
+    local row = nextRow(scroll, "questSection", newQuestSection, 25)
+    row.label:SetText(title)
+end
+
+local function renderQuest(view, scroll, quest, hasQuests)
+    if not quest then
+        local message = hasQuests and "Sélectionnez une quête dans la liste."
+            or "Aucune quête répertoriée pour votre faction et cette difficulté."
+        textRow(scroll, message, "caption")
         return
     end
-    for index, quest in ipairs(quests) do
-        if index > 1 then
-            scroll.y = scroll.y + 10
-        end
-        textRow(scroll, quest.name, "title")
-        local status = JD:GetQuestStatus(quest.id)
-        local caption = JD.QuestStatusNames[status] or "État inconnu"
-        if quest.level and quest.level > 0 then
-            caption = caption .. "  ·  Niveau requis " .. quest.level
-        end
-        if quest.repeatable then
-            caption = caption .. "  ·  " .. (REPEATABILITY[quest.repeatable] or "Répétable")
-        end
-        textRow(scroll, caption, "caption", nil, STATUS_COLORS[status])
+
+    textRow(scroll, quest.name, "title")
+    local status = JD:GetQuestStatus(quest.id)
+    local caption = JD.QuestStatusNames[status] or "État inconnu"
+    local progress = JD:GetQuestProgress(quest.id)
+    if progress then
+        caption = caption .. "  ·  " .. progress
+    end
+    textRow(scroll, caption, "caption", nil, STATUS_COLORS[status])
+
+    local details = {}
+    if quest.level and quest.level > 0 then
+        details[#details + 1] = "Niveau requis " .. quest.level
+    end
+    if quest.repeatable then
+        details[#details + 1] = REPEATABILITY[quest.repeatable] or "Répétable"
+    end
+    if #details > 0 then
+        textRow(scroll, table.concat(details, "  ·  "), "caption")
+    end
+
+    if quest.giver or quest.map then
+        questSection(scroll, "Départ de la quête")
         if quest.giver then
-            textRow(scroll, "Donneur de quête  ·  " .. quest.giver)
+            textRow(scroll, quest.giver)
         end
         if quest.map then
             showMapButton(scroll, quest.map, quest.map.label or quest.giver or quest.name)
         end
-        if quest.prerequisites and #quest.prerequisites > 0 then
-            textRow(scroll, "Prérequis", "caption")
-            for _, prerequisite in ipairs(quest.prerequisites) do
-                local prerequisiteStatus = JD:GetQuestStatus(prerequisite.id)
-                local text = JD.QuestStatusNames[prerequisiteStatus] or "État inconnu"
-                textRow(scroll, "• " .. prerequisite.name .. "  ·  " .. text)
-            end
+    end
+    if quest.requirementText or (quest.prerequisites and #quest.prerequisites > 0) then
+        questSection(scroll, "Prérequis")
+        for _, prerequisite in ipairs(quest.prerequisites or {}) do
+            local prerequisiteStatus = JD:GetQuestStatus(prerequisite.id)
+            local label = JD.QuestStatusNames[prerequisiteStatus] or "État inconnu"
+            textRow(scroll, "• " .. prerequisite.name .. "  ·  " .. label)
         end
         if quest.requirementText then
             textRow(scroll, quest.requirementText)
         end
-        if quest.rewardText or (quest.rewards and #quest.rewards > 0) then
-            textRow(scroll, "Récompenses", "caption")
-            if quest.rewardText then
-                textRow(scroll, quest.rewardText)
-            end
-            for _, item in ipairs(quest.rewards or {}) do
-                showItem(view, scroll, item)
-            end
+    end
+    if quest.rewardText or (quest.rewards and #quest.rewards > 0) then
+        questSection(scroll, "Récompenses")
+        if quest.rewardText then
+            textRow(scroll, quest.rewardText)
+        end
+        for _, item in ipairs(quest.rewards or {}) do
+            showItem(view, scroll, item)
         end
     end
 end
@@ -565,6 +648,7 @@ local function renderTabs(view, instance, difficulty, resetContent)
         view.boss = nil
         view.lootBoss = nil
         view.lootAll = false
+        view.questID = nil
     end
     view.instance = instance
     view.difficulty = difficulty
@@ -594,9 +678,12 @@ local function renderTabs(view, instance, difficulty, resetContent)
             button.accent:Hide()
         end
     end
-    local showList = view.tab == "boss" or view.tab == "loot"
     local isLoot = view.tab == "loot"
+    local isQuestTab = view.tab == "quests"
+    local showList = view.tab == "boss" or isLoot or isQuestTab
+    local listWidth = isQuestTab and 253 or 191
     if showList then
+        view.listWell:SetWidth(listWidth)
         view.listWell:Show()
     else
         view.listWell:Hide()
@@ -608,9 +695,16 @@ local function renderTabs(view, instance, difficulty, resetContent)
         view.roleButton:Hide()
         view.slotButton:Hide()
     end
-    view.detailWell:SetPoint("TOPLEFT", view, "TOPLEFT", showList and 199 or 0, isLoot and -65 or -38)
+    view.detailWell:SetPoint("TOPLEFT", view, "TOPLEFT", showList and listWidth + 8 or 0, isLoot and -65 or -38)
 
-    if showList then
+    local quests, selectedQuest
+    local resetScroll = changedInstance or changedDifficulty or changedTab
+    if isQuestTab then
+        quests = JD:GetQuests(instance, difficulty)
+        beginRows(view.list)
+        selectedQuest = renderQuestList(view, view.list, quests)
+        endRows(view.list, resetScroll)
+    elseif showList then
         local list = view.list
         beginRows(list)
         local function pickBoss(boss)
@@ -632,7 +726,7 @@ local function renderTabs(view, instance, difficulty, resetContent)
             local label = visible and boss.name or "??? - Non découvert"
             listRow(list, label, boss, selected, visible, pickBoss)
         end
-        endRows(list, changedInstance or changedDifficulty or changedTab)
+        endRows(list, resetScroll)
     end
 
     local detail = view.detail
@@ -641,12 +735,12 @@ local function renderTabs(view, instance, difficulty, resetContent)
         renderBoss(view, detail)
     elseif isLoot then
         renderLoot(view, detail, bosses)
-    elseif view.tab == "quests" then
-        renderQuests(view, detail)
+    elseif isQuestTab then
+        renderQuest(view, detail, selectedQuest, #quests > 0)
     else
         renderEntry(view, detail)
     end
-    endRows(detail, changedInstance or changedDifficulty or changedTab or resetContent)
+    endRows(detail, resetScroll or resetContent)
 end
 
 function JD:CreateTabs(parent)
