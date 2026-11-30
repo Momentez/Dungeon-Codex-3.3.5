@@ -1,7 +1,16 @@
 local JD = JournalDeDonjon
+local Theme = JD.Theme
+local Colors = Theme.colors
 
-local WIDTH, HEIGHT = 800, 588
-local CARD_WIDTH, CARD_HEIGHT, CARD_GAP = 356, 102, 12
+local WIDTH, HEIGHT = 900, 660
+local PADDING = 24
+local CONTENT_WIDTH = WIDTH - 2 * PADDING
+local FILTER_GAP = 18
+local FILTER_WIDTH = (CONTENT_WIDTH - 2 * FILTER_GAP) / 3
+local SCROLLBAR_SPACE = 26
+local GRID_WIDTH = CONTENT_WIDTH - SCROLLBAR_SPACE
+local CARD_HEIGHT, CARD_GAP = 148, 14
+local CARD_WIDTH = (GRID_WIDTH - CARD_GAP) / 2
 
 local expansions = {
     { value = "wotlk", label = "Wrath of the Lich King" },
@@ -13,25 +22,19 @@ local kinds = {
     { value = "raid", label = "Raids" },
 }
 
-local cardBackdrop = {
-    bgFile = "Interface\\Buttons\\WHITE8X8",
-    edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
-    edgeSize = 10,
-    insets = { left = 2, right = 2, top = 2, bottom = 2 },
-}
-
-local function Button(parent, label, width, script)
-    local button = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
-    button:SetSize(width, 24)
-    button:SetText(label)
+local function Button(parent, label, width, script, style)
+    local button = Theme.Button(parent, label, width, 28, style)
     button:SetScript("OnClick", script)
     return button
 end
 
-local function Text(parent, font, point, relative, relativePoint, x, y)
+local function Text(parent, font, point, relative, relativePoint, x, y, color)
     local text = parent:CreateFontString(nil, "OVERLAY", font)
     text:SetPoint(point, relative, relativePoint, x, y)
     text:SetJustifyH("LEFT")
+    if color then
+        text:SetTextColor(unpack(color))
+    end
     return text
 end
 
@@ -43,12 +46,44 @@ local function FindLabel(options, value)
     end
 end
 
-local function Dropdown(parent, name, label, x, width, choices, current, select)
-    local text = Text(parent, "GameFontNormalSmall", "TOPLEFT", parent, "TOPLEFT", x + 17, 0)
-    text:SetText(label)
+local function Dropdown(parent, name, label, column, choices, current, select)
+    local x = (column - 1) * (FILTER_WIDTH + FILTER_GAP)
+    local caption = Text(parent, "GameFontHighlightSmall", "TOPLEFT", parent, "TOPLEFT", x + 2, 0, Colors.muted)
+    caption:SetText(label)
+
     local menu = CreateFrame("Frame", name, parent, "UIDropDownMenuTemplate")
-    menu:SetPoint("TOPLEFT", parent, "TOPLEFT", x, -12)
-    UIDropDownMenu_SetWidth(menu, width)
+    menu:SetPoint("TOPLEFT", parent, "TOPLEFT", x, -17)
+    UIDropDownMenu_SetWidth(menu, FILTER_WIDTH, 0)
+    UIDropDownMenu_SetAnchor(menu, -4, -1, "TOPLEFT", menu, "BOTTOMLEFT")
+    Theme.ApplySurface(menu, Colors.inset, Colors.border)
+    _G[name .. "Left"]:Hide()
+    _G[name .. "Middle"]:Hide()
+    _G[name .. "Right"]:Hide()
+
+    local value = _G[name .. "Text"]
+    value:ClearAllPoints()
+    value:SetPoint("LEFT", menu, "LEFT", 12, 0)
+    value:SetSize(FILTER_WIDTH - 48, 20)
+    value:SetFontObject(GameFontHighlight)
+    value:SetJustifyH("LEFT")
+    value:SetTextColor(unpack(Colors.text))
+
+    local button = _G[name .. "Button"]
+    button:ClearAllPoints()
+    button:SetAllPoints(menu)
+    for _, suffix in ipairs({ "NormalTexture", "PushedTexture", "DisabledTexture", "HighlightTexture" }) do
+        local texture = _G[name .. "Button" .. suffix]
+        texture:ClearAllPoints()
+        texture:SetPoint("RIGHT", button, "RIGHT", -5, 0)
+    end
+    button:SetScript("OnEnter", function(self)
+        if self:IsEnabled() == 1 then
+            menu:SetBackdropBorderColor(unpack(Colors.gold))
+        end
+    end)
+    button:SetScript("OnLeave", function()
+        menu:SetBackdropBorderColor(unpack(Colors.border))
+    end)
     UIDropDownMenu_Initialize(menu, function()
         for _, option in ipairs(choices()) do
             local info = UIDropDownMenu_CreateInfo()
@@ -96,43 +131,62 @@ local function CreateCard(frame, index)
     local row = math.floor((index - 1) / 2)
     card:SetPoint("TOPLEFT", frame.gridContent, "TOPLEFT",
         column * (CARD_WIDTH + CARD_GAP), -row * (CARD_HEIGHT + CARD_GAP))
-    card:SetBackdrop(cardBackdrop)
-    card:SetBackdropColor(0.13, 0.13, 0.15, 0.88)
-    card:SetBackdropBorderColor(0.43, 0.4, 0.33, 1)
+    Theme.ApplySurface(card, Colors.panel, Colors.border)
 
-    card.icon = card:CreateTexture(nil, "ARTWORK")
-    card.icon:SetPoint("TOPLEFT", card, "TOPLEFT", 12, -13)
-    card.icon:SetSize(46, 46)
+    local portrait = CreateFrame("Frame", nil, card)
+    portrait:SetPoint("TOPLEFT", card, "TOPLEFT", 14, -14)
+    portrait:SetSize(62, 62)
+    Theme.ApplySurface(portrait, Colors.inset, Colors.border)
+    card.icon = portrait:CreateTexture(nil, "ARTWORK")
+    card.icon:SetPoint("TOPLEFT", portrait, "TOPLEFT", 3, -3)
+    card.icon:SetPoint("BOTTOMRIGHT", portrait, "BOTTOMRIGHT", -3, 3)
     card.icon:SetTexCoord(0.07, 0.93, 0.07, 0.93)
-    card.title = Text(card, "GameFontNormal", "TOPLEFT", card.icon, "TOPRIGHT", 12, 0)
-    card.title:SetWidth(CARD_WIDTH - 85)
-    card.level = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.title, "BOTTOMLEFT", 0, -4)
-    card.quests = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.level, "BOTTOMLEFT", 0, -5)
-    card.quests:SetWidth(CARD_WIDTH - 85)
+    card.title = Text(card, "GameFontNormalLarge", "TOPLEFT", portrait, "TOPRIGHT", 14, -1, Colors.text)
+    card.title:SetWidth(CARD_WIDTH - 104)
+    card.level = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.title, "BOTTOMLEFT", 0, -6, Colors.muted)
+    card.level:SetWidth(CARD_WIDTH - 104)
+    card.quests = Text(card, "GameFontHighlightSmall", "TOPLEFT", card, "TOPLEFT", 14, -85, Colors.muted)
+    card.quests:SetWidth(CARD_WIDTH - 28)
+
+    local rule = Theme.Rule(card)
+    rule:SetPoint("TOPLEFT", card, "TOPLEFT", 14, -106)
+    rule:SetPoint("TOPRIGHT", card, "TOPRIGHT", -14, -106)
+
+    local function openInstance()
+        frame.instance = card.instance
+        JD:RefreshMainFrame()
+    end
 
     local open = CreateFrame("Button", nil, card)
     open:SetAllPoints(card)
-    open:SetFrameLevel(card:GetFrameLevel() + 1)
+    open:SetFrameLevel(card:GetFrameLevel() + 2)
     open:SetScript("OnEnter", function()
-        card:SetBackdropBorderColor(0.86, 0.71, 0.41, 1)
+        card:SetBackdropBorderColor(unpack(Colors.gold))
     end)
     open:SetScript("OnLeave", function()
-        card:SetBackdropBorderColor(0.43, 0.4, 0.33, 1)
+        card:SetBackdropBorderColor(unpack(Colors.border))
     end)
-    open:SetScript("OnClick", function()
-        frame.instance = card.instance
-        JD:RefreshMainFrame()
-    end)
+    open:SetScript("OnClick", openInstance)
 
-    card.map = Button(card, "Voir sur la carte", 113, function()
+    card.open = Button(card, "Consulter", 110, openInstance)
+    card.open:SetPoint("BOTTOMLEFT", card, "BOTTOMLEFT", 14, 8)
+    card.open:SetFrameLevel(card:GetFrameLevel() + 3)
+    card.map = Button(card, "Voir sur la carte", 132, function()
         local success, message = JD:ShowMapPin(card.instance.entrance, card.instance.name)
         if not success then
             JD:Print(message)
         end
-    end)
-    card.map:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -10, 8)
-    card.map:SetFrameLevel(card:GetFrameLevel() + 2)
+    end, "primary")
+    card.map:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -14, 8)
+    card.map:SetFrameLevel(card:GetFrameLevel() + 3)
     return card
+end
+
+local function QuestCount(count, label, key)
+    local color = Colors.status[key]
+    return string.format("|cff%02x%02x%02x%d %s|r",
+        math.floor(color[1] * 255 + 0.5), math.floor(color[2] * 255 + 0.5),
+        math.floor(color[3] * 255 + 0.5), count, label)
 end
 
 local function SetCard(card, instance, difficulty)
@@ -163,9 +217,11 @@ local function SetCard(card, instance, difficulty)
     if available + active + complete + unknown == 0 then
         card.quests:SetText("Aucune quête répertoriée")
     else
-        local status = string.format("%d à prendre · %d en cours · %d terminées", available, active, complete)
+        local status = "Quêtes  " .. QuestCount(available, "à prendre", "available")
+            .. "  ·  " .. QuestCount(active, "en cours", "active")
+            .. "  ·  " .. QuestCount(complete, "terminées", "complete")
         if unknown > 0 then
-            status = status .. string.format(" · %d inconnues", unknown)
+            status = status .. "  ·  " .. QuestCount(unknown, "à vérifier", "unknown")
         end
         card.quests:SetText(status)
     end
@@ -197,6 +253,11 @@ local function RenderGrid(frame)
     end
     frame.gridContent:SetHeight(math.max(1, math.ceil(count / 2) * (CARD_HEIGHT + CARD_GAP) - CARD_GAP))
     frame.grid:UpdateScrollChildRect()
+    if filters.kind == "raid" then
+        frame.collectionTitle:SetText(count .. (count > 1 and " raids" or " raid"))
+    else
+        frame.collectionTitle:SetText(count .. (count > 1 and " donjons" or " donjon"))
+    end
     if count == 0 then
         local message = "Aucune instance pour cette difficulté."
         if filters.kind == "raid" and #frame.difficultyChoices == 0 then
@@ -218,9 +279,9 @@ local modifierKeys = {
 
 local function CreateOptions(frame)
     local panel = CreateFrame("Frame", nil, frame)
-    panel:SetPoint("TOPLEFT", frame, "TOPLEFT", 26, -76)
-    panel:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -26, 22)
-    local title = Text(panel, "GameFontNormalLarge", "TOPLEFT", panel, "TOPLEFT", 0, 0)
+    panel:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -76)
+    panel:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PADDING, 22)
+    local title = Text(panel, "GameFontNormalLarge", "TOPLEFT", panel, "TOPLEFT", 0, 0, Colors.gold)
     title:SetText("Options")
     panel.checkboxes = {}
 
@@ -234,34 +295,44 @@ local function CreateOptions(frame)
     }
     for index, row in ipairs(rows) do
         local name = row.name
-        local check = CreateFrame("CheckButton", nil, panel, "UICheckButtonTemplate")
+        local setting = CreateFrame("Frame", nil, panel)
+        setting:SetPoint("TOPLEFT", panel, "TOPLEFT", 0, -34 - (index - 1) * 74)
+        setting:SetSize(512, 64)
+        Theme.ApplySurface(setting, Colors.panel, Colors.border)
+        local check = CreateFrame("CheckButton", nil, setting, "UICheckButtonTemplate")
         check:SetSize(28, 28)
-        check:SetPoint("TOPLEFT", panel, "TOPLEFT", 0, -30 - (index - 1) * 55)
+        check:SetPoint("TOPLEFT", setting, "TOPLEFT", 12, -9)
         check:SetScript("OnClick", function(button)
             JD:SetOption(name, button:GetChecked() and true or false)
         end)
-        local label = Text(panel, "GameFontNormal", "LEFT", check, "RIGHT", 4, 0)
+        local label = Text(setting, "GameFontNormal", "LEFT", check, "RIGHT", 8, 0, Colors.text)
         label:SetText(row.label)
-        local description = Text(panel, "GameFontHighlightSmall", "TOPLEFT", label, "BOTTOMLEFT", 0, -4)
+        local description = Text(setting, "GameFontHighlightSmall", "TOPLEFT", label, "BOTTOMLEFT", 0, -6, Colors.muted)
+        description:SetWidth(448)
         description:SetText(row.description)
         panel.checkboxes[name] = check
     end
 
-    local bindingTitle = Text(panel, "GameFontNormal", "TOPLEFT", panel, "TOPLEFT", 0, -211)
+    local binding = CreateFrame("Frame", nil, panel)
+    binding:SetPoint("TOPLEFT", panel, "TOPLEFT", 530, -34)
+    binding:SetPoint("TOPRIGHT", panel, "TOPRIGHT", 0, -34)
+    binding:SetHeight(130)
+    Theme.ApplySurface(binding, Colors.panel, Colors.border)
+    local bindingTitle = Text(binding, "GameFontNormal", "TOPLEFT", binding, "TOPLEFT", 16, -16, Colors.text)
     bindingTitle:SetText("Raccourci du journal")
     local capture = CreateFrame("Frame", nil, panel)
     capture:Hide()
     panel.capture = capture
-    panel.bindingMessage = Text(panel, "GameFontHighlightSmall", "TOPLEFT", bindingTitle, "BOTTOMLEFT", 0, -42)
-    panel.bindingMessage:SetTextColor(1, 0.69, 0.48)
-    panel.bindingButton = Button(panel, "", 250, function()
+    panel.bindingMessage = Text(binding, "GameFontHighlightSmall", "TOPLEFT", bindingTitle, "BOTTOMLEFT", 0, -48, Colors.gold)
+    panel.bindingMessage:SetWidth(290)
+    panel.bindingButton = Button(binding, "", 202, function()
         panel.bindingMessage:SetText("Appuyez sur les touches du raccourci. Échap pour annuler.")
         capture:Show()
         capture:EnableKeyboard(true)
         JD:RefreshMainFrame()
     end)
     panel.bindingButton:SetPoint("TOPLEFT", bindingTitle, "BOTTOMLEFT", 0, -10)
-    local clear = Button(panel, "Effacer", 78, function()
+    local clear = Button(binding, "Effacer", 80, function()
         capture:Hide()
         local success, message = JD:SetBindingKey(nil)
         panel.bindingMessage:SetText(success and "" or message)
@@ -329,13 +400,7 @@ function JD:CreateMainFrame()
     frame:SetMovable(true)
     frame:EnableMouse(true)
     frame:SetClampedToScreen(true)
-    frame:SetBackdrop({
-        bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background",
-        edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-        tile = true, tileSize = 32, edgeSize = 32,
-        insets = { left = 8, right = 8, top = 8, bottom = 8 },
-    })
-    frame:SetBackdropColor(0.75, 0.75, 0.8, 1)
+    Theme.ApplySurface(frame, Colors.window, Colors.border)
     local position = self.CharDB.window
     if type(position) == "table" and position.point and position.relativePoint
         and type(position.x) == "number" and type(position.y) == "number" then
@@ -346,8 +411,8 @@ function JD:CreateMainFrame()
     tinsert(UISpecialFrames, frame:GetName())
 
     local header = CreateFrame("Frame", nil, frame)
-    header:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -13)
-    header:SetSize(540, 31)
+    header:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -10)
+    header:SetSize(716, 46)
     header:EnableMouse(true)
     header:RegisterForDrag("LeftButton")
     header:SetScript("OnDragStart", function()
@@ -358,23 +423,32 @@ function JD:CreateMainFrame()
         local point, _, relativePoint, x, y = frame:GetPoint(1)
         JD.CharDB.window = { point = point, relativePoint = relativePoint, x = x, y = y }
     end)
-    local icon = header:CreateTexture(nil, "ARTWORK")
-    icon:SetSize(24, 24)
-    icon:SetPoint("LEFT", header, "LEFT", 2, 0)
+    local crest = CreateFrame("Frame", nil, header)
+    crest:SetPoint("LEFT", header, "LEFT", 0, 0)
+    crest:SetSize(38, 38)
+    Theme.ApplySurface(crest, Colors.raised, Colors.border)
+    local icon = crest:CreateTexture(nil, "ARTWORK")
+    icon:SetPoint("TOPLEFT", crest, "TOPLEFT", 3, -3)
+    icon:SetPoint("BOTTOMRIGHT", crest, "BOTTOMRIGHT", -3, 3)
     icon:SetTexture("Interface\\Icons\\INV_Misc_Book_11")
-    local title = Text(header, "GameFontNormalLarge", "LEFT", icon, "RIGHT", 8, 0)
+    icon:SetTexCoord(0.07, 0.93, 0.07, 0.93)
+    local title = Text(header, "GameFontNormalHuge", "LEFT", crest, "RIGHT", 12, 0, Colors.gold)
     title:SetText("Journal de Donjon")
 
+    local headerRule = Theme.Rule(frame)
+    headerRule:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -59)
+    headerRule:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -PADDING, -59)
+
     local close = CreateFrame("Button", nil, frame, "UIPanelCloseButton")
-    close:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -10, -10)
+    close:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -PADDING, -17)
     close:SetScript("OnClick", function()
         frame:Hide()
     end)
-    frame.optionsButton = Button(frame, "Options", 88, function()
+    frame.optionsButton = Button(frame, "Options", 94, function()
         frame.showOptions = not frame.showOptions
         self:RefreshMainFrame()
     end)
-    frame.optionsButton:SetPoint("RIGHT", close, "LEFT", -3, 0)
+    frame.optionsButton:SetPoint("RIGHT", close, "LEFT", -8, 0)
 
     local filters = self.CharDB.filters
     if not FindLabel(expansions, filters.expansion) then
@@ -386,23 +460,23 @@ function JD:CreateMainFrame()
     frame.filters = filters
     UpdateDifficultyChoices(frame)
     frame.filterBar = CreateFrame("Frame", nil, frame)
-    frame.filterBar:SetPoint("TOPLEFT", frame, "TOPLEFT", 15, -47)
-    frame.filterBar:SetSize(740, 44)
-    frame.expansionMenu = Dropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", "Extension", 0, 181,
+    frame.filterBar:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -68)
+    frame.filterBar:SetSize(CONTENT_WIDTH, 49)
+    frame.expansionMenu = Dropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", "Extension", 1,
         function() return expansions end, function() return filters.expansion end, function(value)
             filters.expansion = value
             frame.instance = nil
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.kindMenu = Dropdown(frame.filterBar, "JournalDeDonjonKindMenu", "Type", 217, 101,
+    frame.kindMenu = Dropdown(frame.filterBar, "JournalDeDonjonKindMenu", "Type", 2,
         function() return kinds end, function() return filters.kind end, function(value)
             filters.kind = value
             frame.instance = nil
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.difficultyMenu = Dropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", "Difficulté", 355, 167,
+    frame.difficultyMenu = Dropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", "Difficulté", 3,
         function() return frame.difficultyChoices end, function() return filters.difficulty end, function(value)
             filters.difficulty = value
             if frame.instance and not self:MatchesDifficulty(frame.instance, value) then
@@ -414,23 +488,24 @@ function JD:CreateMainFrame()
 
     frame.grid = CreateFrame("ScrollFrame", "JournalDeDonjonGridScroll", frame, "UIPanelScrollFrameTemplate")
     frame.grid:EnableMouseWheel(true)
-    frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", 25, -101)
-    frame.grid:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -48, 23)
+    frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -158)
+    frame.grid:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PADDING - SCROLLBAR_SPACE, PADDING)
     frame.gridContent = CreateFrame("Frame", nil, frame.grid)
-    frame.gridContent:SetSize(CARD_WIDTH * 2 + CARD_GAP, 1)
+    frame.gridContent:SetSize(GRID_WIDTH, 1)
     frame.grid:SetScrollChild(frame.gridContent)
     frame.cards = {}
-    frame.empty = Text(frame, "GameFontHighlight", "TOPLEFT", frame.grid, "TOPLEFT", 3, -8)
+    frame.collectionTitle = Text(frame, "GameFontNormalLarge", "TOPLEFT", frame, "TOPLEFT", PADDING, -130, Colors.gold)
+    frame.empty = Text(frame, "GameFontHighlight", "TOPLEFT", frame.grid, "TOPLEFT", 0, -8, Colors.muted)
 
     frame.detail = CreateFrame("Frame", nil, frame)
-    frame.detail:SetSize(760, 450)
-    frame.detail:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -120)
-    frame.back = Button(frame, "‹ Instances", 96, function()
+    frame.detail:SetSize(CONTENT_WIDTH, 490)
+    frame.detail:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -154)
+    frame.back = Button(frame, "‹ Instances", 104, function()
         frame.instance = nil
         self:RefreshMainFrame()
     end)
-    frame.back:SetPoint("TOPLEFT", frame, "TOPLEFT", 22, -89)
-    frame.instanceTitle = Text(frame, "GameFontNormalLarge", "LEFT", frame.back, "RIGHT", 12, 0)
+    frame.back:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -122)
+    frame.instanceTitle = Text(frame, "GameFontNormalLarge", "LEFT", frame.back, "RIGHT", 14, 0, Colors.gold)
 
     frame.options = CreateOptions(frame)
     frame:Hide()
@@ -444,9 +519,11 @@ function JD:RefreshMainFrame()
         return
     end
     frame.optionsButton:SetText(frame.showOptions and "Retour" or "Options")
+    Theme.SetButtonSelected(frame.optionsButton, frame.showOptions)
     if frame.showOptions then
         frame.filterBar:Hide()
         frame.grid:Hide()
+        frame.collectionTitle:Hide()
         frame.empty:Hide()
         frame.detail:Hide()
         frame.back:Hide()
@@ -471,8 +548,10 @@ function JD:RefreshMainFrame()
 
     if frame.instance then
         frame.grid:Hide()
+        frame.collectionTitle:Hide()
         frame.empty:Hide()
         frame.back:Show()
+        frame.back:SetText("‹ " .. FindLabel(kinds, filters.kind))
         frame.instanceTitle:SetText(frame.instance.name)
         frame.instanceTitle:Show()
         frame.detail:Show()
@@ -484,6 +563,7 @@ function JD:RefreshMainFrame()
         frame.detail:Hide()
         frame.back:Hide()
         frame.instanceTitle:Hide()
+        frame.collectionTitle:Show()
         frame.grid:Show()
         RenderGrid(frame)
     end

@@ -19,6 +19,7 @@ Database\TBC_RaidBosses.lua
 Database\Raid_Reference.lua
 Database\QuestDetails.lua
 Database\Catalogue.lua
+UI\Theme.lua
 UI\MapPin.lua
 UI\Tabs.lua
 UI\MainFrame.lua
