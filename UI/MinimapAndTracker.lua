@@ -11,6 +11,9 @@ local variantNames = {
     ["violet-prisoner"] = "Prisonniers du fort Pourpre",
     ["argent-challenge"] = "Adversaire de la Croisade d’argent",
     ["ring-of-law"] = "Cercle de la Loi",
+    ["zul-gurub-madness"] = "Lisière de la Folie",
+    ["karazhan-opera"] = "Spectacle de l’opéra",
+    ["karazhan-basement"] = "Quartiers des serviteurs",
 }
 
 local function PositionMinimapButton(angle)
@@ -122,10 +125,11 @@ local function CollectRemainingBosses(instance, difficulty)
             if limit then
                 local group = groups[boss.variantGroup]
                 if not group then
-                    group = { key = boss.variantGroup, limit = limit, defeated = 0 }
+                    group = { key = boss.variantGroup, limit = limit, defeated = 0, optional = boss.optional }
                     groups[boss.variantGroup] = group
                     groupOrder[#groupOrder + 1] = group
                 end
+                group.optional = group.optional and boss.optional
                 if defeated then
                     group.defeated = group.defeated + 1
                 end
@@ -147,11 +151,14 @@ local function CollectRemainingBosses(instance, difficulty)
     end
     for _, group in ipairs(groupOrder) do
         local count = math.max(0, group.limit - group.defeated)
-        total, remaining = total + group.limit, remaining + count
+        if not group.optional then
+            total, remaining = total + group.limit, remaining + count
+        end
         if count > 0 then
             rows[#rows + 1] = {
                 name = variantNames[group.key] or "Rencontre variable",
-                status = ("%d/%d restant%s"):format(count, group.limit, count > 1 and "s" or ""),
+                status = group.optional and "Facultatif"
+                    or ("%d/%d restant%s"):format(count, group.limit, count > 1 and "s" or ""),
             }
         end
     end

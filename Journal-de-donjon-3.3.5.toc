@@ -14,6 +14,10 @@ Database\WotLK_Dungeons.lua
 Database\Classic_Bosses.lua
 Database\TBC_Bosses.lua
 Database\Legacy_Reference.lua
+Database\Classic_RaidBosses.lua
+Database\TBC_RaidBosses.lua
+Database\Raid_Reference.lua
+Database\QuestDetails.lua
 Database\Catalogue.lua
 UI\MapPin.lua
 UI\Tabs.lua

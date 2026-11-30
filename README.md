@@ -1,6 +1,6 @@
 # Journal de Donjon pour WoW 3.3.5a
 
-Un guide en jeu, en français, pour les donjons de **Classic**, **Burning Crusade** et **Wrath of the Lich King**, ainsi que les 9 raids de Wrath. Cette version cible le client **3.3.5a** et son interface **30300**. Elle fonctionne sans bibliothèque d’addon externe.
+Un guide en jeu, en français, pour les donjons et raids de **Classic**, **Burning Crusade** et **Wrath of the Lich King** présents dans le client **3.3.5a**. Cette version cible l’interface **30300** et fonctionne sans bibliothèque d’addon externe.
 
 ## Installation
 
@@ -23,9 +23,11 @@ Si le journal est absent de la liste, vérifiez ce chemin depuis le dossier qui 
 ## Navigation
 
 - Choisissez l’extension, le type d’instance et la difficulté. **Classic** couvre 19 cartes de donjon en Normal à cinq joueurs, dont la partie inférieure du Pic Rochenoire. **Burning Crusade** couvre 16 donjons en Normal et en Héroïque. Les cartes indiquent le niveau de personnage conseillé et la moyenne des niveaux d’objet des pièces de butin répertoriées pour la difficulté choisie.
+- Pour les **raids Classic**, choisissez 20 ou 40 joueurs selon l’instance. Les **raids Burning Crusade** se jouent à 10 ou 25 joueurs. Le catalogue suit les versions disponibles en 3.3.5a, où Onyxia et Naxxramas figurent dans **Wrath of the Lich King**.
 - Dans **Boss & compétences**, sélectionnez une rencontre pour voir son modèle, ses phases et les sorts documentés. Survolez un sort pour afficher son infobulle et utilisez **Maj+clic** pour insérer son lien dans le chat.
 - Dans **Butin**, choisissez un boss ou l’ensemble de l’instance. Les filtres par emplacement et rôle s’appliquent à la difficulté sélectionnée. Utilisez **Ctrl+clic** sur une pièce essayable pour ouvrir la cabine.
 - Dans **Quêtes et prérequis**, la liste à gauche indique l’état des quêtes de votre faction. Cliquez sur une quête pour afficher à droite sa progression, son niveau requis, son donneur, ses prérequis et ses récompenses documentés. L’état **À prendre** désigne une quête répertoriée absente du journal et de l’historique renvoyé par le serveur. Vérifiez le niveau, les prérequis et les éventuelles rotations pour savoir si le donneur la propose.
+- Dans la section **Prérequis**, cliquez sur une quête pour déplier son donneur, ses objectifs et son repère de carte lorsqu’ils sont renseignés. Ses propres prérequis peuvent être ouverts de la même façon. Cliquez à nouveau sur la quête pour replier sa fiche.
 - Le bouton **Voir sur la carte**, sur une vignette, dans l’onglet d’entrée ou sur une quête, place une épingle lorsque la position est renseignée. Les ailes qui partagent une carte figurent dans la même fiche, et l’onglet **Entrée et carte** liste leurs accès distincts. Quand l’emplacement précis d’un donneur intérieur ne peut pas être déterminé, l’épingle indique l’entrée de l’instance et le précise dans son infobulle.
 
 ## Commandes et raccourcis
@@ -43,7 +45,7 @@ Déplacez le journal par sa barre supérieure et fermez-le avec **Échap**. Fait
 
 Le **mode Découverte**, désactivé par défaut, masque les rencontres, leurs compétences et leurs butins jusqu’à ce que le journal de combat signale une interaction avec le personnage, son groupe ou son raid. Les découvertes sont mémorisées pour le compte, y compris les rencontres observées pendant que le mode est désactivé.
 
-Le **suivi en instance** affiche les boss restants et les états de quêtes dans une instance reconnue. Il se fonde sur les combats observés pendant la session, à partir de noms d’instances français et anglais. Certains événements de victoire scriptés dépendent des signaux envoyés par le serveur. Après une reconnexion, le suivi repart des combats observés dans la nouvelle session.
+Le **suivi en instance** affiche les boss restants et les états de quêtes dans une instance reconnue. Il se fonde sur les combats observés pendant la session, à partir de noms d’instances français et anglais. Certains événements de victoire scriptés dépendent des signaux envoyés par le serveur. Le traqueur peut découvrir Skeram, dont les illusions partagent l’identifiant de créature, et laisse sa défaite à confirmer en jeu. Après une reconnexion, le suivi repart des combats observés dans la nouvelle session.
 
 ## Données et compatibilité
 

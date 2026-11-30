@@ -4,15 +4,17 @@ JournalDeDonjon = JD
 
 JD.Difficulties = {
     dungeon = { "n5", "h5" },
-    raid = { "n10", "h10", "n25", "h25" },
+    raid = { "n10", "h10", "n20", "n25", "h25", "n40" },
 }
 JD.DifficultyNames = {
     n5 = "Normal 5",
     h5 = "Héroïque 5",
     n10 = "Raid 10 Normal",
     h10 = "Raid 10 Héroïque",
+    n20 = "Raid 20",
     n25 = "Raid 25 Normal",
     h25 = "Raid 25 Héroïque",
+    n40 = "Raid 40",
 }
 JD.QuestStatusNames = {
     available = "À prendre",
@@ -24,6 +26,9 @@ JD.VariantLimits = {
     ["violet-prisoner"] = 2,
     ["argent-challenge"] = 1,
     ["ring-of-law"] = 1,
+    ["zul-gurub-madness"] = 1,
+    ["karazhan-opera"] = 1,
+    ["karazhan-basement"] = 1,
 }
 
 local defaults = { discovery = false, tracker = true, minimap = true }
@@ -292,6 +297,9 @@ local function getInstanceContext()
         local heroic = difficulty == 2 and JD:MatchesDifficulty(instance, "h5")
         return instance, heroic and "h5" or "n5"
     end
+    if instance.expansion == "classic" or instance.expansion == "tbc" then
+        return instance, instance.difficulties[1]
+    end
     if isDynamic and playerDifficulty == 1 and difficulty and difficulty <= 2 then
         difficulty = difficulty + 2
     end
@@ -350,15 +358,19 @@ local function defeatBoss(boss)
 end
 
 local function recordDeath(boss, npcID)
-    if not boss.killNPCIDs then
+    local required = boss.killNPCIDs
+    if boss.killNPCIDsByFaction then
+        required = boss.killNPCIDsByFaction[UnitFactionGroup("player")] or required
+    end
+    if not required then
         return defeatBoss(boss)
     end
-    if #boss.killNPCIDs == 0 then
+    if #required == 0 then
         return false
     end
     local aliases = boss.npcAliases
     run.deaths[aliases and aliases[npcID] or npcID] = true
-    for _, requiredID in ipairs(boss.killNPCIDs) do
+    for _, requiredID in ipairs(required) do
         if not run.deaths[requiredID] then
             return observeBoss(boss)
         end

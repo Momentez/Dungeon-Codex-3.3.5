@@ -100,8 +100,10 @@ end
 
 appendInstances(journal.WotLKInstances, journal.WotLKReference, "wotlk")
 appendInstances(journal.LegacyReference.instances, journal.LegacyReference)
+appendInstances(journal.RaidReference.instances, journal.RaidReference)
 
 journal.WotLKInstances = nil
 journal.WotLKReference = nil
 journal.LegacyReference = nil
+journal.RaidReference = nil
 journal.BossData = nil

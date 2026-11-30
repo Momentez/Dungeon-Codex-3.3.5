@@ -113,7 +113,7 @@ local function endRows(scroll, reset)
     scroll:SetVerticalScroll(reset and 0 or math.min(previous, scroll:GetVerticalScrollRange()))
 end
 
-local function nextRow(scroll, kind, create, height, width)
+local function nextRow(scroll, kind, create, height, width, indent)
     local group = scroll.pool[kind]
     if not group then
         group = {}
@@ -128,8 +128,8 @@ local function nextRow(scroll, kind, create, height, width)
         group[index] = row
     end
     row:ClearAllPoints()
-    row:SetPoint("TOPLEFT", scroll.canvas, "TOPLEFT", 1, -scroll.y)
-    row:SetWidth(width or scroll.width)
+    row:SetPoint("TOPLEFT", scroll.canvas, "TOPLEFT", 1 + (indent or 0), -scroll.y)
+    row:SetWidth(width or math.max(1, scroll.width - (indent or 0)))
     row:SetHeight(height)
     row:Show()
     scroll.y = scroll.y + height
@@ -150,8 +150,8 @@ local function newTextRow(parent)
     return row
 end
 
-local function textRow(scroll, value, style, width, tint)
-    local row = nextRow(scroll, "text", newTextRow, 21, width)
+local function textRow(scroll, value, style, width, tint, indent)
+    local row = nextRow(scroll, "text", newTextRow, 21, width, indent)
     local font = "GameFontHighlight"
     if style == "title" then
         font = "GameFontNormalLarge"
@@ -340,8 +340,8 @@ local function newMapRow(parent)
     return row
 end
 
-local function showMapButton(scroll, location, label)
-    local row = nextRow(scroll, "map", newMapRow, 35)
+local function showMapButton(scroll, location, label, indent)
+    local row = nextRow(scroll, "map", newMapRow, 35, nil, indent)
     row.button.location = location
     row.button.pinLabel = label
 end
@@ -487,41 +487,46 @@ local function newQuestRow(parent)
     return row
 end
 
+local function questCard(scroll, kind, quest, title, selected, action, indent)
+    local status = JD:GetQuestStatus(quest.id)
+    local color = STATUS_COLORS[status] or MUTED
+    local row = nextRow(scroll, kind, newQuestRow, 48, nil, indent)
+    row.value, row.action = quest.id, action
+    if selected then
+        row.selected:SetTexture(0.23, 0.19, 0.12, 0.97)
+    else
+        row.selected:SetTexture(0.10, 0.12, 0.14, 0.95)
+    end
+    row.accent:SetTexture(color[1], color[2], color[3], selected and 1 or 0.6)
+    row.label:SetWidth(math.max(1, row:GetWidth() - 22))
+    row.label:SetText(title)
+    row.label:SetTextColor(unpack(selected and GOLD or LIGHT))
+    row.status:SetText(JD.QuestStatusNames[status] or "État inconnu")
+    row.status:SetTextColor(unpack(color))
+    local height = math.max(48, row.label:GetStringHeight() + row.status:GetStringHeight() + 20)
+    row:SetHeight(height)
+    scroll.y = scroll.y + height - 48 + 5
+end
+
 local function renderQuestList(view, scroll, quests)
     local selectedQuest
     local function pickQuest(id)
         if view.questID ~= id then
             view.questID = id
+            view.prerequisitePath = {}
             view:Render(view.instance, view.difficulty, true)
         end
     end
-
     for _, quest in ipairs(quests) do
         local selected = quest.id == view.questID
         if selected then
             selectedQuest = quest
         end
-        local status = JD:GetQuestStatus(quest.id)
-        local color = STATUS_COLORS[status] or MUTED
-        local row = nextRow(scroll, "quest", newQuestRow, 48)
-        row.value, row.action = quest.id, pickQuest
-        if selected then
-            row.selected:SetTexture(0.23, 0.19, 0.12, 0.97)
-        else
-            row.selected:SetTexture(0.10, 0.12, 0.14, 0.95)
-        end
-        row.accent:SetTexture(color[1], color[2], color[3], selected and 1 or 0.6)
-        row.label:SetWidth(math.max(1, row:GetWidth() - 22))
-        row.label:SetText(quest.name)
-        row.label:SetTextColor(unpack(selected and GOLD or LIGHT))
-        row.status:SetText(JD.QuestStatusNames[status] or "État inconnu")
-        row.status:SetTextColor(unpack(color))
-        local height = math.max(48, row.label:GetStringHeight() + row.status:GetStringHeight() + 20)
-        row:SetHeight(height)
-        scroll.y = scroll.y + height - 48 + 5
+        questCard(scroll, "quest", quest, quest.name, selected, pickQuest)
     end
-    if not selectedQuest then
+    if not selectedQuest and view.questID then
         view.questID = nil
+        view.prerequisitePath = {}
     end
     return selectedQuest
 end
@@ -542,6 +547,86 @@ local function sectionRow(scroll, title)
     scroll.y = scroll.y + 9
     local row = nextRow(scroll, "section", newSectionRow, 25)
     row.label:SetText(title)
+end
+
+local function renderQuestSource(scroll, quest, indent)
+    if quest.giver then
+        textRow(scroll, quest.giver, nil, nil, nil, indent)
+    end
+    if quest.map then
+        if quest.map.zoneName then
+            textRow(scroll, quest.map.zoneName, "caption", nil, nil, indent)
+        end
+        showMapButton(scroll, quest.map, quest.map.label or quest.giver or quest.name, indent)
+    end
+end
+
+local function renderObjectives(scroll, objectives, indent)
+    for _, objective in ipairs(objectives or {}) do
+        textRow(scroll, "• " .. objective, nil, nil, nil, indent)
+    end
+end
+
+local function renderPrerequisiteDetails(scroll, details, indent)
+    if not details then
+        textRow(scroll, "Détails indisponibles pour cette quête.", "caption", nil, nil, indent)
+        return
+    end
+    if details.level and details.level > 0 then
+        textRow(scroll, "Niveau requis " .. details.level, "caption", nil, nil, indent)
+    end
+    textRow(scroll, "Départ de la quête", "caption", nil, GOLD, indent)
+    if details.giver or details.map then
+        renderQuestSource(scroll, details, indent)
+    else
+        textRow(scroll, "Départ non documenté.", "caption", nil, nil, indent)
+    end
+    textRow(scroll, "Objectifs", "caption", nil, GOLD, indent)
+    if details.objectives and #details.objectives > 0 then
+        renderObjectives(scroll, details.objectives, indent)
+    else
+        textRow(scroll, "Objectifs non documentés.", "caption", nil, nil, indent)
+    end
+end
+
+local function renderPrerequisites(view, scroll, prerequisites, depth, ancestors)
+    local path = view.prerequisitePath
+    local indent = math.min((depth - 1) * 16, 64)
+    local titleCounts = {}
+    for _, quest in ipairs(prerequisites or {}) do
+        titleCounts[quest.name] = (titleCounts[quest.name] or 0) + 1
+    end
+    local function toggle(id)
+        local opens = path[depth] ~= id
+        for index = #path, depth, -1 do
+            path[index] = nil
+        end
+        if opens then
+            path[depth] = id
+        end
+        view:Render(view.instance, view.difficulty)
+    end
+
+    for index, quest in ipairs(prerequisites or {}) do
+        if not ancestors[quest.id] then
+            local expanded = path[depth] == quest.id
+            local title = (expanded and "−  " or "+  ") .. quest.name
+            if titleCounts[quest.name] > 1 then
+                title = title .. "  ·  Étape " .. index
+            end
+            questCard(scroll, "prerequisite", quest, title, expanded, toggle, indent)
+            if expanded then
+                local details = JD.QuestDetails and JD.QuestDetails[quest.id]
+                renderPrerequisiteDetails(scroll, details, indent + 12)
+                if details and details.prerequisites then
+                    ancestors[quest.id] = true
+                    renderPrerequisites(view, scroll, details.prerequisites, depth + 1, ancestors)
+                    ancestors[quest.id] = nil
+                end
+                scroll.y = scroll.y + 8
+            end
+        end
+    end
 end
 
 local function renderQuest(view, scroll, quest, hasQuests)
@@ -574,23 +659,19 @@ local function renderQuest(view, scroll, quest, hasQuests)
 
     if quest.giver or quest.map then
         sectionRow(scroll, "Départ de la quête")
-        if quest.giver then
-            textRow(scroll, quest.giver)
-        end
-        if quest.map then
-            showMapButton(scroll, quest.map, quest.map.label or quest.giver or quest.name)
-        end
+        renderQuestSource(scroll, quest)
+    end
+    local questDetails = JD.QuestDetails and JD.QuestDetails[quest.id]
+    if questDetails and questDetails.objectives and #questDetails.objectives > 0 then
+        sectionRow(scroll, "Objectifs")
+        renderObjectives(scroll, questDetails.objectives)
     end
     if quest.requirementText or (quest.prerequisites and #quest.prerequisites > 0) then
         sectionRow(scroll, "Prérequis")
-        for _, prerequisite in ipairs(quest.prerequisites or {}) do
-            local prerequisiteStatus = JD:GetQuestStatus(prerequisite.id)
-            local label = JD.QuestStatusNames[prerequisiteStatus] or "État inconnu"
-            textRow(scroll, "• " .. prerequisite.name .. "  ·  " .. label)
-        end
         if quest.requirementText then
             textRow(scroll, quest.requirementText)
         end
+        renderPrerequisites(view, scroll, quest.prerequisites, 1, { [quest.id] = true })
     end
     if quest.rewardText or (quest.rewards and #quest.rewards > 0) then
         sectionRow(scroll, "Récompenses")
@@ -660,6 +741,7 @@ local function renderTabs(view, instance, difficulty, resetContent)
         view.lootBoss = nil
         view.lootAll = false
         view.questID = nil
+        view.prerequisitePath = {}
     end
     view.instance = instance
     view.difficulty = difficulty
