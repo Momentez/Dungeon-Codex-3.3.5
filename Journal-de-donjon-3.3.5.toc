@@ -2,7 +2,7 @@
 ## Title: Journal de Donjon (WotLK 3.3.5a)
 ## Notes: Guide complet des donjons et raids (Boss, Butins, Quêtes, Carte et Mode Découverte) pour 3.3.5a.
 ## Author: Momentez
-## Version: 1.0.0
+## Version: 1.1.0
 ## SavedVariables: JournalDeDonjonDB
 ## SavedVariablesPerCharacter: JournalDeDonjonCharDB
 
@@ -18,10 +18,15 @@ Database\Classic_RaidBosses.lua
 Database\TBC_RaidBosses.lua
 Database\Raid_Reference.lua
 Database\QuestDetails.lua
+Database\QuestRequirements.lua
+Database\AccessConditions.lua
+Database\ItemMetadata.lua
 Database\Catalogue.lua
 UI\Theme.lua
 UI\MapPin.lua
 UI\EntryMapPreview.lua
+UI\BossPortraits.lua
+UI\LootFilters.lua
 UI\Tabs.lua
 UI\MainFrame.lua
 UI\MinimapAndTracker.lua

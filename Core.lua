@@ -1,6 +1,24 @@
 local addonName = ...
-local JD = { VERSION = "1.0.0", Instances = {} }
+local JD = { VERSION = "1.1.0", Instances = {} }
 JournalDeDonjon = JD
+
+local accentedLetters = {}
+for replacement, letters in pairs({
+    a = "ÀÁÂÃÄÅàáâãäå", ae = "Ææ", c = "Çç", e = "ÈÉÊËèéêë",
+    i = "ÌÍÎÏìíîï", n = "Ññ", o = "ÒÓÔÕÖØòóôõöø", oe = "Œœ",
+    u = "ÙÚÛÜùúûü", y = "ÝŸýÿ", ss = "ẞß",
+    [""] = "’‘",
+}) do
+    for letter in letters:gmatch("[\194-\244][\128-\191]*") do
+        accentedLetters[letter] = replacement
+    end
+end
+
+function JD.NormalizeSearch(text)
+    text = (text or ""):gsub("[\194-\244][\128-\191]*", accentedLetters)
+    text = text:lower():gsub("\204[\128-\191]", ""):gsub("'", ""):gsub("[^%w]+", " ")
+    return text:match("^%s*(.-)%s*$")
+end
 
 JD.Difficulties = {
     dungeon = { "n5", "h5" },
@@ -19,7 +37,9 @@ JD.DifficultyNames = {
 JD.QuestStatusNames = {
     available = "À prendre",
     active = "En cours",
+    ready = "À rendre",
     complete = "Terminée",
+    locked = "Bloquée",
     unknown = "État inconnu",
 }
 JD.VariantLimits = {
@@ -40,6 +60,7 @@ local bossByNPC, bossByCreditSpell, creditSpellsByBoss = {}, {}, {}
 local activeQuests, completedQuests = {}, nil
 local previousQuestCount
 local questLogHidden = false
+local levelFromEvent
 local questQueryAt, lastQuestQuery
 local currentInstance, currentDifficulty, run
 local ready, loggedIn
@@ -122,27 +143,100 @@ function JD:GetQuests(instance, difficulty)
     return matches
 end
 
-function JD:GetQuestStatus(questID)
-    if activeQuests[questID] then
-        return "active"
+local function automaticQuestStatus(journal, questID, level)
+    local entry = activeQuests[questID]
+    if entry then
+        return entry.ready and "ready" or "active"
     end
     if completedQuests and completedQuests[questID] then
         return "complete"
     end
-    if completedQuests and not questLogHidden then
-        return "available"
+    if questLogHidden then
+        return "unknown"
     end
-    return "unknown"
+
+    local playerLevel = levelFromEvent or (UnitLevel and UnitLevel("player"))
+    if type(level) == "number" and playerLevel and playerLevel > 0 and playerLevel < level then
+        return "locked"
+    end
+
+    -- This table contains completion requirements common to every known route.
+    -- The displayed quest chain may also contain optional or alternative steps.
+    local required = journal.QuestRequirements and journal.QuestRequirements[questID]
+    for _, prerequisiteID in ipairs(required or {}) do
+        if completedQuests then
+            if not completedQuests[prerequisiteID] then
+                return "locked"
+            end
+        elseif activeQuests[prerequisiteID] then
+            return "locked"
+        end
+    end
+    return completedQuests and "available" or "unknown"
+end
+
+function JD:GetQuestStatusOverride(questID)
+    local overrides = self.CharDB and self.CharDB.questStatusOverrides
+    local status = overrides and overrides[questID]
+    if self.QuestStatusNames[status] then
+        return status
+    end
+end
+
+function JD:SetQuestStatusOverride(questID, status)
+    if not self.CharDB or type(questID) ~= "number" or questID <= 0 or questID % 1 ~= 0
+        or (status ~= nil and not self.QuestStatusNames[status]) then
+        return nil
+    end
+
+    local overrides = self.CharDB.questStatusOverrides
+    if overrides[questID] ~= status then
+        overrides[questID] = status
+        self:Refresh()
+    end
+    return true
+end
+
+function JD:GetQuestDisplayStatus(quest, details)
+    local record = type(quest) == "table" and quest
+    local questID = record and record.id or quest
+    local override = self:GetQuestStatusOverride(questID)
+    if override then
+        return override, true
+    end
+    details = details or (self.QuestDetails and self.QuestDetails[questID])
+    local level = (record and record.level) or (details and details.level)
+    return automaticQuestStatus(self, questID, level), false
+end
+
+local function aggregateQuestStatus(status)
+    if status == "ready" then
+        return "active"
+    elseif status == "locked" then
+        return "unknown"
+    end
+    return status
+end
+
+function JD:GetQuestStatus(questID)
+    return aggregateQuestStatus(self:GetQuestDisplayStatus(questID))
 end
 
 function JD:GetQuestProgress(questID)
-    return activeQuests[questID] and activeQuests[questID].progress
+    local entry = activeQuests[questID]
+    local override = self:GetQuestStatusOverride(questID)
+    if override == "ready" then
+        return self.QuestStatusNames.ready
+    end
+    if entry and (not override or (override == "active" and not entry.ready)) then
+        return entry.progress
+    end
 end
 
 function JD:GetQuestCounts(instance, difficulty)
     local counts = { available = 0, active = 0, complete = 0, unknown = 0 }
     for _, quest in ipairs(self:GetQuests(instance, difficulty)) do
-        local status = self:GetQuestStatus(quest.id)
+        local status = aggregateQuestStatus(self:GetQuestDisplayStatus(quest))
         counts[status] = counts[status] + 1
     end
     return counts.available, counts.active, counts.complete, counts.unknown
@@ -209,7 +303,8 @@ local function scanQuests()
         if not isHeader and questID and questID > 0 then
             visible = visible + 1
             local progress
-            if isComplete == 1 then
+            local readyToTurnIn = isComplete == 1 or isComplete == true
+            if readyToTurnIn then
                 progress = "À rendre"
             elseif isComplete == -1 then
                 progress = "Échec"
@@ -226,7 +321,7 @@ local function scanQuests()
                     progress = string.format("%d/%d objectifs", done, total)
                 end
             end
-            snapshot[questID] = { progress = progress }
+            snapshot[questID] = { progress = progress, ready = readyToTurnIn }
         end
     end
     questLogHidden = numQuests ~= nil and visible < numQuests
@@ -431,6 +526,7 @@ local function loadSettings()
     local options = tableField(JD.DB, "options")
     tableField(JD.DB, "discovered")
     tableField(JD.CharDB, "filters")
+    tableField(JD.CharDB, "questStatusOverrides")
     for name, value in pairs(defaults) do
         if type(options[name]) ~= "boolean" then
             options[name] = value
@@ -469,6 +565,7 @@ events:SetScript("OnEvent", function(self, event, ...)
         self:UnregisterEvent(event)
         loggedIn = true
         self:RegisterEvent("PLAYER_ENTERING_WORLD")
+        self:RegisterEvent("PLAYER_LEVEL_UP")
         self:RegisterEvent("ZONE_CHANGED_NEW_AREA")
         self:RegisterEvent("PLAYER_DIFFICULTY_CHANGED")
         self:RegisterEvent("QUEST_LOG_UPDATE")
@@ -482,7 +579,14 @@ events:SetScript("OnEvent", function(self, event, ...)
         queueQuestQuery()
         updateInstance()
         JD:Refresh()
+    elseif event == "PLAYER_LEVEL_UP" then
+        -- UnitLevel may still report the previous level during this event.
+        levelFromEvent = tonumber(...)
+        JD:Refresh()
     elseif event == "PLAYER_ENTERING_WORLD" or event == "ZONE_CHANGED_NEW_AREA" or event == "PLAYER_DIFFICULTY_CHANGED" then
+        if event == "PLAYER_ENTERING_WORLD" then
+            levelFromEvent = nil
+        end
         updateInstance()
         if event == "PLAYER_ENTERING_WORLD" and not completedQuests then
             queueQuestQuery()

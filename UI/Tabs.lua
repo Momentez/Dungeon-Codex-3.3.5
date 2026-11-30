@@ -1,17 +1,18 @@
 local JD = JournalDeDonjon
 local Theme = JD.Theme
+local LootFilters = JD.LootFilters
 local COLORS = Theme.colors
 
 local TABS = {
-    { key = "boss", text = "Boss et compétences" },
-    { key = "loot", text = "Butin" },
-    { key = "quests", text = "Quêtes et prérequis" },
-    { key = "map", text = "Entrée et carte" },
+    { key = "boss", text = "Boss et compétences", icon = "shield" },
+    { key = "loot", text = "Butin", icon = "reward" },
+    { key = "quests", text = "Quêtes et prérequis", icon = "quest" },
+    { key = "map", text = "Entrée et carte", icon = "map" },
 }
 
 local RAIL_WIDTH, QUEST_RAIL_WIDTH, RAIL_GAP = 232, 262, 12
-local CONTENT_TOP, PANE_INSET, FILTER_INSET = -48, 12, 72
-local BOSS_PORTRAIT_SIZE = 88
+local CONTENT_TOP, PANE_INSET, FILTER_INSET = -48, 12, 103
+local BOSS_PORTRAIT_SIZE = 82
 local LINK_METADATA_WIDTH = 148
 
 local ROLES = {
@@ -38,7 +39,7 @@ local SLOTS = {
     { key = "INVTYPE_WEAPON", text = "Arme de mêlée" },
     { key = "INVTYPE_SHIELD", text = "Bouclier" },
     { key = "INVTYPE_HOLDABLE", text = "Tenu en main gauche" },
-    { key = "INVTYPE_RANGED", text = "Arme à distance / relique" },
+    { key = "INVTYPE_RANGED", text = "Arme à distance / relique", buttonText = "Distance / relique" },
     { key = "other", text = "Autres objets" },
 }
 
@@ -68,9 +69,9 @@ local REPEATABILITY = {
     other = "Répétable",
 }
 
-local function makeWell(parent, fill)
+local function makeWell(parent, fill, style)
     local well = CreateFrame("Frame", nil, parent)
-    Theme.ApplySurface(well, fill)
+    Theme.ApplySurface(well, fill, nil, style)
     return well
 end
 
@@ -80,6 +81,7 @@ local function makeScroll(frame, suffix, topInset)
     scroll:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -29, PANE_INSET)
     scroll.scrollBarHideable = true
     scroll:EnableMouseWheel(true)
+    Theme.SkinScroll(scroll)
 
     local canvas = CreateFrame("Frame", nil, scroll)
     canvas:SetWidth(1)
@@ -175,7 +177,7 @@ local function newListRow(parent)
     highlight:SetTexture(unpack(COLORS.hover))
 
     row.label = newLabel(row, "GameFontHighlight")
-    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 12, -9)
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 12, -7)
     row:SetScript("OnClick", function(self)
         self.action(self.value)
     end)
@@ -197,7 +199,7 @@ local function newBossListRow(parent)
 end
 
 local function listRow(scroll, label, value, selected, visible, action)
-    local row = nextRow(scroll, "list", newBossListRow, 36)
+    local row = nextRow(scroll, "list", newBossListRow, 32)
     row.label:SetWidth(math.max(1, row:GetWidth() - 24))
     row.label:SetText(label)
     row.label:SetTextColor(unpack(visible and (selected and GOLD or LIGHT) or MUTED))
@@ -207,9 +209,9 @@ local function listRow(scroll, label, value, selected, visible, action)
     else
         row.rail:Hide()
     end
-    local height = math.max(36, row.label:GetStringHeight() + 18)
+    local height = math.max(32, row.label:GetStringHeight() + 14)
     row:SetHeight(height)
-    scroll.y = scroll.y + height - 36 + 2
+    scroll.y = scroll.y + height - 32 + 2
     row.value = value
     row.action = action
 end
@@ -254,17 +256,17 @@ local function newLinkRow(parent)
     row.selected:Hide()
     Theme.ApplySurface(row, COLORS.inset, COLORS.divider)
 
-    local iconWell = makeWell(row, COLORS.inset)
-    iconWell:SetWidth(36)
-    iconWell:SetHeight(36)
-    iconWell:SetPoint("TOPLEFT", row, "TOPLEFT", 9, -9)
+    local iconWell = makeWell(row, COLORS.inset, "icon")
+    iconWell:SetWidth(32)
+    iconWell:SetHeight(32)
+    iconWell:SetPoint("TOPLEFT", row, "TOPLEFT", 8, -8)
     row.icon = iconWell:CreateTexture(nil, "ARTWORK")
     row.icon:SetPoint("TOPLEFT", iconWell, "TOPLEFT", 1, -1)
     row.icon:SetPoint("BOTTOMRIGHT", iconWell, "BOTTOMRIGHT", -1, 1)
     row.icon:SetTexCoord(0.07, 0.93, 0.07, 0.93)
 
     row.label:ClearAllPoints()
-    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 55, -10)
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 49, -8)
     row.label:SetFontObject("GameFontNormal")
 
     row.extra = newLabel(row, "GameFontHighlightSmall")
@@ -273,7 +275,7 @@ local function newLinkRow(parent)
     row.note = newLabel(row, "GameFontHighlightSmall")
     row.note:SetTextColor(unpack(GOLD))
     row.level = newLabel(row, "GameFontNormal")
-    row.level:SetPoint("TOPRIGHT", row, "TOPRIGHT", -10, -10)
+    row.level:SetPoint("TOPRIGHT", row, "TOPRIGHT", -10, -8)
     row.level:SetWidth(LINK_METADATA_WIDTH)
     row.level:SetJustifyH("RIGHT")
     row.level:SetTextColor(unpack(GOLD))
@@ -294,13 +296,13 @@ local function newLinkRow(parent)
 end
 
 local function linkRow(scroll, kind, id, label, texture, detail, r, g, b, metadata)
-    local row = nextRow(scroll, "link", newLinkRow, 54)
+    local row = nextRow(scroll, "link", newLinkRow, 48)
     row.kind = kind
     row.id = id
     row.title = label
     local level = metadata and metadata.level
     local source = metadata and metadata.source
-    local width = row:GetWidth() - 65
+    local width = row:GetWidth() - 59
     if level or source then
         width = width - LINK_METADATA_WIDTH - 16
         row.metaRule:Show()
@@ -322,7 +324,7 @@ local function linkRow(scroll, kind, id, label, texture, detail, r, g, b, metada
         if level then
             row.source:SetPoint("TOPRIGHT", row.level, "BOTTOMRIGHT", 0, -4)
         else
-            row.source:SetPoint("TOPRIGHT", row, "TOPRIGHT", -10, -10)
+            row.source:SetPoint("TOPRIGHT", row, "TOPRIGHT", -10, -8)
         end
         row.source:SetText(source)
         row.source:Show()
@@ -337,7 +339,7 @@ local function linkRow(scroll, kind, id, label, texture, detail, r, g, b, metada
     row.extra:SetWidth(width)
     row.extra:SetText(detail or "")
     local hasDetail = detail and detail ~= ""
-    local height = row.label:GetStringHeight() + 22
+    local height = row.label:GetStringHeight() + 17
     if hasDetail then
         height = height + row.extra:GetStringHeight() + 3
     end
@@ -352,9 +354,9 @@ local function linkRow(scroll, kind, id, label, texture, detail, r, g, b, metada
     else
         row.note:Hide()
     end
-    height = math.max(54, height, metaHeight + 20)
+    height = math.max(48, height, metaHeight + 17)
     row:SetHeight(height)
-    scroll.y = scroll.y + height - 54 + 5
+    scroll.y = scroll.y + height - 48 + 4
 end
 
 local function slotGroup(slot)
@@ -371,18 +373,17 @@ local function slotGroup(slot)
 end
 
 local function resolveItem(view, entry)
-    local name, _, rarity, level, _, category, subtype, _, slot, texture = GetItemInfo(entry.id)
-    if not name then
+    local info = LootFilters.Resolve(entry)
+    if info.pending then
         view.pendingItems[entry.id] = true
     end
-    return name or entry.name or ("Objet " .. entry.id), rarity, level or entry.itemLevel,
-        slot or entry.slot, texture, subtype and subtype ~= "" and subtype or category
+    return info
 end
 
-local function showItem(view, scroll, entry, source, name, rarity, level, slot, texture, subtype)
-    if not name then
-        name, rarity, level, slot, texture, subtype = resolveItem(view, entry)
-    end
+local function showItem(view, scroll, entry, source, info)
+    info = info or resolveItem(view, entry)
+    local name, level, slot = info.name, info.level, info.slot
+    local subtype = info.subtype or info.category
     local parts = {}
     local slotLabel
     if slot and slot ~= "" then
@@ -401,10 +402,10 @@ local function showItem(view, scroll, entry, source, name, rarity, level, slot, 
         name = name .. " ×" .. entry.count
     end
     local r, g, b
-    if rarity then
-        r, g, b = GetItemQualityColor(rarity)
+    if info.quality then
+        r, g, b = GetItemQualityColor(info.quality)
     end
-    linkRow(scroll, "item", entry.id, name, texture, table.concat(parts, "  ·  "), r, g, b, {
+    linkRow(scroll, "item", entry.id, name, info.texture, table.concat(parts, "  ·  "), r, g, b, {
         level = level and level > 0 and level or nil,
         note = note,
         source = source,
@@ -415,6 +416,9 @@ local function newMapRow(parent)
     local row = CreateFrame("Frame", nil, parent)
     row.button = Theme.Button(row, "Voir sur la carte", 184, 29, "primary")
     row.button:SetPoint("TOPLEFT", row, "TOPLEFT", 2, -4)
+    local icon = Theme.Icon(row.button, "pin", 16)
+    icon:SetPoint("LEFT", row.button, "LEFT", 8, 0)
+    row.button:GetFontString():SetPoint("TOPLEFT", row.button, "TOPLEFT", 23, 0)
     row.button:SetScript("OnClick", function(self)
         local _, message = JD:ShowMapPin(self.location, self.pinLabel)
         if message then
@@ -424,28 +428,33 @@ local function newMapRow(parent)
     return row
 end
 
-local function showMapButton(scroll, location, label, indent)
-    local row = nextRow(scroll, "map", newMapRow, 41, nil, indent)
-    row.button.location = location
-    row.button.pinLabel = label
-end
-
 local function newSectionRow(parent)
     local row = newTextRow(parent)
     row.label:SetFontObject("GameFontNormalLarge")
+    row.icon = Theme.Icon(row, "shield", 17)
+    row.icon:SetPoint("TOPLEFT", row, "TOPLEFT", 2, -2)
     row.divider = Theme.Rule(row)
     row.divider:SetPoint("BOTTOMLEFT", row, "BOTTOMLEFT", 2, 4)
     row.divider:SetPoint("BOTTOMRIGHT", row, "BOTTOMRIGHT", -2, 4)
     return row
 end
 
-local function sectionRow(scroll, title, indent, emphasized)
-    scroll.y = scroll.y + 8
+local function sectionRow(scroll, title, indent, emphasized, icon)
+    scroll.y = scroll.y + 6
     local row = nextRow(scroll, "section", newSectionRow, 30, nil, indent)
-    row.label:SetWidth(math.max(1, row:GetWidth() - 6))
+    local offset = icon and 26 or 2
+    row.label:ClearAllPoints()
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", offset, -3)
+    row.label:SetWidth(math.max(1, row:GetWidth() - offset - 4))
     row.label:SetText(title)
-    row.label:SetTextColor(unpack(emphasized and GOLD or LIGHT))
+    row.label:SetTextColor(unpack(emphasized and (COLORS.brightGold or GOLD) or GOLD))
     row.divider:SetTexture(unpack(emphasized and COLORS.border or COLORS.divider))
+    if icon then
+        Theme.SetIcon(row.icon, icon)
+        row.icon:Show()
+    else
+        row.icon:Hide()
+    end
     local height = math.max(30, row.label:GetStringHeight() + 14)
     row:SetHeight(height)
     scroll.y = scroll.y + height - 30 + 3
@@ -461,29 +470,25 @@ local function newPhaseRow(parent)
     rail:SetWidth(2)
     rail:SetTexture(unpack(COLORS.border))
     row.label = newLabel(row, "GameFontHighlight")
-    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 12, -9)
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 12, -7)
     row.label:SetTextColor(unpack(LIGHT))
     return row
 end
 
 local function phaseRow(scroll, phase)
-    local row = nextRow(scroll, "phase", newPhaseRow, 36)
+    local row = nextRow(scroll, "phase", newPhaseRow, 30)
     row.label:SetWidth(math.max(1, row:GetWidth() - 24))
     row.label:SetText(phase)
-    local height = math.max(36, row.label:GetStringHeight() + 18)
+    local height = math.max(30, row.label:GetStringHeight() + 14)
     row:SetHeight(height)
-    scroll.y = scroll.y + height - 36 + 5
+    scroll.y = scroll.y + height - 30 + 4
 end
 
 local function newBossOverview(parent)
-    local row = makeWell(parent, COLORS.raised)
-    row.modelWell = makeWell(row, COLORS.inset)
-    row.modelWell:SetWidth(BOSS_PORTRAIT_SIZE)
-    row.modelWell:SetHeight(BOSS_PORTRAIT_SIZE)
+    local row = makeWell(parent, COLORS.raised, "banner")
+    row.modelWell = JD:CreateBossPortrait(row, BOSS_PORTRAIT_SIZE)
     row.modelWell:SetPoint("LEFT", row, "LEFT", 12, 0)
-    row.model = CreateFrame("PlayerModel", nil, row.modelWell)
-    row.model:SetPoint("TOPLEFT", row.modelWell, "TOPLEFT", 1, -1)
-    row.model:SetPoint("BOTTOMRIGHT", row.modelWell, "BOTTOMRIGHT", -1, 1)
+    row.model = row.modelWell.model
 
     row.label = newLabel(row, "GameFontNormalLarge")
     row.label:SetTextColor(unpack(GOLD))
@@ -495,11 +500,10 @@ local function newBossOverview(parent)
     return row
 end
 
-local function showBossOverview(scroll, boss)
+local function showBossOverview(scroll, boss, onPortraitReady)
     local row = nextRow(scroll, "bossOverview", newBossOverview, 0)
-    local id = boss.npcIDs and boss.npcIDs[1]
-    local hasModel = id and row.model.SetCreature
-    local left = hasModel and BOSS_PORTRAIT_SIZE + 26 or 12
+    local hasPortrait = row.modelWell:Prepare(boss, onPortraitReady)
+    local left = hasPortrait and BOSS_PORTRAIT_SIZE + 26 or 12
     local width = math.max(1, row:GetWidth() - left - 12)
 
     row.label:SetWidth(width)
@@ -528,18 +532,11 @@ local function showBossOverview(scroll, boss)
         row.description:Hide()
     end
 
-    local height = math.max(textHeight, hasModel and BOSS_PORTRAIT_SIZE or 0) + 24
+    local height = math.max(textHeight, hasPortrait and BOSS_PORTRAIT_SIZE or 0) + 24
     row.label:ClearAllPoints()
     row.label:SetPoint("TOPLEFT", row, "TOPLEFT", left, -math.floor((height - textHeight) / 2))
     row:SetHeight(height)
     scroll.y = scroll.y + height + 4
-
-    if hasModel then
-        row.model:ClearModel()
-        row.model:SetCreature(id)
-        row.modelWell:Show()
-        row.model:Show()
-    end
 end
 
 local function renderBoss(view, scroll)
@@ -554,15 +551,15 @@ local function renderBoss(view, scroll)
         return
     end
 
-    showBossOverview(scroll, boss)
+    showBossOverview(scroll, boss, view.onPortraitReady)
     if boss.phases and #boss.phases > 0 then
-        sectionRow(scroll, "Déroulement")
+        sectionRow(scroll, "Déroulement", nil, nil, "objective")
         for _, phase in ipairs(boss.phases) do
             phaseRow(scroll, phase)
         end
     end
 
-    sectionRow(scroll, "Compétences")
+    sectionRow(scroll, "Compétences", nil, nil, "shield")
     local found = false
     for _, spell in ipairs(boss.spells or {}) do
         if JD:MatchesDifficulty(spell, view.difficulty) then
@@ -596,19 +593,25 @@ local function renderLoot(view, scroll, bosses)
         return
     end
 
-    textRow(scroll, scope and scope.name or "Butin de l’instance", "title")
-    scroll.y = scroll.y + 4
+    sectionRow(scroll, scope and scope.name or "Butin de l’instance", nil, nil, "reward")
     local shown, eligible, unknownSlot, roleMissing = 0, 0, false, false
+    local unknownMetadata = false
+    local playerClass = view.classOnly and select(2, UnitClass("player"))
+    view.normalizedSearch = LootFilters.NormalizeSearch(view.search)
     local function addItems(items, source)
         for _, entry in ipairs(items or {}) do
             if JD:MatchesDifficulty(entry, view.difficulty) then
                 eligible = eligible + 1
                 if matchesRole(entry, view.role) then
-                    local name, rarity, level, slot, texture, subtype = resolveItem(view, entry)
-                    if view.slot == "all" or slotGroup(slot) == view.slot then
-                        showItem(view, scroll, entry, source, name, rarity, level, slot, texture, subtype)
-                        shown = shown + 1
-                    elseif not slot then
+                    local info = resolveItem(view, entry)
+                    if view.slot == "all" or slotGroup(info.slot) == view.slot then
+                        local matches, uncertain = LootFilters.Matches(info, view, playerClass)
+                        if matches then
+                            showItem(view, scroll, entry, source, info)
+                            shown = shown + 1
+                        end
+                        unknownMetadata = unknownMetadata or uncertain
+                    elseif not info.slot then
                         unknownSlot = true
                     end
                 elseif not entry.roles or #entry.roles == 0 then
@@ -647,6 +650,9 @@ local function renderLoot(view, scroll, bosses)
     if unknownSlot then
         textRow(scroll, "Des emplacements seront disponibles après chargement des objets. Survolez-les dans la liste complète.", "caption")
     end
+    if unknownMetadata then
+        textRow(scroll, "Certains objets manquent d’informations pour les filtres choisis.", "caption")
+    end
 end
 
 local function newQuestStatus(parent)
@@ -655,7 +661,9 @@ local function newQuestStatus(parent)
     badge:SetWidth(1)
     Theme.ApplySurface(badge, COLORS.inset, COLORS.divider)
     badge.label = newLabel(badge, "GameFontHighlight")
-    badge.label:SetPoint("LEFT", badge, "LEFT", 9, 0)
+    badge.icon = Theme.Icon(badge, "unknown", 14)
+    badge.icon:SetPoint("LEFT", badge, "LEFT", 6, 0)
+    badge.label:SetPoint("LEFT", badge.icon, "RIGHT", 3, 0)
     return badge
 end
 
@@ -663,9 +671,11 @@ local function setQuestStatus(badge, status, caption)
     local color = STATUS_COLORS[status] or MUTED
     badge.label:SetText(caption or JD.QuestStatusNames[status] or "État inconnu")
     badge.label:SetTextColor(unpack(color))
-    badge:SetBackdropColor(0.035 + color[1] * 0.13, 0.026 + color[2] * 0.13, 0.019 + color[3] * 0.13, 1)
+    Theme.SetIcon(badge.icon, status)
+    badge.icon:SetVertexColor(unpack(color))
+    badge:SetBackdropColor(0.025 + color[1] * 0.12, 0.035 + color[2] * 0.12, 0.048 + color[3] * 0.12, 1)
     badge:SetBackdropBorderColor(color[1] * 0.48, color[2] * 0.48, color[3] * 0.48, 1)
-    badge:SetWidth(math.ceil(badge.label:GetStringWidth()) + 18)
+    badge:SetWidth(math.ceil(badge.label:GetStringWidth()) + 30)
     return color
 end
 
@@ -676,11 +686,11 @@ local function newQuestRow(parent)
     row.selected:SetPoint("TOPLEFT", row, "TOPLEFT", 1, -1)
     row.selected:SetPoint("BOTTOMRIGHT", row, "BOTTOMRIGHT", -1, 1)
     row.label:ClearAllPoints()
-    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 15, -10)
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 12, -8)
     row.label:SetJustifyV("TOP")
 
     row.statusBadge = newQuestStatus(row)
-    row.statusBadge:SetPoint("TOPLEFT", row.label, "BOTTOMLEFT", 0, -7)
+    row.statusBadge:SetPoint("TOPLEFT", row.label, "BOTTOMLEFT", 0, -5)
     row.status = row.statusBadge.label
 
     row.accent = row:CreateTexture(nil, "ARTWORK")
@@ -692,16 +702,15 @@ end
 
 local function newPrerequisiteRow(parent)
     local row = newQuestRow(parent)
-    row.disclosure = newLabel(row, "GameFontNormalLarge")
-    row.disclosure:SetPoint("TOPRIGHT", row, "TOPRIGHT", -13, -9)
-    row.disclosure:SetTextColor(unpack(GOLD))
+    row.disclosure = Theme.Icon(row, "plus", 16)
+    row.disclosure:SetPoint("TOPRIGHT", row, "TOPRIGHT", -10, -8)
     return row
 end
 
 local function questCard(scroll, kind, quest, title, selected, action, indent)
-    local status = JD:GetQuestStatus(quest.id)
+    local status = JD:GetQuestDisplayStatus(quest)
     local prerequisite = kind == "prerequisite"
-    local baseHeight = prerequisite and 56 or 62
+    local baseHeight = prerequisite and 51 or 55
     local row = nextRow(scroll, kind, prerequisite and newPrerequisiteRow or newQuestRow, baseHeight, nil, indent)
     row.value, row.action = quest.id, action
     row.selected:SetTexture(unpack(selected and COLORS.selected or COLORS.raised))
@@ -714,11 +723,11 @@ local function questCard(scroll, kind, quest, title, selected, action, indent)
     local accent = selected and GOLD or color
     row.accent:SetTexture(accent[1], accent[2], accent[3], selected and 1 or 0.55)
     if prerequisite then
-        row.disclosure:SetText(selected and "−" or "+")
+        Theme.SetIcon(row.disclosure, selected and "minus" or "plus")
     end
-    local height = math.max(baseHeight, row.label:GetStringHeight() + 47)
+    local height = math.max(baseHeight, row.label:GetStringHeight() + 42)
     row:SetHeight(height)
-    scroll.y = scroll.y + height - baseHeight + 8
+    scroll.y = scroll.y + height - baseHeight + 5
 end
 
 local function renderQuestList(view, scroll, quests)
@@ -744,16 +753,51 @@ local function renderQuestList(view, scroll, quests)
     return selectedQuest
 end
 
+local function newQuestLocationRow(parent)
+    local row = newMapRow(parent)
+    row.button:SetWidth(146)
+    row.button:ClearAllPoints()
+    row.button:SetPoint("TOPRIGHT", row, "TOPRIGHT", -2, -3)
+    row.label = newLabel(row, "GameFontHighlight")
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 2, -3)
+    row.description = newLabel(row, "GameFontHighlightSmall")
+    row.description:SetPoint("TOPLEFT", row.label, "BOTTOMLEFT", 0, -5)
+    row.description:SetTextColor(unpack(MUTED))
+    return row
+end
+
 local function renderQuestSource(scroll, quest, indent)
-    if quest.giver then
-        textRow(scroll, quest.giver, nil, nil, nil, indent)
-    end
-    if quest.map then
-        if quest.map.zoneName then
-            textRow(scroll, quest.map.zoneName, "caption", nil, nil, indent)
+    if not quest.map then
+        if quest.giver then
+            textRow(scroll, quest.giver, nil, nil, nil, indent)
         end
-        showMapButton(scroll, quest.map, quest.map.label or quest.giver or quest.name, indent)
+        return
     end
+
+    local point = quest.map
+    local row = nextRow(scroll, "map", newQuestLocationRow, 38, nil, indent)
+    local width = math.max(1, row:GetWidth() - 166)
+    row.label:SetWidth(width)
+    row.label:SetText(quest.giver or point.label or quest.name)
+    row.label:SetTextColor(unpack(LIGHT))
+    local location = point.zoneName or JD:GetMapAreaName(point)
+    local parts = {}
+    if point.label and point.label ~= quest.giver and quest.giver then
+        parts[#parts + 1] = point.label
+    end
+    if location and location ~= point.label then
+        parts[#parts + 1] = location
+    end
+    if point.x and point.y then
+        parts[#parts + 1] = ("%.1f, %.1f"):format(point.x * 100, point.y * 100)
+    end
+    row.description:SetWidth(width)
+    row.description:SetText(table.concat(parts, "  ·  "))
+    row.button.location = point
+    row.button.pinLabel = point.label or quest.giver or quest.name
+    local height = math.max(38, row.label:GetStringHeight() + row.description:GetStringHeight() + 13)
+    row:SetHeight(height)
+    scroll.y = scroll.y + height - 38
 end
 
 local function renderObjectives(scroll, objectives, indent)
@@ -762,13 +806,49 @@ local function renderObjectives(scroll, objectives, indent)
     end
 end
 
-local function renderPrerequisiteDetails(scroll, details, indent)
+local overrideStates = { "available", "active", "ready", "complete", "locked", "unknown" }
+
+local function openQuestOverride(button)
+    local questID, view = button.questID, button.view
+    local current = JD:GetQuestStatusOverride(questID)
+    local entries = {
+        { text = "Automatique", checked = current == nil, func = function() JD:SetQuestStatusOverride(questID, nil) end },
+    }
+    for _, key in ipairs(overrideStates) do
+        local state = key
+        entries[#entries + 1] = {
+            text = JD.QuestStatusNames[state], checked = current == state,
+            func = function() JD:SetQuestStatusOverride(questID, state) end,
+        }
+    end
+    EasyMenu(entries, view.menu, button, 0, 0, "MENU", 5)
+end
+
+local function bindQuestOverride(button, view, id)
+    button.view, button.questID = view, id
+    local isManual = JD:GetQuestStatusOverride(id) ~= nil
+    button:SetText(isManual and "État manuel" or "Modifier l’état")
+    Theme.SetButtonSelected(button, isManual)
+end
+
+local function newPrerequisiteOverride(parent)
+    local row = CreateFrame("Frame", nil, parent)
+    row.button = Theme.Button(row, "", 114, 24)
+    row.button:SetPoint("TOPRIGHT", row, "TOPRIGHT", -2, -1)
+    row.button:SetScript("OnClick", openQuestOverride)
+    row.label = newLabel(row, "GameFontHighlightSmall")
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 2, -6)
+    row.label:SetTextColor(unpack(MUTED))
+    return row
+end
+
+local function renderPrerequisiteDetails(view, scroll, questID, details, indent)
+    local status = nextRow(scroll, "prerequisiteOverride", newPrerequisiteOverride, 29, nil, indent)
+    status.label:SetText(details and details.level and details.level > 0 and ("Niveau requis " .. details.level) or "")
+    bindQuestOverride(status.button, view, questID)
     if not details then
         textRow(scroll, "Détails indisponibles pour cette quête.", "caption", nil, nil, indent)
         return
-    end
-    if details.level and details.level > 0 then
-        textRow(scroll, "Niveau requis " .. details.level, "caption", nil, nil, indent)
     end
     scroll.y = scroll.y + 3
     textRow(scroll, "Départ de la quête", nil, nil, GOLD, indent)
@@ -814,7 +894,7 @@ local function renderPrerequisites(view, scroll, prerequisites, depth, ancestors
             questCard(scroll, "prerequisite", quest, title, expanded, toggle, indent)
             if expanded then
                 local details = JD.QuestDetails and JD.QuestDetails[quest.id]
-                renderPrerequisiteDetails(scroll, details, indent + 16)
+                renderPrerequisiteDetails(view, scroll, quest.id, details, indent + 14)
                 if details and details.prerequisites then
                     ancestors[quest.id] = true
                     renderPrerequisites(view, scroll, details.prerequisites, depth + 1, ancestors)
@@ -828,30 +908,41 @@ end
 
 local function newQuestSummary(parent)
     local row = CreateFrame("Frame", nil, parent)
-    Theme.ApplySurface(row, COLORS.raised)
+    Theme.ApplySurface(row, COLORS.raised, COLORS.border, "ornate")
+    local emblem = CreateFrame("Frame", nil, row)
+    emblem:SetWidth(48)
+    emblem:SetHeight(48)
+    emblem:SetPoint("LEFT", row, "LEFT", 13, 0)
+    Theme.ApplySurface(emblem, COLORS.inset, COLORS.border, "icon")
+    local icon = Theme.Icon(emblem, "quest", 31)
+    icon:SetPoint("CENTER", emblem, "CENTER")
     row.label = newLabel(row, "GameFontNormalLarge")
-    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 16, -15)
+    row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 73, -10)
     row.label:SetTextColor(unpack(GOLD))
     row.statusBadge = newQuestStatus(row)
     row.statusBadge:SetPoint("TOPLEFT", row.label, "BOTTOMLEFT", 0, -8)
     row.meta = newLabel(row, "GameFontHighlightSmall")
-    row.meta:SetPoint("TOPLEFT", row.statusBadge, "BOTTOMLEFT", 0, -8)
+    row.meta:SetPoint("LEFT", row.statusBadge, "RIGHT", 8, 0)
     row.meta:SetTextColor(unpack(MUTED))
+    row.override = Theme.Button(row, "", 106, 23)
+    row.override:SetPoint("BOTTOMRIGHT", row, "BOTTOMRIGHT", -10, 8)
+    row.override:SetScript("OnClick", openQuestOverride)
     return row
 end
 
-local function renderQuestSummary(scroll, quest)
-    local row = nextRow(scroll, "questSummary", newQuestSummary, 78)
-    local textWidth = math.max(1, row:GetWidth() - 32)
+local function renderQuestSummary(view, scroll, quest)
+    local row = nextRow(scroll, "questSummary", newQuestSummary, 64)
+    local textWidth = math.max(1, row:GetWidth() - 86)
     row.label:SetWidth(textWidth)
     row.label:SetText(quest.name)
-    local status = JD:GetQuestStatus(quest.id)
+    local status = JD:GetQuestDisplayStatus(quest)
     local caption = JD.QuestStatusNames[status] or "État inconnu"
     local progress = JD:GetQuestProgress(quest.id)
-    if progress then
+    if progress and progress ~= caption then
         caption = caption .. "  ·  " .. progress
     end
     setQuestStatus(row.statusBadge, status, caption)
+    bindQuestOverride(row.override, view, quest.id)
 
     local details = {}
     if quest.level and quest.level > 0 then
@@ -860,17 +951,120 @@ local function renderQuestSummary(scroll, quest)
     if quest.repeatable then
         details[#details + 1] = REPEATABILITY[quest.repeatable] or "Répétable"
     end
-    local height = row.label:GetStringHeight() + 59
+    local height = math.max(64, row.label:GetStringHeight() + 48)
     if #details > 0 then
-        row.meta:SetWidth(textWidth)
+        local available = textWidth - row.statusBadge:GetWidth() - row.override:GetWidth() - 15
+        row.meta:ClearAllPoints()
+        if available < 125 then
+            row.meta:SetPoint("TOPLEFT", row.statusBadge, "BOTTOMLEFT", 0, -4)
+            row.meta:SetWidth(math.max(1, textWidth - row.override:GetWidth() - 12))
+        else
+            row.meta:SetPoint("LEFT", row.statusBadge, "RIGHT", 8, 0)
+            row.meta:SetWidth(available)
+        end
         row.meta:SetText(table.concat(details, "  ·  "))
         row.meta:Show()
-        height = height + row.meta:GetStringHeight() + 8
+        if available < 125 then
+            height = height + row.meta:GetStringHeight() + 5
+        else
+            height = height + math.max(0, row.meta:GetStringHeight() - row.statusBadge:GetHeight())
+        end
     else
         row.meta:Hide()
     end
     row:SetHeight(height)
-    scroll.y = scroll.y + height - 78 + 7
+    scroll.y = scroll.y + height - 64 + 2
+end
+
+local function newRewardRow(parent)
+    local row = CreateFrame("Frame", nil, parent)
+    row.tiles = {}
+    for index = 1, 2 do
+        local tile = CreateFrame("Button", nil, row)
+        Theme.ApplySurface(tile, COLORS.raised, COLORS.border)
+        tile.icon = Theme.Icon(tile, "reward", 27)
+        tile.icon:SetPoint("TOPLEFT", tile, "TOPLEFT", 8, -8)
+        tile.label = newLabel(tile, "GameFontHighlight")
+        tile.label:SetPoint("TOPLEFT", tile.icon, "TOPRIGHT", 9, 0)
+        tile.details = newLabel(tile, "GameFontHighlightSmall")
+        tile.details:SetPoint("TOPLEFT", tile.label, "BOTTOMLEFT", 0, -3)
+        tile.details:SetTextColor(unpack(MUTED))
+        tile:SetScript("OnEnter", function(self)
+            if self.id then showLinkTooltip(self) end
+        end)
+        tile:SetScript("OnLeave", hideTooltip)
+        tile:SetScript("OnHide", hideTooltip)
+        tile:SetScript("OnClick", function(self)
+            if self.id then clickLink(self) end
+        end)
+        row.tiles[index] = tile
+    end
+    return row
+end
+
+local function renderRewards(view, scroll, quest)
+    local rewards = {}
+    if quest.rewardText then
+        rewards[#rewards + 1] = { name = quest.rewardText }
+    end
+    for _, reward in ipairs(quest.rewards or {}) do
+        rewards[#rewards + 1] = reward
+    end
+    for index = 1, #rewards, 2 do
+        local row = nextRow(scroll, "reward", newRewardRow, 44)
+        local paired = rewards[index + 1] ~= nil
+        local width = paired and (row:GetWidth() - 8) / 2 or row:GetWidth()
+        local height = 44
+        for column, tile in ipairs(row.tiles) do
+            local reward = rewards[index + column - 1]
+            if reward then
+                tile:ClearAllPoints()
+                tile:SetPoint("TOPLEFT", row, "TOPLEFT", (column - 1) * (width + 8), 0)
+                tile:SetWidth(width)
+                tile.id = reward.id
+                tile.kind = "item"
+                local name = reward.name
+                local r, g, b = unpack(LIGHT)
+                local metadata = {}
+                if reward.id then
+                    local info = resolveItem(view, reward)
+                    name = info.name
+                    if info.quality then r, g, b = GetItemQualityColor(info.quality) end
+                    Theme.SetIcon(tile.icon, info.texture or UNKNOWN_ICON)
+                    if info.subtype or info.category then metadata[#metadata + 1] = info.subtype or info.category end
+                    if info.level and info.level > 0 then metadata[#metadata + 1] = "Niv. d’objet " .. info.level end
+                else
+                    Theme.SetIcon(tile.icon, "reward")
+                end
+                if reward.count and reward.count > 1 then
+                    name = name .. " ×" .. reward.count
+                end
+                if reward.choice then metadata[#metadata + 1] = "Au choix" end
+                local note = reward.difficultyNotes and reward.difficultyNotes[view.difficulty] or reward.note
+                if note then metadata[#metadata + 1] = note end
+                tile.label:SetWidth(math.max(1, width - 52))
+                tile.label:SetText(name)
+                tile.label:SetTextColor(r, g, b)
+                tile:Show()
+                local tileHeight = tile.label:GetStringHeight() + 17
+                if #metadata > 0 then
+                    tile.details:SetWidth(math.max(1, width - 52))
+                    tile.details:SetText(table.concat(metadata, "  ·  "))
+                    tile.details:Show()
+                    tileHeight = tileHeight + tile.details:GetStringHeight() + 3
+                else
+                    tile.details:Hide()
+                end
+                height = math.max(height, tileHeight)
+            else
+                tile:Hide()
+                tile.id = nil
+            end
+        end
+        for _, tile in ipairs(row.tiles) do tile:SetHeight(height) end
+        row:SetHeight(height)
+        scroll.y = scroll.y + height - 44 + 5
+    end
 end
 
 local function renderQuest(view, scroll, quest, hasQuests)
@@ -881,37 +1075,58 @@ local function renderQuest(view, scroll, quest, hasQuests)
         return
     end
 
-    renderQuestSummary(scroll, quest)
+    renderQuestSummary(view, scroll, quest)
     if quest.giver or quest.map then
-        sectionRow(scroll, "Départ de la quête")
+        sectionRow(scroll, "Départ de la quête", nil, false, "quest")
         renderQuestSource(scroll, quest)
     end
     local questDetails = JD.QuestDetails and JD.QuestDetails[quest.id]
     if questDetails and questDetails.objectives and #questDetails.objectives > 0 then
-        sectionRow(scroll, "Objectifs")
+        sectionRow(scroll, "Objectifs", nil, false, "objective")
         renderObjectives(scroll, questDetails.objectives)
     end
+    if quest.rewardText or (quest.rewards and #quest.rewards > 0) then
+        sectionRow(scroll, "Récompenses", nil, true, "reward")
+        renderRewards(view, scroll, quest)
+    end
     if quest.requirementText or (quest.prerequisites and #quest.prerequisites > 0) then
-        sectionRow(scroll, "Prérequis")
+        sectionRow(scroll, "Prérequis", nil, false, "expansion")
         if quest.requirementText then
             textRow(scroll, quest.requirementText)
         end
         renderPrerequisites(view, scroll, quest.prerequisites, 1, { [quest.id] = true })
     end
-    if quest.rewardText or (quest.rewards and #quest.rewards > 0) then
-        sectionRow(scroll, "Récompenses", nil, true)
-        if quest.rewardText then
-            textRow(scroll, quest.rewardText)
-        end
-        for _, item in ipairs(quest.rewards or {}) do
-            showItem(view, scroll, item)
-        end
+end
+
+local function showEnlargedEntrance(button)
+    local view = button.view
+    local overlay = view.entryZoom
+    if not overlay then
+        overlay = CreateFrame("Frame", nil, view.detailWell)
+        overlay:SetAllPoints(view.detailWell)
+        overlay:SetFrameLevel(view.detailWell:GetFrameLevel() + 20)
+        overlay:EnableMouse(true)
+        Theme.ApplySurface(overlay, COLORS.window, COLORS.metal, "ornate")
+        overlay.label = newLabel(overlay, "GameFontNormalLarge")
+        overlay.label:SetPoint("TOPLEFT", overlay, "TOPLEFT", 20, -14)
+        overlay.label:SetTextColor(unpack(GOLD))
+        overlay.preview = JD:CreateEntryMapPreview(overlay)
+        overlay.preview:SetPoint("CENTER", overlay, "CENTER", 0, -15)
+        overlay.close = Theme.Button(overlay, "Fermer", 84, 26)
+        overlay.close:SetPoint("TOPRIGHT", overlay, "TOPRIGHT", -14, -10)
+        overlay.close:SetScript("OnClick", function() overlay:Hide() end)
+        view.entryZoom = overlay
     end
+    local width, height = view.detailWell:GetWidth(), view.detailWell:GetHeight()
+    overlay.label:SetWidth(math.max(1, width - 126))
+    overlay.label:SetText(button.pinLabel)
+    overlay.preview:Render(button.location, math.max(1, width - 42), math.max(1, height - 76))
+    overlay:Show()
 end
 
 local function newEntranceCard(parent)
     local row = newMapRow(parent)
-    Theme.ApplySurface(row, COLORS.raised)
+    Theme.ApplySurface(row, COLORS.raised, COLORS.border, "ornate")
     row.label = newLabel(row, "GameFontNormalLarge")
     row.label:SetPoint("TOPLEFT", row, "TOPLEFT", 16, -17)
     row.label:SetTextColor(unpack(GOLD))
@@ -926,7 +1141,11 @@ local function newEntranceCard(parent)
     row.coords:SetTextColor(unpack(LIGHT))
 
     row.button:ClearAllPoints()
+    row.button:SetWidth(158)
     row.button:SetPoint("TOPLEFT", row.coords, "BOTTOMLEFT", 0, -18)
+    row.zoom = Theme.Button(row, "Agrandir", 84, 29)
+    row.zoom:SetPoint("LEFT", row.button, "RIGHT", 8, 0)
+    row.zoom:SetScript("OnClick", showEnlargedEntrance)
     row.preview = JD:CreateEntryMapPreview(row)
     row.preview:SetPoint("RIGHT", row, "RIGHT", -16, 0)
     local divider = row:CreateTexture(nil, "ARTWORK")
@@ -937,7 +1156,7 @@ local function newEntranceCard(parent)
     return row
 end
 
-local function renderEntrance(scroll, entrance, title, instanceName)
+local function renderEntrance(view, scroll, entrance, title, instanceName)
     local row = nextRow(scroll, "entrance", newEntranceCard, 214)
     local width = row:GetWidth()
     local previewWidth = math.max(1, math.min(336, math.floor((width - 48) * 0.46)))
@@ -963,6 +1182,7 @@ local function renderEntrance(scroll, entrance, title, instanceName)
     row.coords:SetText(string.format("%.1f, %.1f", entrance.x * 100, entrance.y * 100))
     row.button.location = entrance
     row.button.pinLabel = entrance.label or instanceName
+    row.zoom.location, row.zoom.pinLabel, row.zoom.view = entrance, title, view
     local textHeight = row.label:GetStringHeight() + zoneHeight
         + row.coordinatesLabel:GetStringHeight() + row.coords:GetStringHeight() + row.button:GetHeight() + 38
     local height = math.max(previewHeight, textHeight) + 32
@@ -971,35 +1191,75 @@ local function renderEntrance(scroll, entrance, title, instanceName)
     scroll.y = scroll.y + height - 214 + 12
 end
 
+local function renderAccessConditions(view, scroll)
+    local byDifficulty = JD.AccessConditions and JD.AccessConditions[view.instance.mapID]
+    local conditions = byDifficulty and byDifficulty[view.difficulty]
+    if not conditions then
+        return
+    end
+
+    local faction = UnitFactionGroup("player")
+    local visible = {}
+    for _, requirement in ipairs(conditions) do
+        if not requirement.faction or requirement.faction == faction then
+            local label
+            if requirement.kind == "achievement" then
+                local name
+                if GetAchievementInfo then
+                    local _, title = GetAchievementInfo(requirement.id)
+                    name = title
+                end
+                label = name and ("Obtenir le haut fait « " .. name .. " »")
+                    or ("Obtenir le haut fait " .. requirement.id)
+            elseif requirement.kind == "quest" then
+                label = "Terminer « " .. (requirement.name or ("Quête " .. requirement.id)) .. " »"
+            else
+                label = "Avoir « " .. (requirement.name or ("Objet " .. requirement.id)) .. " »"
+            end
+            if requirement.leaderOnly then label = label .. " (chef du groupe)" end
+            visible[#visible + 1] = label
+        end
+    end
+    if #visible > 0 then
+        sectionRow(scroll, "Conditions d’accès", nil, false, "locked")
+        textRow(scroll, "Conditions de référence 3.3.5a, variables selon le serveur.", "caption")
+        for _, label in ipairs(visible) do
+            textRow(scroll, "• " .. label)
+        end
+    end
+end
+
 local function renderEntry(view, scroll)
     local instance = view.instance
     if instance.description then
         textRow(scroll, instance.description)
     end
     if instance.entrances and #instance.entrances > 1 then
-        sectionRow(scroll, "Accès à l’instance")
+        sectionRow(scroll, "Accès à l’instance", nil, true, "entrance")
         for index, entrance in ipairs(instance.entrances) do
-            renderEntrance(scroll, entrance, entrance.label or ("Entrée " .. index), instance.name)
+            renderEntrance(view, scroll, entrance, entrance.label or ("Entrée " .. index), instance.name)
         end
     elseif instance.entrance then
-        sectionRow(scroll, "Accès à l’instance")
-        renderEntrance(scroll, instance.entrance, instance.entrance.label or instance.name, instance.name)
+        sectionRow(scroll, "Accès à l’instance", nil, true, "entrance")
+        renderEntrance(view, scroll, instance.entrance, instance.entrance.label or instance.name, instance.name)
     else
         textRow(scroll, "L’emplacement de l’entrée reste à documenter.", "caption")
     end
+    renderAccessConditions(view, scroll)
 end
 
-local function installFilter(view, button, options, key)
+local function installFilter(view, button, options, key, allLabel)
     button:SetScript("OnClick", function(self)
         local entries = {}
         for _, choice in ipairs(options) do
             local value, label = choice.key, choice.text
+            local buttonText = value == "all" and allLabel or choice.buttonText or label
             entries[#entries + 1] = {
                 text = label,
                 checked = view[key] == value,
                 func = function()
                     view[key] = value
-                    self:SetText(label)
+                    self:SetText(buttonText)
                     view:Render(view.instance, view.difficulty, true)
                 end,
             }
@@ -1008,25 +1268,73 @@ local function installFilter(view, button, options, key)
     end)
 end
 
-local function makeFilter(view, key, caption, options, width, offset)
+local function makeFilter(view, key, caption, options, width, offset, allLabel)
     local bar = view.filterBar
     local label = newLabel(bar, "GameFontHighlightSmall")
     label:SetPoint("TOPLEFT", bar, "TOPLEFT", offset, 0)
     label:SetText(caption)
     label:SetTextColor(unpack(MUTED))
 
-    local button = Theme.Button(bar, options[1].text, width, 27)
+    local button = Theme.Button(bar, allLabel, width, 25)
     button:SetPoint("TOPLEFT", bar, "TOPLEFT", offset, -16)
     local text = button:GetFontString()
     text:SetJustifyH("LEFT")
     text:SetPoint("TOPLEFT", button, "TOPLEFT", 9, 0)
     text:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", -22, 0)
-    local arrow = button:CreateTexture(nil, "ARTWORK")
-    arrow:SetWidth(16)
-    arrow:SetHeight(16)
+    local arrow = Theme.Icon(button, "arrow", 12)
     arrow:SetPoint("RIGHT", button, "RIGHT", -4, 0)
-    arrow:SetTexture("Interface\\Buttons\\UI-ScrollBar-ScrollDownButton-Up")
-    installFilter(view, button, options, key)
+    installFilter(view, button, options, key, allLabel)
+    return button
+end
+
+local function makeLootSearch(view)
+    local searchWell = makeWell(view.filterBar, COLORS.inset, "icon")
+    searchWell:SetWidth(246)
+    searchWell:SetHeight(26)
+    searchWell:SetPoint("TOPLEFT", view.filterBar, "TOPLEFT", 0, -49)
+    local icon = Theme.Icon(searchWell, "search", 14)
+    icon:SetPoint("LEFT", searchWell, "LEFT", 7, 0)
+    local placeholder = newLabel(searchWell, "GameFontHighlightSmall")
+    placeholder:SetPoint("LEFT", icon, "RIGHT", 7, 0)
+    placeholder:SetText("Rechercher un objet")
+    placeholder:SetTextColor(unpack(MUTED))
+
+    local input = CreateFrame("EditBox", nil, searchWell)
+    input:SetPoint("TOPLEFT", searchWell, "TOPLEFT", 27, -1)
+    input:SetPoint("BOTTOMRIGHT", searchWell, "BOTTOMRIGHT", -6, 1)
+    input:SetAutoFocus(false)
+    input:EnableMouse(true)
+    input:SetFontObject("GameFontHighlight")
+    input:SetTextColor(unpack(LIGHT))
+    input:SetScript("OnTextChanged", function(self)
+        local text = self:GetText() or ""
+        if text == "" then
+            placeholder:Show()
+        else
+            placeholder:Hide()
+        end
+        if view.search ~= text then
+            view.search = text
+            view.searchDelay = 0.12
+        end
+    end)
+    local function clearFocus(self)
+        self:ClearFocus()
+    end
+    input:SetScript("OnEnterPressed", clearFocus)
+    input:SetScript("OnEscapePressed", clearFocus)
+    input:SetScript("OnHide", clearFocus)
+    return input
+end
+
+local function makeLootToggle(view, key, label, width, offset)
+    local button = Theme.Button(view.filterBar, label, width, 26)
+    button:SetPoint("TOPLEFT", view.filterBar, "TOPLEFT", offset, -49)
+    button:SetScript("OnClick", function(self)
+        view[key] = not view[key]
+        Theme.SetButtonSelected(self, view[key])
+        view:Render(view.instance, view.difficulty, true)
+    end)
     return button
 end
 
@@ -1037,6 +1345,9 @@ local function renderTabs(view, instance, difficulty, resetContent)
     local changedInstance = view.instance ~= instance
     local changedDifficulty = view.difficulty ~= difficulty
     local changedTab = view.lastTab ~= view.tab
+    if view.entryZoom and (changedTab or changedInstance or changedDifficulty) then
+        view.entryZoom:Hide()
+    end
     if changedInstance then
         view.boss = nil
         view.lootBoss = nil
@@ -1081,6 +1392,7 @@ local function renderTabs(view, instance, difficulty, resetContent)
     if showList then
         view.listWell:SetWidth(listWidth)
         view.listCaption:SetText(isQuestTab and "Quêtes" or "Rencontres")
+        Theme.SetIcon(view.listIcon, isQuestTab and "quest" or "shield")
         view.listWell:Show()
     else
         view.listWell:Hide()
@@ -1153,14 +1465,32 @@ end
 function JD:CreateTabs(parent)
     local view = CreateFrame("Frame", nil, parent)
     view:SetAllPoints(parent)
+    view:SetScript("OnHide", function(self)
+        if self.entryZoom then self.entryZoom:Hide() end
+    end)
     view.tab = "boss"
     view.role = "all"
     view.slot = "all"
+    view.quality = "all"
+    view.armor = "all"
+    view.search = ""
+    view.classOnly = false
+    view.equipmentOnly = false
     view.Render = renderTabs
+    function view:OpenQuest(questID)
+        if not self.instance or not questID then
+            return false
+        end
+        self.tab = "quests"
+        self.questID = questID
+        self.prerequisitePath = {}
+        self:Render(self.instance, self.difficulty, true)
+        return self.questID == questID
+    end
     view.tabButtons = {}
     view.menu = CreateFrame("Frame", "JournalDeDonjonDetailFilter", view, "UIDropDownMenuTemplate")
 
-    local strip = makeWell(view, COLORS.inset)
+    local strip = makeWell(view, COLORS.inset, "banner")
     strip:SetPoint("TOPLEFT", view, "TOPLEFT")
     strip:SetPoint("TOPRIGHT", view, "TOPRIGHT")
     strip:SetHeight(39)
@@ -1171,6 +1501,9 @@ function JD:CreateTabs(parent)
         local key = tab.key
         local button = Theme.Button(strip, tab.text, tabWidth, 29)
         button:SetPoint("TOPLEFT", strip, "TOPLEFT", offset, -5)
+        local icon = Theme.Icon(button, tab.icon, 16)
+        icon:SetPoint("LEFT", button, "LEFT", 9, 0)
+        button:GetFontString():SetPoint("TOPLEFT", button, "TOPLEFT", 25, 0)
         button.accent = button:CreateTexture(nil, "OVERLAY")
         button.accent:SetPoint("BOTTOMLEFT", button, "BOTTOMLEFT", 2, 1)
         button.accent:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", -2, 1)
@@ -1186,19 +1519,21 @@ function JD:CreateTabs(parent)
         offset = offset + tabWidth + gap
     end
 
-    view.listWell = makeWell(view, COLORS.inset)
+    view.listWell = makeWell(view, COLORS.inset, "ornate")
     view.listWell:SetWidth(RAIL_WIDTH)
     view.listWell:SetPoint("TOPLEFT", view, "TOPLEFT", 0, CONTENT_TOP)
     view.listWell:SetPoint("BOTTOMLEFT", view, "BOTTOMLEFT", 0, 0)
+    view.listIcon = Theme.Icon(view.listWell, "shield", 16)
+    view.listIcon:SetPoint("TOPLEFT", view.listWell, "TOPLEFT", PANE_INSET, -11)
     view.listCaption = newLabel(view.listWell, "GameFontNormal")
-    view.listCaption:SetPoint("TOPLEFT", view.listWell, "TOPLEFT", PANE_INSET, -12)
+    view.listCaption:SetPoint("LEFT", view.listIcon, "RIGHT", 7, 0)
     view.listCaption:SetTextColor(unpack(GOLD))
     local railRule = Theme.Rule(view.listWell)
     railRule:SetPoint("TOPLEFT", view.listWell, "TOPLEFT", PANE_INSET, -34)
     railRule:SetPoint("TOPRIGHT", view.listWell, "TOPRIGHT", -PANE_INSET, -34)
     view.list = makeScroll(view.listWell, "EncounterScroll", 40)
 
-    view.detailWell = makeWell(view)
+    view.detailWell = makeWell(view, nil, "ornate")
     view.detailWell:SetPoint("BOTTOMRIGHT", view, "BOTTOMRIGHT", 0, 0)
     view.detail = makeScroll(view.detailWell, "DetailScroll")
 
@@ -1209,20 +1544,40 @@ function JD:CreateTabs(parent)
     overview:Hide()
     view.modelWell:Hide()
     view.model:Hide()
+    view.onPortraitReady = function()
+        if view.tab == "boss" and view.instance then
+            view:Render(view.instance, view.difficulty)
+        end
+    end
 
     view.filterBar = CreateFrame("Frame", nil, view.detailWell)
-    view.filterBar:SetHeight(53)
+    view.filterBar:SetHeight(84)
     view.filterBar:SetPoint("TOPLEFT", view.detailWell, "TOPLEFT", PANE_INSET, -10)
     view.filterBar:SetPoint("TOPRIGHT", view.detailWell, "TOPRIGHT", -PANE_INSET, -10)
     local filterRule = Theme.Rule(view.filterBar)
     filterRule:SetPoint("BOTTOMLEFT", view.filterBar, "BOTTOMLEFT")
     filterRule:SetPoint("BOTTOMRIGHT", view.filterBar, "BOTTOMRIGHT")
-    view.roleButton = makeFilter(view, "role", "Rôle", ROLES, 159, 0)
-    view.slotButton = makeFilter(view, "slot", "Emplacement", SLOTS, 209, 171)
+    view.roleButton = makeFilter(view, "role", "Rôle", ROLES, 122, 0, "Tous")
+    view.slotButton = makeFilter(view, "slot", "Emplacement", SLOTS, 154, 134, "Tous")
+    view.qualityButton = makeFilter(view, "quality", "Qualité", LootFilters.Qualities, 122, 300, "Toutes")
+    view.armorButton = makeFilter(view, "armor", "Type d’armure", LootFilters.ArmorTypes, 140, 434, "Tous")
+    view.lootSearch = makeLootSearch(view)
+    view.classButton = makeLootToggle(view, "classOnly", "Ma classe", 128, 258)
+    view.equipmentButton = makeLootToggle(view, "equipmentOnly", "Objets équipables", 176, 398)
     view.filterBar:Hide()
 
     local elapsed = 0
     view:SetScript("OnUpdate", function(self, delta)
+        if self.searchDelay then
+            self.searchDelay = self.searchDelay - delta
+            if self.searchDelay <= 0 then
+                self.searchDelay = nil
+                if self.tab == "loot" and self.instance then
+                    self:Render(self.instance, self.difficulty, true)
+                    return
+                end
+            end
+        end
         if not self.pendingItems or not next(self.pendingItems) then
             return
         end

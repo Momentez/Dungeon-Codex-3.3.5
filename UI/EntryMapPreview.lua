@@ -823,6 +823,10 @@ local function render(preview, point, width, height)
     return not not artwork, point and zoneNames[point.areaID] or nil
 end
 
+function JD:GetMapAreaName(point)
+    return point and zoneNames[point.areaID]
+end
+
 function JD:CreateEntryMapPreview(parent)
     local theme = self.Theme
     local colors = theme.colors

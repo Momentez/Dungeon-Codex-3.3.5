@@ -9,7 +9,7 @@ local FILTER_GAP = 18
 local FILTER_WIDTH = (CONTENT_WIDTH - 2 * FILTER_GAP) / 3
 local SCROLLBAR_SPACE = 26
 local GRID_WIDTH = CONTENT_WIDTH - SCROLLBAR_SPACE
-local CARD_HEIGHT, CARD_GAP = 148, 14
+local CARD_HEIGHT, CARD_GAP = 138, 12
 local CARD_WIDTH = (GRID_WIDTH - CARD_GAP) / 2
 
 local expansions = {
@@ -22,10 +22,84 @@ local kinds = {
     { value = "raid", label = "Raids" },
 }
 
+local searchNames = {}
+local NormalizeSearch = JD.NormalizeSearch
+
+local function NameMatches(name, query)
+    if type(name) ~= "string" then
+        return false
+    end
+    if not searchNames[name] then
+        searchNames[name] = NormalizeSearch(name)
+    end
+    return searchNames[name]:find(query, 1, true) ~= nil
+end
+
+local function RecordMatches(record, query)
+    if NameMatches(record.name, query) then
+        return true
+    end
+    for _, name in pairs(record.names or {}) do
+        if NameMatches(name, query) then
+            return true
+        end
+    end
+    return false
+end
+
+local function LevelRange(instance, difficulty)
+    return instance.levelsByDifficulty and instance.levelsByDifficulty[difficulty] or instance.levels
+end
+
+local function MatchesLevel(instance, difficulty, level)
+    if not level then
+        return true
+    end
+    local range = LevelRange(instance, difficulty)
+    return level >= range[1] and level <= (range[2] or range[1])
+end
+
+local function SearchInstance(instance, query, preferredDifficulty, level)
+    local matchedName = RecordMatches(instance, query)
+    local function match(difficulty)
+        if not MatchesLevel(instance, difficulty, level) then
+            return
+        end
+        if matchedName then
+            return { difficulty = difficulty }
+        end
+        for _, quest in ipairs(JD:GetQuests(instance, difficulty)) do
+            if RecordMatches(quest, query) then
+                return { difficulty = difficulty, quest = quest }
+            end
+        end
+    end
+    if preferredDifficulty and JD:MatchesDifficulty(instance, preferredDifficulty) then
+        local result = match(preferredDifficulty)
+        if result then
+            return result
+        end
+    end
+    for _, difficulty in ipairs(instance.difficulties) do
+        if difficulty ~= preferredDifficulty then
+            local result = match(difficulty)
+            if result then
+                return result
+            end
+        end
+    end
+end
+
 local function Button(parent, label, width, script, style)
     local button = Theme.Button(parent, label, width, 28, style)
     button:SetScript("OnClick", script)
     return button
+end
+
+local function DecorateButton(button, token)
+    local icon = Theme.Icon(button, token, 14)
+    icon:SetPoint("LEFT", button, "LEFT", 9, 0)
+    button:GetFontString():SetPoint("TOPLEFT", button, "TOPLEFT", 26, 0)
 end
 
 local function Text(parent, font, point, relative, relativePoint, x, y, color)
@@ -46,20 +120,17 @@ local function FindLabel(options, value)
     end
 end
 
-local function Dropdown(parent, name, label, column, choices, current, select)
+local function Dropdown(parent, name, label, token, column, choices, current, select)
     local x = (column - 1) * (FILTER_WIDTH + FILTER_GAP)
-    local caption = Text(parent, "GameFontHighlightSmall", "TOPLEFT", parent, "TOPLEFT", x + 2, 0, Colors.muted)
+    local icon = Theme.Icon(parent, token, 14)
+    icon:SetPoint("TOPLEFT", parent, "TOPLEFT", x + 1, 0)
+    local caption = Text(parent, "GameFontHighlightSmall", "LEFT", icon, "RIGHT", 6, 0, Colors.gold)
     caption:SetText(label)
 
     local menu = CreateFrame("Frame", name, parent, "UIDropDownMenuTemplate")
     menu:SetPoint("TOPLEFT", parent, "TOPLEFT", x, -17)
     UIDropDownMenu_SetWidth(menu, FILTER_WIDTH, 0)
     UIDropDownMenu_SetAnchor(menu, -4, -1, "TOPLEFT", menu, "BOTTOMLEFT")
-    Theme.ApplySurface(menu, Colors.inset, Colors.border)
-    _G[name .. "Left"]:Hide()
-    _G[name .. "Middle"]:Hide()
-    _G[name .. "Right"]:Hide()
-
     local value = _G[name .. "Text"]
     value:ClearAllPoints()
     value:SetPoint("LEFT", menu, "LEFT", 12, 0)
@@ -71,23 +142,7 @@ local function Dropdown(parent, name, label, column, choices, current, select)
     local button = _G[name .. "Button"]
     button:ClearAllPoints()
     button:SetAllPoints(menu)
-    for _, suffix in ipairs({ "NormalTexture", "PushedTexture", "DisabledTexture", "HighlightTexture" }) do
-        local texture = _G[name .. "Button" .. suffix]
-        texture:ClearAllPoints()
-        texture:SetPoint("RIGHT", button, "RIGHT", -5, 0)
-    end
-    _G[name .. "ButtonNormalTexture"]:SetVertexColor(unpack(Colors.muted))
-    _G[name .. "ButtonPushedTexture"]:SetVertexColor(unpack(Colors.gold))
-    button:SetScript("OnEnter", function(self)
-        if self:IsEnabled() == 1 then
-            menu:SetBackdropColor(unpack(Colors.raised))
-            menu:SetBackdropBorderColor(unpack(Colors.gold))
-        end
-    end)
-    button:SetScript("OnLeave", function()
-        menu:SetBackdropColor(unpack(Colors.inset))
-        menu:SetBackdropBorderColor(unpack(Colors.border))
-    end)
+    Theme.SkinDropdown(menu)
     UIDropDownMenu_Initialize(menu, function()
         for _, option in ipairs(choices()) do
             local info = UIDropDownMenu_CreateInfo()
@@ -103,29 +158,52 @@ local function Dropdown(parent, name, label, column, choices, current, select)
     return menu
 end
 
+local function RenderDropdown(menu, label, enabled)
+    UIDropDownMenu_SetText(menu, label)
+    if enabled then
+        UIDropDownMenu_EnableDropDown(menu)
+    else
+        UIDropDownMenu_DisableDropDown(menu)
+    end
+end
+
 local function UpdateDifficultyChoices(frame)
     local filters = frame.filters
     local choices, supported = {}, {}
-    for _, instance in ipairs(JD.Instances) do
-        if instance.expansion == filters.expansion and instance.kind == filters.kind then
-            for _, key in ipairs(instance.difficulties) do
-                supported[key] = true
+    local selection = frame.searchSelection
+    if selection then
+        for _, key in ipairs(frame.instance.difficulties) do
+            supported[key] = true
+        end
+    else
+        for _, instance in ipairs(JD.Instances) do
+            if instance.expansion == filters.expansion and instance.kind == filters.kind then
+                for _, key in ipairs(instance.difficulties) do
+                    supported[key] = true
+                end
             end
         end
     end
-    for _, key in ipairs(JD.Difficulties[filters.kind]) do
+    local kind = selection and frame.instance.kind or filters.kind
+    for _, key in ipairs(JD.Difficulties[kind]) do
         if supported[key] then
             choices[#choices + 1] = { value = key, label = JD.DifficultyNames[key] }
         end
     end
     frame.difficultyChoices = choices
-    if not supported[filters.difficulty] then
+    if not selection and not supported[filters.difficulty] then
         filters.difficulty = choices[1] and choices[1].value
     end
 end
 
 local function ResetGridScroll(frame)
     frame.grid:SetVerticalScroll(0)
+end
+
+local function CloseDetail(frame)
+    frame.instance = nil
+    frame.searchSelection = nil
+    frame.openQuestID = nil
 end
 
 local function CreateCard(frame, index)
@@ -135,27 +213,30 @@ local function CreateCard(frame, index)
     local row = math.floor((index - 1) / 2)
     card:SetPoint("TOPLEFT", frame.gridContent, "TOPLEFT",
         column * (CARD_WIDTH + CARD_GAP), -row * (CARD_HEIGHT + CARD_GAP))
-    Theme.ApplySurface(card, Colors.panel, Colors.border)
+    Theme.ApplySurface(card, Colors.panel, Colors.border, "ornate")
 
     local portrait = CreateFrame("Frame", nil, card)
-    portrait:SetPoint("TOPLEFT", card, "TOPLEFT", 14, -14)
-    portrait:SetSize(56, 56)
-    Theme.ApplySurface(portrait, Colors.inset, Colors.border)
+    portrait:SetPoint("TOPLEFT", card, "TOPLEFT", 12, -9)
+    portrait:SetSize(68, 68)
+    Theme.ApplySurface(portrait, Colors.inset, Colors.border, "icon")
     card.icon = portrait:CreateTexture(nil, "ARTWORK")
     card.icon:SetPoint("TOPLEFT", portrait, "TOPLEFT", 3, -3)
     card.icon:SetPoint("BOTTOMRIGHT", portrait, "BOTTOMRIGHT", -3, 3)
     card.icon:SetTexCoord(0.07, 0.93, 0.07, 0.93)
-    card.title = Text(card, "GameFontNormalHuge", "TOPLEFT", portrait, "TOPRIGHT", 14, -1, Colors.gold)
-    card.title:SetWidth(CARD_WIDTH - 98)
+    card.title = Text(card, "GameFontNormalHuge", "TOPLEFT", portrait, "TOPRIGHT", 12, -2, Colors.gold)
+    card.title:SetWidth(CARD_WIDTH - 106)
     card.level = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.title, "BOTTOMLEFT", 0, -5, Colors.muted)
-    card.level:SetWidth(CARD_WIDTH - 98)
-    card.quests = Text(card, "GameFontHighlightSmall", "TOPLEFT", card, "TOPLEFT", 14, -82, Colors.muted)
+    card.level:SetWidth(CARD_WIDTH - 106)
+    card.resultLabel = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.level, "BOTTOMLEFT", 0, -2, Colors.gold)
+    card.resultLabel:SetSize(CARD_WIDTH - 106, 12)
+    card.resultLabel:SetJustifyV("TOP")
+    card.quests = Text(card, "GameFontHighlightSmall", "TOPLEFT", card, "TOPLEFT", 14, -84, Colors.muted)
     card.quests:SetWidth(CARD_WIDTH - 28)
 
     local footer = card:CreateTexture(nil, "BACKGROUND")
     footer:SetPoint("BOTTOMLEFT", card, "BOTTOMLEFT", 1, 1)
     footer:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -1, 1)
-    footer:SetHeight(42)
+    footer:SetHeight(37)
     footer:SetTexture(unpack(Colors.inset))
 
     local rule = Theme.Rule(card)
@@ -164,36 +245,49 @@ local function CreateCard(frame, index)
 
     local function openInstance()
         frame.instance = card.instance
+        frame.searchSelection = card.searchResult
+        frame.openQuestID = card.searchResult and card.searchResult.quest and card.searchResult.quest.id
         JD:RefreshMainFrame()
     end
 
     local body = CreateFrame("Button", nil, card)
     body:SetAllPoints(card)
     body:SetFrameLevel(card:GetFrameLevel() + 2)
-    local function highlightCard()
+    local function highlightCard(self)
         card:SetBackdropColor(unpack(Colors.raised))
         card:SetBackdropBorderColor(unpack(Colors.gold))
+        local quest = card.searchResult and card.searchResult.quest
+        if quest then
+            GameTooltip:SetOwner(self, "ANCHOR_TOP")
+            GameTooltip:SetText(quest.name, 1, 1, 1, 1, true)
+            GameTooltip:Show()
+        end
     end
-    local function resetCard()
+    local function resetCard(self)
         card:SetBackdropColor(unpack(Colors.panel))
         card:SetBackdropBorderColor(unpack(Colors.border))
+        if GameTooltip:IsOwned(self) then
+            GameTooltip:Hide()
+        end
     end
     body:SetScript("OnEnter", highlightCard)
     body:SetScript("OnLeave", resetCard)
     body:SetScript("OnHide", resetCard)
     body:SetScript("OnClick", openInstance)
 
-    card.open = Button(card, "Consulter", 118, openInstance, "primary")
-    card.open:SetPoint("BOTTOMLEFT", card, "BOTTOMLEFT", 14, 8)
+    card.open = Button(card, "Consulter", 136, openInstance, "primary")
+    card.open:SetPoint("BOTTOMLEFT", card, "BOTTOMLEFT", 14, 5)
     card.open:SetFrameLevel(card:GetFrameLevel() + 3)
-    card.map = Button(card, "Voir sur la carte", 132, function()
+    DecorateButton(card.open, "book")
+    card.map = Button(card, "Voir sur la carte", 136, function()
         local success, message = JD:ShowMapPin(card.instance.entrance, card.instance.name)
         if not success then
             JD:Print(message)
         end
     end)
-    card.map:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -14, 8)
+    card.map:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -14, 5)
     card.map:SetFrameLevel(card:GetFrameLevel() + 3)
+    DecorateButton(card.map, "pin")
     return card
 end
 
@@ -204,8 +298,9 @@ local function QuestCount(count, label, key)
         math.floor(color[3] * 255 + 0.5), count, label)
 end
 
-local function SetCard(card, instance, difficulty)
+local function SetCard(card, instance, difficulty, searchResult)
     card.instance = instance
+    card.searchResult = searchResult
     local icon = instance.icon
     if icon and not string.find(icon, "\\", 1, true) then
         icon = "Interface\\Icons\\" .. icon
@@ -216,8 +311,7 @@ local function SetCard(card, instance, difficulty)
     end
     card.icon:SetTexture(icon)
     card.title:SetText(instance.name)
-    local range = instance.levelsByDifficulty and instance.levelsByDifficulty[difficulty] or instance.levels
-    local minLevel, maxLevel = unpack(range)
+    local minLevel, maxLevel = unpack(LevelRange(instance, difficulty))
     local levels = tostring(minLevel)
     if maxLevel and maxLevel ~= minLevel then
         levels = levels .. "–" .. maxLevel
@@ -227,6 +321,16 @@ local function SetCard(card, instance, difficulty)
         itemLevel = instance.itemLevels[difficulty]
     end
     card.level:SetText("Niv. " .. levels .. "   ·   Niv. moyen du butin " .. (itemLevel or "—"))
+    if searchResult then
+        if searchResult.quest then
+            card.resultLabel:SetText("Quête · " .. searchResult.quest.name)
+        else
+            card.resultLabel:SetText(FindLabel(expansions, instance.expansion) .. "  ·  " .. JD.DifficultyNames[difficulty])
+        end
+        card.resultLabel:Show()
+    else
+        card.resultLabel:Hide()
+    end
 
     local available, active, complete, unknown = JD:GetQuestCounts(instance, difficulty)
     if available + active + complete + unknown == 0 then
@@ -251,16 +355,28 @@ end
 local function RenderGrid(frame)
     local count = 0
     local filters = frame.filters
+    local query = frame.searchQuery
+    local level = filters.atPlayerLevel and (frame.playerLevel or UnitLevel("player")) or nil
+    if level and level <= 0 then
+        level = nil
+    end
     for _, instance in ipairs(JD.Instances) do
-        if instance.expansion == filters.expansion and instance.kind == filters.kind
-            and JD:MatchesDifficulty(instance, filters.difficulty) then
+        local difficulty, result
+        if query then
+            result = SearchInstance(instance, query, filters.difficulty, level)
+            difficulty = result and result.difficulty
+        elseif instance.expansion == filters.expansion and instance.kind == filters.kind
+            and JD:MatchesDifficulty(instance, filters.difficulty) and MatchesLevel(instance, filters.difficulty, level) then
+            difficulty = filters.difficulty
+        end
+        if difficulty then
             count = count + 1
             local card = frame.cards[count]
             if not card then
                 card = CreateCard(frame, count)
                 frame.cards[count] = card
             end
-            SetCard(card, instance, filters.difficulty)
+            SetCard(card, instance, difficulty, result)
         end
     end
     for index = count + 1, #frame.cards do
@@ -268,14 +384,20 @@ local function RenderGrid(frame)
     end
     frame.gridContent:SetHeight(math.max(1, math.ceil(count / 2) * (CARD_HEIGHT + CARD_GAP) - CARD_GAP))
     frame.grid:UpdateScrollChildRect()
-    if filters.kind == "raid" then
+    if query then
+        frame.collectionTitle:SetText(count .. (count > 1 and " résultats" or " résultat"))
+    elseif filters.kind == "raid" then
         frame.collectionTitle:SetText(count .. (count > 1 and " raids" or " raid"))
     else
         frame.collectionTitle:SetText(count .. (count > 1 and " donjons" or " donjon"))
     end
     if count == 0 then
         local message = "Aucune instance pour cette difficulté."
-        if filters.kind == "raid" and #frame.difficultyChoices == 0 then
+        if query then
+            message = level and "Aucun résultat à votre niveau." or "Aucune instance ni quête trouvée."
+        elseif level then
+            message = "Aucune instance adaptée à votre niveau."
+        elseif filters.kind == "raid" and #frame.difficultyChoices == 0 then
             message = "Aucun raid répertorié pour cette extension."
         end
         frame.empty:SetText(message)
@@ -283,6 +405,91 @@ local function RenderGrid(frame)
     else
         frame.empty:Hide()
     end
+end
+
+local function CreateSearchBar(frame)
+    local bar = CreateFrame("Frame", nil, frame)
+    bar:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -128)
+    bar:SetSize(CONTENT_WIDTH, 32)
+
+    local input = CreateFrame("EditBox", nil, bar)
+    input:SetPoint("TOPLEFT", bar, "TOPLEFT")
+    input:SetSize(610, 32)
+    input:SetAutoFocus(false)
+    input:EnableMouse(true)
+    input:SetFontObject(GameFontHighlight)
+    input:SetTextInsets(34, 36, 0, 0)
+    input:SetTextColor(unpack(Colors.text))
+    Theme.ApplySurface(input, Colors.inset, Colors.border)
+    local icon = Theme.Icon(input, "search", 17)
+    icon:SetPoint("LEFT", input, "LEFT", 10, 0)
+    local hint = Text(input, "GameFontHighlight", "LEFT", input, "LEFT", 34, 0, Colors.muted)
+    hint:SetText("Rechercher une instance ou une quête")
+
+    local clear = Button(bar, "", 26, function()
+        input:SetText("")
+        input:ClearFocus()
+    end)
+    clear:SetSize(26, 24)
+    clear:SetPoint("RIGHT", input, "RIGHT", -4, 0)
+    clear:SetFrameLevel(input:GetFrameLevel() + 1)
+    local clearIcon = Theme.Icon(clear, "close", 12)
+    clearIcon:SetPoint("CENTER", clear, "CENTER")
+    clear:Hide()
+
+    input:SetScript("OnTextChanged", function(self)
+        local text = self:GetText() or ""
+        if text == "" then
+            hint:Show()
+            clear:Hide()
+        else
+            hint:Hide()
+            clear:Show()
+        end
+        local normalized = NormalizeSearch(text)
+        local query = normalized ~= "" and normalized or nil
+        if frame.searchQuery ~= query then
+            frame.searchQuery = query
+            ResetGridScroll(frame)
+            JD:RefreshMainFrame()
+        end
+    end)
+    input:SetScript("OnEnterPressed", function(self)
+        self:ClearFocus()
+    end)
+    input:SetScript("OnEscapePressed", function(self)
+        self:SetText("")
+        self:ClearFocus()
+    end)
+    input:SetScript("OnEditFocusGained", function(self)
+        self:SetBackdropBorderColor(unpack(Colors.gold))
+    end)
+    input:SetScript("OnEditFocusLost", function(self)
+        self:SetBackdropBorderColor(unpack(Colors.border))
+    end)
+    bar:SetScript("OnHide", function()
+        input:ClearFocus()
+    end)
+
+    local level = Button(bar, "", 228, function()
+        frame.filters.atPlayerLevel = not frame.filters.atPlayerLevel
+        ResetGridScroll(frame)
+        JD:RefreshMainFrame()
+    end)
+    level:SetHeight(32)
+    level:SetPoint("RIGHT", bar, "RIGHT")
+    level:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+        GameTooltip:SetText("À mon niveau", unpack(Colors.gold))
+        GameTooltip:AddLine("Affiche les instances dont la plage de niveau comprend le niveau de votre personnage.", 1, 1, 1, true)
+        GameTooltip:Show()
+    end)
+    level:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+    frame.searchInput = input
+    frame.levelButton = level
+    return bar
 end
 
 local modifierKeys = {
@@ -296,7 +503,9 @@ local function CreateOptions(frame)
     local panel = CreateFrame("Frame", nil, frame)
     panel:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -76)
     panel:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PADDING, 22)
-    local title = Text(panel, "GameFontNormalLarge", "TOPLEFT", panel, "TOPLEFT", 0, 0, Colors.gold)
+    local icon = Theme.Icon(panel, "gear", 18)
+    icon:SetPoint("TOPLEFT", panel, "TOPLEFT", 0, 0)
+    local title = Text(panel, "GameFontNormalLarge", "LEFT", icon, "RIGHT", 7, 0, Colors.gold)
     title:SetText("Options")
     panel.checkboxes = {}
 
@@ -400,6 +609,13 @@ local function RenderOptions(panel)
     end
 end
 
+local function FitFrame(frame)
+    local scale = math.min(1, (UIParent:GetWidth() - 20) / WIDTH, (UIParent:GetHeight() - 20) / HEIGHT)
+    if scale > 0 then
+        frame:SetScale(scale)
+    end
+end
+
 function JD:CreateMainFrame()
     if self.mainFrame then
         return self.mainFrame
@@ -407,15 +623,13 @@ function JD:CreateMainFrame()
 
     local frame = CreateFrame("Frame", "JournalDeDonjonFrame", UIParent)
     frame:SetSize(WIDTH, HEIGHT)
-    local scale = math.min(1, (UIParent:GetWidth() - 20) / WIDTH, (UIParent:GetHeight() - 20) / HEIGHT)
-    if scale > 0 then
-        frame:SetScale(scale)
-    end
+    FitFrame(frame)
+    frame:SetScript("OnShow", FitFrame)
     frame:SetFrameStrata("DIALOG")
     frame:SetMovable(true)
     frame:EnableMouse(true)
     frame:SetClampedToScreen(true)
-    Theme.ApplySurface(frame, Colors.window, Colors.border)
+    Theme.ApplySurface(frame, Colors.window, Colors.border, "ornate")
     local position = self.CharDB.window
     if type(position) == "table" and position.point and position.relativePoint
         and type(position.x) == "number" and type(position.y) == "number" then
@@ -426,8 +640,9 @@ function JD:CreateMainFrame()
     tinsert(UISpecialFrames, frame:GetName())
 
     local header = CreateFrame("Frame", nil, frame)
-    header:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -10)
-    header:SetSize(716, 46)
+    header:SetPoint("TOPLEFT", frame, "TOPLEFT", 12, -10)
+    header:SetSize(WIDTH - 24, 50)
+    Theme.ApplySurface(header, Colors.panel, Colors.border, "banner")
     header:EnableMouse(true)
     header:RegisterForDrag("LeftButton")
     header:SetScript("OnDragStart", function()
@@ -439,31 +654,32 @@ function JD:CreateMainFrame()
         JD.CharDB.window = { point = point, relativePoint = relativePoint, x = x, y = y }
     end)
     local crest = CreateFrame("Frame", nil, header)
-    crest:SetPoint("LEFT", header, "LEFT", 0, 0)
-    crest:SetSize(38, 38)
-    Theme.ApplySurface(crest, Colors.raised, Colors.border)
-    local icon = crest:CreateTexture(nil, "ARTWORK")
-    icon:SetPoint("TOPLEFT", crest, "TOPLEFT", 3, -3)
-    icon:SetPoint("BOTTOMRIGHT", crest, "BOTTOMRIGHT", -3, 3)
-    icon:SetTexture("Interface\\Icons\\INV_Misc_Book_11")
-    icon:SetTexCoord(0.07, 0.93, 0.07, 0.93)
+    crest:SetPoint("LEFT", header, "LEFT", 10, 0)
+    crest:SetSize(50, 50)
+    Theme.ApplySurface(crest, Colors.raised, Colors.border, "icon")
+    local icon = Theme.Icon(crest, "book", 41)
+    icon:SetPoint("CENTER", crest, "CENTER")
     local title = Text(header, "GameFontNormalHuge", "LEFT", crest, "RIGHT", 12, 0, Colors.gold)
+    local face, _, flags = title:GetFont()
+    title:SetFont(face, 26, flags)
     title:SetText("Journal de Donjon")
 
     local headerRule = Theme.Rule(frame)
-    headerRule:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -59)
-    headerRule:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -PADDING, -59)
+    headerRule:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -62)
+    headerRule:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -PADDING, -62)
 
-    local close = CreateFrame("Button", nil, frame, "UIPanelCloseButton")
-    close:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -PADDING, -17)
-    close:SetScript("OnClick", function()
+    local close = Button(header, "", 32, function()
         frame:Hide()
-    end)
-    frame.optionsButton = Button(frame, "Options", 94, function()
+    end, "danger")
+    close:SetPoint("RIGHT", header, "RIGHT", -10, 0)
+    local closeIcon = Theme.Icon(close, "close", 15)
+    closeIcon:SetPoint("CENTER", close, "CENTER")
+    frame.optionsButton = Button(header, "Options", 108, function()
         frame.showOptions = not frame.showOptions
         self:RefreshMainFrame()
     end)
     frame.optionsButton:SetPoint("RIGHT", close, "LEFT", -8, 0)
+    DecorateButton(frame.optionsButton, "gear")
 
     local filters = self.CharDB.filters
     if not FindLabel(expansions, filters.expansion) then
@@ -475,27 +691,32 @@ function JD:CreateMainFrame()
     frame.filters = filters
     UpdateDifficultyChoices(frame)
     frame.filterBar = CreateFrame("Frame", nil, frame)
-    frame.filterBar:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -68)
+    frame.filterBar:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -71)
     frame.filterBar:SetSize(CONTENT_WIDTH, 49)
-    frame.expansionMenu = Dropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", "Extension", 1,
+    frame.expansionMenu = Dropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", "Extension", "expansion", 1,
         function() return expansions end, function() return filters.expansion end, function(value)
             filters.expansion = value
-            frame.instance = nil
+            CloseDetail(frame)
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.kindMenu = Dropdown(frame.filterBar, "JournalDeDonjonKindMenu", "Type", 2,
+    frame.kindMenu = Dropdown(frame.filterBar, "JournalDeDonjonKindMenu", "Type", "type", 2,
         function() return kinds end, function() return filters.kind end, function(value)
             filters.kind = value
-            frame.instance = nil
+            CloseDetail(frame)
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.difficultyMenu = Dropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", "Difficulté", 3,
-        function() return frame.difficultyChoices end, function() return filters.difficulty end, function(value)
-            filters.difficulty = value
-            if frame.instance and not self:MatchesDifficulty(frame.instance, value) then
-                frame.instance = nil
+    frame.difficultyMenu = Dropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", "Difficulté", "difficulty", 3,
+        function() return frame.difficultyChoices end,
+        function() return frame.searchSelection and frame.searchSelection.difficulty or filters.difficulty end, function(value)
+            if frame.searchSelection then
+                frame.searchSelection.difficulty = value
+            else
+                filters.difficulty = value
+                if frame.instance and not self:MatchesDifficulty(frame.instance, value) then
+                    CloseDetail(frame)
+                end
             end
             ResetGridScroll(frame)
             self:RefreshMainFrame()
@@ -503,20 +724,37 @@ function JD:CreateMainFrame()
 
     frame.grid = CreateFrame("ScrollFrame", "JournalDeDonjonGridScroll", frame, "UIPanelScrollFrameTemplate")
     frame.grid:EnableMouseWheel(true)
-    frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -154)
+    frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -193)
     frame.grid:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PADDING - SCROLLBAR_SPACE, PADDING)
+    Theme.SkinScroll(frame.grid)
     frame.gridContent = CreateFrame("Frame", nil, frame.grid)
     frame.gridContent:SetSize(GRID_WIDTH, 1)
     frame.grid:SetScrollChild(frame.gridContent)
     frame.cards = {}
-    frame.collectionTitle = Text(frame, "GameFontNormalLarge", "TOPLEFT", frame, "TOPLEFT", PADDING, -129, Colors.text)
+    frame.collectionTitle = Text(frame, "GameFontNormalLarge", "TOPLEFT", frame, "TOPLEFT", PADDING, -169, Colors.gold)
+    frame.collectionRule = Theme.Rule(frame)
+    frame.collectionRule:SetPoint("LEFT", frame.collectionTitle, "RIGHT", 13, 0)
+    frame.collectionRule:SetPoint("RIGHT", frame, "TOPRIGHT", -PADDING, -177)
     frame.empty = Text(frame, "GameFontHighlight", "TOPLEFT", frame.grid, "TOPLEFT", 0, -8, Colors.muted)
+    frame.searchBar = CreateSearchBar(frame)
+    frame:RegisterEvent("PLAYER_LEVEL_UP")
+    frame:RegisterEvent("DISPLAY_SIZE_CHANGED")
+    frame:SetScript("OnEvent", function(_, event, level)
+        if event == "DISPLAY_SIZE_CHANGED" then
+            FitFrame(frame)
+        else
+            frame.playerLevel = level
+            if filters.atPlayerLevel then
+                self:RefreshMainFrame()
+            end
+        end
+    end)
 
     frame.detail = CreateFrame("Frame", nil, frame)
     frame.detail:SetSize(CONTENT_WIDTH, 490)
     frame.detail:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -154)
     frame.back = Button(frame, "‹ Instances", 104, function()
-        frame.instance = nil
+        CloseDetail(frame)
         self:RefreshMainFrame()
     end)
     frame.back:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -122)
@@ -538,7 +776,9 @@ function JD:RefreshMainFrame()
     if frame.showOptions then
         frame.filterBar:Hide()
         frame.grid:Hide()
+        frame.searchBar:Hide()
         frame.collectionTitle:Hide()
+        frame.collectionRule:Hide()
         frame.empty:Hide()
         frame.detail:Hide()
         frame.back:Hide()
@@ -552,33 +792,47 @@ function JD:RefreshMainFrame()
     frame.filterBar:Show()
     local filters = frame.filters
     UpdateDifficultyChoices(frame)
-    UIDropDownMenu_SetText(frame.expansionMenu, FindLabel(expansions, filters.expansion))
-    UIDropDownMenu_SetText(frame.kindMenu, FindLabel(kinds, filters.kind))
-    UIDropDownMenu_SetText(frame.difficultyMenu, self.DifficultyNames[filters.difficulty] or "—")
-    if #frame.difficultyChoices == 0 then
-        UIDropDownMenu_DisableDropDown(frame.difficultyMenu)
-    else
-        UIDropDownMenu_EnableDropDown(frame.difficultyMenu)
-    end
+    local selection = frame.searchSelection
+    local global = frame.searchQuery and not frame.instance
+    local expansion = selection and frame.instance.expansion or filters.expansion
+    local kind = selection and frame.instance.kind or filters.kind
+    local difficulty = selection and selection.difficulty or filters.difficulty
+    local scoped = not global and not selection
+    RenderDropdown(frame.expansionMenu, global and "Toutes" or FindLabel(expansions, expansion), scoped)
+    RenderDropdown(frame.kindMenu, global and "Tous" or FindLabel(kinds, kind), scoped)
+    RenderDropdown(frame.difficultyMenu, global and "Toutes" or self.DifficultyNames[difficulty] or "—",
+        not global and #frame.difficultyChoices > 0)
 
     if frame.instance then
         frame.grid:Hide()
+        frame.searchBar:Hide()
         frame.collectionTitle:Hide()
+        frame.collectionRule:Hide()
         frame.empty:Hide()
         frame.back:Show()
-        frame.back:SetText("‹ " .. FindLabel(kinds, filters.kind))
+        frame.back:SetText(selection and "‹ Résultats" or "‹ " .. FindLabel(kinds, kind))
         frame.instanceTitle:SetText(frame.instance.name)
         frame.instanceTitle:Show()
         frame.detail:Show()
         if not frame.tabs then
             frame.tabs = self:CreateTabs(frame.detail)
         end
-        frame.tabs:Render(frame.instance, filters.difficulty)
+        frame.tabs:Render(frame.instance, difficulty)
+        if frame.openQuestID then
+            frame.tabs:OpenQuest(frame.openQuestID)
+            frame.openQuestID = nil
+        end
     else
         frame.detail:Hide()
         frame.back:Hide()
         frame.instanceTitle:Hide()
+        frame.searchBar:Show()
+        local playerLevel = filters.atPlayerLevel and (frame.playerLevel or UnitLevel("player"))
+        frame.levelButton:SetText(playerLevel and playerLevel > 0 and ("À mon niveau · %d"):format(playerLevel)
+            or "À mon niveau")
+        Theme.SetButtonSelected(frame.levelButton, filters.atPlayerLevel)
         frame.collectionTitle:Show()
+        frame.collectionRule:Show()
         frame.grid:Show()
         RenderGrid(frame)
     end
