@@ -1,0 +1,124 @@
+name: Validate and package DungeonCodex
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag to release (for example v1.2.0)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.target.outputs.tag }}
+    steps:
+      - name: Select the release tag
+        id: target
+        shell: bash
+        env:
+          REQUESTED_TAG: ${{ inputs.tag }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            tag="$REQUESTED_TAG"
+          elif [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/tags/* ]]; then
+            tag="${GITHUB_REF#refs/tags/}"
+          else
+            exit 0
+          fi
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            printf '%s\n' 'A release tag must have the form vX.Y.Z.' >&2
+            exit 1
+          fi
+          printf 'tag=%s\nref=refs/tags/%s\n' "$tag" "$tag" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ steps.target.outputs.ref || github.sha }}
+          persist-credentials: false
+
+      - name: Verify the release checkout
+        if: steps.target.outputs.tag != ''
+        shell: bash
+        env:
+          RELEASE_TAG: ${{ steps.target.outputs.tag }}
+        run: |
+          checked_out="$(git rev-parse HEAD)"
+          tagged="$(git rev-parse "refs/tags/${RELEASE_TAG}^{commit}")"
+          test "$checked_out" = "$tagged"
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            test "$checked_out" = "$(git rev-parse "${GITHUB_SHA}^{commit}")"
+          fi
+
+      - name: Install Lua 5.1
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends lua5.1
+
+      - name: Check locale strings and simulated load
+        run: |
+          python3 tools/locales/check.py
+          lua5.1 tools/locales/smoke_locale.lua
+
+      - name: Build the addon archive
+        shell: bash
+        env:
+          RELEASE_TAG: ${{ steps.target.outputs.tag }}
+        run: |
+          args=(--output dist/DungeonCodex.zip)
+          if [[ -n "$RELEASE_TAG" ]]; then
+            args+=(--tag "$RELEASE_TAG" --release-notes dist/release-notes.md)
+          fi
+          python3 tools/package.py "${args[@]}"
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: DungeonCodex
+          path: dist/
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: needs.build.outputs.tag != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: dungeoncodex-release-${{ needs.build.outputs.tag }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: DungeonCodex
+          path: dist
+
+      - name: Publish the tagged release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ needs.build.outputs.tag }}
+        run: |
+          if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets > "$RUNNER_TEMP/release.json"; then
+            if jq -e '.assets | any(.name == "DungeonCodex.zip")' "$RUNNER_TEMP/release.json" > /dev/null; then
+              existing="$RUNNER_TEMP/dungeoncodex-release"
+              mkdir -p "$existing"
+              gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern DungeonCodex.zip --dir "$existing"
+              if ! cmp -s dist/DungeonCodex.zip "$existing/DungeonCodex.zip"; then
+                printf '%s\n' "The existing asset for $RELEASE_TAG has different content." >&2
+                exit 1
+              fi
+            else
+              gh release upload "$RELEASE_TAG" dist/DungeonCodex.zip --repo "$GITHUB_REPOSITORY"
+            fi
+          else
+            gh release create "$RELEASE_TAG" dist/DungeonCodex.zip --repo "$GITHUB_REPOSITORY" \
+              --verify-tag --title "Dungeon Codex $RELEASE_TAG" --notes-file dist/release-notes.md
+          fi
