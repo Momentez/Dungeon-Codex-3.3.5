@@ -2,8 +2,9 @@
 
 ## 1.2.1
 
-Préversion pour qualification dans WoW 3.3.5a. La release stable reste disponible via le lien de téléchargement habituel. [Checklist dans WoW](https://github.com/Momentez/Journal-de-donjon-3.3.5/blob/v1.2.1-rc.1/TESTING.md)
+Préversion pour qualification dans WoW 3.3.5a. La release stable reste disponible via le lien de téléchargement habituel. [Checklist dans WoW](https://github.com/Momentez/Dungeon-Codex-3.3.5/blob/v1.2.1-rc.2/TESTING.md)
 
+- Le grimoire givré officiel apparaît dans l’en-tête du journal, sur la minicarte, dans l’infobulle de la minicarte et sur les boutons de consultation. Le bloc **À propos** réunit le logo officiel, la version, l’auteur et l’adresse du dépôt GitHub.
 - Suivi de progression par taille de raid et groupe de sauvegarde, avec prise en compte des modes dynamiques et des réinitialisations.
 - Statuts des quêtes répétables et restrictions connues mieux pris en compte. Les corrections manuelles par personnage sont conservées.
 - Corrections des descriptions de Nadox, Jaraxxus et d’autres passages signalés lors de la relecture des traductions.

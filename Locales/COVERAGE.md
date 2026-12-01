@@ -2,7 +2,7 @@
 
 Each value describes the text bundled for that locale before client lookup or English fallback. The `esMX` interface and journal notes use the Spanish dictionaries. The counts for game data are independent of the interface coverage. Names common to multiple languages are counted in each locale when supported by the source.
 
-| Locale | UI / 244 | Journal notes / 4,933 | Instances / 74 | Map zones / 71 | Encounters / 505 | Quest titles / 1,136 | Quest starters / 1,136 | Items / 8,049 | Spell names / 1,378 |
+| Locale | UI / 248 | Journal notes / 4,933 | Instances / 74 | Map zones / 71 | Encounters / 505 | Quest titles / 1,136 | Quest starters / 1,136 | Items / 8,049 | Spell names / 1,378 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | enUS | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | frFR | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 99.7% (8024) | 0.0% (0) |

@@ -34,6 +34,11 @@ local colors = {
 Theme.colors = colors
 
 local ASSETS = "Interface\\AddOns\\" .. addonName .. "\\Assets\\"
+Theme.Branding = {
+    icon64 = ASSETS .. "Branding\\DungeonCodex_Icon_64.tga",
+    icon128 = ASSETS .. "Branding\\DungeonCodex_Icon_128.tga",
+    logo = ASSETS .. "Branding\\DungeonCodex_Logo_512.tga",
+}
 local FONT_ROOT = ASSETS .. "Fonts\\"
 local fallbackFaces = { ruRU = "JournalSans", zhCN = "JournalSans", zhTW = "JournalSansTC", koKR = "JournalSans" }
 local fontObjects = {}
@@ -169,8 +174,11 @@ function Theme.SetIcon(texture, token)
         local x, y = index % 8 * 32, math.floor(index / 8) * 32
         texture:SetTexture(ASSETS .. "Symboles.tga")
         texture:SetTexCoord((x + 0.5) / 256, (x + 31.5) / 256, (y + 0.5) / 128, (y + 31.5) / 128)
+    elseif token == Theme.Branding.icon64 or token == Theme.Branding.icon128 then
+        texture:SetTexture(token)
+        texture:SetTexCoord(0, 1, 0, 1)
     else
-        local path = token == "book" and "Interface\\Icons\\INV_Misc_Book_11" or token
+        local path = token
         if path and not path:find("\\", 1, true) then
             path = "Interface\\Icons\\" .. path
         end

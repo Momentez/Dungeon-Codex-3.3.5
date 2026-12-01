@@ -12,6 +12,7 @@ local SCROLLBAR_SPACE = 26
 local GRID_WIDTH = CONTENT_WIDTH - SCROLLBAR_SPACE
 local CARD_HEIGHT, CARD_GAP, CARD_ROW_GAP = 145, 12, 8
 local CARD_WIDTH = (GRID_WIDTH - CARD_GAP) / 2
+local REPOSITORY_URL = "https://github.com/Momentez/Dungeon-Codex-3.3.5"
 
 local expansions = {
     { value = "wotlk", labelKey = "Wrath of the Lich King" },
@@ -291,7 +292,7 @@ local function CreateCard(frame, index)
     card.open = Button(card, L["Open"], 136, openInstance, "primary")
     card.open:SetPoint("BOTTOMLEFT", card, "BOTTOMLEFT", 14, 5)
     card.open:SetFrameLevel(card:GetFrameLevel() + 3)
-    DecorateButton(card.open, "book")
+    DecorateButton(card.open, Theme.Branding.icon64)
     card.map = Button(card, L["View on map"], 144, function()
         local success, message = JD:ShowMapPin(card.instance.entrance, JD:GetInstanceName(card.instance))
         if not success then
@@ -513,6 +514,63 @@ local modifierKeys = {
     UNKNOWN = true,
 }
 
+local function CreateAbout(parent, previous)
+    local about = CreateFrame("Frame", nil, parent)
+    about:SetPoint("TOPLEFT", previous, "BOTTOMLEFT", 0, -10)
+    about:SetPoint("TOPRIGHT", previous, "BOTTOMRIGHT", 0, -10)
+    about:SetHeight(160)
+    Theme.ApplySurface(about, Colors.panel, Colors.border)
+
+    local title = Text(about, "GameFontNormal", "TOPLEFT", about, "TOPLEFT", 16, -14, Colors.text)
+    title:SetText(L["About"])
+    about.logo = about:CreateTexture(nil, "ARTWORK")
+    about.logo:SetTexture(Theme.Branding.logo)
+    about.logo:SetTexCoord(0, 1, 0, 1)
+    about.logo:SetWidth(68)
+    about.logo:SetHeight(68)
+    about.logo:SetPoint("TOPLEFT", about, "TOPLEFT", 16, -34)
+
+    about.name = Text(about, "GameFontNormalLarge", "TOPLEFT", about.logo, "TOPRIGHT", 16, -3, Colors.gold)
+    about.name:SetText(L["Dungeon Codex"])
+    about.version = Text(about, "GameFontHighlightSmall", "TOPLEFT", about.name, "BOTTOMLEFT", 0, -6, Colors.text)
+    about.version:SetText(L["Version %s"]:format(JD.VERSION))
+    about.author = Text(about, "GameFontHighlightSmall", "TOPLEFT", about.version, "BOTTOMLEFT", 0, -4, Colors.muted)
+    about.author:SetText(L["Created by %s"]:format("Momentez"))
+
+    local url = CreateFrame("EditBox", nil, about)
+    url:SetPoint("BOTTOMLEFT", about, "BOTTOMLEFT", 16, 12)
+    url:SetPoint("BOTTOMRIGHT", about, "BOTTOMRIGHT", -16, 12)
+    url:SetHeight(24)
+    url:SetAutoFocus(false)
+    url:EnableMouse(true)
+    url:SetTextInsets(8, 8, 0, 0)
+    url:SetFontObject(Theme.FontObject("GameFontHighlightSmall"))
+    url:SetTextColor(unpack(Colors.text))
+    Theme.ApplySurface(url, Colors.inset, Colors.border)
+    url:SetText(REPOSITORY_URL)
+    url:SetScript("OnTextChanged", function(self)
+        if self:GetText() ~= REPOSITORY_URL then
+            self:SetText(REPOSITORY_URL)
+            self:HighlightText()
+        end
+    end)
+    url:SetScript("OnEditFocusGained", function(self)
+        self:HighlightText()
+        self:SetBackdropBorderColor(unpack(Colors.gold))
+    end)
+    url:SetScript("OnEditFocusLost", function(self)
+        self:SetBackdropBorderColor(unpack(Colors.border))
+    end)
+    url:SetScript("OnMouseUp", function(self) self:HighlightText() end)
+    url:SetScript("OnEscapePressed", function(self) self:ClearFocus() end)
+    url:SetScript("OnEnterPressed", function(self) self:ClearFocus() end)
+    about.url = url
+
+    local repository = Text(about, "GameFontHighlightSmall", "BOTTOMLEFT", url, "TOPLEFT", 0, 4, Colors.muted)
+    repository:SetText(L["Project repository"])
+    return about
+end
+
 local function CreateOptions(frame)
     local panel = CreateFrame("Frame", nil, frame)
     panel:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -76)
@@ -531,6 +589,7 @@ local function CreateOptions(frame)
         { name = "minimap", label = L["Show the minimap button"],
             description = L["Drag to move the button. Right-click to hide it."] },
     }
+    local lastSetting
     for index, row in ipairs(rows) do
         local name = row.name
         local setting = CreateFrame("Frame", nil, panel)
@@ -549,7 +608,9 @@ local function CreateOptions(frame)
         description:SetWidth(448)
         description:SetText(row.description)
         panel.checkboxes[name] = check
+        lastSetting = setting
     end
+    panel.about = CreateAbout(panel, lastSetting)
 
     local binding = CreateFrame("Frame", nil, panel)
     binding:SetPoint("TOPLEFT", panel, "TOPLEFT", 530, -34)
@@ -633,6 +694,7 @@ local function CreateOptions(frame)
 
     panel:SetScript("OnHide", function()
         capture:Hide()
+        panel.about.url:ClearFocus()
         panel.bindingMessage:SetText("")
     end)
     panel:Hide()
@@ -701,8 +763,8 @@ function JD:CreateMainFrame()
     crest:SetPoint("LEFT", header, "LEFT", 10, 0)
     crest:SetSize(50, 50)
     Theme.ApplySurface(crest, Colors.raised, Colors.border, "icon")
-    local icon = Theme.Icon(crest, "book", 41)
-    icon:SetPoint("CENTER", crest, "CENTER")
+    frame.brandIcon = Theme.Icon(crest, Theme.Branding.icon128, 41)
+    frame.brandIcon:SetPoint("CENTER", crest, "CENTER")
     local title = Text(header, "GameFontNormalHuge", "LEFT", crest, "RIGHT", 12, 0, Colors.gold)
     local face, _, flags = title:GetFont()
     title:SetFont(face, 26, flags)

@@ -4,6 +4,13 @@ assert(_VERSION == "Lua 5.1", "Exécuter ce test avec Lua 5.1")
 
 local addonName = "DungeonCodex"
 local function noop() end
+local assetRoot = "Interface\\AddOns\\DungeonCodex\\Assets\\Branding\\"
+local brandingFiles = {
+    icon64 = {name = "DungeonCodex_Icon_64.tga", pixels = 64},
+    icon128 = {name = "DungeonCodex_Icon_128.tga", pixels = 128},
+    logo = {name = "DungeonCodex_Logo_512.tga", pixels = 512},
+}
+local projectURL = "https://github.com/Momentez/Dungeon-Codex-3.3.5"
 
 local objects = {}
 local function fontSize(widget)
@@ -60,6 +67,14 @@ end
 function objects:GetName() return self.name end
 function objects:GetWidth() return select(2, measure(self, 1)) end
 function objects:GetHeight() return select(2, measure(self, 2)) end
+function objects:GetCenter()
+    local x, width = measure(self, 1)
+    local y, height = measure(self, 2)
+    return x + width / 2, y + height / 2
+end
+function objects:GetEffectiveScale()
+    return (self.scale or 1) * (self.parent and self.parent:GetEffectiveScale() or 1)
+end
 function objects:SetWidth(width) self.size[1] = width end
 function objects:SetHeight(height) self.size[2] = height end
 function objects:SetSize(width, height) self.size = {width, height} end
@@ -72,14 +87,60 @@ function objects:SetPoint(anchor, target, relative, x, y)
     end
     self.points[#self.points + 1] = point
 end
+function objects:GetPoint(index)
+    local point = self.points[index or 1]
+    if point then return point.anchor, point.target, point.relative, point[1], point[2] end
+end
+function objects:StartMoving() self.moving = true end
+function objects:StopMovingOrSizing() self.moving = false end
 
 function objects:GetText() return self.text end
 function objects:SetText(text)
     local previous = self.text
     self.text = text
     if self.fontString then self.fontString:SetText(text) end
-    if self.kind == "EditBox" and previous ~= text and self.OnTextChanged then self:OnTextChanged() end
+    if self.kind == "GameTooltip" then self.lines = {text} end
+    if self.kind == "EditBox" and previous ~= text and self.OnTextChanged then self:OnTextChanged(false) end
 end
+function objects:SetFocus()
+    if self.focused then return end
+    self.focused = true
+    if self.OnEditFocusGained then self:OnEditFocusGained() end
+end
+function objects:ClearFocus()
+    if not self.focused then return end
+    self.focused = false
+    if self.OnEditFocusLost then self:OnEditFocusLost() end
+end
+function objects:HasFocus() return self.focused == true end
+function objects:HighlightText(first, last)
+    self.highlighted = {first or 0, last or #self:GetText()}
+end
+function objects:SetOwner(owner, anchor)
+    self.owner, self.tooltipAnchor = owner, anchor
+    self:ClearLines()
+end
+function objects:IsOwned(owner) return self.owner == owner end
+function objects:ClearLines() self.lines = {} end
+function objects:AddLine(text) self.lines[#self.lines + 1] = text end
+function objects:NumLines() return #(self.lines or {}) end
+
+function objects:SetTexture(texture)
+    self.texture = texture
+    if type(texture) == "string" and texture:find("Interface\\AddOns\\", 1, true) == 1 then return true end
+end
+function objects:GetTexture() return self.texture end
+function objects:SetTexCoord(...) self.texCoord = {...} end
+function objects:GetTexCoord() return unpack(self.texCoord or {0, 1, 0, 1}) end
+function objects:SetBlendMode(mode) self.blendMode = mode end
+function objects:GetBlendMode() return self.blendMode or "BLEND" end
+function objects:SetAlpha(alpha) self.alpha = alpha end
+function objects:GetAlpha() return self.alpha or 1 end
+function objects:SetHighlightTexture(texture) self.highlightTexture = texture end
+function objects:SetChecked(value) self.checked = value == true end
+function objects:GetChecked() return self.checked end
+function objects:RegisterForClicks(...) self.registeredClicks = {...} end
+function objects:RegisterForDrag(...) self.registeredDrags = {...} end
 
 function objects:SetFont(path, size, flags) self.font = {path, size, flags}; return true end
 function objects:GetFont() return unpack(self.font or {"native.ttf", 12, ""}) end
@@ -121,24 +182,25 @@ function objects:RegisterEvent(event) self.events[event] = true end
 function objects:UnregisterEvent(event) self.events[event] = nil end
 
 for method in ([[
-    AddLine ClearFocus Disable Enable EnableKeyboard EnableMouse EnableMouseWheel
-    RegisterForClicks RegisterForDrag SetAlpha SetAutoFocus SetBackdrop SetBackdropBorderColor
-    SetBackdropColor SetChecked SetClampedToScreen SetFrameStrata SetHighlightTexture
+    Disable Enable EnableKeyboard EnableMouse EnableMouseWheel
+    SetAutoFocus SetBackdrop SetBackdropBorderColor
+    SetBackdropColor SetClampedToScreen SetFrameStrata
     SetJustifyH SetJustifyV SetMovable SetNormalTexture SetPushedTexture SetDisabledTexture
-    SetTexCoord SetTextColor SetTextInsets SetTexture SetThumbTexture
+    SetTextColor SetTextInsets SetThumbTexture
     SetVertexColor UpdateScrollChildRect
 ]]):gmatch("%S+") do
     objects[method] = noop
 end
-function objects:IsOwned() return false end
 
 local function boot(clientLocale, account, character)
+    local metadata = {}
     local env = setmetatable({
         JournalDeDonjonDB = account, JournalDeDonjonCharDB = character,
         UISpecialFrames = {}, SlashCmdList = {}, DEFAULT_CHAT_FRAME = {AddMessage = noop},
         COMBATLOG_OBJECT_AFFILIATION_MINE = 1, COMBATLOG_OBJECT_AFFILIATION_PARTY = 2,
         COMBATLOG_OBJECT_AFFILIATION_RAID = 4, bit = {bor = function() return 7 end},
         GetLocale = function() return clientLocale end,
+        GetAddOnMetadata = function(name, key) return name == addonName and metadata[key] or nil end,
         GetTime = function() return 0 end,
         UnitFactionGroup = function() return "Alliance" end,
         UnitLevel = function() return 80 end,
@@ -161,6 +223,7 @@ local function boot(clientLocale, account, character)
     }, {__index = _G})
     env._G = env
     env.ReloadUI = function() env.reloads = env.reloads + 1 end
+    env.GetCursorPosition = function() return env.cursorX or 0, env.cursorY or 0 end
     env.SetBinding = function()
         env.bindingWrites = env.bindingWrites + 1
         return true
@@ -174,7 +237,11 @@ local function boot(clientLocale, account, character)
         if name then env[name] = widget end
         if parent then parent.children[#parent.children + 1] = widget end
         frames[#frames + 1] = widget
-        function widget:CreateTexture(name) return create("Texture", name, self) end
+        function widget:CreateTexture(name, layer)
+            local texture = create("Texture", name, self)
+            texture.layer = layer
+            return texture
+        end
         function widget:CreateFontString(name, _, font)
             local label = create("FontString", name, self)
             label:SetFontObject(env[font])
@@ -205,6 +272,7 @@ local function boot(clientLocale, account, character)
     env.Minimap = create("Frame", "Minimap", env.UIParent)
     env.Minimap:SetSize(140, 140)
     env.GameTooltip = create("GameTooltip", "GameTooltip", env.UIParent)
+    env.GameTooltip:Hide()
     env.UIDropDownMenu_Initialize = function(menu, populate) menu.populate = populate end
     env.UIDropDownMenu_SetWidth = objects.SetWidth
     env.UIDropDownMenu_SetAnchor = noop
@@ -216,7 +284,10 @@ local function boot(clientLocale, account, character)
     env.UIDropDownMenu_AddButton = function(entry) entries[#entries + 1] = entry end
 
     for line in io.lines(addonName .. ".toc") do
-        if line:match("%.lua%s*$") then
+        local key, value = line:match("^##%s*([^:]+):%s*(.-)%s*$")
+        if key then
+            metadata[key] = value
+        elseif line:match("%.lua%s*$") then
             local path = line:gsub("\\", "/"):gsub("%s+$", "")
             setfenv(assert(loadfile(path)), env)(addonName)
         end
@@ -267,6 +338,154 @@ local function checkOptions(parent, locale)
     end
 end
 
+local function runSlash(client, command, argument)
+    for action, handler in pairs(client.SlashCmdList) do
+        local aliasPrefix = "SLASH_" .. action
+        local index = 1
+        while client[aliasPrefix .. index] do
+            if client[aliasPrefix .. index] == command then
+                assert(action == "DUNGEONCODEX")
+                handler(argument or "")
+                return
+            end
+            index = index + 1
+        end
+    end
+    error("Commande de journal absente " .. command)
+end
+
+local function checkBrandingFiles()
+    for _, asset in pairs(brandingFiles) do
+        local path = "Assets/Branding/" .. asset.name
+        local file = assert(io.open(path, "rb"), path)
+        local header = assert(file:read(18), path)
+        file:close()
+        assert(#header == 18, "En-tête TGA tronqué : " .. path)
+        local widthLow, widthHigh, heightLow, heightHigh = header:byte(13, 16)
+        assert(widthLow and widthLow + widthHigh * 256 == asset.pixels
+            and heightLow + heightHigh * 256 == asset.pixels, "Dimensions de texture incorrectes : " .. path)
+    end
+end
+
+local function checkBrandTexture(texture, asset, size)
+    assert(texture:IsShown() and texture:GetTexture() == assetRoot .. asset.name, asset.name)
+    assert(texture:GetWidth() == size and texture:GetHeight() == size, "Proportions incorrectes : " .. asset.name)
+    local left, right, top, bottom = texture:GetTexCoord()
+    assert(left == 0 and right == 1 and top == 0 and bottom == 1, "Texture recadrée : " .. asset.name)
+    assert(texture:GetBlendMode() == "BLEND" and texture:GetAlpha() == 1, "Effet ajouté : " .. asset.name)
+end
+
+local function findTexture(widget, path)
+    for _, child in ipairs(widget.children) do
+        if child.kind == "Texture" and child:GetTexture() == path then return child end
+        local found = findTexture(child, path)
+        if found then return found end
+    end
+end
+
+local function checkBrandHeader(journal, frame)
+    local header = frame.optionsButton.parent
+    local icon = assert(frame.brandIcon, "Icône du journal absente")
+    checkBrandTexture(icon, brandingFiles.icon128, 41)
+    assert(icon:GetHeight() < header:GetHeight(), "Icône plus haute que l’en-tête")
+    assert(not findTexture(header, assetRoot .. brandingFiles.logo.name), "Grand logo dans l’en-tête")
+    assert(not findTexture(header, assetRoot .. brandingFiles.icon64.name), "Icône 64 px dans l’en-tête")
+
+    local savedPosition = journal.CharDB.window
+    local point, parent, relativePoint, x, y = frame:GetPoint()
+    header:OnDragStart()
+    assert(frame.moving)
+    frame:SetPoint(point, parent, relativePoint, x + 8, y - 7)
+    header:OnDragStop()
+    local position = journal.CharDB.window
+    assert(not frame.moving and position.point == point and position.relativePoint == relativePoint
+        and position.x == x + 8 and position.y == y - 7, "Déplacement du journal non enregistré")
+    frame:SetPoint(point, parent, relativePoint, x, y)
+    journal.CharDB.window = savedPosition
+end
+
+local function checkBrandMinimap(client, journal, frame)
+    local button = assert(client.DungeonCodexMinimapButton, "Bouton de minicarte absent")
+    local path = assetRoot .. brandingFiles.icon64.name
+    local normal = assert(findTexture(button, path), "Icône de minicarte absente")
+    checkBrandTexture(normal, brandingFiles.icon64, 18)
+    assert(normal.layer == "ARTWORK")
+    assert(findTexture(button, "Interface\\Minimap\\MiniMap-TrackingBorder"), "Contour natif absent")
+    assert(button.highlightTexture == "Interface\\Minimap\\UI-Minimap-ZoomButton-Highlight")
+    assert(button.registeredClicks[1] == "LeftButtonUp" and button.registeredClicks[2] == "RightButtonUp")
+    assert(button.registeredDrags[1] == "LeftButton")
+
+    local savedAngle = journal.DB.minimapAngle
+    runSlash(client, "/dc", "minimap")
+    assert(button:IsShown() and frame:IsShown())
+    button:OnClick("LeftButton")
+    assert(not frame:IsShown(), "Le clic sur la minicarte ne ferme pas le journal")
+    button:OnClick("LeftButton")
+    assert(frame:IsShown(), "Le clic sur la minicarte n’ouvre pas le journal")
+
+    button:OnEnter()
+    local tooltip = journal.Theme.Tooltip()
+    assert(tooltip:IsShown() and tooltip:IsOwned(button) and tooltip.tooltipAnchor == "ANCHOR_LEFT")
+    assert(tooltip.lines[1] == "|T" .. path .. ":14:14:0:0|t " .. journal.L["Dungeon Codex"])
+    assert(tooltip.lines[2] == journal.L["Left-click to open the journal."])
+    assert(tooltip.lines[3] == journal.L["Right-click to hide the button."])
+    assert(tooltip.lines[4] == journal.L["Drag to move around the minimap."] and tooltip:NumLines() == 4)
+    button:OnLeave()
+    assert(not tooltip:IsShown(), "Infobulle de minicarte persistante")
+
+    local centerX, centerY = client.Minimap:GetCenter()
+    local scale = client.Minimap:GetEffectiveScale()
+    client.cursorX, client.cursorY = centerX * scale, (centerY + 40) * scale
+    button:OnDragStart()
+    assert(button:GetScript("OnUpdate") and math.abs(journal.DB.minimapAngle - 90) < 0.001)
+    local point, parent, relativePoint, x, y = button:GetPoint()
+    assert(point == "CENTER" and parent == client.Minimap and relativePoint == "CENTER"
+        and math.abs(x) < 0.001 and math.abs(y - (client.Minimap:GetHeight() / 2 + 5)) < 0.001)
+    button:OnEnter()
+    assert(not tooltip:IsShown(), "Infobulle de minicarte affichée pendant le glissement")
+    button:OnClick("LeftButton")
+    assert(frame:IsShown(), "Le glissement déclenche un clic sur le journal")
+    button:OnDragStop()
+    assert(not button:GetScript("OnUpdate"))
+    button:OnClick("RightButton")
+    assert(not button:IsShown() and not journal.DB.options.minimap, "Le clic droit ne masque pas la minicarte")
+    journal.DB.minimapAngle = savedAngle
+end
+
+local function checkBrandAbout(client, journal, frame)
+    local options = frame.options
+    local about = assert(options.about, "Panneau À propos absent")
+    assert(options:IsShown() and about:IsShown())
+    local version = client.GetAddOnMetadata(addonName, "Version")
+    local author = client.GetAddOnMetadata(addonName, "Author")
+    assert(version == journal.VERSION and author == "Momentez")
+    checkBrandTexture(about.logo, brandingFiles.logo, 68)
+    assert(about.name:GetText() == journal.L["Dungeon Codex"])
+    assert(about.version:GetText() == journal.L["Version %s"]:format(version))
+    assert(about.author:GetText() == journal.L["Created by %s"]:format(author))
+
+    local box = about.url
+    assert(box.kind == "EditBox" and box:GetText() == projectURL, "URL officielle absente")
+    box:SetFocus()
+    assert(box:HasFocus() and box.highlighted[1] == 0 and box.highlighted[2] == #projectURL)
+    box:HighlightText(1, 2)
+    box:OnMouseUp("LeftButton")
+    assert(box.highlighted[1] == 0 and box.highlighted[2] == #projectURL, "Le lien entier doit rester sélectionnable")
+    box.text = projectURL .. "/edited"
+    box:OnTextChanged(true)
+    assert(box:GetText() == projectURL, "La saisie a modifié l’URL officielle")
+    box:OnEnterPressed()
+    assert(not box:HasFocus())
+    box:SetFocus()
+    box:OnEscapePressed()
+    assert(not box:HasFocus())
+    box:SetFocus()
+    frame.optionsButton:OnClick()
+    assert(not options:IsShown() and not box:HasFocus(), "Le champ URL garde le focus hors des options")
+    frame.optionsButton:OnClick()
+    assert(options:IsShown())
+end
+
 local function findCard(frame, id)
     for _, card in ipairs(frame.cards) do
         if card:IsShown() and card.instance.id == id then return card end
@@ -295,22 +514,6 @@ local function newSave()
         discovered = {deadmines = {[639] = true}}, minimapAngle = 91, bindingInitialized = true,
     },
         {filters = {expansion = "wotlk", kind = "dungeon", difficulty = "n5"}, questStatusOverrides = {[373] = "complete"}}
-end
-
-local function runSlash(client, command, argument)
-    for action, handler in pairs(client.SlashCmdList) do
-        local aliasPrefix = "SLASH_" .. action
-        local index = 1
-        while client[aliasPrefix .. index] do
-            if client[aliasPrefix .. index] == command then
-                assert(action == "DUNGEONCODEX")
-                handler(argument or "")
-                return
-            end
-            index = index + 1
-        end
-    end
-    error("Commande de journal absente " .. command)
 end
 
 local function positiveInteger(value)
@@ -528,6 +731,7 @@ local function checkSavedTrackerOverride()
     error("Traqueur · quête 373 absente")
 end
 
+checkBrandingFiles()
 checkSavedTrackerOverride()
 local account, character = newSave()
 local client, choose = boot("frFR", account, character)
@@ -553,6 +757,8 @@ assert(character.questStatusOverrides[373] == "complete" and character.filters.e
     and character.filters.kind == "dungeon" and character.filters.difficulty == "n5")
 runSlash(client, "/journaldedonjon")
 local frame = journal.mainFrame
+assert(journal.Theme.Tooltip() ~= client.GameTooltip, "Infobulle localisée absente")
+checkBrandMinimap(client, journal, frame)
 assert(search(frame, "МЁРТВЫЕ КОПИ").title:GetText() == "Мертвые копи")
 assert(search(frame, "НЕОТПРАВЛЕННОЕ ПИСЬМО").searchResult.quest.id == 373)
 assert(search(frame, "THE DEADMINES").instance.mapID == 36)
@@ -587,8 +793,12 @@ for _, check in ipairs(checks) do
     assert(journal:GetLocale() == locale and journal:GetLocaleSetting() == "auto")
     runSlash(client, "/dc")
     frame = journal.mainFrame
+    checkBrandHeader(journal, frame)
+    checkBrandMinimap(client, journal, frame)
     checkQuestCounts(frame, locale)
     local card = search(frame, query)
+    local openIcon = assert(findTexture(card.open, assetRoot .. brandingFiles.icon64.name), "Icône du bouton Consulter absente")
+    checkBrandTexture(openIcon, brandingFiles.icon64, 14)
     assert(card.title:GetText():find(title or journal:GetInstanceName(card.instance), 1, true), card.title:GetText())
     if quest then assert(search(frame, quest).searchResult.quest.id == 373) end
     frame.searchInput:SetText("e")
@@ -598,11 +808,13 @@ for _, check in ipairs(checks) do
     assert(frame:GetWidth() * frame.scale <= 800 and frame:GetHeight() * frame.scale <= 600)
     assert(#options.languageChoices == 10 and options.languageMenu:GetText() == journal.L["Use game language"])
     checkOptions(options, locale)
+    checkBrandAbout(client, journal, frame)
     local checked = checkAllInstances(journal, choose)
     assert(checked == 121, ("Couverture inattendue des difficultés en %s · %d"):format(locale, checked))
     contexts = contexts + checked
 end
 
 print("9 langues : sélection, rechargement, sauvegardes, recherche et géométrie des options.")
+print("Identité visuelle vérifiée dans les neuf langues : en-tête, cartes, minicarte, infobulle et panneau À propos.")
 print(("Catalogue de 74 instances testé sur %d parcours instance/difficulté/langue et %d affichages d’onglets."):format(
     contexts, contexts * 4))

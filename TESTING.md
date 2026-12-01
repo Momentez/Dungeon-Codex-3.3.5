@@ -4,7 +4,7 @@ Cette checklist vise le client **WoW 3.3.5a, build 12340**. Les tests Lua 5.1 de
 
 ## Préparation
 
-- [ ] Télécharger `DungeonCodex.zip` depuis la préversion à qualifier et noter son tag. Extraire l’archive dans `Interface/AddOns/`. Vérifier `Interface/AddOns/DungeonCodex/DungeonCodex.toc` et l’entrée **Dungeon Codex** à la sélection du personnage. [Préversion](https://github.com/Momentez/Journal-de-donjon-3.3.5/releases/tag/v1.2.1-rc.1)
+- [ ] Télécharger `DungeonCodex.zip` depuis la préversion à qualifier et noter son tag. Extraire l’archive dans `Interface/AddOns/`. Vérifier `Interface/AddOns/DungeonCodex/DungeonCodex.toc` et l’entrée **Dungeon Codex** à la sélection du personnage. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.2.1-rc.2)
 - [ ] Noter le build du client, le serveur, la langue du client, la langue de l’addon, la résolution et l’échelle UI. Activer les erreurs Lua avec `/console scriptErrors 1`, puis faire `/reload`.
 - [ ] Tester sur une installation vierge et sur une copie de sauvegardes. Client fermé, conserver une copie des fichiers du compte et du personnage avant migration. [Instructions de migration](README.fr.md#mises-à-jour-et-migration)
 
@@ -34,6 +34,8 @@ Cette checklist vise le client **WoW 3.3.5a, build 12340**. Les tests Lua 5.1 de
 
 ## Traductions, interface et commandes
 
+- [ ] Vérifier l’icône givrée dans l’en-tête, sur les boutons de consultation, sur la minicarte et dans son infobulle. Contrôler son cadrage dans l’anneau à plusieurs échelles UI. Déplacer le bouton, ouvrir et fermer le journal par clic gauche, masquer le bouton par clic droit et le réafficher avec `/dc minimap`.
+- [ ] Dans **Options → À propos**, vérifier les proportions carrées du logo, la version, le nom de Momentez et le lien GitHub. Sélectionner et copier le lien, puis vérifier sa destination.
 - [ ] Ouvrir Ahn’kahet, sélectionner **Ancien Nadox** et lire sa description dans les neuf langues. La description évoque un nérubien et les créatures de sa couvée. Confirmer le nom natif du boss sur les clients correspondants.
 - [ ] Ouvrir l’Épreuve du croisé et contrôler **Incinérer la chair** de Jaraxxus. La description doit expliquer l’absorption des soins et le danger pour le raid en cas de non-dissipation de l’effet à la fin de sa durée. Comparer à l’infobulle native.
 - [ ] Vérifier que la fiche de Mar’li indique d’interrompre la canalisation, puis lire les autres passages retouchés indiqués dans le suivi d’audit. Passer par les langues manuelles puis revenir au réglage automatique. Vérifier le rechargement et la conservation des filtres, raccourcis et corrections de quête.
