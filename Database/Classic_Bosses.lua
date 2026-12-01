@@ -742,16 +742,16 @@ bosses[289] = {
     }),
 }
 
--- Pic Rochenoire inférieur
+-- Pic Rochenoire, ailes basse et haute (carte 229 du client 12340).
 bosses[229] = {
     encounter(9219, "Boucher Pierre-du-pic", "Cet ogre rare peut se trouver parmi les gardes de l’entrée. Isolez-le avec son groupe et laissez le tank reprendre la menace avant d’attaquer.", {
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
     encounter(9218, "Seigneur de bataille Pierre-du-pic", "Cet ogre rare peut rejoindre un groupe des casernes. Nettoyez les patrouilles avant de l’engager pour éviter un combat sur plusieurs fronts.", {
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
     encounter(9217, "Seigneur magus Pierre-du-pic", "Le magus rare peut transformer un joueur et améliorer les attaques de ses alliés. Interrompez ses incantations en priorité.", {
         {13323, "Transforme provisoirement sa cible en mouton."},
         {6742, "Une soif de sang accélère les attaques de la cible."},
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
     encounter(9196, "Généralissime Omokk", "Laissez le tank s’adosser à un mur. Préparez des soins plus soutenus lorsque l’ogre entre en frénésie.", {
         {10101, "Un coup projette sa cible en arrière."},
         {8269, "Omokk entre en frénésie."},
@@ -767,9 +767,9 @@ bosses[229] = {
     }),
     encounter(9596, "Bannok Hache-sinistre", "Cet orc rare occupe la partie basse du pic. Tuez ses alliés et anticipez les jets de hache qui perturbent les joueurs à distance.", {
         {6466, "Bannok lance une hache sur une cible."},
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
     encounter(9718, "Ghok Bounnebaffe", "Repérez ce rare parmi les groupes du pic. Laissez le tank contrôler l’ensemble du groupe avant de concentrer vos dégâts sur lui.", {
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
     encounter(10596, "Matriarche Couveuse", "Anticipez les petites araignées et dissipez le lait de la mère. Les joueurs cristallisés auront besoin d’un groupe bien réparti pour tenir la salle.", {
         {16468, "Le lait de la mère empoisonne sa cible."},
         {16104, "La cristallisation immobilise un personnage."},
@@ -777,11 +777,11 @@ bosses[229] = {
     }),
     encounter(10376, "Croc cristallin", "Cette araignée rare peut se trouver dans les tunnels. Rassemblez les jeunes araignées près du tank.", {
         {16103, "L’araignée fait appel à sa progéniture."},
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
     encounter(10584, "Urok Hurleruine", "La tête d’Omokk et la pique du défi déclenchent des vagues d’ogres. Défendez la zone pendant les vagues et éloignez les cibles apeurées des patrouilles.", {
         {16508, "Un rugissement intimidant effraie les ennemis proches."},
         {16509, "Une lacération fait saigner la cible."},
-    }, { optional = true }),
+    }, { optional = true, encounterType = "summoned" }),
     encounter(9736, "Intendant Zigris", "Approchez-le à couvert pour que le tank obtienne sa menace. Surveillez le filet et les étourdissements lorsque Zigris prend ses distances.", {
         {16497, "Une bombe étourdit les cibles touchées."},
         {15609, "Un filet entrave le déplacement de sa victime."},
@@ -801,9 +801,69 @@ bosses[229] = {
         {27527, "Mor lance un toucher guérisseur."},
         {27530, "Un ouragan balaie une zone."},
         {27564, "Sous forme de dragon féerique, Mor peut renvoyer les sorts."},
-    }, { optional = true }),
+    }, { optional = true, encounterType = "summoned" }),
     encounter(10263, "Gangregarde ardent", "Ce démon rare peut apparaître près du laboratoire. Écartez-vous pendant ses explosions, surtout si les autres groupes sont encore actifs.", {
         {16046, "Une vague explosive frappe et ralentit les cibles proches."},
         {15548, "Un coup de tonnerre ralentit les déplacements et les attaques des joueurs proches."},
-    }, { optional = true }),
+    }, { optional = true, encounterType = "rare" }),
+
+    -- Aile haute : scripts BlackrockSpire et crédits DungeonEncounter 276–280.
+    encounter(9816, "Pyrogarde Prophète ardent", "L’élémentaire reste prisonnier au début du rituel. Éliminez les geôliers et laissez le tank prendre l’élémentaire quand il se libère.", {
+        {23462, "Une nova de Feu touche les joueurs proches de l’élémentaire."},
+        {23341, "Le souffle rend ses cibles plus vulnérables aux dégâts de Feu."},
+        {17274, "Une pyro-explosion inflige des dégâts de Feu à sa cible et continue de la brûler."},
+    }, { wingID = "upper", encounterType = "event", phases = {
+        "Rassemblez le groupe avant de lancer le rituel à l’autel. Les geôliers sont la première priorité.",
+        "Quand l’élémentaire se libère, les joueurs à distance laissent de l’espace autour du tank.",
+    } }),
+    encounter(10264, "Solakar Voluteflamme", "Le défi de la colonie commence par des vagues de draconides. Empêchez les renforts de faire éclore les œufs et gardez le groupe réuni jusqu’à l’arrivée de Solakar.", {
+        {15746, "Les draconides ouvrent les œufs proches pendant les vagues."},
+        {16727, "Le piétinement de Solakar étourdit les joueurs proches."},
+    }, { wingID = "upper", optional = true, encounterType = "event" }),
+    encounter(10509, "Jed Guette-runes", "Ce guetteur rare peut apparaître dans les passages de l’aile haute. Dégagez les patrouilles avant de l’engager.", {
+        {14516, "Une attaque d’arme frappe sa cible principale."},
+        {11972, "Le coup de bouclier peut interrompre l’incantation de sa cible."},
+        {15749, "Une charge peut repousser un adversaire à distance."},
+    }, { wingID = "upper", optional = true, encounterType = "rare" }),
+    encounter({10429, 10339}, "Chef de guerre Rend Main-noire et Gyth", "Survivez aux vagues de l’arène. Gyth entre ensuite avec Rend, qui rejoint le combat à pied lorsque sa monture faiblit.", {
+        {16390, "Gyth souffle du Feu devant lui. Le tank l’oriente loin du groupe."},
+        {16359, "Le souffle acide de Gyth réduit l’armure des joueurs devant lui."},
+        {16350, "Gyth lance un cône de Givre qui étourdit ses cibles."},
+        {13736, "Rend tourbillonne. Écartez les combattants de mêlée pendant l’attaque."},
+        {16856, "La frappe de Rend réduit les soins reçus par sa cible."},
+    }, { wingID = "upper", encounterType = "event", killNPCIDs = {10429, 10339}, phases = {
+        "Le tank récupère les vagues à leur arrivée. Gardez une zone libre pour la phase montée.",
+        "Après la descente de Rend, séparez les deux ennemis pour garder leurs attaques frontales hors du groupe.",
+    } }),
+    encounter(10899, "Goraluk Brisenclume", "Ce forgeron de l’aile haute sert de cible à La forge des démons. Si vous faites cette quête, utilisez la pique sur son cadavre avant de partir.", {
+        {15580, "Un coup d’arme frappe la cible de Goraluk."},
+        {16172, "Un coup à la tête réduit l’Endurance de la cible."},
+        {6253, "Un revers étourdit la cible."},
+    }, { wingID = "upper", optional = true, encounterType = "rare" }),
+    encounter(10430, "La Bête", "Le chien du magma garde le fond de l’aile haute. Éloignez-le des groupes voisins pour éviter que sa peur et ses projections vous y entraînent.", {
+        {16785, "Une explosion de Feu touche et repousse les joueurs proches."},
+        {14100, "Un rugissement terrifie les joueurs proches."},
+        {15570, "Une immolation continue de brûler sa cible."},
+        {16636, "La Bête peut charger un adversaire à distance."},
+    }, { wingID = "upper", phases = {
+        "Après le combat, le dépeçage de la Bête peut faire apparaître Pépin Preste-Jugeote.",
+    } }),
+    encounter(16042, "Seigneur Valthalak", "Utilisez le brasero de la suite d’armure de donjon dans la salle de la Bête pour invoquer Valthalak. Les combattants à distance éliminent les assassins spectraux dès leur arrivée.", {
+        {27249, "Le seigneur invoque un assassin spectral."},
+        {27382, "Une volée de traits d’Ombre blesse plusieurs joueurs."},
+        {27286, "Une attaque d’Ombre frappe sa cible."},
+        {8269, "Valthalak accélère ses attaques en fin de combat."},
+    }, { wingID = "upper", optional = true, encounterType = "summoned" }),
+    encounter(10363, "Général Drakkisath", "Le général se tient avec deux gardes chromatiques. Contrôlez ou éloignez les gardes et prévoyez un autre tank si Déflagration détourne le général de sa cible principale.", {
+        {16419, "Une colonne de Feu frappe la zone visée. Sortez de son rayon."},
+        {15284, "Un enchaînement peut atteindre un autre joueur près du tank."},
+        {16805, "Le joueur en flammes panique et brûle ses alliés proches. Le général peut changer de cible."},
+        {12097, "Une attaque réduit l’armure de sa cible."},
+    }, { wingID = "upper" }),
 }
+
+local spireWings = { lower = "Pic de Rochenoire inférieur", upper = "Pic de Rochenoire supérieur" }
+for _, boss in ipairs(bosses[229]) do
+    boss.wingID = boss.wingID or "lower"
+    boss.wing = spireWings[boss.wingID]
+end

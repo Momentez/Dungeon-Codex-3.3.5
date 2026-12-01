@@ -420,6 +420,7 @@ bosses[631] = {
     }, {
         spell(69055, "Partage les lourds dégâts du coup entre les cibles devant le boss."),
         spell(69057, "Invoque des pointes à détruire pour libérer les joueurs."),
+        spell(69146, "Inflige des dégâts de givre aux joueurs qui restent dans les lignes de flammes."),
         spell(69076, "La tempête fait plus de dégâts aux joueurs proches de Gargamoelle."),
     }),
     encounter("Dame Murmemort", {36855}, "La liche se protège derrière une réserve de mana et appelle des sectateurs.", {
@@ -445,6 +446,8 @@ bosses[631] = {
     }, {
         spell(72172, "Invoque des bêtes que les joueurs à distance doivent contrôler."),
         spell(72410, "Changez de tank lorsque la rune s'applique."),
+        spell(72380, "La nova inflige des dégâts autour d'un joueur. Espacez les personnages à distance."),
+        spell(72769, "En héroïque, les bêtes de sang ralentissent les joueurs proches et frappent plus fort.", {"h10", "h25"}),
         spell(72293, "Le joueur marqué reçoit des dégâts quand Saurcroc frappe sa cible principale."),
     }),
     encounter("Pulentraille", {36626}, "Le gaz de la salle se concentre dans Pulentraille à chacune de ses inhalations.", {
@@ -514,10 +517,13 @@ bosses[631] = {
         "En dernière phase, gérez les esprits vils et le passage dans Deuillegivre. Écartez-vous des zones de Profanation jusqu'à la scène de conclusion.",
     }, {
         spell(70337, "La peste saute vers une unité proche quand elle expire ou qu'elle est dissipée."),
+        spell(70541, "Soignez les joueurs infestés au-dessus de 90 % de vie pour dissiper l'effet."),
+        spell(73539, "En héroïque, écartez-vous des pièges d'ombre qui peuvent vous projeter hors de la plateforme.", {"h10", "h25"}),
         spell(68981, "Le froid du centre de la plateforme oblige à rejoindre le bord durant la transition."),
         spell(72762, "Effet au sol qui s'étend quand il touche un joueur."),
         spell(69037, "Invoque une val'kyr qui saisit un joueur et tente de le lâcher dans le vide.", {"n10", "h10"}),
         spell(74361, "Invoque des val'kyr qui emmènent des joueurs vers le bord.", {"n25", "h25"}),
+        spell(69409, "Le tank subit une frappe d'ombre retardée et le roi-liche accélère ses attaques. Prévoyez un échange ou un défensif."),
         spell(70498, "Invoque des esprits qui plongent vers le raid."),
     }),
 }

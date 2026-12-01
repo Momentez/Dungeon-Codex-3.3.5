@@ -1,5 +1,16 @@
 # Dungeon Codex · Journal des modifications
 
+## 1.3.0
+
+La bêta 1.3.0-beta.1 est destinée à la qualification dans WoW 3.3.5a, build 12340.
+
+- Les deux ailes du Pic Rochenoire sont réunies dans l’instance existante. Les rencontres scriptées, rares et invoquées documentées portent un libellé distinct.
+- Les compétences documentées utilisent leur variante de sort pour la taille et la difficulté correspondantes, quand le client 12340 ou des sources concordantes établissent cette relation.
+- Les fiches de quête indiquent les sources de départ et les destinations de remise documentées, les récompenses de référence et les positions d’apparition exploitables. Les repères approximatifs sont signalés.
+- Les tables de butin tiennent compte de restrictions de faction et de conditions confirmées. Des objets manquants de coffres et de rencontres ont été ajoutés.
+- Les entrées secondaires documentées de Gundrak et de Naxxramas sont consultables sur la carte. Le Cœur du Magma et le Repaire de l’Aile noire affichent aussi leurs voies d’accès alternatives.
+- L’inventaire par instance, la couverture des neuf langues et les limites de validation sont détaillés dans le rapport de données. [Rapport de couverture](https://github.com/Momentez/Dungeon-Codex-3.3.5/blob/v1.3.0-beta.1/DATA_COVERAGE.md) · [Checklist en jeu](https://github.com/Momentez/Dungeon-Codex-3.3.5/blob/v1.3.0-beta.1/TESTING.md)
+
 ## 1.2.1
 
 Préversion pour qualification dans WoW 3.3.5a. La release stable reste disponible via le lien de téléchargement habituel. [Checklist dans WoW](https://github.com/Momentez/Dungeon-Codex-3.3.5/blob/v1.2.1-rc.2/TESTING.md)

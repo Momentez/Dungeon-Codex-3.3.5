@@ -10,22 +10,24 @@
 
 ## Couverture de la table
 
-Ces nombres comptent les entrées présentes pour chaque langue. Des noms propres gardent la même orthographe dans plusieurs langues. Les 1 486 identifiants de créatures incluent les variantes de difficulté et les donneurs de quête.
+Ces nombres comptent les entrées présentes pour chaque langue. Des noms propres gardent la même orthographe dans plusieurs langues. Les 1 577 identifiants de créatures incluent les variantes de difficulté et les donneurs de quête.
 
-| Langue | Instances / 74 | Zones / 71 | Rencontres / 505 | Créatures / 1 486 | Objets du monde / 20 | Sorts / 1 378 |
+| Langue | Instances | Zones | Rencontres | Créatures | Objets du monde | Sorts |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| frFR | 74 | 71 | 505 | 1 389 | 20 | 0 |
-| enUS | 74 | 71 | 505 | 1 486 | 20 | 1 378 |
-| deDE | 74 | 71 | 502 | 1 375 | 20 | 0 |
-| esES | 74 | 71 | 499 | 1 392 | 20 | 0 |
-| esMX | 73 | 71 | 498 | 1 390 | 20 | 0 |
-| ruRU | 74 | 71 | 505 | 1 486 | 20 | 0 |
-| koKR | 74 | 71 | 505 | 1 486 | 20 | 0 |
-| zhCN | 74 | 71 | 505 | 1 486 | 20 | 0 |
-| zhTW | 74 | 71 | 505 | 1 486 | 20 | 0 |
-| ptBR | 0 | 0 | 0 | 0 | 0 | 0 |
+| enUS | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 1631 / 1631 |
+| frFR | 74 / 74 | 75 / 75 | 513 / 513 | 1473 / 1577 | 23 / 23 | 0 / 1631 |
+| deDE | 74 / 74 | 75 / 75 | 510 / 513 | 1459 / 1577 | 23 / 23 | 0 / 1631 |
+| esES | 74 / 74 | 75 / 75 | 507 / 513 | 1477 / 1577 | 23 / 23 | 0 / 1631 |
+| esMX | 73 / 74 | 75 / 75 | 506 / 513 | 1475 / 1577 | 23 / 23 | 0 / 1631 |
+| ruRU | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
+| zhCN | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
+| zhTW | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
+| koKR | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
+| ptBR | 0 / 74 | 0 / 75 | 0 / 513 | 0 / 1577 | 0 / 23 | 0 / 1631 |
 
 L’archive des tables DBC utilisée fournit les noms des sorts en anglais. Le client fournit ses noms localisés quand sa langue correspond à celle du journal. Les noms des sources et les libellés d’interface ont des couvertures différentes. La table conserve la possibilité de repli pour les entrées esMX manquantes et pour les données du catalogue en portugais.
+
+La bêta inclut les noms anglais des nouvelles variantes de sorts et des récompenses de quête visibles. Le titre composite de Rend et Gyth assemble les noms des deux PNJ. Les noms du Pic Rochenoire et de ses ailes utilisent le registre 12340, les dictionnaires historiques et des libellés d’aile explicites lorsque la traduction historique reste ambiguë.
 
 ## Régénération
 

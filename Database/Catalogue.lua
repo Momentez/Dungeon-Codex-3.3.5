@@ -1,6 +1,13 @@
 local journal = DungeonCodex
 
 local roleKeys = { "tank", "heal", "dps" }
+local lootFactionByItem = {}
+for faction, ids in pairs(journal.ItemMetadata.lootFactionIDs) do
+    for _, id in ipairs(ids) do
+        lootFactionByItem[id] = faction
+    end
+end
+journal.ItemMetadata.lootFactionIDs = nil
 
 -- Les difficultés suivent l’ordre déclaré pour l’instance.
 local function hasFlag(mask, index)
@@ -26,12 +33,18 @@ local function assembleLoot(rows, items, difficulties, equipmentByDifficulty)
                 end
             end
         end
-        loot[#loot + 1] = {
+        local entry = {
             id = id, name = item[1], slot = item[2], roles = roles, itemLevel = item[4],
             difficulties = available,
             note = type(notes) == "string" and notes or nil,
             difficultyNotes = type(notes) == "table" and notes or nil,
         }
+        local faction = row.faction or lootFactionByItem[id]
+        local controlZoneID = journal.ItemMetadata.lootControlZoneIDs[id]
+        if faction then entry.faction = faction end
+        if row.rewardedQuestID then entry.rewardedQuestID = row.rewardedQuestID end
+        if controlZoneID then entry.controlZoneID = controlZoneID end
+        loot[#loot + 1] = entry
     end
     return loot
 end
@@ -84,6 +97,7 @@ local function appendInstances(instances, reference, expansion)
             instance.difficulties, equipmentByDifficulty)
         for _, boss in ipairs(instance.bosses) do
             local bossReference = encounterReference[boss.npcIDs[1]]
+            assert(bossReference, ("Missing encounter reference for map %d, NPC %d"):format(instance.mapID, boss.npcIDs[1]))
             boss.displayID = boss.displayID or bossReference.displayID
             addNpcAliases(boss, bossReference.aliases)
             boss.loot = assembleLoot(bossReference.loot, reference.items, instance.difficulties, equipmentByDifficulty)

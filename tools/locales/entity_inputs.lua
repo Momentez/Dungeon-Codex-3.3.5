@@ -34,6 +34,9 @@ for id, quest in pairs(journal.QuestDetails) do
     emitQuest(id, quest, "detail")
     for _, objective in ipairs(quest.objectives or {}) do emit("objective", id, objective) end
 end
+for _, reference in pairs(journal.QuestReference or {}) do
+    for _, reward in ipairs(reference.items or {}) do emit("item", reward.id) end
+end
 for id in pairs(journal.ItemMetadata.items) do emit("item", id) end
 for _, choices in pairs(journal.AccessConditions or {}) do
     for _, conditions in pairs(choices) do

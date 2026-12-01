@@ -44,7 +44,7 @@ bosses[543] = {
             spell(30695, "La malédiction inflige des dégâts aux alliés proches de sa cible.", normal),
             spell(37566, "La malédiction inflige des dégâts aux alliés proches de sa cible.", heroic),
             spell(30707, "Un molosse gangrené rejoint le combat."),
-            spell(31901, "Un bouclier absorbe des dégâts lorsque le démon est affaibli."),
+            spell(31901, "Son bouclier réduit les dégâts physiques et magiques qu’il subit."),
         }),
     encounter("Vazruden et Nazan", 17537, 18407,
         "Un cavalier gangr’orc et son drake défendent la terrasse des Remparts.",
@@ -127,6 +127,7 @@ bosses[540] = {
             spell(30598, "La masse enflammée renforce ses attaques et annonce l’explosion de feu.", normal),
             spell(36056, "La masse enflammée renforce ses attaques et annonce l’explosion de feu.", heroic),
             spell(30600, "Une vague de feu frappe les joueurs autour du boss."),
+            spell(30633, "Le coup de tonnerre ralentit les attaques des joueurs proches."),
         }),
     encounter("Chef de guerre Kargath Lamepoing", 16808, 19799,
         "Kargath bondit à travers l’arène pendant que ses soldats entrent de tous côtés.",
@@ -146,6 +147,7 @@ bosses[547] = {
             spell(34980, "Le totem de soins restaure les points de vie de Mennu."),
             spell(31981, "Le totem de lien terrestre gêne les déplacements autour de lui."),
             spell(31991, "Un totem de nova menace les joueurs proches de son emplacement."),
+            spell(31985, "Un totem de peau de pierre réduit les dégâts de mêlée que Mennu subit."),
         }),
     encounter("Rokmar le Crépitant", 17991, 17729,
         "Une créature des marais inflige des blessures persistantes au tank.",
@@ -174,7 +176,7 @@ bosses[547] = {
             spell(45954, "Le bouclier d’Ahune protège sa forme de surface."),
             spell(46176, "Un grand élémentaire de glace rejoint le combat."),
             spell(46360, "Une pointe de glace jaillit et projette les joueurs touchés."),
-        }, {optional = true, npcIDs = {25740, 25865}}),
+        }, {optional = true, encounterType = "event", npcIDs = {25740, 25865}}),
 }
 
 -- La Basse-tourbière
@@ -194,15 +196,17 @@ bosses[546] = {
             spell(34268, "Un souffle d’acide frappe devant l’hydre et laisse du poison."),
             spell(34267, "Un balayage de queue repousse les joueurs derrière l’hydre.", normal),
             spell(38737, "Un balayage de queue repousse les joueurs derrière l’hydre.", heroic),
+            spell(34290, "L’hydre crache sur une cible et lui inflige des dégâts de Nature."),
         }),
     encounter("Seigneur des marais Musel’ek", 17826, 18570,
         "Un roué chasseur combat aux côtés de Griffe, un druide sous forme d’ours.",
-        {"Contrôlez Griffe le temps de vaincre son maître. Gardez Musel’ek au contact après ses pièges pour limiter ses attaques à distance."},
+        {"Occupez Griffe pendant que vous combattez Musel’ek. À faible vie, l’ours redevient amical. Gardez son maître au contact après les pièges."},
         {
             spell(31615, "Le chasseur marque un joueur et concentre ses tirs sur lui."),
             spell(31623, "Une visée inflige un tir puissant à un joueur."),
             spell(31946, "Un piège de givre le laisse prendre ses distances pour tirer."),
-        }),
+            spell(39435, "Griffe charge et repousse un joueur."),
+        }, {npcIDs = {17826, 17827}, npcAliases = {[20165] = 17827}, killNPCIDs = {17826}}),
     encounter("La Traqueuse noire", 17882, 18194,
         "Cette créature des marais attire ses cibles dans les airs et propage l’électricité entre elles.",
         {"Dispersez-vous pour limiter les dégâts électriques. Gérez les sporoptères supplémentaires en héroïque."},
@@ -239,6 +243,7 @@ bosses[545] = {
             spell(31543, "Kalithresh canalise un distillateur qui peut renforcer ses dégâts."),
             spell(37081, "Un transfert complet accroît durablement sa puissance."),
             spell(31534, "Le renvoi retourne les sorts offensifs contre leurs lanceurs."),
+            spell(39061, "Kalithresh empale sa cible et lui inflige des dégâts périodiques."),
         }),
 }
 
@@ -268,7 +273,7 @@ bosses[557] = {
         {
             spell(38361, "Yor enchaîne deux souffles devant lui."),
             spell(36405, "Un piétinement frappe et repousse les joueurs proches."),
-        }, {difficulties = heroic, optional = true}),
+        }, {difficulties = heroic, optional = true, encounterType = "summoned"}),
     encounter("Prince-nexus Shaffar", 18344, 19780,
         "Un prince éthérien se téléporte et invoque des balises qui engendrent des apprentis.",
         {"Détruisez les balises avant qu’elles ne se transforment. Reprenez Shaffar après ses téléportations et interrompez ses projectiles."},
@@ -276,6 +281,7 @@ bosses[557] = {
             spell(32371, "Une balise éthérienne apparaît et peut devenir un apprenti."),
             spell(32365, "Une nova immobilise les joueurs proches."),
             spell(34605, "Shaffar se téléporte à courte distance."),
+            spell(32364, "Un trait de givre blesse et ralentit sa cible."),
         }),
 }
 
@@ -322,8 +328,9 @@ bosses[556] = {
         }, {
             spell(40184, "Le cri paralyse brièvement les joueurs proches."),
             spell(40303, "Une cible maudite déclenche des dégâts en lançant un sort."),
+            spell(40321, "Un cyclone de plumes rend sa cible invulnérable et l’empêche d’agir."),
             spell(42354, "Anzu s’isole du combat pendant l’arrivée des oiseaux."),
-        }, {difficulties = heroic, optional = true}),
+        }, {difficulties = heroic, optional = true, encounterType = "summoned"}),
     encounter("Roi-serre Ikiss", 18473, 18636,
         "Le souverain arrakoa se téléporte avant de libérer une explosion arcanique.",
         {"Choisissez un pilier pour rompre la ligne de vue lorsque le boss se téléporte. Revenez en position après l’explosion."},
@@ -333,6 +340,7 @@ bosses[556] = {
             spell(40425, "L’explosion frappe les joueurs encore dans sa ligne de vue.", heroic),
             spell(38245, "Un joueur est métamorphosé.", normal),
             spell(43309, "Un joueur est métamorphosé.", heroic),
+            spell(35059, "Une volée arcanique atteint plusieurs membres du groupe."),
             spell(35032, "Le ralentissement héroïque gêne les déplacements vers les piliers.", heroic),
         }),
 }
@@ -363,6 +371,7 @@ bosses[555] = {
             spell(33617, "Une pluie de feu tombe sur la position où le groupe vient d’être téléporté.", normal),
             spell(39363, "Une pluie de feu tombe sur la position où le groupe vient d’être téléporté.", heroic),
             spell(33587, "Un marcheur qui atteint Vorpil se sacrifie pour le renforcer."),
+            spell(38791, "Vorpil bannit temporairement un membre du groupe.", heroic),
         }),
     encounter("Marmon", 18708, 18839,
         "Cet élémentaire sonore punit les mauvais placements autour de lui.",
@@ -373,6 +382,7 @@ bosses[555] = {
             spell(33711, "Le toucher de Marmon fait exploser sa cible et menace ses alliés proches.", normal),
             spell(38794, "Le toucher de Marmon fait exploser sa cible et menace ses alliés proches.", heroic),
             spell(39365, "La tempête héroïque frappe les joueurs restés à l’extérieur.", heroic),
+            spell(38797, "Le choc sonique inflige des dégâts immédiats puis périodiques à la cible principale.", heroic),
         }),
 }
 
@@ -414,6 +424,7 @@ bosses[269] = {
             spell(31457, "Une décharge arcanique frappe la cible principale.", normal),
             spell(38538, "Une décharge arcanique frappe la cible principale.", heroic),
             spell(31467, "Une altération du temps perturbe les joueurs proches."),
+            spell(31472, "Une décharge arcanique frappe les joueurs autour de Déjà."),
             spell(38540, "Déjà attire des joueurs vers lui.", heroic),
         }),
     encounter("Temporus", 17880, 19066,
@@ -422,6 +433,7 @@ bosses[269] = {
         {
             spell(31464, "Chaque blessure supplémentaire réduit la puissance des soins reçus."),
             spell(31458, "Temporus accélère ses attaques."),
+            spell(31475, "Un coup d’aile repousse les joueurs autour du boss."),
             spell(38592, "Certains sorts offensifs sont renvoyés vers leur lanceur.", heroic),
         }),
     encounter("Aeonus", 17881, 20510,
@@ -443,8 +455,8 @@ bosses[554] = {
         {
             spell(35318, "Le gardien emploie une lame de scie pour blesser un joueur.", normal),
             spell(39192, "Le gardien emploie une lame de scie pour blesser un joueur.", heroic),
-            spell(35322, "Il renforce ses attaques avec de l’énergie d’ombre.", normal),
-            spell(39193, "Il renforce ses attaques avec de l’énergie d’ombre.", heroic),
+            spell(35322, "La puissance de l’ombre accélère les attaques du gardien.", normal),
+            spell(39193, "La puissance de l’ombre accélère les attaques du gardien.", heroic),
         }),
     encounter("Gardien de porte Main-en-fer", 19710, 21191,
         "Ce gardien mécanique bloque le second passage et frappe autour de lui.",
@@ -452,8 +464,8 @@ bosses[554] = {
         {
             spell(35327, "Un martèlement touche les joueurs proches et ralentit leurs attaques.", normal),
             spell(39194, "Un martèlement touche les joueurs proches et ralentit leurs attaques.", heroic),
-            spell(35322, "Le gardien augmente les dégâts de ses attaques.", normal),
-            spell(39193, "Le gardien augmente les dégâts de ses attaques.", heroic),
+            spell(35322, "La puissance de l’ombre accélère les attaques du gardien.", normal),
+            spell(39193, "La puissance de l’ombre accélère les attaques du gardien.", heroic),
         }),
     encounter("Mécano-seigneur Capacitus", 19219, 19162,
         "Capacitus répand des charges du Néant dans la salle.",
@@ -478,11 +490,13 @@ bosses[554] = {
         }),
     encounter("Pathaleon le Calculateur", 19220, 20033,
         "Pathaleon attend au-delà des renforts du pont et invoque des spectres du Néant.",
-        {"Gérez les spectres dès leur arrivée et contrôlez temporairement les alliés dominés. Préparez davantage de soins quand Pathaleon devient furieux."},
+        {"Éliminez les vagues de trois spectres, ou quatre en héroïque. Contrôlez les alliés dominés et anticipez la frénésie de fin de combat."},
         {
             spell(35285, "Un spectre du Néant rejoint le combat."),
             spell(35280, "Pathaleon prend temporairement le contrôle d’un joueur."),
-            spell(36022, "Un torrent arcanique réduit les interruptions possibles au corps à corps."),
+            spell(36022, "Le torrent des Arcanes réduit au silence les joueurs proches."),
+            spell(36992, "La frénésie augmente la vitesse d’attaque et les dégâts physiques de Pathaleon."),
+            spell(15453, "Une explosion arcanique frappe autour de Pathaleon.", heroic),
         }),
 }
 
@@ -574,6 +588,8 @@ bosses[552] = {
             spell(39019, "Cieuriss prend temporairement le contrôle d’un joueur.", heroic),
             spell(36931, "La première illusion imite les capacités du boss."),
             spell(36932, "Une seconde illusion rejoint le combat plus tard."),
+            spell(36924, "Une attaque mentale étourdit un joueur et lui inflige des dégâts d’ombre périodiques."),
+            spell(39415, "Cieuriss effraie un joueur à distance."),
             spell(39020, "Le messager brûle le mana de sa cible en héroïque.", heroic),
         }),
 }

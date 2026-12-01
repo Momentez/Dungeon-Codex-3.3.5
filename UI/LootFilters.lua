@@ -113,7 +113,7 @@ local function metadataFor(id)
         return nil, nil
     end
     local profile = metadata.profiles[math.floor(code / metadata.iconStride)]
-    local icon = metadata.icons[code % metadata.iconStride]
+    local icon = metadata.iconOverrides[id] or metadata.icons[code % metadata.iconStride]
     return profile, icon and ("Interface\\Icons\\" .. icon) or nil
 end
 
@@ -163,6 +163,10 @@ function LootFilters.Resolve(entry)
         restriction = restriction,
         pending = clientName == nil,
     }
+end
+
+function LootFilters.MatchesSource(entry, difficulty, faction)
+    return (not entry.faction or entry.faction == faction) and JD:MatchesDifficulty(entry, difficulty)
 end
 
 local function allowsClass(mask, flag)

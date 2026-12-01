@@ -50,6 +50,16 @@ if arg[1] == "catalogue" then
         quests[id] = true
         collectPoint(quest.map)
     end
+    for _, reference in pairs(DungeonCodex.QuestReference or {}) do
+        for _, actor in ipairs(reference.starts or {}) do collectPoint(actor.map) end
+        for _, actor in ipairs(reference.ends or {}) do collectPoint(actor.map) end
+        if reference.displaySpell then emit("spell", reference.displaySpell, "") end
+    end
+    for _, variants in pairs(DungeonCodex.SpellModeVariants or {}) do
+        for _, modes in pairs(variants) do
+            for _, id in pairs(modes) do emit("spell", id, "") end
+        end
+    end
     for id in pairs(quests) do emit("quest", id) end
     for id in pairs(areas) do emit("area", id) end
 else

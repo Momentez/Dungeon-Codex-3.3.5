@@ -64,6 +64,14 @@ end
 local function SearchInstance(instance, query, preferredDifficulty, level)
     local matchedName = RecordMatches(instance, JD:GetInstanceName(instance), query)
         or NameMatches(JD:GetInstanceLocaleName(instance, "enUS"), query)
+    if not matchedName then
+        for _, wing in ipairs(instance.wings or {}) do
+            if RecordMatches(wing, JD:GetWingName(wing), query) then
+                matchedName = true
+                break
+            end
+        end
+    end
     local function match(difficulty)
         if not MatchesLevel(instance, difficulty, level) then
             return

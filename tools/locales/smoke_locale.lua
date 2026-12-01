@@ -224,6 +224,9 @@ local function boot(clientLocale, account, character)
     env._G = env
     env.ReloadUI = function() env.reloads = env.reloads + 1 end
     env.GetCursorPosition = function() return env.cursorX or 0, env.cursorY or 0 end
+    env.IsShiftKeyDown = function() return env.shiftKey == true end
+    env.GetSpellLink = function(id) return ("|Hspell:%d|h[%d]|h"):format(id, id) end
+    env.ChatEdit_InsertLink = function(link) env.lastChatLink = link; return true end
     env.SetBinding = function()
         env.bindingWrites = env.bindingWrites + 1
         return true
@@ -272,6 +275,7 @@ local function boot(clientLocale, account, character)
     env.Minimap = create("Frame", "Minimap", env.UIParent)
     env.Minimap:SetSize(140, 140)
     env.GameTooltip = create("GameTooltip", "GameTooltip", env.UIParent)
+    function env.GameTooltip:SetSpellByID(id) self.spellID = id end
     env.GameTooltip:Hide()
     env.UIDropDownMenu_Initialize = function(menu, populate) menu.populate = populate end
     env.UIDropDownMenu_SetWidth = objects.SetWidth
@@ -616,17 +620,17 @@ local function visibleRows(scroll, kind)
     return count
 end
 
-local function countDifficulty(journal, records, difficulty)
+local function countDifficulty(journal, records, difficulty, faction)
     local count = 0
     for _, record in ipairs(records or {}) do
-        if journal:MatchesDifficulty(record, difficulty) then
+        if journal:MatchesDifficulty(record, difficulty) and (not faction or not record.faction or record.faction == faction) then
             count = count + 1
         end
     end
     return count
 end
 
-local function checkInstanceTabs(journal, view, instance, difficulty)
+local function checkInstanceTabs(client, journal, view, instance, difficulty)
     local context = ("%s · %s · %s"):format(journal:GetLocale(), instance.id, difficulty)
     assert(view.instance == instance and view.difficulty == difficulty, context .. " · mauvaise instance ouverte")
 
@@ -639,19 +643,39 @@ local function checkInstanceTabs(journal, view, instance, difficulty)
         context .. " · liste des boss")
     assert(visibleRows(view.detail, "link") == countDifficulty(journal, boss.spells, difficulty),
         context .. " · liste des sorts")
+    if instance.mapID == 533 and boss.npcIDs[1] == 15956 then
+        local expectedID = difficulty == "n25" and 56090 or 28783
+        local impale
+        for _, row in ipairs(view.detail.pool.link) do
+            if row:IsShown() then
+                if row.id == expectedID then impale = row end
+                assert(row.id ~= (difficulty == "n25" and 28783 or 56090), context .. " · variante d’Empaler incorrecte")
+            end
+        end
+        assert(impale, context .. " · variante d’Empaler absente")
+        client.GameTooltip.spellID = nil
+        impale:OnEnter()
+        assert(client.GameTooltip.spellID == expectedID, context .. " · sort d’Empaler dans l’infobulle")
+        impale:OnLeave()
+        client.shiftKey, client.lastChatLink = true, nil
+        impale:OnClick()
+        client.shiftKey = false
+        assert(client.lastChatLink == client.GetSpellLink(expectedID), context .. " · lien d’Empaler dans le canal")
+    end
 
     view.tabButtons.loot:OnClick()
     assert(view.filterBar:IsShown(), context .. " · filtres de butin")
     local wholeInstance, firstBoss = unpack(view.list.pool.list, 1, 2)
     firstBoss:OnClick()
     assert(view.lootBoss == firstBoss.value, context .. " · boss choisi pour le butin")
-    assert(visibleRows(view.detail, "link") == countDifficulty(journal, view.lootBoss.loot, difficulty),
+    local faction = "Alliance" -- The simulated character defined above.
+    assert(visibleRows(view.detail, "link") == countDifficulty(journal, view.lootBoss.loot, difficulty, faction),
         context .. " · liste des objets")
     wholeInstance:OnClick()
-    local allLoot = countDifficulty(journal, instance.loot, difficulty)
+    local allLoot = countDifficulty(journal, instance.loot, difficulty, faction)
     for _, encounter in ipairs(instance.bosses) do
         if journal:MatchesDifficulty(encounter, difficulty) then
-            allLoot = allLoot + countDifficulty(journal, encounter.loot, difficulty)
+            allLoot = allLoot + countDifficulty(journal, encounter.loot, difficulty, faction)
         end
     end
     assert(view.lootAll and visibleRows(view.detail, "link") == allLoot, context .. " · butin de toute l’instance")
@@ -668,6 +692,24 @@ local function checkInstanceTabs(journal, view, instance, difficulty)
         assert(view.detail.pool.text[1].label:GetText() == journal.L["No quests are listed for your faction and this difficulty."],
             context .. " · liste des quêtes vide")
     end
+    if instance.mapID == 36 then
+        assert(view:OpenQuest(373), context .. " · quête de l’objet 2874")
+        local turnIn
+        for _, row in ipairs(view.detail.pool.section) do
+            if row:IsShown() and row.label:GetText() == journal.L["Quest turn-in"] then turnIn = row end
+        end
+        assert(turnIn, context .. " · section de remise")
+        local pin = journal.QuestReference[373].ends[1].map
+        local foundPin
+        for _, row in ipairs(view.detail.pool.map) do
+            if row:IsShown() and row.button.location == pin then
+                assert(row.description:GetText():find(journal.L["Reference: %s"]:format("57.7, 47.9"), 1, true))
+                assert(not row.button.approximate)
+                foundPin = true
+            end
+        end
+        assert(foundPin, context .. " · position de remise qualifiée")
+    end
 
     view.tabButtons.map:OnClick()
     local entrances = instance.entrances and #instance.entrances > 1 and instance.entrances or {instance.entrance}
@@ -679,7 +721,7 @@ local function checkInstanceTabs(journal, view, instance, difficulty)
     end
 end
 
-local function checkAllInstances(journal, choose)
+local function checkAllInstances(client, journal, choose)
     local frame = journal.mainFrame
     frame.optionsButton:OnClick()
     frame.searchInput:SetText("")
@@ -701,7 +743,7 @@ local function checkAllInstances(journal, choose)
                 journal:GetLocale(), instance.id, difficulty))
             assert(card.title:GetText() == journal:GetInstanceName(instance))
             card.open:OnClick()
-            checkInstanceTabs(journal, frame.tabs, instance, difficulty)
+            checkInstanceTabs(client, journal, frame.tabs, instance, difficulty)
             frame.back:OnClick()
             assert(frame.grid:IsShown() and not frame.detail:IsShown())
             checked = checked + 1
@@ -809,7 +851,7 @@ for _, check in ipairs(checks) do
     assert(#options.languageChoices == 10 and options.languageMenu:GetText() == journal.L["Use game language"])
     checkOptions(options, locale)
     checkBrandAbout(client, journal, frame)
-    local checked = checkAllInstances(journal, choose)
+    local checked = checkAllInstances(client, journal, choose)
     assert(checked == 121, ("Couverture inattendue des difficultés en %s · %d"):format(locale, checked))
     contexts = contexts + checked
 end

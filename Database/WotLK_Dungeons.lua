@@ -41,7 +41,11 @@ journal.WotLKInstances = {
     {
         id = "gundrak", mapID = 604, name = "Gundrak", names = {enUS = "Gundrak"},
         icon = "Interface\\LFGFrame\\LFGIcon-GUNDRAK", kind = "dungeon", levels = {76, 78},
-        entrance = {areaID = 496, x = 0.76022, y = 0.20792, label = "Entrée : Gundrak"},
+        entrance = {areaID = 496, x = 0.76022, y = 0.20792, labelKey = "North entrance", triggerID = 5206},
+        entrances = {
+            {areaID = 496, x = 0.76022, y = 0.20792, labelKey = "North entrance", triggerID = 5206},
+            {areaID = 496, x = 0.81422, y = 0.29084, labelKey = "South entrance", triggerID = 5205},
+        },
         difficulties = {"n5", "h5"}
     },
     {
@@ -105,7 +109,13 @@ journal.WotLKInstances = {
     {
         id = "naxxramas", mapID = 533, name = "Naxxramas", names = {enUS = "Naxxramas"},
         icon = "Interface\\LFGFrame\\LFGIcon-NAXXRAMAS", kind = "raid", levels = {80, 80},
-        entrance = {areaID = 488, x = 0.875, y = 0.5064, label = "Entrée : Naxxramas"},
+        entrance = {areaID = 488, x = 0.875, y = 0.5064, labelKey = "East entrance", triggerID = 5191},
+        entrances = {
+            {areaID = 488, x = 0.875, y = 0.5064, labelKey = "East entrance", triggerID = 5191},
+            {areaID = 488, x = 0.87107, y = 0.50657, labelKey = "North entrance", triggerID = 5192},
+            {areaID = 488, x = 0.87518, y = 0.51229, labelKey = "West entrance", triggerID = 5193},
+            {areaID = 488, x = 0.87122, y = 0.51261, labelKey = "South entrance", triggerID = 5194},
+        },
         difficulties = {"n10", "n25"}
     },
     {
@@ -164,3 +174,10 @@ journal.WotLKInstances = {
         difficulties = {"n10", "n25", "h10", "h25"}
     },
 }
+
+-- Le mode héroïque des donjons de Wrath est prévu pour le niveau 80 (LFGDungeons.dbc, 12340).
+for _, instance in ipairs(journal.WotLKInstances) do
+    if instance.kind == "dungeon" then
+        instance.levelsByDifficulty = { h5 = {80, 80} }
+    end
+end

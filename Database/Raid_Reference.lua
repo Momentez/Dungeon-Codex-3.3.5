@@ -15,11 +15,25 @@ ref.instances = {
         id = "molten-core", mapID = 409, name = "Cœur du Magma", icon = "Interface\\LFGFrame\\LFGIcon-MoltenCore", kind = "raid", expansion = "classic", levels = {60, 60}, difficulties = {"n40"},
         names = {enUS = "Molten Core", alias1 = "Le Cœur du Magma", alias2 = "Coeur du Magma", lfg1 = "Molten Core"},
         entrance = {areaID = 28, x = 0.31953, y = 0.94848, label = "Entrée du Cœur du Magma"},
+        entrances = {
+            {areaID = 28, x = 0.31953, y = 0.94848, label = "Entrée du Cœur du Magma", triggerID = 3528},
+            {areaID = 28, x = 0.32131, y = 0.94698, labelKey = "Shortcut via %s",
+                npcID = 14387, npcName = "Lothos Riftwaker", accessQuest = 7848, precision = "approximate"},
+            {areaID = 28, x = 0.27552, y = 0.72379, routeMapID = 230, routeName = "Blackrock Depths",
+                routeTriggerID = 2886, precision = "approximate"},
+        },
     },
     { -- Repaire de l’Aile noire
         id = "blackwing-lair", mapID = 469, name = "Repaire de l’Aile noire", icon = "Interface\\LFGFrame\\LFGIcon-BlackwingLair", kind = "raid", expansion = "classic", levels = {60, 60}, difficulties = {"n40"},
         names = {enUS = "Blackwing Lair", alias1 = "Le repaire de l’Aile noire", alias2 = "Repaire de l’Aile Noire", lfg1 = "Blackwing Lair"},
-        entrance = {areaID = 29, x = 0.32503, y = 0.32358, label = "Orbe de commandement du Repaire de l’Aile noire"},
+        entrance = {areaID = 29, x = 0.32503, y = 0.32358, label = "Orbe de commandement du Repaire de l’Aile noire",
+            accessQuest = 7761, precision = "approximate"},
+        entrances = {
+            {areaID = 29, x = 0.32503, y = 0.32358, label = "Orbe de commandement du Repaire de l’Aile noire",
+                accessQuest = 7761, precision = "approximate"},
+            {areaID = 28, x = 0.41063, y = 0.95341, routeWingID = "upper",
+                routeTriggerID = 3726, precision = "approximate"},
+        },
     },
     { -- Ruines d’Ahn’Qiraj
         id = "aq-ruins", mapID = 509, name = "Ruines d’Ahn’Qiraj", icon = "Interface\\LFGFrame\\LFGIcon-AQRuins", kind = "raid", expansion = "classic", levels = {60, 60}, difficulties = {"n20"},

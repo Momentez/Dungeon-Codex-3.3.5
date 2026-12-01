@@ -50,6 +50,8 @@ bosses[574] = {
             {id = 59706, description = "Un coup frontal puissant, à éviter même près du tank.", difficulties = {"h5"}},
             {id = 42708, description = "Le rugissement interrompt les incantations en cours.", difficulties = {"n5"}},
             {id = 59708, description = "Le rugissement interrompt les incantations en cours.", difficulties = {"h5"}},
+            {id = 42729, description = "Le rugissement du mort-vivant interrompt les incantations et augmente les dégâts d’ombre subis."},
+            {id = 42730, description = "Soigner la cible de la frappe inflige des dégâts d’ombre au soigneur."},
             {id = 42723, description = "La version réanimée de son attaque frontale inflige des dégâts d’ombre.", difficulties = {"n5"}},
             {id = 59709, description = "La version réanimée de son attaque frontale inflige des dégâts d’ombre.", difficulties = {"h5"}},
             {id = 42749, description = "La hache lancée inflige des dégâts près de son point d’arrivée."},
@@ -73,6 +75,7 @@ bosses[576] = {
             {id = 60067, description = "Il charge une cible éloignée."},
         },
         difficulties = {"h5"},
+        optional = true,
     },
     {
         name = "Grand magus Telestra",
@@ -323,7 +326,9 @@ bosses[600] = {
             {id = 48920, description = "Le saignement persiste jusqu’au retour à pleine vie."},
             {id = 48878, description = "Une entaille rend l’armure de la cible moins efficace."},
             {id = 22686, description = "Un rugissement apeure les joueurs proches."},
+            {id = 59416, description = "En héroïque, Dred appelle un raptor à l’aide. Le tank peut le reprendre.", difficulties = {"h5"}},
         },
+        optional = true,
     },
     {
         name = "Le prophète Tharon’ja",
@@ -567,6 +572,7 @@ bosses[599] = {
             {id = 50843, description = "Un rocher frappe un joueur à distance.", difficulties = {"n5"}},
             {id = 59742, description = "Un rocher frappe un joueur à distance.", difficulties = {"h5"}},
         },
+        optional = true,
     },
     {
         name = "Damoiselle de peine",
@@ -581,8 +587,10 @@ bosses[599] = {
             {id = 59772, description = "Une zone sombre inflige des dégâts répétés au sol.", difficulties = {"h5"}},
             {id = 50760, description = "Un choc incapacite le groupe jusqu’à ce que les joueurs subissent des dégâts.", difficulties = {"n5"}},
             {id = 59726, description = "Un choc incapacite le groupe jusqu’à ce que les joueurs subissent des dégâts.", difficulties = {"h5"}},
+            {id = 50761, description = "Inflige des dégâts d’ombre immédiats puis périodiques à la cible."},
             {id = 59723, description = "Inflige un effet d’ombre prolongé à une cible.", difficulties = {"h5"}},
         },
+        optional = true,
     },
     {
         name = "Tribunal des Âges",
@@ -1076,6 +1084,7 @@ bosses[668] = {
             {id = 72426, description = "Si l’effet expire, il étourdit la cible."},
             {id = 72435, description = "Une horreur de zone effraie les joueurs et leur inflige des dégâts."},
             {id = 72422, description = "Frappe la cible principale et réduit ses chances d’esquive."},
+            {id = 72395, description = "Réduit progressivement les dégâts et les soins du groupe lorsque Falric perd de la vie."},
         },
     },
     {
@@ -1087,6 +1096,7 @@ bosses[668] = {
             "Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.",
         },
         spells = {
+            {id = 72360, description = "Marwyn frappe brutalement sa cible principale. Anticipez les soins sur le tank."},
             {id = 72362, description = "Un puits corrompt les joueurs qui y pénètrent."},
             {id = 72363, description = "Réduit la santé maximale des cibles touchées."},
             {id = 72368, description = "Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats."},

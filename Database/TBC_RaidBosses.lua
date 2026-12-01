@@ -30,11 +30,15 @@ bosses[565] = {
         {
             "Attribuez une personne à chacun des cinq ogres avant de les engager. Faites voler le bouclier de Krosh par un mage pour encaisser ses boules de feu.",
             "Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.",
+            "À mi-vie, préparez une réponse à la peur et reprenez Maulgar après ses charges.",
         }, {
             spell(33054, "Le bouclier de Krosh réduit les dégâts magiques et peut être volé."),
             spell(33152, "La prière d’Œillaveugle soigne plusieurs ogres."),
             spell(33130, "Olm terrorise une cible avec son voile mortel."),
             spell(33238, "Le tourbillon de Maulgar frappe les joueurs autour de lui."),
+            spell(39144, "Le coup en arc frappe les joueurs placés devant Maulgar."),
+            spell(16508, "Maulgar effraie les joueurs proches en fin de combat."),
+            spell(26561, "Maulgar charge un joueur pendant sa seconde phase."),
         }, {killNPCIDs = {18831, 18834, 18835, 18832, 18836}}),
     encounter("Gruul le Tue-dragon", {19044}, 18698,
         "Le gronn devient de plus en plus puissant à mesure que le combat se prolonge.",
@@ -46,6 +50,8 @@ bosses[565] = {
             spell(33813, "La frappe douloureuse vise un joueur au contact autre que sa cible principale."),
             spell(33525, "Le choc au sol disperse le raid et annonce la pétrification."),
             spell(33654, "Les joueurs pétrifiés infligent des dégâts à leurs voisins lorsqu’ils se libèrent."),
+            spell(36240, "Des débris tombent sur une zone fixe. Sortez de cette zone."),
+            spell(36297, "Gruul réduit brièvement les joueurs au silence. Anticipez les soins sur les tanks."),
         }),
 }
 
@@ -62,6 +68,8 @@ bosses[544] = {
             spell(30410, "Les cinq cubes canalisés simultanément emprisonnent Magtheridon."),
             spell(30657, "Le sol tremble et bouscule les joueurs à plusieurs reprises."),
             spell(36449, "L’effondrement de la salle touche tous les joueurs."),
+            spell(44032, "Après avoir canalisé un cube, son utilisateur doit attendre avant d’en activer un autre."),
+            spell(30541, "Une flamme persiste là où elle apparaît. Quittez la zone avant de reprendre votre placement."),
         }, {killNPCIDs = {17257}}),
 }
 
@@ -69,7 +77,7 @@ bosses[544] = {
 bosses[548] = {
     encounter("Hydross l’Instable", {21216}, 20162,
         "Cet élémentaire alterne une forme d’eau et une forme empoisonnée selon son emplacement.",
-        {"Préparez un tank pour chaque forme. Traversez la limite avant que les marques ne deviennent trop lourdes. Récupérez les quatre élémentaires apparus pendant la transition."},
+        {"Préparez un tank pour chaque forme. Traversez la limite avant que les marques ne deviennent trop lourdes. Laissez le nouveau tank reprendre la menace et récupérez les quatre élémentaires apparus pendant la transition."},
         {
             spell(38215, "La marque de l’eau augmente les dégâts de Givre subis."),
             spell(38219, "La marque corrompue augmente les dégâts de Nature subis."),
@@ -85,7 +93,7 @@ bosses[548] = {
             spell(37429, "Un jet d’eau balaie l’arène lors de la rotation du rôdeur."),
             spell(37660, "Un tourbillon frappe et repousse les joueurs autour de lui."),
             spell(37478, "Un geyser frappe un joueur et peut projeter ses voisins."),
-        }),
+        }, {encounterType = "summoned"}),
     encounter("Leotheras l’Aveugle", {21215, 21875}, 20514,
         "Cet elfe de sang emprisonné alterne entre sa forme d’elfe et celle d’un démon.",
         {
@@ -96,6 +104,7 @@ bosses[548] = {
             spell(37640, "Leotheras tourbillonne et fait saigner les joueurs atteints."),
             spell(37674, "Sous forme démoniaque, ses explosions renforcent la vulnérabilité au Feu."),
             spell(37676, "Certains joueurs affrontent un démon que leurs alliés ne peuvent tuer à leur place."),
+            spell(37749, "Un joueur qui n’a pas vaincu son démon intérieur à temps se retourne contre le raid."),
         }, {killNPCIDs = {21215}}),
     encounter("Seigneur des fonds Karathress", {21214, 21964, 21965, 21966}, 20662,
         "Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.",
@@ -105,6 +114,7 @@ bosses[548] = {
             spell(38330, "Caribdis tente de soigner un naga proche."),
             spell(38236, "Le totem de Marevess inflige de lourds dégâts de Feu aux joueurs qui l’entourent."),
             spell(38449, "Karathress devient plus dangereux s’il est affaibli avant la mort de ses gardes."),
+            spell(38358, "Caribdis projette et gèle les joueurs proches. Placez les autres tanks à distance de son groupe."),
         }, {killNPCIDs = {21214}}),
     encounter("Morogrim Marcheur-des-flots", {21213}, 20739,
         "Le géant appelle des murlocs et enferme des joueurs dans des tombes d’eau.",
@@ -115,17 +125,21 @@ bosses[548] = {
             spell(37730, "La vague de marée frappe dans le cône devant le boss."),
             spell(38023, "Une tombe d’eau entraîne un joueur vers une mare puis éclate."),
             spell(37764, "Le tremblement de terre annonce les vagues de murlocs."),
+            spell(37854, "En fin de combat, les globules d’eau poursuivent des joueurs. Écartez-vous de leur trajectoire."),
         }),
     encounter("Dame Vashj", {21212}, 20748,
         "La commandante naga protège sa plateforme avec quatre générateurs.",
         {
             "Répartissez le raid pour isoler les charges statiques et libérez les joueurs entravés.",
-            "Quand Vashj monte sur la plateforme, éliminez les élémentaires souillés. Passez leurs noyaux jusqu’aux générateurs pendant que le raid intercepte les renforts.",
+            "Quand Vashj monte sur la plateforme, éliminez les élémentaires souillés et passez leurs noyaux jusqu’aux générateurs. Interceptez les élémentaires qui avancent vers Vashj et gardez les trotteurs loin du groupe.",
             "Après la chute de la barrière, reprenez Vashj et déplacez-vous dès que les sporoptères empoisonnent le sol.",
         }, {
             spell(38280, "Une charge statique blesse son porteur et les joueurs à proximité."),
             spell(38112, "La barrière rend Vashj insensible tant que les générateurs fonctionnent."),
             spell(38574, "Les sporoptères contaminent des zones au sol en fin de combat."),
+            spell(38509, "Une décharge étourdit la cible de Vashj. Les tanks anticipent une perte temporaire de contrôle."),
+            spell(38316, "Des racines immobilisent les joueurs proches et leur infligent des dégâts de Nature."),
+            spell(38145, "Pendant la barrière, Vashj lance des éclairs dans un cône devant elle."),
         }),
 }
 
@@ -141,6 +155,7 @@ bosses[550] = {
             spell(35410, "L’armure de la cible principale fond pendant la deuxième phase."),
             spell(35181, "Le plongeon répartit ses dégâts entre les joueurs proches de l’impact."),
             spell(34341, "La mort d’une braise libère une explosion autour d’elle."),
+            spell(34121, "Lorsqu’aucun joueur n’est au contact en phase de perchoirs, Al’ar frappe le raid et accroît sa vulnérabilité au Feu."),
         }),
     encounter("Saccageur du Vide", {19516}, 18951,
         "Un colosse mécanique tire des orbes sur les joueurs éloignés.",
@@ -160,6 +175,7 @@ bosses[550] = {
             spell(33031, "Solarian canalise des projectiles arcaniques sur un joueur."),
             spell(39117, "Solarian se transforme en créature du Vide."),
             spell(34322, "Sous forme du Vide, elle disperse les joueurs proches par la peur."),
+            spell(39329, "Sous forme du Vide, Solarian inflige de lourds dégâts d’Ombre à sa cible principale."),
         }),
     encounter("Kael’thas Haut-Soleil", {19622}, 20023,
         "Le prince rassemble ses quatre conseillers et des armes enchantées.",
@@ -172,6 +188,8 @@ bosses[550] = {
             spell(36815, "La barrière absorbe les dégâts et empêche les interruptions tant qu’elle tient."),
             spell(36819, "L’explosion pyrotechnique inflige d’énormes dégâts à sa cible."),
             spell(35941, "La gravité s’inverse et le raid peut se déplacer en trois dimensions."),
+            spell(36797, "Kael’thas prend temporairement le contrôle de joueurs. Libérez les victimes avec la dague enchantée récupérée sur les armes."),
+            spell(36735, "Une zone annonce un choc de flammes. Éloignez-vous avant qu’il ne frappe."),
         }),
 }
 
@@ -184,6 +202,7 @@ bosses[564] = {
             spell(39837, "Une épine empale un joueur jusqu’à ce qu’un allié la retire."),
             spell(39872, "Le bouclier protège Naj’entus et lui rend des points de vie."),
             spell(39878, "La rupture du bouclier inflige de lourds dégâts de Givre au raid."),
+            spell(39835, "Les épines blessent leurs cibles et les joueurs à proximité. Espacez le raid."),
         }),
     encounter("Supremus", {22898}, 21145,
         "Cet infernal alterne entre un combat au contact et la poursuite de cibles isolées.",
@@ -191,7 +210,7 @@ bosses[564] = {
             "Au contact, gardez un second tank en bonne santé pour encaisser la frappe haineuse. Évitez les traînées de flammes.",
             "Pendant la poursuite, éloignez-vous du boss lorsqu’il vous fixe et contournez les volcans. Les tanks reprennent Supremus à la fin de la phase.",
         }, {
-            spell(41926, "La frappe haineuse vise un autre joueur au contact."),
+            spell(41926, "La frappe haineuse privilégie une cible au contact avec beaucoup de points de vie. Préparez un tank supplémentaire pour l’encaisser."),
             spell(40980, "Des flammes traversent le sol sur une ligne."),
             spell(40276, "Un volcan crée une zone dangereuse pendant la poursuite."),
         }),
@@ -212,6 +231,8 @@ bosses[564] = {
             spell(40175, "L’esprit vengeur immobilise les assemblages proches."),
             spell(40314, "L’esprit projette une volée contre les assemblages."),
             spell(40239, "Un effet de Feu blesse lourdement un joueur au fil du temps."),
+            spell(40157, "L’esprit ralentit un assemblage à distance, en attendant de pouvoir l’immobiliser à nouveau."),
+            spell(40243, "Les cibles affectées subissent davantage de dégâts d’Ombre."),
         }),
     encounter("Gurtogg Fièvresang", {22948}, 21443,
         "Le gangr’orc alterne des saignements sur le raid et une fixation sur un joueur.",
@@ -222,18 +243,20 @@ bosses[564] = {
             spell(42005, "Le sang bouillonnant frappe les joueurs les plus éloignés."),
             spell(40484, "La blessure acide se cumule sur la cible principale."),
             spell(40604, "La rage gangrenée renforce un joueur que Gurtogg pourchasse."),
+            spell(40593, "Au début de la rage, un geyser acide blesse les joueurs près de la cible choisie."),
         }),
     encounter("Reliquaire des âmes", {23420, 23418, 23419, 22856}, 21484,
         "Trois essences se succèdent dans le reliquaire, chacune avec une aura différente.",
         {
             "Souffrance : alternez les joueurs les plus proches pour répartir les fixations. Les soins directs sont alors supprimés.",
-            "Désir : interrompez les chocs spirituels. Gardez une marge de vie face aux dégâts renvoyés par l’aura.",
+            "Désir : dissipez le bouclier runique pour pouvoir interrompre les chocs spirituels. Gardez une marge de vie face aux dégâts renvoyés par l’aura.",
             "Colère : écartez-vous des cibles de la rancune et terminez l’essence avant que les dégâts croissants ne submergent les soigneurs.",
         }, {
             spell(41292, "L’aura de souffrance empêche les soins et réduit les protections physiques."),
             spell(41350, "L’aura de désir réduit progressivement le mana disponible et renvoie des dégâts."),
             spell(41426, "Un choc spirituel perturbe les incantations."),
             spell(41337, "L’aura de colère devient plus dangereuse avec le temps."),
+            spell(41431, "Le bouclier absorbe des dégâts et protège l’essence de Désir des interruptions."),
         }, {killNPCIDs = {23420}}),
     encounter("Mère Shahraz", {22947}, 21252,
         "La shivarra combine des rayons d’ombre, une attaque partagée entre les tanks et des téléportations.",
@@ -263,6 +286,8 @@ bosses[564] = {
             spell(39908, "Le rayon oculaire laisse une traînée dangereuse sur sa trajectoire."),
             spell(41078, "Sous forme démoniaque, Illidan projette de l’ombre sur sa cible et ses voisins."),
             spell(40693, "Les pièges de Maiev peuvent enfermer temporairement Illidan."),
+            spell(41917, "Un parasite inflige des dégâts d’Ombre, puis libère des ombrefiels. Éloignez-vous avant qu’ils apparaissent."),
+            spell(41126, "Sous forme démoniaque, Illidan déclenche un éclat de flammes autour des joueurs. Espacez-vous pour limiter le recouvrement."),
         }),
 }
 
@@ -295,14 +320,14 @@ bosses[580] = {
         }, {
             spell(45855, "La nova applique un effet néfaste au raid, à dissiper rapidement."),
             spell(45661, "L’encapsulation immobilise un joueur et blesse ceux qui l’entourent."),
-            spell(45866, "La corrosion augmente temporairement les dégâts reçus par le tank."),
+            spell(45866, "La corrosion augmente temporairement les dégâts physiques reçus par le tank."),
             spell(45717, "La brume de corruption retourne les joueurs touchés contre le raid."),
         }),
     encounter("Jumelles érédars", {25166, 25165}, 23334,
         "Alythess et Sacrocingle combinent des attaques de Feu et d’Ombre.",
         {
             "Séparez les jumelles et organisez une prise de menace à distance sur Alythess. Écartez-vous des joueurs visés par la conflagration.",
-            "Surveillez les effets accumulés de chaque école. Une fois la première jumelle vaincue, la survivante récupère certaines de ses attaques. L’ordre de défaite change le butin.",
+            "Les dégâts de Feu dissipent la marque d’Ombre, et les dégâts d’Ombre dissipent la marque de Feu. Une fois la première jumelle vaincue, la survivante récupère certaines de ses attaques et porte le butin de la rencontre.",
         }, {
             spell(45342, "La conflagration désoriente sa cible et enflamme les joueurs proches."),
             spell(45329, "La nova d’ombre frappe autour de sa cible."),
@@ -312,7 +337,7 @@ bosses[580] = {
     encounter("M’uru et Entropius", {25741, 25840}, 23404,
         "M’uru ouvre des portails puis cède la place à Entropius.",
         {
-            "Tenez les deux entrées contre les elfes de sang et éliminez les sentinelles. Dissipez les démons sombres avant qu’ils n’atteignent leur cible.",
+            "Tenez les deux entrées contre les elfes de sang et éliminez les sentinelles. Dissipez l’aura des démons sombres avant qu’ils n’atteignent leur cible.",
             "Face à Entropius, évitez les trous noirs et éloignez-vous des zones de ténèbres. Accélérez les dégâts pour limiter le nombre de salves d’énergie négative.",
         }, {
             spell(46009, "L’énergie négative blesse plusieurs joueurs du raid."),
@@ -330,6 +355,7 @@ bosses[580] = {
             spell(45892, "Kil’jaeden fait apparaître des reflets hostiles qui imitent un joueur."),
             spell(46605, "L’incantation des ténèbres annonce un impact mortel sans protection."),
             spell(45909, "Un projectile d’Armageddon frappe la zone marquée au sol."),
+            spell(45848, "Le pilote d’un drake bleu protège les alliés proches. Rassemblez-vous sous le bouclier pour encaisser les ténèbres."),
         }),
 }
 
@@ -355,6 +381,7 @@ bosses[534] = {
             spell(31298, "Le sommeil touche les ennemis dans une petite zone."),
             spell(31299, "Un infernal imposant descend sur le joueur ciblé."),
             spell(31304, "L’infernal brûle les joueurs à proximité tant qu’il reste en vie."),
+            spell(31317, "Les attaques de mêlée d’Anetheron lui rendent des points de vie."),
         }),
     encounter("Kaz’rogal", {17888}, 17886,
         "Le garde funeste attaque le camp de la Horde. Sa marque rend le mana aussi important que la vie de chaque lanceur de sorts.",
@@ -373,7 +400,7 @@ bosses[534] = {
             "Si vous recevez Funeste destin, rejoignez le tank chargé des gardes funestes pour qu’il puisse saisir le renfort dès son apparition.",
         }, {
             spell(31340, "Une pluie de feu inflige des dégâts répétés dans une zone."),
-            spell(31344, "Le hurlement réduit les ennemis proches au silence."),
+            spell(31344, "Le hurlement réduit au silence les joueurs atteints. Posez les soins persistants avant cette interruption."),
             spell(31347, "Funeste destin tue sa cible à l’expiration et fait apparaître un garde funeste inférieur."),
         }),
     encounter("Archimonde", {17968}, 20939,
@@ -388,6 +415,9 @@ bosses[534] = {
             spell(32014, "La déflagration d’air projette en hauteur les joueurs proches de sa cible."),
             spell(31970, "La peur peut faire courir le raid dans les feux encore actifs."),
             spell(38528, "La protection d’Élune protège les joueurs à l’arrivée des feux follets."),
+            spell(32053, "Une charge d’âme libère des dégâts de Feu et réduit les joueurs au silence."),
+            spell(32054, "Une charge d’âme blesse le raid et augmente les dégâts que les joueurs subissent."),
+            spell(32057, "Une charge d’âme draine du mana et inflige des dégâts de Nature périodiques."),
         }),
 }
 
@@ -437,6 +467,7 @@ bosses[568] = {
             spell(44054, "Le changement de forme inflige des dégâts de nature au raid."),
             spell(43302, "Un totem de foudre attaque périodiquement les joueurs proches."),
             spell(43303, "L’horion de flammes laisse une brûlure que vous pouvez dissiper."),
+            spell(43305, "L’horion de terre interrompt l’incantation du personnage touché."),
         }, { killNPCIDs = {23577} }),
     encounter("Seigneur des maléfices Malacrass", {24239}, 22332,
         "Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.",
@@ -464,6 +495,8 @@ bosses[568] = {
             spell(43149, "En lynx, Zul’jin charge puis frappe rapidement une cible."),
             spell(43213, "En faucon-dragon, le tourbillon de flammes augmente la vulnérabilité au feu."),
             spell(43216, "Un pilier de feu apparaît au sol."),
+            spell(43153, "En lynx, Zul’jin se rue sur plusieurs cibles et leur laisse un saignement."),
+            spell(43215, "En faucon-dragon, Zul’jin souffle des flammes dans un cône devant lui."),
         }),
 }
 
@@ -484,19 +517,20 @@ bosses[532] = {
         {"Débarrassez le sous-sol de ses habitants pour faire apparaître un des trois adversaires. Surveillez le tank quand le venin fragilise son armure."}, {
             spell(29901, "La morsure applique un poison qui réduit l’armure et inflige des dégâts de Nature."),
             spell(29896, "La toile étourdit un personnage."),
-        }, {optional = true, variantGroup = "karazhan-basement"}),
+        }, {optional = true, variantGroup = "karazhan-basement", encounterType = "rare"}),
     encounter("Shadikith le glisseur", {16180}, 16053,
         "Un des trois adversaires possibles du quartier des domestiques. Cette chauve-souris perturbe les soigneurs et repousse les personnages proches.",
         {"Éloignez les lanceurs de sorts de sa zone de silence et donnez au tank une paroi contre laquelle se placer."}, {
             spell(29904, "La décharge sonore interrompt les incantations autour de Shadikith."),
             spell(29905, "Le battement d’ailes inflige des dégâts et repousse en cône."),
             spell(29903, "Shadikith fond sur un personnage."),
-        }, {optional = true, variantGroup = "karazhan-basement"}),
+        }, {optional = true, variantGroup = "karazhan-basement", encounterType = "rare"}),
     encounter("Rodak le ravageur", {16181}, 16054,
         "Un des trois adversaires possibles du quartier des domestiques. Ce prédateur entaille sa cible à plusieurs reprises.",
-        {"Le tank éloigne Rodak des groupes encore en vie et les soigneurs compensent le saignement."}, {
+        {"Éloignez Rodak des groupes encore en vie pour éviter de les attirer lorsque la peur disperse les joueurs. Les soigneurs compensent le saignement."}, {
             spell(29906, "Porte un coup puissant et inflige des dégâts de saignement sur la durée."),
-        }, {optional = true, variantGroup = "karazhan-basement"}),
+            spell(29321, "Effraie les joueurs qui se trouvent près de Rodak."),
+        }, {optional = true, variantGroup = "karazhan-basement", encounterType = "rare"}),
     encounter("Moroes", {15687}, 16540,
         "L’intendant du banquet combat accompagné de quatre invités choisis parmi les morts-vivants de la salle.",
         {
@@ -506,6 +540,7 @@ bosses[532] = {
             spell(29425, "Surine la cible actuelle et force les tanks à se relayer."),
             spell(34694, "Aveugle un personnage avec un poison dissipable."),
             spell(37066, "Après sa disparition, Moroes garrotte un personnage. Le saignement persiste longtemps."),
+            spell(37023, "À faible santé, Moroes entre en frénésie. Anticipez les dégâts sur les tanks."),
         }),
     encounter("Damoiselle de vertu", {16457}, 16198,
         "La Damoiselle combine des dégâts sacrés autour d’elle et une incapacité qui touche le raid.",
@@ -520,7 +555,7 @@ bosses[532] = {
             spell(30768, "Transforme un personnage en Petit Chaperon rouge et en fait la cible du loup."),
             spell(30752, "Effraie les personnages proches."),
             spell(30761, "Étourdit les personnages dans un arc frontal."),
-        }, {variantGroup = "karazhan-opera"}),
+        }, {variantGroup = "karazhan-opera", encounterType = "event"}),
     encounter("Opéra : Le Magicien d’Oz", {18168, 17535, 17546, 17543, 17547, 17548}, 17550,
         "L’une des trois représentations de l’Opéra. La Mégère entre en scène après la défaite de Dorothée et de ses compagnons.",
         {
@@ -531,7 +566,7 @@ bosses[532] = {
             spell(31086, "La rouille ralentit progressivement Tête de fer-blanc."),
             spell(32334, "Le cyclone projette périodiquement les personnages proches."),
             spell(32337, "La chaîne d’éclairs de la Mégère rebondit de cible en cible."),
-        }, {variantGroup = "karazhan-opera", killNPCIDs = {18168}}),
+        }, {variantGroup = "karazhan-opera", killNPCIDs = {18168}, encounterType = "event"}),
     encounter("Opéra : Romulo et Julianne", {17534, 17533}, 17068,
         "L’une des trois représentations de l’Opéra. Les deux acteurs combattent successivement, puis ensemble.",
         {
@@ -542,7 +577,7 @@ bosses[532] = {
             spell(30887, "Julianne gagne en vitesse et en dégâts physiques."),
             spell(30841, "Romulo gagne en vitesse d’attaque et en puissance physique."),
             spell(30951, "Permet aux acteurs de récupérer leurs points de vie s’ils ne sont pas vaincus ensemble."),
-        }, {variantGroup = "karazhan-opera", killNPCIDs = {17534, 17533}}),
+        }, {variantGroup = "karazhan-opera", killNPCIDs = {17534, 17533}, encounterType = "event"}),
     encounter("Le Conservateur", {15691}, 16958,
         "Le gardien de la Ménagerie dépense son mana pour invoquer des étincelles, puis le récupère avec Évocation.",
         {
@@ -589,11 +624,11 @@ bosses[532] = {
             spell(38523, "Le souffle du dragon inflige des dégâts arcaniques dans un cône."),
         }, {optional = true}),
     encounter("Partie d’échecs", {16816, 21752, 21684}, 18720,
-        "L’écho de Medivh arbitre un combat entre figurines. La prise du roi adverse ouvre le coffre poussiéreux.",
+        "Cette rencontre scriptée oppose les figurines de l’Alliance à celles de la Horde. La prise du roi adverse ouvre le coffre poussiéreux.",
         {"Contrôlez des pièces complémentaires, protégez votre roi et faites sortir les pièces des cases incendiées par Medivh."}, {
             spell(30019, "Permet de prendre le contrôle d’une pièce de l’échiquier."),
-            spell(39339, "Medivh triche et fait brûler certaines cases."),
-        }, {killNPCIDs = {}, killNPCIDsByFaction = {Alliance = {21752}, Horde = {21684}}}),
+            spell(39345, "Medivh triche en incendiant des cases. Déplacez les pièces qui s’y trouvent."),
+        }, {killNPCIDs = {}, killNPCIDsByFaction = {Alliance = {21752}, Horde = {21684}}, encounterType = "event"}),
     encounter("Prince Malchezaar", {15690}, 19274,
         "Le prince combat sur la terrasse et fait tomber des infernaux qui condamnent temporairement des zones.",
         {
@@ -608,7 +643,7 @@ bosses[532] = {
             spell(39095, "Augmente les dégâts subis par la cible."),
         }),
     encounter("Plaie-de-nuit", {17225}, 18062,
-        "Le dragon squelettique peut être invoqué sur la terrasse du Maître avec l’urne de la chaîne de quêtes.",
+        "Interagissez avec l’urne de la terrasse du Maître pour invoquer le dragon squelettique.",
         {
             "Au sol, placez le raid sur un flanc. Quittez la terre calcinée et préparez une réponse à la peur du rugissement.",
             "À 75 %, 50 % et 25 % de vie, le dragon décolle. Regroupez les squelettes invoqués et préparez le tank pour l’atterrissage.",
@@ -618,12 +653,12 @@ bosses[532] = {
             spell(36922, "Le rugissement effraie les personnages proches."),
             spell(37098, "Une pluie d’os blesse sa cible et invoque des squelettes."),
             spell(30128, "En vol, le dragon frappe une cible puis la brûle sur la durée."),
-        }, {optional = true}),
+        }, {optional = true, encounterType = "summoned"}),
     encounter("Prince Tenris Bourbassang", {28194}, 25541,
         "Ce prince san’layn est lié à l’invasion du Fléau. Sa présence dépend de l’activation de l’événement.",
         {"Ralentissez vos attaques quand un personnage est lié au prince et gardez vos distances avec les esprits sanguins."}, {
             spell(50844, "Le lien de sang partage les dégâts avec le personnage lié."),
             spell(50922, "Porte une attaque sanglante qui laisse un effet périodique."),
             spell(51135, "Draine des points de vie pour soigner Tenris."),
-        }, {optional = true}),
+        }, {optional = true, encounterType = "event"}),
 }

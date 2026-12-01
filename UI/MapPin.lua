@@ -4,6 +4,16 @@ local pin
 local mapEvents
 local hiddenJournal
 
+function JD:FormatMapCoordinates(point, approximate)
+    local coordinates = ("%.1f, %.1f"):format(point.x * 100, point.y * 100)
+    if approximate or point.precision == "approximate" then
+        return L["Approx. %s"]:format(coordinates)
+    elseif point.precision == "spawn" then
+        return L["Reference: %s"]:format(coordinates)
+    end
+    return coordinates
+end
+
 local function PinTooltip()
     local tooltip = JD.Theme.Tooltip()
     return tooltip == GameTooltip and WorldMapTooltip or tooltip
@@ -49,7 +59,7 @@ local function CreatePin()
         local tooltip = PinTooltip()
         tooltip:SetOwner(self, "ANCHOR_RIGHT")
         tooltip:SetText(self.point.label, 1, 0.82, 0)
-        tooltip:AddLine(("%.1f, %.1f"):format(self.point.x * 100, self.point.y * 100), 1, 1, 1)
+        tooltip:AddLine(JD:FormatMapCoordinates(self.point), 1, 1, 1)
         JD.Theme.ShowTooltip(tooltip)
     end)
     pin:SetScript("OnLeave", HidePinTooltip)
@@ -124,7 +134,7 @@ local function SelectMap(location)
     return true
 end
 
-function JD:ShowMapPin(location, label)
+function JD:ShowMapPin(location, label, approximate)
     if not WorldMapFrame or not WorldMapButton then
         return nil, L["The world map is unavailable."]
     end
@@ -141,6 +151,7 @@ function JD:ShowMapPin(location, label)
     local selected, failure = SelectMap(location)
     if not selected and location.fallback then
         location = location.fallback
+        approximate = true
         pinLabel = self:LocalizedText(location.label) or pinLabel
         selected, failure = SelectMap(location)
     end
@@ -154,6 +165,7 @@ function JD:ShowMapPin(location, label)
     pin.point = {
         areaID = location.areaID, continent = GetCurrentMapContinent(), zone = GetCurrentMapZone(),
         floor = GetCurrentMapDungeonLevel(),
+        precision = approximate and "approximate" or location.precision,
         x = location.x, y = location.y, label = pinLabel or L["Dungeon Codex"],
     }
     if self.mainFrame and self.mainFrame:IsShown() then

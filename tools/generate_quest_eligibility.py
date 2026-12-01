@@ -164,6 +164,8 @@ def eligibility_row(id_, quests, addons, paths, unresolved, previous_chain, reve
         record["previousAny"] = [{"finished": branch} for branch in alternative]
     if id_ in disabled:
         unresolved[id_].add("disabled in source")
+    if quest["QuestSortID"] in SEASONAL_SORTS:
+        unresolved[id_].add("seasonal event state")
     if addon["ExclusiveGroup"] > 0:
         unresolved[id_].add("exclusive offer state")
     if addon["BreadcrumbForQuestId"] or id_ in reverse_breadcrumbs:

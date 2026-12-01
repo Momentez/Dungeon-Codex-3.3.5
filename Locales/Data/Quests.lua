@@ -156,9 +156,19 @@ local packed = {
 3341	Bring the End	Andrew Brownell
 3373	The Essence of Eranikus	Quest-starting item: Essence of Eranikus
 3380	The Sunken Temple	Witch Doctor Uzer'i
+3441	Divine Retribution	Kalaran Windblade
+3442	The Flawless Flame	Kalaran Windblade
+3443	Forging the Shaft	Kalaran Windblade
 3444	The Stone Circle	Marvon Rivetseeker
+3445	The Sunken Temple	Angelas Moonbreeze
 3446	Into the Depths	Marvon Rivetseeker
 3447	Secret of the Circle	Marvon Rivetseeker
+3452	The Flame's Casing	Kalaran Windblade
+3453	The Torch of Retribution	Kalaran Windblade
+3454	The Torch of Retribution	Kalaran Windblade
+3462	Squire Maltrake	Kalaran Windblade
+3463	Set Them Ablaze!	Squire Maltrake
+3481	Trinkets...	Hoard of the Black Dragonflight
 3520	Screecher Spirits	Yeh'kinya
 3523	Scourge of the Downs	Belnistrasz
 3525	Extinguishing the Idol	Belnistrasz
@@ -178,6 +188,7 @@ local packed = {
 4002	The Eastern Kingdoms	Thrall
 4003	The Royal Rescue	Thrall
 4004	The Princess Saved?	Princess Moira Bronzebeard
+4022	A Taste of Flame	Cyrus Therepentous
 4023	A Taste of Flame	Cyrus Therepentous
 4024	A Taste of Flame	Cyrus Therepentous
 4061	The Rise of the Machines	Hierophant Theodora Mulvadania
@@ -223,10 +234,17 @@ local packed = {
 4726	Broodling Essence	Tinkee Steamboil
 4729	Kibler's Exotic Pets	Kibler
 4734	Egg Freezing	Tinkee Steamboil
+4735	Egg Collection	Tinkee Steamboil
 4742	Seal of Ascension	Vaelan
 4743	Seal of Ascension	Vaelan
+4764	Doomrigger's Clasp	Mayara Brightwing
+4765	Delivery to Ridgewell	Mayara Brightwing
+4766	Mayara Brightwing	Count Remington Ridgewell
+4768	The Darkstone Tablet	Shadowmage Vivian Lagrave
+4769	Vivian Lagrave and the Darkstone Tablet	Apothecary Zinge
 4771	Dawn's Gambit	Betina Bigglezink
 4787	The Ancient Egg	Yeh'kinya
+4788	The Final Tablets	Prospector Ironboot
 4808	Felnok Steelspring	Tinkee Steamboil
 4809	Chillwind Horns	Felnok Steelspring
 4810	Return to Tinkee	Felnok Steelspring
@@ -234,6 +252,9 @@ local packed = {
 4866	Mother's Milk	Ragged John
 4867	Urok Doomhowl	Warosh
 4903	Warlord's Command	Warlord Goretooth
+4907	Tinkee Steamboil	Felnok Steelspring
+4941	Eitrigg's Wisdom	Warlord Goretooth
+4974	For The Horde!	Thrall
 4981	Operative Bijou	Lexlort
 4982	Bijou's Belongings	Bijou
 4983	Bijou's Reconnaissance Report	Bijou
@@ -241,9 +262,24 @@ local packed = {
 5002	Message to Maxwell	Bijou
 5047	Finkle Einhorn, At Your Service!	Finkle Einhorn
 5063	Cap of the Scarlet Savant	Malyfous's Catalogue
+5065	The Lost Tablets of Mosh'aru	Prospector Ironboot
+5067	Leggings of Arcana	Malyfous's Catalogue
+5068	Breastplate of Bloodthirst	Malyfous's Catalogue
 5081	Maxwell's Mission	Marshal Maxwell
+5089	General Drakkisath's Command	Quest-starting item: General Drakkisath's Command
+5102	General Drakkisath's Demise	Marshal Maxwell
+5103	Hot Fiery Death	Human Remains
 5122	The Medallion of Faith	Aurius
+5124	Fiery Plate Gauntlets	Malyfous Darkhammer
 5125	Aurius' Reckoning	Aurius
+5126	Lorax's Tale	Lorax
+5127	The Demon Forge	Lorax
+5160	The Matron Protectorate	Awbee
+5161	Wrath of the Blue Flight	Haleh
+5162	Wrath of the Blue Flight	Haleh
+5164	Catalogue of the Wayward	Jeziba
+5166	Breastplate of the Chromatic Flight	Catalogue of the Wayward
+5167	Legplates of the Chromatic Defier	Catalogue of the Wayward
 5212	The Flesh Does Not Lie	Betina Bigglezink
 5213	The Active Agent	Betina Bigglezink
 5214	The Great Fras Siabi	Smokey LaRue
@@ -274,6 +310,9 @@ local packed = {
 5528	The Gordok Taste Test	Stomper Kreeg
 5529	Plagued Hatchlings	Betina Bigglezink
 5531	Betina Bigglezink	Leonid Barthalomew the Revered
+5542	Demon Dogs	Tirion Fordring
+5543	Blood Tinged Skies	Tirion Fordring
+5544	Carrion Grubbage	Tirion Fordring
 5582	Healthy Dragon Scale	Quest-starting item: Healthy Dragon Scale
 5722	Searching for the Lost Satchel	Rahauro
 5723	Testing an Enemy's Strength	Rahauro
@@ -289,6 +328,7 @@ local packed = {
 5848	Of Love and Family	Artist Renfray
 6021	Zaeldarr the Outcast	Caretaker Alen
 6022	To Kill With Purpose	Nathanos Blightcaller
+6042	Un-Life's Little Annoyances	Nathanos Blightcaller
 6133	The Ranger Lord's Behest	Nathanos Blightcaller
 6135	Duskwing, Oh How I Hate Thee...	Nathanos Blightcaller
 6163	Ramstein	Nathanos Blightcaller
@@ -297,6 +337,17 @@ local packed = {
 6563	The Essence of Aku'Mai	Je'neu Sancrea
 6564	Allegiance to the Old Gods	Quest-starting item: Damp Note
 6565	Allegiance to the Old Gods	Je'neu Sancrea
+6566	What the Wind Carries	Thrall
+6567	The Champion of the Horde	Thrall
+6568	Mistress of Deception	Rokaro
+6569	Oculus Illusions	Myranda the Hag
+6570	Emberstrife	Myranda the Hag
+6582	The Test of Skulls, Scryer	Emberstrife
+6583	The Test of Skulls, Somnus	Emberstrife
+6584	The Test of Skulls, Chronalis	Emberstrife
+6585	The Test of Skulls, Axtroz	Emberstrife
+6601	Ascension...	Emberstrife
+6602	Blood of the Black Dragon Champion	Rokaro
 6626	A Host of Evil	Myriam Moonsinger
 6627	Test of Lore	Braug Dimspirit
 6642	Favor Amongst the Brotherhood, Dark Iron Ore	Lokhtos Darkbargainer
@@ -304,6 +355,9 @@ local packed = {
 6644	Favor Amongst the Brotherhood, Lava Core	Lokhtos Darkbargainer
 6645	Favor Amongst the Brotherhood, Core Leather	Lokhtos Darkbargainer
 6646	Favor Amongst the Brotherhood, Blood of the Mountain	Lokhtos Darkbargainer
+6804	Poisoned Water
+6805	Stormers and Rumblers	Duke Hydraxis
+6821	Eye of the Emberseer	Duke Hydraxis
 6822	The Molten Core	Duke Hydraxis
 6823	Agent of Hydraxis	Duke Hydraxis
 6824	Hands of the Enemy	Duke Hydraxis
@@ -345,11 +399,23 @@ local packed = {
 7504	Holy Bologna: What the Light Won't Tell You	Quest-starting item: Holy Bologna: What the Light Won't Tell You
 7505	Frost Shock and You	Quest-starting item: Frost Shock and You
 7506	The Emerald Dream...	Quest-starting item: The Emerald Dream
+7562	Mor'zul Bloodbringer
+7563	Rage of Blood	Mor'zul Bloodbringer
+7564	Wildeyes	Mor'zul Bloodbringer
 7581	The Prison's Bindings	Daio the Decrepit
+7604	A Binding Contract	Quest-starting item: Thorium Brotherhood Contract
+7623	Lord Banehollow	Gorzeeki Wildeyes
+7624	Ulathek the Traitor	Lord Banehollow
+7625	Xorothian Stardust	Lord Banehollow
+7626	Bell of Dethmoora	Mor'zul Bloodbringer
+7627	Wheel of the Black March	Mor'zul Bloodbringer
+7628	Doomsday Candle	Mor'zul Bloodbringer
 7629	Imp Delivery	Gorzeeki Wildeyes
+7630	Arcanite	Gorzeeki Wildeyes
 7631	Dreadsteed of Xoroth	Mor'zul Bloodbringer
 7632	The Ancient Leaf	Quest-starting item: Ancient Petrified Leaf
 7637	Emphasis on Sacrifice	Lord Grayson Shadowbreaker
+7638	Lord Grayson Shadowbreaker	Duthorian Rall
 7639	To Show Due Judgment	High Priest Rohan
 7640	Exorcising Terrordale	Lord Grayson Shadowbreaker
 7641	The Work of Grimand Elmore	Lord Grayson Shadowbreaker
@@ -359,7 +425,11 @@ local packed = {
 7646	The Divination Scryer	Lord Grayson Shadowbreaker
 7647	Judgment and Redemption	Lord Grayson Shadowbreaker
 7648	Grimand's Finest Work	Grimand Elmore
+7649	Enchanted Thorium Platemail: Volume I	Quest-starting item: Enchanted Thorium Platemail
+7650	Enchanted Thorium Platemail: Volume II	Quest-starting item: Enchanted Thorium Platemail
+7651	Enchanted Thorium Platemail: Volume III	Quest-starting item: Enchanted Thorium Platemail
 7667	Material Assistance	Sagorne Creststrider
+7670	Lord Grayson Shadowbreaker	Brandur Ironhammer
 7703	Unfinished Gordok Business	Captain Kromcrush
 7761	Blackhand's Command	Quest-starting item: Blackhand's Command
 7848	Attunement to the Core	Lothos Riftwaker
@@ -474,6 +544,8 @@ local packed = {
 8414	Dispelling Evil	Commander Ashlam Valorfist
 8416	Inert Scourgestones	High Priest Thel'danis
 8418	Forging the Mightstone	Commander Ashlam Valorfist
+8419	An Imp's Request
+8420	Hot and Itchy	Impsy
 8421	The Wrong Stuff	Impsy
 8422	Trolls of a Feather	Impsy
 8423	Warrior Kinship	Fallen Hero of the Horde
@@ -572,14 +644,62 @@ local packed = {
 8791	The Fall of Ossirian	Quest-starting item: Head of Ossirian the Unscarred
 8801	C'Thun's Legacy	Quest-starting item: Eye of C'Thun
 8802	The Savior of Kalimdor	Caelestrasz
+8905	An Earnest Proposition	Deliana
+8906	An Earnest Proposition	Deliana
+8907	An Earnest Proposition	Deliana
+8908	An Earnest Proposition	Deliana
+8909	An Earnest Proposition	Deliana
+8910	An Earnest Proposition	Deliana
+8911	An Earnest Proposition	Deliana
+8912	An Earnest Proposition	Deliana
+8913	An Earnest Proposition	Mokvar
+8914	An Earnest Proposition	Mokvar
+8915	An Earnest Proposition	Mokvar
+8916	An Earnest Proposition	Mokvar
+8917	An Earnest Proposition	Mokvar
+8918	An Earnest Proposition	Mokvar
+8919	An Earnest Proposition	Mokvar
+8920	An Earnest Proposition	Mokvar
+8921	The Ectoplasmic Distiller	Mux Manascrambler
+8922	A Supernatural Device	Deliana
+8923	A Supernatural Device	Mokvar
+8924	Hunting for Ectoplasm	Mux Manascrambler
+8925	A Portable Power Source	Mux Manascrambler
+8926	Just Compensation	Deliana
+8927	Just Compensation	Mokvar
+8928	A Shifty Merchant	Mux Manascrambler
 8929	In Search of Anthion	Deliana
 8930	In Search of Anthion	Mokvar
+8931	Just Compensation	Deliana
+8932	Just Compensation	Deliana
+8933	Just Compensation	Deliana
+8934	Just Compensation	Deliana
+8935	Just Compensation	Deliana
+8936	Just Compensation	Deliana
+8937	Just Compensation	Deliana
+8938	Just Compensation	Mokvar
+8939	Just Compensation	Mokvar
+8940	Just Compensation	Mokvar
+8941	Just Compensation	Mokvar
+8942	Just Compensation	Mokvar
+8943	Just Compensation	Mokvar
+8944	Just Compensation	Mokvar
 8945	Dead Man's Plea	Anthion Harmon
 8946	Proof of Life	Ysida Harmon
 8947	Anthion's Strange Request	Anthion Harmon
 8948	Anthion's Old Friend	Anthion Harmon
 8949	Falrin's Vendetta	Falrin Treeshaper
 8950	The Instigator's Enchantment	Falrin Treeshaper
+8951	Anthion's Parting Words	Anthion Harmon
+8952	Anthion's Parting Words	Anthion Harmon
+8953	Anthion's Parting Words	Anthion Harmon
+8954	Anthion's Parting Words	Anthion Harmon
+8955	Anthion's Parting Words	Anthion Harmon
+8956	Anthion's Parting Words	Anthion Harmon
+8957	Anthion's Parting Words	Anthion Harmon
+8958	Anthion's Parting Words	Anthion Harmon
+8959	Anthion's Parting Words	Anthion Harmon
+8960	Bodley's Unfortunate Fate	Deliana
 8961	Three Kings of Flame	Bodley
 8962	Components of Importance	Bodley
 8963	Components of Importance	Bodley
@@ -590,6 +710,8 @@ local packed = {
 8968	The Left Piece of Lord Valthalak's Amulet	Bodley
 8969	The Left Piece of Lord Valthalak's Amulet	Bodley
 8970	I See Alcaz Island In Your Future...	Bodley
+8977	Return to Deliana	Mux Manascrambler
+8978	Return to Mokvar	Mux Manascrambler
 8985	More Components of Importance	Bodley
 8986	More Components of Importance	Bodley
 8987	More Components of Importance	Bodley
@@ -598,8 +720,19 @@ local packed = {
 8990	The Right Piece of Lord Valthalak's Amulet	Bodley
 8991	The Right Piece of Lord Valthalak's Amulet	Bodley
 8992	The Right Piece of Lord Valthalak's Amulet	Bodley
+8994	Final Preparations	Bodley
+8995	Mea Culpa, Lord Valthalak	Bodley
+8996	Return to Bodley	Spirit of Lord Valthalak
 9015	The Challenge	Falrin Treeshaper
+9016	Anthion's Parting Words	Anthion Harmon
+9017	Anthion's Parting Words	Anthion Harmon
+9018	Anthion's Parting Words	Anthion Harmon
+9019	Anthion's Parting Words	Anthion Harmon
+9020	Anthion's Parting Words	Anthion Harmon
+9021	Anthion's Parting Words	Anthion Harmon
+9022	Anthion's Parting Words	Anthion Harmon
 9023	The Perfect Poison	Dirk Thunderwood
+9032	Bodley's Unfortunate Fate	Mokvar
 9051	Toxic Test	Torwa Pathfinder
 9052	Bloodpetal Poison	Torwa Pathfinder
 9053	A Better Ingredient	Torwa Pathfinder
@@ -657,6 +790,25 @@ local packed = {
 9840	Assessing the Situation	Archmage Alturus
 9843	Keanna's Log	Koren
 9844	A Demonic Presence	Archmage Alturus
+9868	The Totem of Kar'dash	Mag'har Captive
+9888	The Impotent Leader	Jorin Deadeye
+9889	Don't Kill the Fat One	Kilrath
+9890	Success!	Unkor the Ruthless
+9891	Because Kilrath is a Coward	Kilrath
+9906	Message in a Battle	Jorin Deadeye
+9907	An Audacious Advance	Jorin Deadeye
+9917	Do My Eyes Deceive Me	Huntress Bintook
+9918	Not On My Watch!	Huntress Bintook
+9920	Mo'mor the Breaker	Huntress Bintook
+9921	The Ruins of Burning Blade	Mo'mor the Breaker
+9922	The Twin Clefts of Nagrand	Mo'mor the Breaker
+9927	Ruthless Cunning	Lantresor of the Blade
+9928	Armaments for Deception	Lantresor of the Blade
+9931	Returning the Favor	Lantresor of the Blade
+9932	Body of Evidence	Lantresor of the Blade
+9934	Message to Garadar	Lantresor of the Blade
+9982	He Called Himself Altruis...	Huntress Kima
+9983	He Called Himself Altruis...	Matron Celestine
 9991	Survey the Land	Altruis the Sufferer
 9999	Buying Time	Altruis the Sufferer
 10001	The Master Planner	Altruis the Sufferer
@@ -670,11 +822,14 @@ local packed = {
 10082	The Agitated Ancestors	Mother Kashur
 10085	A Visit With The Ancestors	Mother Kashur
 10091	The Soul Devices	Spy To'gun
+10094	The Codex of Blood	Field Commander Mahfuun
 10095	Into the Heart of the Labyrinth	The Codex of Blood
 10097	Brother Against Brother	Isfar
 10098	Terokk's Legacy	Isfar
 10101	When Spirits Speak	Mother Kashur
 10102	A Secret Revealed	K'ure
+10107	Diplomatic Measures	Jorin Deadeye
+10108	Diplomatic Measures	Mo'mor the Breaker
 10120	Arrival in Outland	Lieutenant General Orion
 10121	Eradicate the Burning Legion	Nazgrel
 10123	Felspark Ravine	Sergeant Shatterskull
@@ -698,6 +853,8 @@ local packed = {
 10256	Finding the Keymaster	Archmage Vargoth
 10257	Capturing the Keystone	Archmage Vargoth
 10262	A Heap of Ethereals	Nether-Stalker Khay'ji
+10263	Assisting the Consortium	Anchorite Karja
+10264	Assisting the Consortium	Spymaster Thalodien
 10265	Consortium Crystal Collection	Nether-Stalker Khay'ji
 10266	Request for Assistance	Nether-Stalker Khay'ji
 10267	Rightful Repossession	Gahruj
@@ -719,6 +876,7 @@ local packed = {
 10298	Hero of the Brood	Sa'at
 10300	Rebuilding the Staff	Ravandwyr
 10301	Unlocking the Compendium	Image of Archmage Vargoth
+10458	Enraged Spirits of Fire and Earth	Earthmender Torlok
 10460	Defender's Pledge	Soridormi
 10461	Restorer's Pledge	Soridormi
 10462	Champion's Pledge	Soridormi
@@ -735,19 +893,72 @@ local packed = {
 10473	Restorer's Covenant	Soridormi
 10474	Champion's Covenant	Soridormi
 10475	Defender's Covenant	Soridormi
+10480	Enraged Spirits of Water	Earthmender Torlok
+10481	Enraged Spirits of Air	Earthmender Torlok
+10492	An Earnest Proposition	Deliana
+10493	An Earnest Proposition	Mokvar
+10494	Just Compensation	Deliana
+10495	Just Compensation	Mokvar
+10496	Anthion's Parting Words	Anthion Harmon
+10497	Anthion's Parting Words	Anthion Harmon
+10513	Oronok Torn-heart	Earthmender Torlok
+10514	I Was A Lot Of Things...	Oronok Torn-heart
+10515	A Lesson Learned	Oronok Torn-heart
+10519	The Cipher of Damnation - Truth and History	Oronok Torn-heart
+10521	Grom'tor, Son of Oronok	Oronok Torn-heart
+10522	The Cipher of Damnation - Grom'tor's Charge	Grom'tor, Son of Oronok
+10523	The Cipher of Damnation - The First Fragment Recovered	Grom'tor, Son of Oronok
+10527	Ar'tor, Son of Oronok	Oronok Torn-heart
+10528	Demonic Crystal Prisons	Ar'tor, Son of Oronok
+10537	Lohn'goron, Bow of the Torn-heart	Spirit of Ar'tor
+10540	The Cipher of Damnation - Ar'tor's Charge	Spirit of Ar'tor
+10541	The Cipher of Damnation - The Second Fragment Recovered	Spirit of Ar'tor
+10546	Borak, Son of Oronok	Oronok Torn-heart
+10547	Of Thistleheads and Eggs...	Borak, Son of Oronok
+10550	The Bundle of Bloodthistle	Tobias the Filth Gorger
+10568	Tablets of Baa'ri	Anchorite Ceyla
+10570	To Catch A Thistlehead	Borak, Son of Oronok
+10571	Oronu the Elder	Anchorite Ceyla
+10574	The Ashtongue Corruptors	Anchorite Ceyla
+10575	The Warden's Cage	Anchorite Ceyla
+10576	The Shadowmoon Shuffle	Borak, Son of Oronok
+10577	What Illidan Wants, Illidan Gets...	Borak, Son of Oronok
+10578	The Cipher of Damnation - Borak's Charge	Borak, Son of Oronok
+10579	The Cipher of Damnation - The Third Fragment Recovered	Borak, Son of Oronok
+10587	Karabor Training Grounds	Exarch Onaala
 10588	The Cipher of Damnation	Oronok Torn-heart
 10590	Prove Your Hatred	Mehlar Dawnblade
 10592	Wisdom of the Banshee Queen	Mehlar Dawnblade
 10593	Ancient Evil	Lady Sylvanas Windrunner
+10621	Illidari-Bane Shard	Quest-starting item: Illidari-Bane Shard
 10622	Proof of Allegiance	Sanoru
+10623	Illidari-Bane Shard	Quest-starting item: Illidari-Bane Shard
+10626	Capture the Weapons	Ordinn Thunderfist
+10627	Capture the Weapons	Grokom Deatheye
 10628	Akama	Sanoru
+10637	A Necessary Distraction	Exarch Onaala
+10640	Altruis	Exarch Onaala
+10641	Against the Legion	Altruis the Sufferer
 10646	Illidan's Pupil	Altruis the Sufferer
 10649	The Book of Fel Names	Altruis the Sufferer
+10662	The Hermit Smith	Ordinn Thunderfist
+10663	The Hermit Smith	Grokom Deatheye
 10664	Additional Materials	David Wayne
 10665	Fresh from the Mechanar	David Wayne
 10666	The Lexicon Demonica	David Wayne
 10667	Underworld Loam	David Wayne
+10668	Against the Illidari	Altruis the Sufferer
+10669	Against All Odds	Altruis the Sufferer
 10670	Tear of the Earthmother	David Wayne
+10680	The Hand of Gul'dan	Earthmender Sophurus
+10681	The Hand of Gul'dan	Earthmender Splinthoof
+10683	Tablets of Baa'ri	Arcanist Thelis
+10684	Oronu the Elder	Arcanist Thelis
+10685	The Ashtongue Corruptors	Arcanist Thelis
+10686	The Warden's Cage	Arcanist Thelis
+10687	Karabor Training Grounds	Larissa Sunstrike
+10688	A Necessary Distraction	Larissa Sunstrike
+10689	Altruis	Larissa Sunstrike
 10704	How to Break Into the Arcatraz	A'dal
 10705	Seer Udalo	Akama
 10706	A Mysterious Portent	Udalo
@@ -765,6 +976,7 @@ local packed = {
 10734	Down the Violet Path	Archmage Leryda
 10735	Down the Violet Path	Archmage Leryda
 10736	Down the Violet Path	Archmage Leryda
+10737	The Master's Touch
 10738	Distinguished Service	Archmage Leryda
 10739	Distinguished Service	Archmage Leryda
 10740	Distinguished Service	Archmage Leryda
@@ -875,6 +1087,8 @@ local packed = {
 11492	Hard to Kill	Kalecgos
 11499	Wanted: The Signet Ring of Prince Kael'thas	Wind Trader Zhareem
 11500	Wanted: Sisters of Torment	Nether-Stalker Mah'duun
+11691	Summon Ahune
+11696	Ahune is Here!
 11900	Reading the Meters	Archmage Berinand
 11905	Postponing the Inevitable	Archmage Berinand
 11910	Secrets of the Ancients	Archmage Berinand
@@ -883,9 +1097,11 @@ local packed = {
 11943	The Cell	Raelorasz
 11946	Keristrasza	Keristrasza
 11951	Bait and Switch	Keristrasza
+11955	Ahune, the Frost Lord
 11957	Saragosa's End	Keristrasza
 11967	Mustering the Reds	Keristrasza
 11969	Springing the Trap	Raelorasz
+11972	Shards of Ahune	Quest-starting item: Shards of Ahune
 11973	Prisoner of War	Raelorasz
 11984	Filling the Cages	Samir
 11989	Truce?	Drakuru
@@ -896,6 +1112,8 @@ local packed = {
 12037	Search and Rescue	Mack Fearsen
 12042	Heart of the Ancients	Image of Drakuru
 12068	Voices From the Dust	Image of Drakuru
+12208	Good Troll Hunting	Sergeant Thurkin
+12210	Troll Season!	Lieutenant Dumont
 12238	Cleansing Drak'Tharon	Image of Drakuru
 12484	Scourgekabob	Prigmon
 12507	Strange Mojo	Quest-starting item: Strange Mojo
@@ -949,8 +1167,13 @@ local packed = {
 12983	The Last of Her Kind	Astrid Bjornrittar
 12996	The Warm-Up	Astrid Bjornrittar
 12997	Into the Pit	Astrid Bjornrittar
+13005	The Earthen Oath	Thorim
 13009	A New Beginning	Njormeld
 13010	Krolmir, Hammer of Storms	Thorim
+13017	Jarten the Elder	Elder Jarten
+13021	Igasho the Elder	Elder Igasho
+13022	Nurgen the Elder	Elder Nurgen
+13023	Kilias the Elder	Elder Kilias
 13035	Loken's Lackeys	Thorim
 13047	The Reckoning	Thorim
 13050	Veranus	Thorim
@@ -960,6 +1183,9 @@ local packed = {
 13062	Lok'lira's Parting Gift	Lok'lira the Crone
 13063	Deemed Worthy	Brijana
 13064	Sibling Rivalry	Thorim
+13065	Ohanzee the Elder	Elder Ohanzee
+13066	Yurauk the Elder	Elder Yurauk
+13067	Chogan'gada the Elder	Elder Chogan'gada
 13094	Have They No Shame?	Librarian Serrah
 13095	Have They No Shame?	Librarian Serrah
 13096	Gal'darah Must Pay	Tol'mar
@@ -1020,6 +1246,7 @@ local packed = {
 14443	The Battered Hilt	Quest-starting item: Battered Hilt
 14444	What The Dragons Know	Caladis Brightspear
 14457	The Sunreaver Plan	Arcanist Tybalin
+14488	You've Been Served	Investigator Fezzen Brasstacks
 20438	A Suitable Disguise	Arcanist Tybalin
 20439	A Meeting With The Magister	Arcanist Tybalin
 24428	A Most Puzzling Circumstance	Quest-starting item: Head of Onyxia
@@ -1081,6 +1308,8 @@ local packed = {
 24749	Unholy Infusion	Highlord Darion Mograine
 24756	Blood Infusion	Highlord Darion Mograine
 24757	Frost Infusion	Highlord Darion Mograine
+24792	Man on the Inside	Inspector Snip Snagglebolt
+24793	Man on the Inside	Detective Snap Snagglebolt
 24802	Wrath of the Lich King	Dark Ranger Loralen
 24815	Choose Your Path	Ormus the Penitent
 24819	A Change of Heart	Aronen
@@ -1294,9 +1523,19 @@ local packed = {
 3341	L'anéantissement	Andrew Brownell
 3373	L'Essence d'Eranikus	Objet déclencheur : Essence d'Eranikus
 3380	Le Temple englouti	Féticheur Uzer'i
+3441	Châtiment divin	Velarok Lamevent
+3442	La flamme parfaite	Velarok Lamevent
+3443	Forger le manche	Velarok Lamevent
 3444	Le Cercle de pierres	Marvon Chercherivet
+3445	Le Temple englouti	Angelas Lunebise
 3446	Dans les profondeurs	Marvon Chercherivet
 3447	Le secret du cercle	Marvon Chercherivet
+3452	L'enveloppe de la flamme	Velarok Lamevent
+3453	La Torche de vindicte	Velarok Lamevent
+3454	La Torche de vindicte	Velarok Lamevent
+3462	L'écuyer Maltrake	Velarok Lamevent
+3463	Allumer le feu !	Ecuyer Maltrake
+3481	Bibelots...	Trésor du Vol noir
 3520	Esprits de Hurleurs	Yeh'kinya
 3523	Le Fléau des Souilles	Belnistrasz
 3525	L'extinction de l'idole	Belnistrasz
@@ -1316,6 +1555,7 @@ local packed = {
 4002	Les royaumes de l'Est	Thrall
 4003	Un sauvetage royal	Thrall
 4004	La Princesse sauvée ?	Princesse Moira Barbe-de-bronze
+4022	Un goût de flammes	Cyrus Lerepenti
 4023	Un goût de flammes	Cyrus Lerepenti
 4024	Un goût de flammes	Cyrus Lerepenti
 4061	La révolte des machines	Hiérophante Theodora Mulvadania
@@ -1361,10 +1601,17 @@ local packed = {
 4726	L'essence de rejeton	Brikolette Toutevapeur
 4729	Les animaux exotiques de Kibler	Kibler
 4734	Un oeuf congelé	Brikolette Toutevapeur
+4735	La collecte d’œufs	Brikolette Toutevapeur
 4742	Le sceau d'ascension	Acride
 4743	Le sceau d'ascension	Acride
+4764	Le fermoir de Frèteruine	Mayara Luisaile
+4765	La livraison à Bellornière	Mayara Luisaile
+4766	Mayara Luisaile	Comte Remington Bellornière
+4768	La tablette de Sombrepierre	Ombremage Vivian Lagrave
+4769	Vivian Lagrave et la tablette de Sombrepierre	Apothicaire Zinge
 4771	Le gambit de l'aube	Betina Bigglezink
 4787	L'œuf antique	Yeh'kinya
+4788	Les dernières tablettes	Prospecteur Botte-de-fer
 4808	Felnok Ressordacier	Brikolette Toutevapeur
 4809	Cornes de Noroît	Felnok Ressordacier
 4810	Retourner voir Brikolette	Felnok Ressordacier
@@ -1372,6 +1619,9 @@ local packed = {
 4866	Le lait matriarcal	John le Loqueteux
 4867	Urok Hurleruine	Warosh
 4903	Ordre du seigneur de guerre	Seigneur de guerre Sangredent
+4907	Brikolette Toutevapeur	Felnok Ressordacier
+4941	Sagesse d'Eitrigg	Seigneur de guerre Sangredent
+4974	Pour la Horde !	Thrall
 4981	Agent Bijou	Lexlort
 4982	Les affaires de Bijou	Bijou
 4983	Rapport de reconnaissance de Bijou	Bijou
@@ -1379,9 +1629,24 @@ local packed = {
 5002	Message à Maxwell	Bijou
 5047	Finkle Einhorn, à votre service !	Pépin Preste-Jugeote
 5063	La coiffe du savant écarlate	Malyfous's Catalogue
+5065	Les tablettes perdues de Mosh'aru	Prospecteur Botte-de-fer
+5067	Jambières d'Arcana	Catalogue de Malyfous
+5068	La cuirasse carnassière	Catalogue de Malyfous
 5081	Mission de Maxwell	Maréchal Maxwell
+5089	Ordres du général Drakkisath	Objet déclencheur : Ordres du général Drakkisath
+5102	La reddition du général Drakkisath	Maréchal Maxwell
+5103	Mort brûlante	Cadavres humains
 5122	Le médaillon de foi	Aurius
+5124	Gantelets en plaques de feu	Malyfous Sombremartel
 5125	La rétribution d'Aurius	Aurius
+5126	L'histoire de Lorax	Lorax
+5127	La forge démoniaque	Lorax
+5160	Le Protectorat de la matrone	Awbee
+5161	La colère du vol bleu	Haleh
+5162	La colère du vol bleu	Haleh
+5164	Guide de l'Indocile	Jeziba
+5166	La cuirasse du vol chromatique	Catalogue of the Wayward
+5167	Les cuissards du duelliste chromatique	Catalogue of the Wayward
 5212	La chair ne ment pas	Betina Bigglezink
 5213	L'agent actif	Betina Bigglezink
 5214	Le grand Fras Siabi	Smokey LaRue
@@ -1412,6 +1677,9 @@ local packed = {
 5528	La dégustation gordok	Kreeg le Marteleur
 5529	Portée contaminée	Betina Bigglezink
 5531	Betina Bigglezink	Leonid Barthalomew le Révéré
+5542	Chiens-démons	Tirion Fordring
+5543	Ciel couleur de sang	Tirion Fordring
+5544	Larve putride	Tirion Fordring
 5582	L'écaille de dragon luisante	Objet déclencheur : Ecaille de dragon luisante
 5722	À la recherche de la sacoche perdue	Rahauro
 5723	Tester la force de l'ennemi	Rahauro
@@ -1427,6 +1695,7 @@ local packed = {
 5848	De l'amour et de la famille	Artiste Renfray
 6021	Zaeldarr le Banni	Conservateur Alen
 6022	Tuer utile	Nathanos le Flétrisseur
+6042	Les petits soucis de la non-vie	Nathanos le Flétrisseur
 6133	L'ordre du seigneur forestier	Nathanos le Flétrisseur
 6135	Crépuscaile, oh comme je te hais !	Nathanos le Flétrisseur
 6163	Ramstein	Nathanos le Flétrisseur
@@ -1435,6 +1704,17 @@ local packed = {
 6563	L'essence d'Aku'Mai	Je'neu Sancrea
 6564	Allégeance aux Dieux très anciens	Objet déclencheur : Note humide
 6565	Allégeance aux Dieux très anciens	Je'neu Sancrea
+6566	Ce que le vent apporte	Thrall
+6567	Le Champion de la Horde	Thrall
+6568	Maîtresse en tromperie	Rokaro
+6569	Illusions d'Oculus	Myranda la Mégère
+6570	Brandeguerre	Myranda la Mégère
+6582	L'épreuve des crânes, Clairvoyant	Brandeguerre
+6583	L'épreuve des crânes, Somnus	Brandeguerre
+6584	L'épreuve des crânes, Chronalis	Brandeguerre
+6585	L'épreuve des crânes, Axtroz	Brandeguerre
+6601	Ascension...	Brandeguerre
+6602	Le sang du champion des dragons noirs	Rokaro
 6626	L'hôte du mal	Myriam Chantelune
 6627	L'épreuve de la Connaissance	Braug Esprit-troublé
 6642	Faveur auprès de la Confrérie, Minerai de sombrefer	Lokhtos Sombrescompte
@@ -1442,6 +1722,9 @@ local packed = {
 6644	Faveur auprès de la Confrérie, Noyau de lave	Lokhtos Sombrescompte
 6645	Faveur auprès de la Confrérie, Cuir du Magma	Lokhtos Sombrescompte
 6646	Faveur auprès de la Confrérie, Sang de la montagne	Lokhtos Sombrescompte
+6804	Eau empoisonnée
+6805	Tempêtes	Duc Hydraxis
+6821	Œil du Prophète ardent	Duc Hydraxis
 6822	Le Cœur du Magma	Duc Hydraxis
 6823	Agent de Hydraxis	Duc Hydraxis
 6824	Les mains de l'ennemi	Duc Hydraxis
@@ -1483,11 +1766,23 @@ local packed = {
 7504	Sainte Bolognaise : Ce que la lumière ne vous dit pas	Objet déclencheur : La Sainte Bolognaise : Ce que la lumière ne vous dit pas
 7505	Le horion de givre et vous	Objet déclencheur : Le Horion de givre et vous
 7506	Le Rêve d'Emeraude…	Objet déclencheur : Le Rêve d'émeraude
+7562	Mor'zul Porte-sang
+7563	Rage de sang	Mor'zul Porte-sang
+7564	Gorzeeki Fouregard	Mor'zul Porte-sang
 7581	Les ancrages de la prison	Daio le Décrépit
+7604	Un contrat contraignant	Objet de départ « Contrat de la Confrérie du Thorium »
+7623	Le seigneur Creuseplaie	Gorzeeki Fouregard
+7624	Ulathek le traître	Seigneur Creuseplaie
+7625	Poussière d'étoile xorothienne	Seigneur Creuseplaie
+7626	La Cloche de Dethmoora	Mor'zul Porte-sang
+7627	La Roue de la Marche noire	Mor'zul Porte-sang
+7628	La Chandelle de l'apocalypse	Mor'zul Porte-sang
 7629	Livraison de diablotin	Gorzeeki Fouregard
+7630	L'arcanite	Gorzeeki Fouregard
 7631	Le destrier de l'effroi de Xoroth	Mor'zul Porte-sang
 7632	La feuille ancienne	Objet déclencheur : Feuille ancienne pétrifiée
 7637	L'accent sur le sacrifice	Seigneur Grayson Brisombre
+7638	Le seigneur Grayson Brisombre	Duthorian Rall
 7639	Des preuves de jugement	Grand prêtre Rohan
 7640	Exorciser Val-Terreur	Seigneur Grayson Brisombre
 7641	L'œuvre de Grimand Elmore	Seigneur Grayson Brisombre
@@ -1497,7 +1792,11 @@ local packed = {
 7646	Le Clairvoyant	Seigneur Grayson Brisombre
 7647	Jugement et rédemption	Seigneur Grayson Brisombre
 7648	Le chef-d'œuvre de Grimand	Grimand Elmore
+7649	Les plates en thorium enchanté - Volume I	Objet de départ « Les plates en thorium enchanté »
+7650	Les plates en thorium enchanté - Volume II	Objet de départ « Les plates en thorium enchanté »
+7651	Les plates en thorium enchanté - Volume III	Objet de départ « Les plates en thorium enchanté »
 7667	Assistance matérielle	Sagorne Rôdeur-des-crêtes
+7670	Le seigneur Grayson Brisombre	Brandur Martel-de-fer
 7703	Affaires inachevées chez les Gordok	Capitaine Kromcrush
 7761	Les instructions de Main-noire	Objet déclencheur : Ordres de Main-noire
 7848	Harmonisation avec le Cœur du Magma	Lothos Ouvrefaille
@@ -1612,6 +1911,8 @@ local packed = {
 8414	La dissipation du mal	Commandant Ashlam Vaillepoing
 8416	Pierres du Fléau inertes	Grand prêtre Thel'danis
 8418	Forger la pierre de pouvoir	Commandant Ashlam Vaillepoing
+8419	La demande d'un diablotin
+8420	Chaud et piquant	Démonet
 8421	L'anti-étoffe des héros	Démonet
 8422	Les trolls d'un même plumage…	Démonet
 8423	Fraternité entre guerriers	Héros de la Horde tombé au combat
@@ -1710,14 +2011,62 @@ local packed = {
 8791	La chute d'Ossirian	Objet déclencheur : Tête d'Ossirian l'Intouché
 8801	L'héritage de C'Thun	Objet déclencheur : Oeil de C'Thun
 8802	Le sauveur de Kalimdor	Caelestrasz
+8905	Une proposition sérieuse	Deliana
+8906	Une proposition sérieuse	Deliana
+8907	Une proposition sérieuse	Deliana
+8908	Une proposition sérieuse	Deliana
+8909	Une proposition sérieuse	Deliana
+8910	Une proposition sérieuse	Deliana
+8911	Une proposition sérieuse	Deliana
+8912	Une proposition sérieuse	Deliana
+8913	Une proposition sérieuse	Mokvar
+8914	Une proposition sérieuse	Mokvar
+8915	Une proposition sérieuse	Mokvar
+8916	Une proposition sérieuse	Mokvar
+8917	Une proposition sérieuse	Mokvar
+8918	Une proposition sérieuse	Mokvar
+8919	Une proposition sérieuse	Mokvar
+8920	Une proposition sérieuse	Mokvar
+8921	L'alambic ectoplasmique	Mux Brouillemana
+8922	Un objet surnaturel	Deliana
+8923	Un objet surnaturel	Mokvar
+8924	La chasse aux ectoplasmes	Mux Brouillemana
+8925	Une source d’énergie portable	Mux Brouillemana
+8926	Une juste compensation	Deliana
+8927	Une juste compensation	Mokvar
+8928	Un marchand à éclipses	Mux Brouillemana
 8929	À la recherche d'Anthion	Deliana
 8930	À la recherche d'Anthion	Mokvar
+8931	Une juste compensation	Deliana
+8932	Une juste compensation	Deliana
+8933	Une juste compensation	Deliana
+8934	Une juste compensation	Deliana
+8935	Une juste compensation	Deliana
+8936	Une juste compensation	Deliana
+8937	Une juste compensation	Deliana
+8938	Une juste compensation	Mokvar
+8939	Une juste compensation	Mokvar
+8940	Une juste compensation	Mokvar
+8941	Une juste compensation	Mokvar
+8942	Une juste compensation	Mokvar
+8943	Une juste compensation	Mokvar
+8944	Une juste compensation	Mokvar
 8945	La supplique du mort	Anthion Harmon
 8946	Une preuve de vie	Ysida Harmon
 8947	L'étonnante requête d'Anthion	Anthion Harmon
 8948	Le vieil ami d'Anthion	Anthion Harmon
 8949	La vendetta de Falrin	Falrin Sculpteflore
 8950	L'enchantement du provocateur	Falrin Sculpteflore
+8951	Les adieux d'Anthion	Anthion Harmon
+8952	Les adieux d'Anthion	Anthion Harmon
+8953	Les adieux d'Anthion	Anthion Harmon
+8954	Les adieux d'Anthion	Anthion Harmon
+8955	Les adieux d'Anthion	Anthion Harmon
+8956	Les adieux d'Anthion	Anthion Harmon
+8957	Les adieux d'Anthion	Anthion Harmon
+8958	Les adieux d'Anthion	Anthion Harmon
+8959	Les adieux d'Anthion	Anthion Harmon
+8960	Le triste destin de Bodley	Deliana
 8961	Les trois rois des flammes	Bodley
 8962	Des composants importants	Bodley
 8963	Des composants importants	Bodley
@@ -1728,6 +2077,8 @@ local packed = {
 8968	Le morceau gauche de l'amulette du seigneur Valthalak	Bodley
 8969	Le morceau gauche de l'amulette du seigneur Valthalak	Bodley
 8970	Votre avenir passe par l'île d'Alcaz	Bodley
+8977	Retourner voir Deliana	Mux Brouillemana
+8978	Retourner voir Mokvar	Mux Brouillemana
 8985	D'autres composants importants	Bodley
 8986	D'autres composants importants	Bodley
 8987	D'autres composants importants	Bodley
@@ -1736,8 +2087,19 @@ local packed = {
 8990	Le morceau droit de l'amulette du seigneur Valthalak	Bodley
 8991	Le morceau droit de l'amulette du seigneur Valthalak	Bodley
 8992	Le morceau droit de l'amulette du seigneur Valthalak	Bodley
+8994	Derniers préparatifs	Bodley
+8995	Mea culpa, seigneur Valthalak	Bodley
+8996	Retourner voir Bodley	Esprit du seigneur Valthalak
 9015	Le défi	Falrin Sculpteflore
+9016	Les adieux d'Anthion	Anthion Harmon
+9017	Les adieux d'Anthion	Anthion Harmon
+9018	Les adieux d'Anthion	Anthion Harmon
+9019	Les adieux d'Anthion	Anthion Harmon
+9020	Les adieux d'Anthion	Anthion Harmon
+9021	Les adieux d'Anthion	Anthion Harmon
+9022	Les adieux d'Anthion	Anthion Harmon
 9023	Le poison parfait	Dirk Tonnebois
+9032	Le triste destin de Bodley	Mokvar
 9051	Test de toxicité	Torwa le Guide
 9052	Le poison de Pétale-de-sang	Torwa le Guide
 9053	Un meilleur ingrédient	Torwa le Guide
@@ -1795,6 +2157,25 @@ local packed = {
 9840	Évaluer la situation	Archimage Alturus
 9843	Le journal de Keanna	Koren
 9844	Une présence démoniaque	Archimage Alturus
+9868	Le totem de Kar'dash	Captif mag'har
+9888	Le chef impuissant	Jorin Oeil-mort
+9889	Ne tuez pas le gros	Kilrath
+9890	Victoire !	Unkor le Brutal
+9891	Parce que Kilrath est un lâche	Kilrath
+9906	Un message dans une bataille	Jorin Oeil-mort
+9907	Une avancée audacieuse	Jorin Oeil-mort
+9917	Est-ce que je rêve…	Chasseresse Bintook
+9918	Pas de ça chez moi !	Chasseresse Bintook
+9920	Mo'mor le Briseur	Chasseresse Bintook
+9921	Les ruines de la Lame ardente	Mo'mor le Briseur
+9922	Les failles jumelles de Nagrand	Mo'mor le Briseur
+9927	Une ruse impitoyable	Lantresor de la Lame
+9928	Les armes du subterfuge	Lantresor de la Lame
+9931	Un prêté pour un rendu	Lantresor de la Lame
+9932	Le corps du délit	Lantresor de la Lame
+9934	Un message pour Garadar	Lantresor de la Lame
+9982	Il se fait appeler Altruis…	Chasseresse Kima
+9983	Il se fait appeler Altruis…	Matrone Célestine
 9991	Observer le terrain	Altruis le Souffrant
 9999	Gagner du temps	Altruis le Souffrant
 10001	Le maître d'œuvre	Altruis le Souffrant
@@ -1808,11 +2189,14 @@ local packed = {
 10082	Les ancêtres agités	Mère Kashur
 10085	Une visite aux ancêtres	Mère Kashur
 10091	Les machines à âmes	Espion To'gun
+10094	Le codex de sang	Commandant Mahfuun
 10095	Au cœur du labyrinthe	The Codex of Blood
 10097	Frère contre frère	Isfar
 10098	L'héritage de Terokk	Isfar
 10101	Lorsque les esprits parlent	Mère Kashur
 10102	Un secret dévoilé	K'ure
+10107	Mesures diplomatiques	Jorin Oeil-mort
+10108	Mesures diplomatiques	Mo'mor le Briseur
 10120	Arrivée en Outreterre	Général de division Orion
 10121	Éradiquer la Légion ardente	Nazgrel
 10123	Le Ravin de Gangrétincelle	Sergent Fracasse-crâne
@@ -1836,6 +2220,8 @@ local packed = {
 10256	Trouver le Maître des clés	Archimage Vargoth
 10257	S'emparer de la Pierre cruciale	Archimage Vargoth
 10262	Un monceau d'éthériens	Traqueur-du-Néant Khay'ji
+10263	Aider le Consortium	Anachorète Karja
+10264	Aider le Consortium	Maître-espion Thalodien
 10265	La collection de cristaux du Consortium	Traqueur-du-Néant Khay'ji
 10266	Demande d'assistance	Traqueur-du-Néant Khay'ji
 10267	Récupérer ce qui nous revient de droit	Gahruj
@@ -1857,6 +2243,7 @@ local packed = {
 10298	Héros de la progéniture	Sa'at
 10300	La reconstruction du bâton	Ravandwyr
 10301	Déverrouiller le compendium	Image de l'archimage Vargoth
+10458	Esprits de feu et de terre enragés	Soigneterre Torlok
 10460	Le serment du défenseur	Soridormi
 10461	Le serment du guérisseur	Soridormi
 10462	Le serment du champion	Soridormi
@@ -1873,19 +2260,72 @@ local packed = {
 10473	L'engagement du guérisseur	Soridormi
 10474	L'engagement du champion	Soridormi
 10475	L'engagement du défenseur	Soridormi
+10480	Esprits des eaux enragés	Soigneterre Torlok
+10481	Esprits des airs enragés	Soigneterre Torlok
+10492	Une proposition sérieuse	Deliana
+10493	Une proposition sérieuse	Mokvar
+10494	Une juste compensation	Deliana
+10495	Une juste compensation	Mokvar
+10496	Les adieux d'Anthion	Anthion Harmon
+10497	Les adieux d'Anthion	Anthion Harmon
+10513	Oronok Cœur-fendu	Soigneterre Torlok
+10514	J'ai tenu bien des rôles…	Oronok Coeur-fendu
+10515	Une leçon bien apprise	Oronok Coeur-fendu
+10519	La Formule de damnation - vérité et histoire	Oronok Coeur-fendu
+10521	Grom'tor, fils d'Oronok	Oronok Coeur-fendu
+10522	La Formule de damnation - la charge de Grom'tor	Grom'tor, fils d'Oronok
+10523	La Formule de damnation - Premier fragment retrouvé	Grom'tor, fils d'Oronok
+10527	Ar'tor, fils d'Oronok	Oronok Coeur-fendu
+10528	Prisons de cristal démoniaque	Ar'tor, fils d'Oronok
+10537	Lohn'goron, arc du Cœur-fendu	Esprit d'Ar'tor
+10540	La Formule de damnation - la charge d'Ar'tor	Esprit d'Ar'tor
+10541	La Formule de damnation - Second fragment retrouvé	Esprit d'Ar'tor
+10546	Borak, fils d'Oronok	Oronok Coeur-fendu
+10547	Des chardonomanes et des œufs	Borak, fils d'Oronok
+10550	Le fagot de chardons sanglants	Tobias le Goinfre-crasse
+10568	Les tablettes de Baa'ri	Anachorète Ceyla
+10570	Pour une poignée de chardons	Borak, fils d'Oronok
+10571	Oronu l'Ancien	Anachorète Ceyla
+10574	Les corrupteurs cendrelangues	Anachorète Ceyla
+10575	La Cage de la gardienne	Anachorète Ceyla
+10576	Le bonneteau d'Ombrelune	Borak, fils d'Oronok
+10577	Ce qu'Illidan veut, Illidan l'obtient…	Borak, fils d'Oronok
+10578	La Formule de damnation - la charge de Borak	Borak, fils d'Oronok
+10579	La Formule de damnation - Troisième fragment retrouvé	Borak, fils d'Oronok
+10587	Les terrains d'entraînement de Karabor	Exarque Onaala
 10588	La formule de damnation	Oronok Coeur-fendu
 10590	Sachez prouver votre haine	Mehlar Aubelame
 10592	La sagesse de la reine banshee	Mehlar Aubelame
 10593	Un mal ancien	Dame Sylvanas Coursevent
+10621	Éclat plaie-des-Illidari	Objet de départ « Eclat plaie-des-Illidari »
 10622	Preuve d'allégeance	Sanoru
+10623	Éclat plaie-des-Illidari	Objet de départ « Eclat plaie-des-Illidari »
+10626	S'emparer des armes	Ordinn Tonnepoing
+10627	S'emparer des armes	Grokom Oeil-de-mort
 10628	Akama	Sanoru
+10637	Une diversion nécessaire	Exarque Onaala
+10640	Altruis	Exarque Onaala
+10641	Contre la Légion	Altruis le Souffrant
 10646	Le disciple d'Illidan	Altruis le Souffrant
 10649	Le Livre des noms gangrenés	Altruis le Souffrant
+10662	L'ermite forgeron	Ordinn Tonnepoing
+10663	L'ermite forgeron	Grokom Oeil-de-mort
 10664	Matériel supplémentaire	David Wayne
 10665	Tout frais du Méchanar	David Wayne
 10666	Le Lexicon Demonica	David Wayne
 10667	De la terre du monde souterrain	David Wayne
+10668	Contre les Illidari	Altruis le Souffrant
+10669	Contre toute attente	Altruis le Souffrant
 10670	La Larme de la Terre-mère	David Wayne
+10680	La Main de Gul'dan	Soigneterre Sophurus
+10681	La Main de Gul'dan	Soigneterre Sabot-cagneux
+10683	Tablettes de Baa'ri	Arcaniste Thelis
+10684	Oronu l'Ancien	Arcaniste Thelis
+10685	Les corrupteurs cendrelangues	Arcaniste Thelis
+10686	La Cage de la gardienne	Arcaniste Thelis
+10687	Les terrains d'entraînement de Karabor	Larissa Heurtesoleil
+10688	Une diversion nécessaire	Larissa Heurtesoleil
+10689	Altruis	Larissa Heurtesoleil
 10704	Comment pénétrer dans l’Arcatraz	A’dal
 10705	Le voyant Udalo	Akama
 10706	Un mystérieux présage	Udalo
@@ -1903,6 +2343,7 @@ local packed = {
 10734	Sur la voie pourpre	Archimage Leryda
 10735	Sur la voie pourpre	Archimage Leryda
 10736	Sur la voie pourpre	Archimage Leryda
+10737	Le toucher du maître
 10738	Une distinction pour services rendus	Archimage Leryda
 10739	Une distinction pour services rendus	Archimage Leryda
 10740	Une distinction pour services rendus	Archimage Leryda
@@ -2013,6 +2454,8 @@ local packed = {
 11492	L'increvable	Kalecgos
 11499	On recherche : La chevalière du prince Kael'thas	Marchand des vents Zhareem
 11500	On recherche : Les sœurs du tourment	Traqueur-du-Néant Mah'duun
+11691	L'invocation d'Ahune	Luma Mère-des-cieux
+11696	Ahune est là !	Numa Sœur-des-nuages
 11900	Relever les compteurs	Archimage Bérinand
 11905	Retarder l'inévitable	Archimage Bérinand
 11910	Les secrets des Anciens	Archimage Bérinand
@@ -2021,9 +2464,11 @@ local packed = {
 11943	La cellule	Raelorasz
 11946	Keristrasza	Keristrasza
 11951	Appâter le dragon	Keristrasza
+11955	Ahune, le seigneur du Givre	Ancien du Cercle terrestre
 11957	La fin de Saragosa	Keristrasza
 11967	Rassembler les rouges	Keristrasza
 11969	Déclencher le piège	Raelorasz
+11972	Éclats d'Ahune	Objet de départ « Eclats d'Ahune »
 11973	Prisonnière de guerre	Raelorasz
 11984	Remplir les cages	Samir
 11989	Trêve ?	Drakuru
@@ -2034,6 +2479,8 @@ local packed = {
 12037	Mission de sauvetage	Mack Froussen
 12042	Le Cœur des anciens	Image de Drakuru
 12068	Les voix de la poussière	Image de Drakuru
+12208	Bonne chasse aux trolls !	Sergent Thurkin
+12210	La chasse aux trolls est ouverte !	Lieutenant Dumont
 12238	La purification de Drak'Tharon	Image de Drakuru
 12484	Kébab de Fléau	Dasnob
 12507	Mojo étrange	Objet de départ « Mojo étrange »
@@ -2087,8 +2534,13 @@ local packed = {
 12983	La dernière de son espèce	Astrid Bjornrittar
 12996	Tour de chauffe	Astrid Bjornrittar
 12997	Dans la fosse	Astrid Bjornrittar
+13005	Le serment des Terrestres	Thorim
 13009	Un nouveau départ	Njormeld
 13010	Krolmir, le marteau des tempêtes	Thorim
+13017	L'Ancien Jarten	Ancien Jarten
+13021	L'Ancien Igasho	Ancien Igasho
+13022	L'Ancien Nurgen	Ancien Nurgen
+13023	L'Ancien Kilias	Ancien Kilias
 13035	Les laquais de Loken	Thorim
 13047	La rétribution	Thorim
 13050	Veranus	Thorim
@@ -2098,6 +2550,9 @@ local packed = {
 13062	Cadeau d'adieu de Lok'lira	Lok'lira la Mégère
 13063	Digne de valeur	Brijana
 13064	Rivalité fraternelle	Thorim
+13065	L'ancien Ohanzee	Ancien Ohanzee
+13066	L'ancien Yurauk	Ancien Yurauk
+13067	L'ancien Chogan'gada	Ancien Chogan'gada
 13094	Ils n'ont vraiment honte de rien, alors ?	Bibliothécaire Serrah
 13095	Ils n'ont vraiment honte de rien, alors ?	Bibliothécaire Serrah
 13096	Gal'darah doit payer	Tol'mar
@@ -2158,6 +2613,7 @@ local packed = {
 14443	La poignée endommagée	Objet déclencheur : Poignée endommagée
 14444	Ce que savent les dragons	Caladis Brillelance
 14457	Le plan des Saccage-soleil	Arcaniste Tybalin
+14488	Vous êtes servi	Enquêteur Fezzen Desfaits
 20438	Nettoyage à secte	Arcaniste Tybalin
 20439	Une rencontre avec le magistère	Arcaniste Tybalin
 24428	Des détails très troublants	Objet déclencheur : Tête d'Onyxia
@@ -2219,6 +2675,8 @@ local packed = {
 24749	Infusion d'impie	Généralissime Darion Mograine
 24756	Infusion de sang	Généralissime Darion Mograine
 24757	Infusion de givre	Généralissime Darion Mograine
+24792	Un infiltré	Inspecteur Latenaille Tordboulon
+24793	Un infiltré	Inspecteur Lapince Tordboulon
 24802	La colère du roi-liche	Forestier-sombre Loralen
 24815	Choisissez votre voie	Ormus le Pénitent
 24819	Revirement	Aronen
@@ -2432,9 +2890,19 @@ local packed = {
 3341	Das Ende bringen	Andrew Braunell
 3373	Die Essenz des Eranikus	Questgegenstand zum Start: Essenz des Eranikus
 3380	Der Versunkene Tempel	Hexendoktor Uzer'i
+3441	Göttliche Vergeltung	Velarok Windklinge
+3442	Die fehlerlose Flamme	Velarok Windklinge
+3443	Das Schmieden des Schafts	Velarok Windklinge
 3444	Der runde Stein	Marvon Nietensucher
+3445	Der Versunkene Tempel	Angelas Mondhauch
 3446	In die Tiefen	Marvon Nietensucher
 3447	Das Geheimnis des Kreises	Marvon Nietensucher
+3452	Die Ummantelung der Flamme	Velarok Windklinge
+3453	Die Fackel der Vergeltung	Velarok Windklinge
+3454	Die Fackel der Vergeltung	Velarok Windklinge
+3462	Knappe Malzdarr	Velarok Windklinge
+3463	Setzt sie in Brand!	Knappe Malzdarr
+3481	Plunder...	Hort des schwarzen Drachenschwarms
 3520	Kreischergeister
 3523	Geißel der Hügel
 3525	Ausschalten des Götzen
@@ -2454,6 +2922,7 @@ local packed = {
 4002	Die Östlichen Königreiche	Thrall
 4003	Die königliche Rettung	Thrall
 4004	Ist die Prinzessin gerettet?	Prinzessin Moira Bronzebart
+4022	Eine Kostprobe der Flamme
 4023	Eine Kostprobe der Flamme
 4024	Eine Kostprobe der Flamme
 4061	Aufstieg der Maschinen	Hierophantin Theodora Mulvadania
@@ -2499,10 +2968,17 @@ local packed = {
 4726	Brutlingessenz	Tinkee Kesseldampf
 4729	Kiblers Exotische Tiere
 4734	Ei-Frosten	Tinkee Kesseldampf
+4735	Eiersammlung	Tinkee Kesseldampf
 4742	Siegel des Aufstiegs	Acride
 4743	Siegel des Aufstiegs	Acride
+4764	Doomriggers Schnalle	Mayara Wolkenglanz
+4765	Lieferung an Kronenbrunn	Mayara Wolkenglanz
+4766	Mayara Wolkenglanz	Graf Remington Kronenbrunn
+4768	Die Dunkelsteinschrifttafel	Schattenmagierin Vivian Lagrave
+4769	Vivian Lagrave und die Dunkelsteinschrifttafel	Apothekerin Zinge
 4771	Dämmerungstrickfalle	Betina Moppelzink
 4787	Das uralte Ei
+4788	Die letzten Schrifttafeln	Ausgrabungsleiter Eisenschuh
 4808	Felnok Stahlfeder	Tinkee Kesseldampf
 4809	Hörner der Eiswindschimären	Felnok Stahlfeder
 4810	Rückkehr zu Tinkee	Felnok Stahlfeder
@@ -2510,6 +2986,9 @@ local packed = {
 4866	Muttermilch	Struppiger John
 4867	Urok Schreckensbote	Warosh
 4903	Befehl des Kriegsherrn	Kriegsherr Bluthauer
+4907	Tinkee Kesseldampf	Felnok Stahlfeder
+4941	Etriggs Weisheit	Kriegsherr Bluthauer
+4974	Für die Horde!	Thrall
 4981	Agentin Bijou	Lexlort
 4982	Bijous Habseligkeiten
 4983	Bijous Aufklärungsbericht
@@ -2517,9 +2996,24 @@ local packed = {
 5002	Nachricht an Maxwell
 5047	Finkle Einhorn, zu Euren Diensten!	Pip Flitzwitz
 5063	Kappe des Scharlachroten Wissenden	Malyfous' Katalog
+5065	Die verlorenen Schrifttafeln von Mosh'aru	Ausgrabungsleiter Eisenschuh
+5067	Gamaschen von Arcana	Malyfous' Katalog
+5068	Brustplatte des Blutdurstes	Malyfous' Katalog
 5081	Maxwells Mission	Marschall Maxwell
+5089	General Drakkisaths Befehl	Questgegenstand zum Start: General Drakkisaths Befehl
+5102	General Drakkisaths Niedergang	Marschall Maxwell
+5103	Heißer, feuriger Tod	Menschliche Überreste
 5122	Das Medaillon des Glaubens
+5124	Feurige Plattenstulpen	Malyfous Düsterhammer
 5125	Aurius' Abrechnung
+5126	Lorax' Geschichte
+5127	Die Dämonenschmiede
+5160	Die oberste Beschützerin
+5161	Der Zorn des blauen Drachenschwarms
+5162	Der Zorn des blauen Drachenschwarms
+5164	Verzeichnis der Abtrünnigen
+5166	Brustplatte des chromatischen Drachenschwarms	Verzeichnis der Abtrünnigen
+5167	Beinplatten des chromatischen Widersetzers	Verzeichnis der Abtrünnigen
 5212	Das Fleisch lügt nicht	Betina Moppelzink
 5213	Der aktive Wirkstoff	Betina Moppelzink
 5214	Der große Fras Siabi
@@ -2550,6 +3044,9 @@ local packed = {
 5528	Der Gordokgeschmackstest	Stampfer Kreeg
 5529	Verseuchte Jungtiere	Betina Moppelzink
 5531	Betina Moppelzink	Leonidas Bartholomäus der Geachtete
+5542	Dämonenhunde
+5543	Blutgefärbter Himmel
+5544	Aassammlung
 5582	Gesunde Großdrachenschuppe	Questgegenstand zum Start: Gesunde Großdrachenschuppe
 5722	Die Suche nach dem verloren gegangenen Ranzen	Rahauro
 5723	Die Kraft des Feindes wird auf die Probe gestellt	Rahauro
@@ -2565,6 +3062,7 @@ local packed = {
 5848	Von Liebe und Familie	Künstlerin Renfray
 6021	Zaeldarr der Ausgestoßene	Verwalter Alen
 6022	Töten zu einem bestimmten Zweck	Nathanos Pestrufer
+6042	Die kleinen Ärgernisse des Un-Lebens	Nathanos Pestrufer
 6133	Das Ersuchen des Waldläuferlords	Nathanos Pestrufer
 6135	Dämmerschwinge, oh, wie ich Euch hasse...	Nathanos Pestrufer
 6163	Ramstein	Nathanos Pestrufer
@@ -2573,6 +3071,17 @@ local packed = {
 6563	Die Essenz von Aku'mai	Je'neu Sancrea
 6564	Treue zu den Alten Göttern	Questgegenstand zum Start: Feuchte Notiz
 6565	Treue zu den Alten Göttern	Je'neu Sancrea
+6566	Was der Wind erzählt	Thrall
+6567	Der Champion der Horde	Thrall
+6568	Meisterin der Illusionen	Rokaro
+6569	Oculus-Illusionen	Myranda die Vettel
+6570	Aschenschwinge	Myranda die Vettel
+6582	Die Prüfung der Schädel, Seher	Aschenschwinge
+6583	Die Prüfung der Schädel, Somnus	Aschenschwinge
+6584	Die Prüfung der Schädel, Chronalis	Aschenschwinge
+6585	Die Prüfung der Schädel, Axtroz	Aschenschwinge
+6601	Aufstieg...	Aschenschwinge
+6602	Blut des schwarzen Großdrachenhelden	Rokaro
 6626	Ein Hort des Bösen	Myriam Mondsang
 6627	Test der Lehre	Braug Dämmergeist
 6642	Gunst der Bruderschaft, Dunkeleisenerz	Lokhtos Düsterfeilsch
@@ -2580,6 +3089,9 @@ local packed = {
 6644	Gunst der Bruderschaft, Lavakern	Lokhtos Düsterfeilsch
 6645	Gunst der Bruderschaft, Kernleder	Lokhtos Düsterfeilsch
 6646	Gunst der Bruderschaft, Blut des Berges	Lokhtos Düsterfeilsch
+6804	Vergiftetes Wasser
+6805	Stürmer und Rumpler	Fürst Hydraxis
+6821	Auge des Glutsehers	Fürst Hydraxis
 6822	Der Geschmolzene Kern	Fürst Hydraxis
 6823	Agent von Hydraxis	Fürst Hydraxis
 6824	Hände des Feindes	Fürst Hydraxis
@@ -2621,11 +3133,23 @@ local packed = {
 7504	Heiliger Fleischklops: Was das Licht Dir nicht erzählt	Questgegenstand zum Start: Heiliger Fleischklops: Was das Licht Dir nicht erzählt
 7505	Frostschock und Du	Questgegenstand zum Start: Frostschock und Du
 7506	Der Smaragdgrüne Traum	Questgegenstand zum Start: Der Smaragdgrüne Traum
+7562	Mor'zul Blutbringer
+7563	Kochendes Blut	Mor'zul Blutbringer
+7564	Wildaug	Mor'zul Blutbringer
 7581	Das Fundament des Gefängnisses	Daio der Klapprige
+7604	Ein verbindlicher Vertrag	Questgegenstand zum Start: Vertrag der Thoriumbruderschaft
+7623	Lord Schattenfluch	Gorzeeki Wildaug
+7624	Ulathek der Verräter	Lord Schattenfluch
+7625	Xorothianischer Sternenstaub	Lord Schattenfluch
+7626	Die Glocke von Dethmoora	Mor'zul Blutbringer
+7627	Das Rad des Schwarzen Marsches	Mor'zul Blutbringer
+7628	Die Altarkerze des Jüngsten Gerichts	Mor'zul Blutbringer
 7629	Wichtellieferung	Gorzeeki Wildaug
+7630	Arkanit	Gorzeeki Wildaug
 7631	Schreckensross von Xoroth	Mor'zul Blutbringer
 7632	Das uralte Blatt	Questgegenstand zum Start: Uraltes versteinertes Blatt
 7637	Ein Opfer darbieten	Lord Grayson Schattenbruch
+7638	Lord Grayson Schattenbruch
 7639	Lass Gerechtigkeit walten	Hohepriester Rohan
 7640	Der Exorzismus des Schreckenstals	Lord Grayson Schattenbruch
 7641	Grimand Elmores Werk	Lord Grayson Schattenbruch
@@ -2635,7 +3159,11 @@ local packed = {
 7646	Das Orakel der Anrufung	Lord Grayson Schattenbruch
 7647	Gerechtigkeit und Erlösung	Lord Grayson Schattenbruch
 7648	Grimands feinste Arbeit
+7649	Verzauberter Thoriumplattenpanzer: Band I	Questgegenstand zum Start: Verzauberter Thoriumplattenpanzer
+7650	Verzauberter Thoriumplattenpanzer: Band II	Questgegenstand zum Start: Verzauberter Thoriumplattenpanzer
+7651	Verzauberter Thoriumplattenpanzer: Band III	Questgegenstand zum Start: Verzauberter Thoriumplattenpanzer
 7667	Materielle Unterstützung	Sagorne Gratläufer
+7670	Lord Grayson Schattenbruch	Brandur Eisenhammer
 7703	Die offene Rechnung der Gordok	Hauptmann Krombruch
 7761	Schwarzfausts Befehl	Questgegenstand zum Start: Schwarzfausts Befehl
 7848	Abstimmung mit dem Kern	Lothos Felsspalter
@@ -2750,6 +3278,8 @@ local packed = {
 8414	Austreibung des Bösen	Kommandant Ashlam Ehrenschlag
 8416	Gereinigte Geißelsteine	Hohepriester Thel'danis
 8418	Erschaffung des Steins der Macht	Kommandant Ashlam Ehrenschlag
+8419	Die Bitte eines Wichtels
+8420	Heiß und brennend	Impsy
 8421	Das richtige Zeug	Impsy
 8422	Federn von Trollen	Impsy
 8423	Kriegerverwandtschaft	Gefallener Held der Horde
@@ -2848,14 +3378,62 @@ local packed = {
 8791	Der Untergang von Ossirian	Questgegenstand zum Start: Kopf von Ossirian dem Narbenlosen
 8801	C'Thuns Vermächtnis	Questgegenstand zum Start: Auge von C'Thun
 8802	Der Retter von Kalimdor
+8905	Ein aufrichtiges Angebot
+8906	Ein aufrichtiges Angebot
+8907	Ein aufrichtiges Angebot
+8908	Ein aufrichtiges Angebot
+8909	Ein aufrichtiges Angebot
+8910	Ein aufrichtiges Angebot
+8911	Ein aufrichtiges Angebot
+8912	Ein aufrichtiges Angebot
+8913	Ein aufrichtiges Angebot
+8914	Ein aufrichtiges Angebot
+8915	Ein aufrichtiges Angebot
+8916	Ein aufrichtiges Angebot
+8917	Ein aufrichtiges Angebot
+8918	Ein aufrichtiges Angebot
+8919	Ein aufrichtiges Angebot
+8920	Ein aufrichtiges Angebot
+8921	Der Ektoplasmadestillierer	Mux Manamix
+8922	Ein übernatürlicher Apparat
+8923	Ein übernatürlicher Apparat
+8924	Ektoplasmajagd	Mux Manamix
+8925	Eine portable Energiequelle	Mux Manamix
+8926	Die angemessene Entlohnung
+8927	Die angemessene Entlohnung
+8928	Ein verschlagener Händler	Mux Manamix
 8929	Suche nach Anthion
 8930	Suche nach Anthion
+8931	Die angemessene Entlohnung
+8932	Die angemessene Entlohnung
+8933	Die angemessene Entlohnung
+8934	Die angemessene Entlohnung
+8935	Die angemessene Entlohnung
+8936	Die angemessene Entlohnung
+8937	Die angemessene Entlohnung
+8938	Die angemessene Entlohnung
+8939	Die angemessene Entlohnung
+8940	Die angemessene Entlohnung
+8941	Die angemessene Entlohnung
+8942	Die angemessene Entlohnung
+8943	Die angemessene Entlohnung
+8944	Die angemessene Entlohnung
 8945	Die letzte Bitte eines toten Mannes
 8946	Lebensbeweis
 8947	Anthions merkwürdige Anforderung
 8948	Anthions alter Freund
 8949	Falrins Rachefeldzug	Falrin Rankenweber
 8950	Die Verzauberung des Aufhetzers	Falrin Rankenweber
+8951	Anthions Abschiedsworte
+8952	Anthions Abschiedsworte
+8953	Anthions Abschiedsworte
+8954	Anthions Abschiedsworte
+8955	Anthions Abschiedsworte
+8956	Anthions Abschiedsworte
+8957	Anthions Abschiedsworte
+8958	Anthions Abschiedsworte
+8959	Anthions Abschiedsworte
+8960	Bodleys trauriges Schicksal
 8961	Die drei Könige der Flammen
 8962	Komponenten von großer Wichtigkeit
 8963	Komponenten von großer Wichtigkeit
@@ -2866,6 +3444,8 @@ local packed = {
 8968	Das linke Stück von Lord Valthalaks Amulett
 8969	Das linke Stück von Lord Valthalaks Amulett
 8970	Ich sehe die Insel Alcaz in Eurer Zukunft
+8977	Rückkehr zu Deliana	Mux Manamix
+8978	Rückkehr zu Mokvar	Mux Manamix
 8985	Mehr Komponenten von großer Wichtigkeit
 8986	Mehr Komponenten von großer Wichtigkeit
 8987	Mehr Komponenten von großer Wichtigkeit
@@ -2874,8 +3454,19 @@ local packed = {
 8990	Das rechte Stück von Lord Valthalaks Amulett
 8991	Das rechte Stück von Lord Valthalaks Amulett
 8992	Das rechte Stück von Lord Valthalaks Amulett
+8994	Letzte Vorbereitungen
+8995	Mea Culpa, Lord Valthalak
+8996	Rückkehr zu Bodley	Geist von Lord Valthalak
 9015	Die Herausforderung	Falrin Rankenweber
+9016	Anthions Abschiedsworte
+9017	Anthions Abschiedsworte
+9018	Anthions Abschiedsworte
+9019	Anthions Abschiedsworte
+9020	Anthions Abschiedsworte
+9021	Anthions Abschiedsworte
+9022	Anthions Abschiedsworte
 9023	Das perfekte Gift	Dirk Donnerholz
+9032	Bodleys trauriges Schicksal
 9051	Giftexperiment	Torwa Pfadfinder
 9052	Blutblütengift	Torwa Pfadfinder
 9053	Eine bessere Zutat	Torwa Pfadfinder
@@ -2933,6 +3524,25 @@ local packed = {
 9840	Einschätzung der Situation	Erzmagier Alturus
 9843	Keannas Aufzeichnungen	Koren
 9844	Eine dämonische Präsenz	Erzmagier Alturus
+9868	Das Totem von Kar'dash	Festgehaltener Mag'har
+9888	Der unfähige Anführer	Jorin Totauge
+9889	Nicht den Fetten töten!
+9890	Erfolg!	Unkor der Rücksichtslose
+9891	Weil Kilrath ein Feigling ist
+9906	Sag's mit Fäusten	Jorin Totauge
+9907	Ein kühner Angriff	Jorin Totauge
+9917	Kann ich meinen Augen trauen?	Jägerin Bintook
+9918	Nicht solange ich hier wache!	Jägerin Bintook
+9920	Mo'mor der Brecher	Jägerin Bintook
+9921	Die Ruinen der Brennenden Klinge	Mo'mor der Brecher
+9922	Die Zwillingsschluchten von Nagrand	Mo'mor der Brecher
+9927	Erbarmungslose Gerissenheit	Lantresor von der Klinge
+9928	Waffen zur Täuschung	Lantresor von der Klinge
+9931	Sich für den Gefallen revanchieren	Lantresor von der Klinge
+9932	Beweismaterial	Lantresor von der Klinge
+9934	Nachricht für Garadar	Lantresor von der Klinge
+9982	Er nannte sich Altruis...	Jägerin Kima
+9983	Er nannte sich Altruis...	Matrone Celestine
 9991	Inspektion des Lagers	Altruis der Leidende
 9999	Spiel auf Zeit	Altruis der Leidende
 10001	Der Meisterplaner	Altruis der Leidende
@@ -2946,11 +3556,14 @@ local packed = {
 10082	Die aufgebrachten Ahnen	Mutter Kashur
 10085	Ein Besuch bei den Ahnen	Mutter Kashur
 10091	Seeleninstrumente	Spion To'gun
+10094	Der Kodex des Blutes	Feldkommandeur Mahfuun
 10095	In das Herz des Labyrinths	Kodex des Blutes
 10097	Bruder gegen Bruder
 10098	Terokks Erbe
 10101	Wenn Geister sprechen	Mutter Kashur
 10102	Ein gelüftetes Geheimnis
+10107	Diplomatische Maßnahmen	Jorin Totauge
+10108	Diplomatische Maßnahmen	Mo'mor der Brecher
 10120	Ankunft in der Scherbenwelt	Generalleutnant Orion
 10121	Die Brennende Legion ausrotten	Nazgrel
 10123	Teufelsfunkenklamm	Unteroffizier Schädelbrecher
@@ -2974,6 +3587,8 @@ local packed = {
 10256	Den Schlüsselmeister finden	Erzmagier Vargoth
 10257	Den Schlüsselstein erobern	Erzmagier Vargoth
 10262	Ein Hügel voll Astraler	Netherpirscher Khay'ji
+10263	Dem Konsortium helfen	Anachoretin Karja
+10264	Dem Konsortium helfen	Spionagemeister Thalodien
 10265	Kristallsammlung des Konsortiums	Netherpirscher Khay'ji
 10266	Bitte um Unterstützung	Netherpirscher Khay'ji
 10267	Rechtmäßiger Besitz
@@ -2995,6 +3610,7 @@ local packed = {
 10298	Held des Schwarms	Sa'at
 10300	Den Stab wiederherstellen	Ravandwyr
 10301	Das Kompendium öffnen	Abbild von Erzmagier Vargoth
+10458	Wütende Geister des Feuers und der Erde	Erdheiler Torlok
 10460	Das Versprechen des Verteidigers	Soridormi
 10461	Das Versprechen des Bewahrers	Soridormi
 10462	Das Versprechen des Helden	Soridormi
@@ -3011,19 +3627,72 @@ local packed = {
 10473	Das Bündnis des Bewahrers	Soridormi
 10474	Das Bündnis des Helden	Soridormi
 10475	Das Bündnis des Verteidigers	Soridormi
+10480	Wütende Geister des Wassers	Erdheiler Torlok
+10481	Wütende Geister der Luft	Erdheiler Torlok
+10492	Ein aufrichtiges Angebot
+10493	Ein aufrichtiges Angebot
+10494	Die angemessene Entlohnung
+10495	Die angemessene Entlohnung
+10496	Anthions Abschiedsworte
+10497	Anthions Abschiedsworte
+10513	Oronok Herzeleid	Erdheiler Torlok
+10514	Ich war schon vieles...	Oronok Herzeleid
+10515	Eine Lektion gelernt	Oronok Herzeleid
+10519	Die Litanei der Verdammnis - Wahrheit und Geschichte	Oronok Herzeleid
+10521	Grom'tor, Sohn des Oronok	Oronok Herzeleid
+10522	Die Litanei der Verdammnis - Grom'tors Angriff	Grom'tor, Sohn von Oronok
+10523	Die Litanei der Verdammnis - Erster Teil	Grom'tor, Sohn von Oronok
+10527	Ar'tor, Sohn des Oronok	Oronok Herzeleid
+10528	Dämonische Kristallgefängnisse	Ar'tor, Sohn von Oronok
+10537	Lohn'goron, Bogen des Herzeleid	Geist von Ar'tor
+10540	Die Litanei der Verdammnis - Ar'tors Angriff	Geist von Ar'tor
+10541	Die Litanei der Verdammnis - Zweiter Teil	Geist von Ar'tor
+10546	Borak, Sohn des Oronok	Oronok Herzeleid
+10547	Von Distelköpfen und Eiern...	Borak, Sohn von Oronok
+10550	Ein Bündel von Blutdisteln	Tobias der Faulfraß
+10568	Schrifttafeln von Baa'ri	Anachoret Ceyla
+10570	Einen Distelsüchtigen fangen	Borak, Sohn von Oronok
+10571	Oronu der Älteste	Anachoret Ceyla
+10574	Die Verderber der Aschenzungen	Anachoret Ceyla
+10575	Der Kerker des Wächters	Anachoret Ceyla
+10576	Unterwürfigkeit in Schattenmond	Borak, Sohn von Oronok
+10577	Was Illidan will, soll Illidan bekommen...	Borak, Sohn von Oronok
+10578	Die Litanei der Verdammnis - Boraks Angriff	Borak, Sohn von Oronok
+10579	Die Litanei der Verdammnis - Dritter Teil	Borak, Sohn von Oronok
+10587	Ausbildungsgelände von Karabor	Exarchin Onaala
 10588	Die Litanei der Verdammnis	Oronok Herzeleid
 10590	Beweist Euren Hass!	Mehlar Dämmerklinge
 10592	Die Weisheit der Bansheekönigin	Mehlar Dämmerklinge
 10593	Das uralte Böse	Fürstin Sylvanas Windläufer
+10621	Splitter des Illidaribanns	Questgegenstand zum Start: Splitter des Illidaribanns
 10622	Ein Beweis der Treue
+10623	Splitter des Illidaribanns	Questgegenstand zum Start: Splitter des Illidaribanns
+10626	Beschafft die Waffen	Ordinn Donnerfaust
+10627	Beschafft die Waffen	Grokom Totauge
 10628	Akama
+10637	Eine notwendige Ablenkung	Exarchin Onaala
+10640	Altruis	Exarchin Onaala
+10641	Gegen die Legion	Altruis der Leidende
 10646	Illidans Schüler	Altruis der Leidende
 10649	Das Buch der teuflischen Namen	Altruis der Leidende
+10662	Der Wanderschmied	Ordinn Donnerfaust
+10663	Der Wanderschmied	Grokom Totauge
 10664	Zusätzliche Materialien
 10665	Frisch von der Mechanar
 10666	Encyclopaedia Daemonica
 10667	Unterweltlehm
+10668	Gegen die Illidari	Altruis der Leidende
+10669	Gegen jede Chance	Altruis der Leidende
 10670	Träne der Erdenmutter
+10680	Die Hand von Gul'dan	Erdheiler Sophurus
+10681	Die Hand von Gul'dan	Erdheiler Griffelhuf
+10683	Schrifttafeln von Baa'ri	Arkanist Thelis
+10684	Oronu der Älteste	Arkanist Thelis
+10685	Die Verderber der Aschenzungen	Arkanist Thelis
+10686	Der Kerker des Wächters	Arkanist Thelis
+10687	Ausbildungsgelände von Karabor	Larissa Sonnenhieb
+10688	Eine notwendige Ablenkung	Larissa Sonnenhieb
+10689	Altruis	Larissa Sonnenhieb
 10704	Wie man in Arkatraz einbricht
 10705	Seher Udalo
 10706	Ein mysteriöses Omen
@@ -3041,6 +3710,7 @@ local packed = {
 10734	Der violette Pfad	Erzmagierin Leryda
 10735	Der violette Pfad	Erzmagierin Leryda
 10736	Der violette Pfad	Erzmagierin Leryda
+10737	Die Berührung des Meisters
 10738	Besondere Dienste	Erzmagierin Leryda
 10739	Besondere Dienste	Erzmagierin Leryda
 10740	Besondere Dienste	Erzmagierin Leryda
@@ -3151,6 +3821,8 @@ local packed = {
 11492	Nicht totzukriegen
 11499	Gesucht: Der Siegelring von Prinz Kael'thas	Windhändler Zhareem
 11500	Gesucht: Schwestern der Qual	Netherpirscher Mah'duun
+11691	Beschwört Ahune
+11696	Ahune ist hier!
 11900	Die Zähler ablesen	Erzmagier Berinand
 11905	Das Unvermeidliche hinauszögern	Erzmagier Berinand
 11910	Geheimnisse der Urtume	Erzmagier Berinand
@@ -3159,9 +3831,11 @@ local packed = {
 11943	Die Zelle
 11946	Keristrasza
 11951	Köder und Rute
+11955	Ahune der Frostfürst
 11957	Saragosas Ende
 11967	Die Roten versammeln
 11969	Die Falle zuschnappen lassen
+11972	Splitter von Ahune	Questgegenstand zum Start: Splitter von Ahune
 11973	Kriegsgefangene
 11984	Die Käfige vollmachen
 11989	Waffenstillstand?
@@ -3172,6 +3846,8 @@ local packed = {
 12037	Rettungsaktion
 12042	Das Herz der Uralten	Abbild von Drakuru
 12068	Stimmen aus dem Staub	Abbild von Drakuru
+12208	Gute Trolljagd	Unteroffizier Thurkin
+12210	Trollsaison!	Leutnant Dumont
 12238	Die Reinigung Drak'Tharons	Abbild von Drakuru
 12484	Geißelkebab
 12507	Seltsames Mojo	Questgegenstand zum Start: Seltsames Mojo
@@ -3225,8 +3901,13 @@ local packed = {
 12983	Die Letzte ihrer Art	Astrid Björnrittar
 12996	Das Aufwärmen	Astrid Björnrittar
 12997	In die Grube	Astrid Björnrittar
+13005	Der Eid der Irdenen
 13009	Ein Neuanfang
 13010	Krolmir, Hammer der Stürme
+13017	Urahne Jarten	Urahne Jarten
+13021	Urahne Igasho	Urahne Igasho
+13022	Urahne Nurgen	Urahne Nurgen
+13023	Urahne Kilias	Urahne Kilias
 13035	Lokens Lakaien
 13047	Die Abrechnung
 13050	Veranus
@@ -3236,6 +3917,9 @@ local packed = {
 13062	Lok'liras Abschiedsgeschenk	Lok'lira die Greisin
 13063	Für würdig befunden
 13064	Rivalität unter Geschwistern
+13065	Urahne Ohanzee	Urahne Ohanzee
+13066	Urahne Yurauk	Urahne Yurauk
+13067	Urahne Chogan'gada	Urahne Chogan'gada
 13094	Schämen sie sich denn nicht?	Bibliothekarin Serrah
 13095	Schämen sie sich denn nicht?	Bibliothekarin Serrah
 13096	Gal'darah muss bezahlen
@@ -3296,6 +3980,7 @@ local packed = {
 14443	Der ramponierte Schwertgriff	Questgegenstand zum Start: Ramponierter Schwertgriff
 14444	Das Wissen der Drachen	Caladis Prunkspeer
 14457	Der Plan der Sonnenhäscher	Arkanist Tybalin
+14488	Zustellung	Ermittler Fezzen Kupferstapel
 20438	Eine passende Verkleidung	Arkanist Tybalin
 20439	Ein Treffen mit dem Magister	Arkanist Tybalin
 24428	Ein höchst merkwürdiger Umstand	Questgegenstand zum Start: Kopf von Onyxia
@@ -3357,6 +4042,8 @@ local packed = {
 24749	Erfüllt mit unheiliger Macht	Hochlord Darion Mograine
 24756	Erfüllt mit der Macht des Blutes	Hochlord Darion Mograine
 24757	Erfüllt mit der Macht des Frostes	Hochlord Darion Mograine
+24792	V-Mann	Inspektor Snip Schnappbolz
+24793	V-Mann	Detektiv Snap Schnappbolz
 24802	Der Zorn des Lichkönigs	Dunkelläuferin Loralen
 24815	Wählt Euren Weg	Ormus der Reuvolle
 24819	Gesinnungswandel	Aronen
@@ -3570,9 +4257,19 @@ local packed = {
 3341	Acaba con la amenaza
 3373	La esencia de Eranikus	Objeto que inicia la misión: Esencia de Eranikus
 3380	El Templo Sumergido	Médico brujo Uzer'i
+3441	Castigo divino	Velarok Espada del Viento
+3442	La llama pura	Velarok Espada del Viento
+3443	Forjar el mango	Velarok Espada del Viento
 3444	El círculo de piedra	Marvon Buscarroblones
+3445	El Templo Sumergido	Angelas Brisaluna
 3446	En las profundidades	Marvon Buscarroblones
 3447	El secreto del círculo	Marvon Buscarroblones
+3452	El soporte para la llama	Velarok Espada del Viento
+3453	La antorcha de reprensión	Velarok Espada del Viento
+3454	La antorcha de reprensión	Velarok Espada del Viento
+3462	Escudero Maltrake	Velarok Espada del Viento
+3463	¡Préndeles fuego!	Escudero Maltrake
+3481	Abalorios...	Tesoro oculto del Vuelo Negro
 3520	Los espíritus de los estridadores
 3523	La plaga de la Zahúrda
 3525	Extinguir el ídolo
@@ -3592,6 +4289,7 @@ local packed = {
 4002	Los Reinos del Este	Thrall
 4003	El rescate real	Thrall
 4004	¿Princesa salvada?	Princesa Moira Barbabronce
+4022	Un sabor a llamarada	Cyrus Therepentio
 4023	Un sabor a llamarada	Cyrus Therepentio
 4024	Un sabor a llamarada	Cyrus Therepentio
 4061	La revuelta de las máquinas	Hierofante Theodora Mulvadania
@@ -3637,10 +4335,17 @@ local packed = {
 4726	Esencia de cría	Tinkee Vaporio
 4729	Las mascotas exóticas de Kibler
 4734	Un huevo congelado	Tinkee Vaporio
+4735	La colecta de huevos	Tinkee Vaporio
 4742	El sello de ascensión	Acride
 4743	El sello de ascensión	Acride
+4764	El Broche de Equipasino	Mayara Alasol
+4765	Entrega a Bonacresta	Mayara Alasol
+4766	Mayara Alasol	Conde Remington Bonacresta
+4768	La tablilla de Rocanegra	Maga oscura Vivian Lagrave
+4769	Vivian Lagrave y la tablilla de Rocanegra	Boticaria Zinge
 4771	Gambito del Alba	Betina Bigglezink
 4787	El huevo antiguo
+4788	Las últimas tablillas	Prospector Ferrobota
 4808	Felnok Acerovera	Tinkee Vaporio
 4809	Cuernos de Orvallo	Felnok Acerovera
 4810	Regresa junto a Tinkee	Felnok Acerovera
@@ -3648,6 +4353,9 @@ local packed = {
 4866	La leche de la madre	John Andrajoso
 4867	Urok Aullasino	Warosh
 4903	La orden del Señor de la Guerra	Señor de la guerra Dientegore
+4907	Tinkee Vaporio	Felnok Acerovera
+4941	La sabiduría de Eitrigg	Señor de la guerra Dientegore
+4974	¡Por la Horda!	Thrall
 4981	La espía Bijou	Lexlort
 4982	Las pertenencias de Bijou
 4983	El informe de reconocimiento de Bijou
@@ -3655,9 +4363,24 @@ local packed = {
 5002	Un mensaje para Maxwell
 5047	¡Finkle Einhorn, a tu servicio!	Finkle Unicornín
 5063	Almete del Sabio Escarlata	Catálogo de Malyfous
+5065	Las tablillas perdidas Mosh'aru	Prospector Ferrobota
+5067	Leotardos de Arcana	Catálogo de Malyfous
+5068	Coraza Sed de Sangre	Catálogo de Malyfous
 5081	La misión de Maxwell	Mariscal Maxwell
+5089	Orden del general Drakkisath	Objeto que inicia la misión: Orden del general Drakkisath
+5102	Muerte al general Drakkisath	Mariscal Maxwell
+5103	Muerte abrasadora	Restos humanos
 5122	El medallón de Fe
+5124	Guanteletes de placas ígneas	Malyfous Martilloscuro
 5125	La estimación de Aurius
+5126	La historia de Lorax
+5127	La forja demoníaca
+5160	El Protectorado de la matrona
+5161	La cólera del Vuelo Azul
+5162	La cólera del Vuelo Azul
+5164	Catálogo del Díscolo
+5166	Coraza del Vuelo Cromático	Catálogo del Díscolo
+5167	Quijotes del desafiante cromático	Catálogo del Díscolo
 5212	La carne no miente	Betina Bigglezink
 5213	El agente activo	Betina Bigglezink
 5214	El gran Fras Siabi
@@ -3688,6 +4411,9 @@ local packed = {
 5528	La cata de los Gordok	Vapuleador Kreeg
 5529	Crías de dragón apestadas	Betina Bigglezink
 5531	Betina Bigglezink	Leonid Barthalomew el Venerado
+5542	Perros demoníacos	Tirion Vadín
+5543	Cielos sangrientos	Tirion Vadín
+5544	Gusanos carroñeros	Tirion Vadín
 5582	Escama de dragón sana	Objeto que inicia la misión: Escama de dragón sana
 5722	Buscando la cartera perdida	Rahauro
 5723	Midiendo fuerzas con el enemigo	Rahauro
@@ -3703,6 +4429,7 @@ local packed = {
 5848	Del amor y la familia	Artista Renfray
 6021	Zaeldarr el Marginado	Custodio Alen
 6022	Matar con un propósito	Nathanos Clamañublo
+6042	Los pequeños problemas de la no-vida	Nathanos Clamañublo
 6133	La orden del Señor forestal	Nathanos Clamañublo
 6135	Alaocaso, cómo te odio...	Nathanos Clamañublo
 6163	Ramstein	Nathanos Clamañublo
@@ -3711,6 +4438,17 @@ local packed = {
 6563	La esencia de Aku'Mai	Je'neu Sancrea
 6564	Lealtad a los dioses antiguos	Objeto que inicia la misión: Nota mojada
 6565	Lealtad a los dioses antiguos	Je'neu Sancrea
+6566	Lo que trae el viento	Thrall
+6567	El Campeón de la Horda	Thrall
+6568	Profesora del engaño	Rokaro
+6569	Ilusiones oculares	Myranda la Fada
+6570	Brasaliza	Myranda la Fada
+6582	La prueba de los cráneos, Arúspice	Brasaliza
+6583	La prueba de los cráneos, Somnus	Brasaliza
+6584	La prueba de los cráneos, Chronalis	Brasaliza
+6585	La prueba de los cráneos, Axtroz	Brasaliza
+6601	El ascenso	Brasaliza
+6602	La sangre de dragón Negro Campeón	Rokaro
 6626	Un anfitrión del mal	Myriam Lunacanta
 6627	Prueba de conocimiento	Braug Espiritoscuro
 6642	El favor de la Hermandad, mena de hierro negro	Lokhtos Tratoscuro
@@ -3718,6 +4456,9 @@ local packed = {
 6644	El favor de la Hermandad, núcleo de lava	Lokhtos Tratoscuro
 6645	El favor de la Hermandad, cuero del núcleo	Lokhtos Tratoscuro
 6646	El favor de la Hermandad, gota de sangre de la montaña	Lokhtos Tratoscuro
+6804	Agua envenenada
+6805	Sirocosos y reptarenas	Duque Hydraxis
+6821	Ojo del Brasadivino	Duque Hydraxis
 6822	El Núcleo de Magma	Duque Hydraxis
 6823	Agente de Hydraxis	Duque Hydraxis
 6824	Las manos de los enemigos	Duque Hydraxis
@@ -3759,11 +4500,23 @@ local packed = {
 7504	Sagrada Bologna: lo que la Luz nunca te dirá	Objeto que inicia la misión: Sagrada Bologna: lo que la Luz nunca te dirá
 7505	El choque de Escarcha y tú	Objeto que inicia la misión: El choque de Escarcha y tú
 7506	El Sueño Esmeralda	Objeto que inicia la misión: El Sueño Esmeralda
+7562	Mor'zul Sangredoble
+7563	La ira de sangre	Mor'zul Sangredoble
+7564	Ojovago	Mor'zul Sangredoble
 7581	Las selladuras de la prisión	Daio el Decrépito
+7604	Un contrato vinculante	Objeto que inicia la misión: Contrato de la Hermandad del Torio
+7623	Lord Pesadilla	Gorzeeki Ojovago
+7624	Ulathek el Traidor	Lord Pesadilla
+7625	Polvo estelar xorothiano	Lord Pesadilla
+7626	La Campana de Dethmoora	Mor'zul Sangredoble
+7627	Rueda de la Marcha Negra	Mor'zul Sangredoble
+7628	La Vela del Apocalipsis	Mor'zul Sangredoble
 7629	Entrega de diablillo	Gorzeeki Ojovago
+7630	La arcanita	Gorzeeki Ojovago
 7631	Corcel nefasto xorothiano	Mor'zul Sangredoble
 7632	La hoja antigua	Objeto que inicia la misión: Hoja petrificada vieja
 7637	Énfasis en el sacrificio	Lord Grayson Quiebrasombras
+7638	Lord Grisillo Quiebrasombras
 7639	Mostrarse juicioso	Sumo sacerdote Rohan
 7640	Exorcismo en Valle del Terror	Lord Grayson Quiebrasombras
 7641	El trabajo de Grimand Elmore	Lord Grayson Quiebrasombras
@@ -3773,7 +4526,11 @@ local packed = {
 7646	El cristal de adivinación	Lord Grayson Quiebrasombras
 7647	Juzgar y redimir	Lord Grayson Quiebrasombras
 7648	Un trabajo bien hecho
+7649	Las mallas de placas en torio encantado: volumen I	Objeto que inicia la misión: Malla de placas de torio encantado
+7650	Las mallas de placas en torio encantado: volumen II	Objeto que inicia la misión: Malla de placas de torio encantado
+7651	Las mallas de placas en torio encantado: volumen III	Objeto que inicia la misión: Malla de placas de torio encantado
 7667	Asistencia material	Sagorne Zanca Cresta
+7670	Lord Grisillo Quiebrasombras	Brandur Martiyerro
 7703	Asunto Gordok sin finiquitar	Capitán Kromcrush
 7761	Orden de Puño Negro	Objeto que inicia la misión: Orden de Puño Negro
 7848	Armonización con el Núcleo	Lothos Levantagrietas
@@ -3888,6 +4645,8 @@ local packed = {
 8414	Expulsión de los demonios	Comandante Ashlam Puñovalor
 8416	Piedras de la Plaga inertes	Sumo sacerdote Thel'danis
 8418	La forja de la piedra de poderío	Comandante Ashlam Puñovalor
+8419	Pedido de un diablillo
+8420	Caliente y picante	Diblis
 8421	La mercancía equivocada	Diblis
 8422	Plumas de trol	Diblis
 8423	Parentesco guerrero	Héroe caído de la Horda
@@ -3986,14 +4745,62 @@ local packed = {
 8791	La caída de Osirio	Objeto que inicia la misión: Cabeza de Osirio el Sinmarcas
 8801	El legado de C'Thun	Objeto que inicia la misión: Ojo de C'Thun
 8802	La salvación de Kalimdor
+8905	Una propuesta seria
+8906	Una propuesta seria
+8907	Una propuesta seria
+8908	Una propuesta seria
+8909	Una propuesta seria
+8910	Una propuesta seria
+8911	Una propuesta seria
+8912	Una propuesta seria
+8913	Una propuesta seria
+8914	Una propuesta seria
+8915	Una propuesta seria
+8916	Una propuesta seria
+8917	Una propuesta seria
+8918	Una propuesta seria
+8919	Una propuesta seria
+8920	Una propuesta seria
+8921	El destilador ectoplásmico	Mux Cazamaná
+8922	Un artefacto sobrenatural
+8923	Un artefacto sobrenatural
+8924	Caza de ectoplasmas	Mux Cazamaná
+8925	Fuente de energía portátil	Mux Cazamaná
+8926	Una compensación justa
+8927	Una compensación justa
+8928	Un mercader sospechoso	Mux Cazamaná
 8929	Buscando a Anthion
 8930	Buscando a Anthion
+8931	Una compensación justa
+8932	Una compensación justa
+8933	Una compensación justa
+8934	Una compensación justa
+8935	Una compensación justa
+8936	Una compensación justa
+8937	Una compensación justa
+8938	Una compensación justa
+8939	Una compensación justa
+8940	Una compensación justa
+8941	Una compensación justa
+8942	Una compensación justa
+8943	Una compensación justa
+8944	Una compensación justa
 8945	La súplica de un muerto
 8946	Prueba de vida
 8947	La extraña petición de Anthion
 8948	Un viejo amigo de Anthion
 8949	La vendetta de Falrin	Falrin Tallarbol
 8950	El encantamiento del provocador	Falrin Tallarbol
+8951	La despedida de Anthion
+8952	La despedida de Anthion
+8953	La despedida de Anthion
+8954	La despedida de Anthion
+8955	La despedida de Anthion
+8956	La despedida de Anthion
+8957	La despedida de Anthion
+8958	La despedida de Anthion
+8959	La despedida de Anthion
+8960	El triste destino de Bodley
 8961	Tres reyes de Fuego
 8962	Componentes importantes
 8963	Componentes importantes
@@ -4004,6 +4811,8 @@ local packed = {
 8968	La parte izquierda del amuleto de Lord Valthalak
 8969	La parte izquierda del amuleto de Lord Valthalak
 8970	En tu destino veo la Isla de Alcaz...
+8977	Regresa junto a Deliana	Mux Cazamaná
+8978	Regresa junto a Mokvar	Mux Cazamaná
 8985	Más componentes importantes
 8986	Más componentes importantes
 8987	Más componentes importantes
@@ -4012,8 +4821,19 @@ local packed = {
 8990	La parte derecha del amuleto de Lord Valthalak
 8991	La parte derecha del amuleto de Lord Valthalak
 8992	La parte derecha del amuleto de Lord Valthalak
+8994	Últimos preparativos
+8995	Mea Culpa, Lord Valthalak
+8996	Regresa junto a Bodley	Espíritu de Lord Valthalak
 9015	El reto	Falrin Tallarbol
+9016	La despedida de Anthion
+9017	La despedida de Anthion
+9018	La despedida de Anthion
+9019	La despedida de Anthion
+9020	La despedida de Anthion
+9021	La despedida de Anthion
+9022	La despedida de Anthion
 9023	El veneno perfecto	Dirk Truenedera
+9032	El triste destino de Bodley
 9051	Prueba de toxicidad	Torwa Abrecaminos
 9052	Veneno de Sangrepétalo	Torwa Abrecaminos
 9053	Un ingrediente mejor	Torwa Abrecaminos
@@ -4071,6 +4891,25 @@ local packed = {
 9840	Evaluando la situación	Archimago Alturus
 9843	Los apuntes de Keanna	Koren
 9844	Una presencia demoníaca	Archimago Alturus
+9868	El tótem de Kar'dash	Cautivo Mag'har
+9888	El líder impotente	Jorin Mortojo
+9889	No mates al gordo
+9890	¡Éxito!	Unkor el Despiadado
+9891	Porque Kilrath es un cobarde
+9906	Mensaje en una batalla	Jorin Mortojo
+9907	Un audaz avance	Jorin Mortojo
+9917	¿Me engañan mis ojos?	Cazadora Bintook
+9918	¡No durante mi guardia!	Cazadora Bintook
+9920	Mo'Mor el Rompedor	Cazadora Bintook
+9921	Las Ruinas Filo Ardiente	Mo'mor el Rompedor
+9922	Las fallas gemelas de Nagrand	Mo'mor el Rompedor
+9927	Astucia despiadada	Lantresor del Filo
+9928	Armamentos para engañar	Lantresor del Filo
+9931	Devolver el favor	Lantresor del Filo
+9932	El cadáver del delito	Lantresor del Filo
+9934	Mensaje para Garadar	Lantresor del Filo
+9982	Se hacía llamar Altruis...	Cazadora Kima
+9983	Se hacía llamar Altruis...	Matrona Celestine
 9991	Inspeccionar la tierra	Altruis el Sufridor
 9999	Tiempo extra	Altruis el Sufridor
 10001	El maestro planificador	Altruis el Sufridor
@@ -4084,11 +4923,14 @@ local packed = {
 10082	Los ancestros agitados	Madre Kashur
 10085	Una visita a los ancestros	Madre Kashur
 10091	Los dispositivos de almas	Espía To'gun
+10094	El Códice de Sangre	Comandante de campo Mahfuun
 10095	En el corazón del laberinto	El Códice de Sangre
 10097	Hermano contra hermano
 10098	El legado de Terokk
 10101	Cuando hablan los espíritus	Madre Kashur
 10102	Un secreto desvelado
+10107	Medidas diplomáticas	Jorin Mortojo
+10108	Medidas diplomáticas	Mo'mor el Rompedor
 10120	Llegada a Terrallende	Teniente general Orion
 10121	Erradicar a la Legión Ardiente	Nazgrel
 10123	El Barranco Llama Infernal	Sargento Trizacráneo
@@ -4112,6 +4954,8 @@ local packed = {
 10256	Buscando a la Maestra de llaves	Archimago Vargoth
 10257	La piedra angular	Archimago Vargoth
 10262	Un montón de etéreos	Acechador abisal Khay'ji
+10263	Ayudar al Consorcio	Anacoreta Karja
+10264	Ayudar al Consorcio	Maestro de espías Thalodien
 10265	Colección de cristales de El Consorcio	Acechador abisal Khay'ji
 10266	Petición de ayuda	Acechador abisal Khay'ji
 10267	Legítima recuperación
@@ -4133,6 +4977,7 @@ local packed = {
 10298	Adalid del linaje	Sa'at
 10300	Reconstrucción del bastón
 10301	Abrir el Compendio	Imagen del archimago Vargoth
+10458	Espíritus de fuego y tierra iracundos	Ensalmador de la tierra Torlok
 10460	El juramento de defensor	Soridormi
 10461	El juramento del restaurador	Soridormi
 10462	El juramento de campeón	Soridormi
@@ -4149,19 +4994,72 @@ local packed = {
 10473	El pacto del restaurador	Soridormi
 10474	El pacto del campeón	Soridormi
 10475	El pacto del defensor	Soridormi
+10480	Espíritus de agua iracundos	Ensalmador de la tierra Torlok
+10481	Espíritus de aire iracundos	Ensalmador de la tierra Torlok
+10492	Una propuesta seria
+10493	Una propuesta seria
+10494	Una compensación justa
+10495	Una compensación justa
+10496	La despedida de Anthion
+10497	La despedida de Anthion
+10513	Oronok Corazón Roto	Ensalmador de la tierra Torlok
+10514	Yo era muchas cosas...	Oronok Corazón Roto
+10515	Una lección aprendida	Oronok Corazón Roto
+10519	La Clave de Condenación: historia y verdad	Oronok Corazón Roto
+10521	Grom'tor, hijo de Oronok	Oronok Corazón Roto
+10522	La Clave de Condenación: La carga de Grom'tor	Grom'tor, hijo de Oronok
+10523	La Clave de Condenación - Primer trozo recuperado	Grom'tor, hijo de Oronok
+10527	Ar'tor, hijo de Oronok	Oronok Corazón Roto
+10528	Cárceles de cristal demoníacas	Ar'tor, Hijo de Oronok
+10537	Lohn'goron, arco del corazón roto	Espíritu de Ar'tor
+10540	La Clave de Condenación. La carga de Ar'tor	Espíritu de Ar'tor
+10541	La Clave de Condenación. Segundo trozo recuperado	Espíritu de Ar'tor
+10546	Borak, hijo de Oronok	Oronok Corazón Roto
+10547	Sobre cabezacardos y huevos...	Borak, hijo de Oronok
+10550	El fardo de cardos de sangre	Tobias el Comeporquería
+10568	Las tablillas de Baa'ri	Anacoreta Ceyla
+10570	Perder la cabeza... por unos cardos	Borak, hijo de Oronok
+10571	Oronu el Anciano	Anacoreta Ceyla
+10574	Los corruptores Lengua de Ceniza	Anacoreta Ceyla
+10575	La Jaula de la Guardiana	Anacoreta Ceyla
+10576	Revuelo en Sombraluna	Borak, hijo de Oronok
+10577	Lo que Illidan quiere, lo consigue...	Borak, hijo de Oronok
+10578	La Clave de Condenación: La carga de Borak	Borak, hijo de Oronok
+10579	La Clave de Condenación: Tercer trozo recuperado	Borak, hijo de Oronok
+10587	Patio de Armas de Karabor	Exarca Onaala
 10588	La Clave de Condenación	Oronok Corazón Roto
 10590	Demuestra tu odio	Mehlar Hojalba
 10592	La sabiduría de la reina alma en pena	Mehlar Hojalba
 10593	Mal ancestral	Lady Sylvanas Brisaveloz
+10621	El fragmento aterraillidari	Objeto que inicia la misión: Fragmento aterraillidari
 10622	Prueba de lealtad
+10623	El fragmento aterraillidari	Objeto que inicia la misión: Fragmento aterraillidari
+10626	Tomar las armas	Ordinn Tronapuño
+10627	Tomar las armas	Grokom Ojomuerte
 10628	Akama
+10637	Una distracción necesaria	Exarca Onaala
+10640	Altruis	Exarca Onaala
+10641	Contra la Legión	Altruis el Sufridor
 10646	El pupilo de Illidan	Altruis el Sufridor
 10649	El Libro de Nombres Viles	Altruis el Sufridor
+10662	El herrero ermitaño	Ordinn Tronapuño
+10663	El herrero ermitaño	Grokom Ojomuerte
 10664	Más materiales
 10665	Recién hechas en El Mechanar
 10666	El Lexicón demoníaco
 10667	Marga del submundo
+10668	Contra los Illidari	Altruis el Sufridor
+10669	Contra todo pronóstico	Altruis el Sufridor
 10670	La lágrima de la Madre Tierra
+10680	La Mano de Gul'dan	Ensalmador de la tierra Sophurus
+10681	La Mano de Gul'dan	Ensalmador de la tierra Pezuña de Astilla
+10683	Las tablillas de Baa'ri	Arcanista Thelis
+10684	Oronu el Anciano	Arcanista Thelis
+10685	Los corruptores Lengua de Ceniza	Arcanista Thelis
+10686	La Jaula de la Guardiana	Arcanista Thelis
+10687	Patio de Armas de Karabor	Larissa Golpe Solar
+10688	Una distracción necesaria	Larissa Golpe Solar
+10689	Altruis	Larissa Golpe Solar
 10704	Cómo infiltrarse en El Arcatraz
 10705	El vidente Udalo
 10706	Un misterioso portento
@@ -4179,6 +5077,7 @@ local packed = {
 10734	Por el camino Violeta	Archimaga Leryda
 10735	Por el camino Violeta	Archimaga Leryda
 10736	Por el camino Violeta	Archimaga Leryda
+10737	El toque del maestro
 10738	Servicio distinguido	Archimaga Leryda
 10739	Servicio distinguido	Archimaga Leryda
 10740	Servicio distinguido	Archimaga Leryda
@@ -4289,6 +5188,8 @@ local packed = {
 11492	Duro de matar
 11499	Se busca: El sello del príncipe Kael'thas	Comerciante de viento Zhareem
 11500	Se busca: Hermanas del Tormento	Acechador abisal Mah'duun
+11691	Invocar a Ahune
+11696	¡Ahune está aquí!
 11900	Lectura de medidores	Archimago Berinand
 11905	Posponiendo lo inevitable	Archimago Berinand
 11910	Secretos de los ancestros	Archimago Berinand
@@ -4297,9 +5198,11 @@ local packed = {
 11943	La celda
 11946	Keristrasza
 11951	Caer en el anzuelo
+11955	Ahune, el Señor de la Escarcha
 11957	El final de Saragosa
 11967	Reunir a los Rojos
 11969	Soltar la trampa
+11972	Fragmentos de Ahune	Objeto que inicia la misión: Fragmentos de Ahune
 11973	Prisionera de guerra
 11984	Llenar las jaulas
 11989	¿Tregua?
@@ -4310,6 +5213,8 @@ local packed = {
 12037	Búsqueda y rescate	Mack Miedosen
 12042	Corazón de los ancestros	Imagen de Drakuru
 12068	Voces entre las ruinas	Imagen de Drakuru
+12208	La caza de trols	Sargento Thurkin
+12210	¡Temporada de trols!	Teniente Dumont
 12238	Limpiar Drak'Tharon	Imagen de Drakuru
 12484	Kebab de Plaga
 12507	Mojo extraño	Objeto que inicia la misión: Mojo extraño
@@ -4363,8 +5268,13 @@ local packed = {
 12983	La última de su raza
 12996	El calentamiento
 12997	Al foso
+13005	El juramento terráneo
 13009	Un nuevo comienzo
 13010	Krolmir, el Martillo de las Tormentas
+13017	Jarten el Ancestro	Ancestro Jarten
+13021	Igasho el Ancestro	Ancestro Igasho
+13022	Nurgen el Ancestro	Ancestro Nurgen
+13023	Kilias el Ancestro	Ancestro Kilias
 13035	Los lacayos de Loken
 13047	La venganza
 13050	Veranus
@@ -4374,6 +5284,9 @@ local packed = {
 13062	El regalo de despedida de Lok'lira	Lok'lira la Vieja Bruja
 13063	Demostrar el valor
 13064	Rivalidad fraternal
+13065	Ohanzee el Ancestro	Ancestro Ohanzee
+13066	Yurauk el Ancestro	Ancestro Yurauk
+13067	Chogan'gada el Ancestro	Ancestro Chogan'gada
 13094	¿No tienen vergüenza?	Bibliotecaria Serrah
 13095	¿No tienen vergüenza?	Bibliotecaria Serrah
 13096	Gal'darah debe pagar
@@ -4434,6 +5347,7 @@ local packed = {
 14443	La empuñadura maltrecha	Objeto que inicia la misión: Empuñadura maltrecha
 14444	Lo que saben los dragones	Caladis Lanza Reluciente
 14457	El plan de los Atracasol	Arcanista Tybalin
+14488	¡Citado!	Investigador Fezzen Arreolatón
 20438	Un disfraz apropiado	Arcanista Tybalin
 20439	Reunión con el magister	Arcanista Tybalin
 24428	Una circunstancia desconcertante	Objeto que inicia la misión: Cabeza de Onyxia
@@ -4495,6 +5409,8 @@ local packed = {
 24749	Infusión profana	Alto señor Darion Mograine
 24756	Infusión de sangre	Alto señor Darion Mograine
 24757	Infusión de Escarcha	Alto señor Darion Mograine
+24792	El topo	Inspector Snip Tuerceganzúas
+24793	El topo	Detective Snap Tuerceganzúas
 24802	La cólera del Rey Exánime	Forestal oscura Loralen
 24815	Elige tu camino	Ormus el Penitente
 24819	Cambio de opinión	Aronen
@@ -4708,9 +5624,19 @@ local packed = {
 3341	Acaba con la amenaza
 3373	La esencia de Eranikus	Objeto que inicia la misión: Esencia de Eranikus
 3380	El Templo Sumergido	Médico brujo Uzer'i
+3441	Castigo divino	Velarok Espada del Viento
+3442	La llama pura	Velarok Espada del Viento
+3443	Forjar el mango	Velarok Espada del Viento
 3444	El Círculo de Piedras	Marvon Buscarroblones
+3445	El Templo Sumergido	Angelas Brisaluna
 3446	En las profundidades	Marvon Buscarroblones
 3447	El secreto del círculo	Marvon Buscarroblones
+3452	El soporte para la llama	Velarok Espada del Viento
+3453	La antorcha de reprensión	Velarok Espada del Viento
+3454	La antorcha de reprensión	Velarok Espada del Viento
+3462	Escudero Maltrake	Velarok Espada del Viento
+3463	¡Préndeles fuego!	Escudero Maltrake
+3481	Abalorios...	Tesoro oculto del Vuelo Negro
 3520	Los espíritus de los estridadores
 3523	La plaga de la Zahúrda
 3525	Extinguir el ídolo
@@ -4730,6 +5656,7 @@ local packed = {
 4002	Los Reinos del Este	Thrall
 4003	El rescate real	Thrall
 4004	¿Princesa salvada?	Princesa Moira Barbabronce
+4022	Un sabor a llamarada	Cyrus Therepentio
 4023	Un sabor a llamarada	Cyrus Therepentio
 4024	Un sabor a llamarada	Cyrus Therepentio
 4061	La revuelta de las máquinas	Hierofante Theodora Mulvadania
@@ -4775,10 +5702,17 @@ local packed = {
 4726	Esencia de cría	Tinkee Vaporio
 4729	Las mascotas exóticas de Kibler
 4734	Un huevo congelado	Tinkee Vaporio
+4735	La colecta de huevos	Tinkee Vaporio
 4742	El sello de ascensión	Acride
 4743	El sello de ascensión	Acride
+4764	El Broche de Equipasino	Mayara Alasol
+4765	Entrega a Bonacresta	Mayara Alasol
+4766	Mayara Alasol	Conde Remington Bonacresta
+4768	La tablilla de Rocanegra	Maga oscura Vivian Lagrave
+4769	Vivian Lagrave y la tablilla de Rocanegra	Boticaria Zinge
 4771	Gambito del Alba	Betina Bigglezink
 4787	El huevo antiguo
+4788	Las últimas tablillas	Prospector Ferrobota
 4808	Felnok Acerovera	Tinkee Vaporio
 4809	Cuernos de Orvallo	Felnok Acerovera
 4810	Regresa junto a Tinkee	Felnok Acerovera
@@ -4786,6 +5720,9 @@ local packed = {
 4866	La leche de la madre	John Andrajoso
 4867	Urok Aullasino	Warosh
 4903	La orden del Señor de la Guerra	Señor de la guerra Dientegore
+4907	Tinkee Vaporio	Felnok Acerovera
+4941	La sabiduría de Eitrigg	Señor de la guerra Dientegore
+4974	¡Por la Horda!	Thrall
 4981	La espía Bijou	Lexlort
 4982	Las pertenencias de Bijou
 4983	El informe de reconocimiento de Bijou
@@ -4793,9 +5730,24 @@ local packed = {
 5002	Un mensaje para Maxwell
 5047	¡Finkle Einhorn, a tu servicio!	Pip Perspicaz
 5063	Almete del Sabio Escarlata	Catálogo de Malyfous
+5065	Las tablillas perdidas Mosh'aru	Prospector Ferrobota
+5067	Leotardos de Arcana	Catálogo de Malyfous
+5068	Coraza Sed de Sangre	Catálogo de Malyfous
 5081	La misión de Maxwell	Mariscal Maxwell
+5089	Orden del general Drakkisath	Objeto que inicia la misión: Orden del general Drakkisath
+5102	Muerte al general Drakkisath	Mariscal Maxwell
+5103	Muerte abrasadora	Restos humanos
 5122	El medallón de Fe
+5124	Guanteletes de placas ígneas	Malyfous Martilloscuro
 5125	La estimación de Aurius
+5126	La historia de Lorax
+5127	La forja demoníaca
+5160	El Protectorado de la matrona
+5161	La cólera del Vuelo Azul
+5162	La cólera del Vuelo Azul
+5164	Catálogo del Díscolo
+5166	Coraza del Vuelo Cromático	Catálogo del Díscolo
+5167	Quijotes del desafiante cromático	Catálogo del Díscolo
 5212	La carne no miente	Betina Bigglezink
 5213	El agente activo	Betina Bigglezink
 5214	El gran Fras Siabi
@@ -4826,6 +5778,9 @@ local packed = {
 5528	La cata de los Gordok	Vapuleador Kreeg
 5529	Crías de dragón apestadas	Betina Bigglezink
 5531	Betina Bigglezink	Leonid Barthalomew el Venerado
+5542	Perros demoníacos	Tirion Vadín
+5543	Cielos sangrientos	Tirion Vadín
+5544	Gusanos carroñeros	Tirion Vadín
 5582	Escama de dragón sana	Objeto que inicia la misión: Escama de dragón sana
 5722	Buscando la cartera perdida	Rahauro
 5723	Midiendo fuerzas con el enemigo	Rahauro
@@ -4841,6 +5796,7 @@ local packed = {
 5848	Del amor y la familia	Artista Renfray
 6021	Zaeldarr el Marginado	Custodio Alen
 6022	Matar con un propósito	Nathanos Clamañublo
+6042	Los pequeños problemas de la no-vida	Nathanos Clamañublo
 6133	La orden del Señor forestal	Nathanos Clamañublo
 6135	Alaocaso, cómo te odio...	Nathanos Clamañublo
 6163	Ramstein	Nathanos Clamañublo
@@ -4849,6 +5805,17 @@ local packed = {
 6563	La esencia de Aku'Mai	Je'neu Sancrea
 6564	Lealtad a los dioses antiguos	Objeto que inicia la misión: Nota mojada
 6565	Lealtad a los dioses antiguos	Je'neu Sancrea
+6566	Lo que trae el viento	Thrall
+6567	El Campeón de la Horda	Thrall
+6568	Profesora del engaño	Rokaro
+6569	Ilusiones oculares	Myranda la Fada
+6570	Brasaliza	Myranda la Fada
+6582	La prueba de los cráneos, Arúspice	Brasaliza
+6583	La prueba de los cráneos, Somnus	Brasaliza
+6584	La prueba de los cráneos, Chronalis	Brasaliza
+6585	La prueba de los cráneos, Axtroz	Brasaliza
+6601	El ascenso	Brasaliza
+6602	La sangre de dragón Negro Campeón	Rokaro
 6626	Un anfitrión del mal	Myriam Lunacanta
 6627	Prueba de conocimiento	Braug Espíritu Tenue
 6642	El favor de la Hermandad, mena de hierro negro	Lokhtos Tratoscuro
@@ -4856,6 +5823,9 @@ local packed = {
 6644	El favor de la Hermandad, núcleo de lava	Lokhtos Tratoscuro
 6645	El favor de la Hermandad, cuero del núcleo	Lokhtos Tratoscuro
 6646	El favor de la Hermandad, gota de sangre de la montaña	Lokhtos Tratoscuro
+6804	Agua envenenada
+6805	Sirocosos y reptarenas	Duque Hydraxis
+6821	Ojo del Brasadivino	Duque Hydraxis
 6822	El Núcleo de Magma	Duque Hydraxis
 6823	Agente de Hydraxis	Duque Hydraxis
 6824	Las manos de los enemigos	Duque Hydraxis
@@ -4897,11 +5867,23 @@ local packed = {
 7504	Sagrada Bologna: lo que la Luz nunca te dirá	Objeto que inicia la misión: Sagrada Bologna: lo que la Luz nunca te dirá
 7505	El choque de Escarcha y tú	Objeto que inicia la misión: El choque de Escarcha y tú
 7506	El Sueño Esmeralda	Objeto que inicia la misión: El Sueño Esmeralda
+7562	Mor'zul Sangredoble
+7563	La ira de sangre	Mor'zul Sangredoble
+7564	Ojovago	Mor'zul Sangredoble
 7581	Las selladuras de la prisión	Daio el Decrépito
+7604	Un contrato vinculante	Objeto que inicia la misión: Contrato de la Hermandad del Torio
+7623	Lord Pesadilla	Gorzeeki Ojovago
+7624	Ulathek el Traidor	Lord Pesadilla
+7625	Polvo estelar xorothiano	Lord Pesadilla
+7626	La Campana de Dethmoora	Mor'zul Sangredoble
+7627	Rueda de la Marcha Negra	Mor'zul Sangredoble
+7628	La Vela del Apocalipsis	Mor'zul Sangredoble
 7629	Entrega de diablillo	Gorzeeki Ojovago
+7630	La arcanita	Gorzeeki Ojovago
 7631	Corcel nefasto xorothiano	Mor'zul Sangredoble
 7632	La hoja antigua	Objeto que inicia la misión: Hoja petrificada vieja
 7637	Énfasis en el sacrificio	Lord Grisillo Quiebrasombras
+7638	Lord Grisillo Quiebrasombras
 7639	Mostrarse juicioso	Sumo sacerdote Rohan
 7640	Exorcismo en Valle del Terror	Lord Grisillo Quiebrasombras
 7641	El trabajo de Grimand Elmore	Lord Grisillo Quiebrasombras
@@ -4911,7 +5893,11 @@ local packed = {
 7646	El cristal de adivinación	Lord Grisillo Quiebrasombras
 7647	Juzgar y redimir	Lord Grisillo Quiebrasombras
 7648	Un trabajo bien hecho
+7649	Las mallas de placas en torio encantado: volumen I	Objeto que inicia la misión: Malla de placas de torio encantado
+7650	Las mallas de placas en torio encantado: volumen II	Objeto que inicia la misión: Malla de placas de torio encantado
+7651	Las mallas de placas en torio encantado: volumen III	Objeto que inicia la misión: Malla de placas de torio encantado
 7667	Asistencia material	Sagorne Zanca Cresta
+7670	Lord Grisillo Quiebrasombras	Brandur Martiyerro
 7703	Asunto Gordok sin finiquitar	Capitán Kromcrush
 7761	Orden de Puño Negro	Objeto que inicia la misión: Orden de Puño Negro
 7848	Armonización con el Núcleo	Lothos Levantagrietas
@@ -5026,6 +6012,8 @@ local packed = {
 8414	Expulsión de los demonios	Comandante Ashlam Puñovalor
 8416	Piedras de la Plaga inertes	Sumo sacerdote Thel'danis
 8418	La forja de la piedra de poderío	Comandante Ashlam Puñovalor
+8419	Pedido de un diablillo
+8420	Caliente y picante	Diblis
 8421	La mercancía equivocada	Diblis
 8422	Plumas de trol	Diblis
 8423	Parentesco guerrero	Héroe caído de la Horda
@@ -5124,14 +6112,62 @@ local packed = {
 8791	La caída de Osirio	Objeto que inicia la misión: Cabeza de Osirio el Sinmarcas
 8801	El legado de C'Thun	Objeto que inicia la misión: Ojo de C'Thun
 8802	La salvación de Kalimdor
+8905	Una propuesta seria
+8906	Una propuesta seria
+8907	Una propuesta seria
+8908	Una propuesta seria
+8909	Una propuesta seria
+8910	Una propuesta seria
+8911	Una propuesta seria
+8912	Una propuesta seria
+8913	Una propuesta seria
+8914	Una propuesta seria
+8915	Una propuesta seria
+8916	Una propuesta seria
+8917	Una propuesta seria
+8918	Una propuesta seria
+8919	Una propuesta seria
+8920	Una propuesta seria
+8921	El destilador ectoplásmico	Mux Cazamaná
+8922	Un artefacto sobrenatural
+8923	Un artefacto sobrenatural
+8924	Caza de ectoplasmas	Mux Cazamaná
+8925	Fuente de energía portátil	Mux Cazamaná
+8926	Una compensación justa
+8927	Una compensación justa
+8928	Un mercader sospechoso	Mux Cazamaná
 8929	Buscando a Anthion
 8930	Buscando a Anthion
+8931	Una compensación justa
+8932	Una compensación justa
+8933	Una compensación justa
+8934	Una compensación justa
+8935	Una compensación justa
+8936	Una compensación justa
+8937	Una compensación justa
+8938	Una compensación justa
+8939	Una compensación justa
+8940	Una compensación justa
+8941	Una compensación justa
+8942	Una compensación justa
+8943	Una compensación justa
+8944	Una compensación justa
 8945	La súplica de un muerto
 8946	Prueba de vida
 8947	La extraña petición de Anthion
 8948	Un viejo amigo de Anthion
 8949	La vendetta de Falrin	Falrin Tallarbol
 8950	El encantamiento del provocador	Falrin Tallarbol
+8951	La despedida de Anthion
+8952	La despedida de Anthion
+8953	La despedida de Anthion
+8954	La despedida de Anthion
+8955	La despedida de Anthion
+8956	La despedida de Anthion
+8957	La despedida de Anthion
+8958	La despedida de Anthion
+8959	La despedida de Anthion
+8960	El triste destino de Bodley
 8961	Tres reyes de Fuego
 8962	Componentes importantes
 8963	Componentes importantes
@@ -5142,6 +6178,8 @@ local packed = {
 8968	La parte izquierda del amuleto de Lord Valthalak
 8969	La parte izquierda del amuleto de Lord Valthalak
 8970	En tu destino veo la Isla de Alcaz...
+8977	Regresa junto a Deliana	Mux Cazamaná
+8978	Regresa junto a Mokvar	Mux Cazamaná
 8985	Más componentes importantes
 8986	Más componentes importantes
 8987	Más componentes importantes
@@ -5150,8 +6188,19 @@ local packed = {
 8990	La parte derecha del amuleto de Lord Valthalak
 8991	La parte derecha del amuleto de Lord Valthalak
 8992	La parte derecha del amuleto de Lord Valthalak
+8994	Últimos preparativos
+8995	Mea Culpa, Lord Valthalak
+8996	Regresa junto a Bodley	Espíritu de Lord Valthalak
 9015	El reto	Falrin Tallarbol
+9016	La despedida de Anthion
+9017	La despedida de Anthion
+9018	La despedida de Anthion
+9019	La despedida de Anthion
+9020	La despedida de Anthion
+9021	La despedida de Anthion
+9022	La despedida de Anthion
 9023	El veneno perfecto	Dirk Truenedera
+9032	El triste destino de Bodley
 9051	Prueba de toxicidad	Torwa Abrecaminos
 9052	Veneno de Sangrepétalo	Torwa Abrecaminos
 9053	Un ingrediente mejor	Torwa Abrecaminos
@@ -5209,6 +6258,25 @@ local packed = {
 9840	Evaluando la situación	Archimago Alturus
 9843	Los apuntes de Keanna	Koren
 9844	Una presencia demoníaca	Archimago Alturus
+9868	El tótem de Kar'dash	Cautivo Mag'har
+9888	El líder impotente	Jorin Mortojo
+9889	No mates al gordo
+9890	¡Éxito!	Unkor el Despiadado
+9891	Porque Kilrath es un cobarde
+9906	Mensaje en una batalla	Jorin Mortojo
+9907	Un audaz avance	Jorin Mortojo
+9917	¿Me engañan mis ojos?	Cazadora Bintook
+9918	¡No durante mi guardia!	Cazadora Bintook
+9920	Mo'Mor el Rompedor	Cazadora Bintook
+9921	Las Ruinas Filo Ardiente	Mo'mor el Rompedor
+9922	Las fallas gemelas de Nagrand	Mo'mor el Rompedor
+9927	Astucia despiadada	Lantresor del Filo
+9928	Armamentos para engañar	Lantresor del Filo
+9931	Devolver el favor	Lantresor del Filo
+9932	El cadáver del delito	Lantresor del Filo
+9934	Mensaje para Garadar	Lantresor del Filo
+9982	Se hacía llamar Altruis...	Cazadora Kima
+9983	Se hacía llamar Altruis...	Matrona Celestine
 9991	Inspeccionar la tierra	Altruis el Sufridor
 9999	Tiempo extra	Altruis el Sufridor
 10001	El maestro planificador	Altruis el Sufridor
@@ -5222,11 +6290,14 @@ local packed = {
 10082	Los ancestros agitados	Madre Kashur
 10085	Una visita a los ancestros	Madre Kashur
 10091	Los dispositivos de almas	Espía To'gun
+10094	El Códice de Sangre	Comandante de operaciones Mahfuun
 10095	En el corazón del laberinto	El Códice de Sangre
 10097	Hermano contra hermano
 10098	El legado de Terokk
 10101	Cuando hablan los espíritus	Madre Kashur
 10102	Un secreto desvelado
+10107	Medidas diplomáticas	Jorin Mortojo
+10108	Medidas diplomáticas	Mo'mor el Rompedor
 10120	Llegada a Terrallende	Teniente general Orion
 10121	Erradicar a la Legión Ardiente	Nazgrel
 10123	El Barranco Llama Infernal	Sargento Trizacráneo
@@ -5250,6 +6321,8 @@ local packed = {
 10256	Buscando a la Maestra de llaves	Archimago Vargoth
 10257	La piedra angular	Archimago Vargoth
 10262	Un montón de etéreos	Acechador abisal Khay'ji
+10263	Ayudar al Consorcio	Anacoreta Karja
+10264	Ayudar al Consorcio	Maestro de espías Thalodien
 10265	Colección de cristales de El Consorcio	Acechador abisal Khay'ji
 10266	Petición de ayuda	Acechador abisal Khay'ji
 10267	Legítima recuperación
@@ -5271,6 +6344,7 @@ local packed = {
 10298	Adalid del linaje	Sa'at
 10300	Reconstrucción del bastón	Ravandwyr
 10301	Abrir el Compendio	Imagen del archimago Vargoth
+10458	Espíritus de fuego y tierra iracundos	Ensalmador de la tierra Torlok
 10460	El juramento de defensor	Soridormi
 10461	El juramento del restaurador	Soridormi
 10462	El juramento de campeón	Soridormi
@@ -5287,19 +6361,72 @@ local packed = {
 10473	El pacto del restaurador	Soridormi
 10474	El pacto del campeón	Soridormi
 10475	El pacto del defensor	Soridormi
+10480	Espíritus de agua iracundos	Ensalmador de la tierra Torlok
+10481	Espíritus de aire iracundos	Ensalmador de la tierra Torlok
+10492	Una propuesta seria
+10493	Una propuesta seria
+10494	Una compensación justa
+10495	Una compensación justa
+10496	La despedida de Anthion
+10497	La despedida de Anthion
+10513	Oronok Corazón Roto	Ensalmador de la tierra Torlok
+10514	Yo era muchas cosas...	Oronok Corazón Roto
+10515	Una lección aprendida	Oronok Corazón Roto
+10519	La Clave de Condenación: historia y verdad	Oronok Corazón Roto
+10521	Grom'tor, hijo de Oronok	Oronok Corazón Roto
+10522	La Clave de Condenación: La carga de Grom'tor	Grom'tor, hijo de Oronok
+10523	La Clave de Condenación - Primer trozo recuperado	Grom'tor, hijo de Oronok
+10527	Ar'tor, hijo de Oronok	Oronok Corazón Roto
+10528	Cárceles de cristal demoníacas	Ar'tor, Hijo de Oronok
+10537	Lohn'goron, arco del corazón roto	Espíritu de Ar'tor
+10540	La Clave de Condenación. La carga de Ar'tor	Espíritu de Ar'tor
+10541	La Clave de Condenación. Segundo trozo recuperado	Espíritu de Ar'tor
+10546	Borak, hijo de Oronok	Oronok Corazón Roto
+10547	Sobre cabezacardos y huevos...	Borak, hijo de Oronok
+10550	El fardo de cardos de sangre	Tobias el Comeporquería
+10568	Las tablillas de Baa'ri	Anacoreta Ceyla
+10570	Perder la cabeza... por unos cardos	Borak, hijo de Oronok
+10571	Oronu el Anciano	Anacoreta Ceyla
+10574	Los corruptores Lengua de Ceniza	Anacoreta Ceyla
+10575	La Jaula de la Guardiana	Anacoreta Ceyla
+10576	Revuelo en Sombraluna	Borak, hijo de Oronok
+10577	Lo que Illidan quiere, lo consigue...	Borak, hijo de Oronok
+10578	La Clave de Condenación: La carga de Borak	Borak, hijo de Oronok
+10579	La Clave de Condenación: Tercer trozo recuperado	Borak, hijo de Oronok
+10587	Patio de Armas de Karabor	Exarca Onaala
 10588	La Clave de Condenación	Oronok Corazón Roto
 10590	Demuestra tu odio	Mehlar Hojalba
 10592	La sabiduría de la reina alma en pena	Mehlar Hojalba
 10593	Mal ancestral	Lady Sylvanas Brisaveloz
+10621	El fragmento aterraillidari	Objeto que inicia la misión: Fragmento aterraillidari
 10622	Prueba de lealtad
+10623	El fragmento aterraillidari	Objeto que inicia la misión: Fragmento aterraillidari
+10626	Tomar las armas	Ordinn Tronapuño
+10627	Tomar las armas	Grokom Ojomuerte
 10628	Akama
+10637	Una distracción necesaria	Exarca Onaala
+10640	Altruis	Exarca Onaala
+10641	Contra la Legión	Altruis el Sufridor
 10646	El pupilo de Illidan	Altruis el Sufridor
 10649	El Libro de Nombres Viles	Altruis el Sufridor
+10662	El herrero ermitaño	Ordinn Tronapuño
+10663	El herrero ermitaño	Grokom Ojomuerte
 10664	Más materiales
 10665	Recién hechas en El Mechanar
 10666	El Lexicón demoníaco
 10667	Marga del submundo
+10668	Contra los Illidari	Altruis el Sufridor
+10669	Contra todo pronóstico	Altruis el Sufridor
 10670	La lágrima de la Madre Tierra
+10680	La Mano de Gul'dan	Ensalmador de la tierra Sophurus
+10681	La Mano de Gul'dan	Ensalmador de la tierra Pezuña de Astilla
+10683	Las tablillas de Baa'ri	Arcanista Thelis
+10684	Oronu el Anciano	Arcanista Thelis
+10685	Los corruptores Lengua de Ceniza	Arcanista Thelis
+10686	La Jaula de la Guardiana	Arcanista Thelis
+10687	Patio de Armas de Karabor	Larissa Golpe Solar
+10688	Una distracción necesaria	Larissa Golpe Solar
+10689	Altruis	Larissa Golpe Solar
 10704	Cómo infiltrarse en El Arcatraz
 10705	El vidente Udalo
 10706	Un misterioso portento
@@ -5317,6 +6444,7 @@ local packed = {
 10734	Por el camino Violeta	Archimaga Leryda
 10735	Por el camino Violeta	Archimaga Leryda
 10736	Por el camino Violeta	Archimaga Leryda
+10737	El toque del maestro
 10738	Servicio distinguido	Archimaga Leryda
 10739	Servicio distinguido	Archimaga Leryda
 10740	Servicio distinguido	Archimaga Leryda
@@ -5427,6 +6555,8 @@ local packed = {
 11492	Duro de matar
 11499	Se busca: El sello del príncipe Kael'thas	Comerciante de viento Zhareem
 11500	Se busca: Hermanas del Tormento	Acechador abisal Mah'duun
+11691	Invocar a Ahune
+11696	¡Ahune está aquí!
 11900	Lectura de medidores	Archimago Berinand
 11905	Posponiendo lo inevitable	Archimago Berinand
 11910	Secretos de los ancestros	Archimago Berinand
@@ -5435,9 +6565,11 @@ local packed = {
 11943	La celda
 11946	Keristrasza
 11951	Caer en el anzuelo
+11955	Ahune, el Señor de la Escarcha
 11957	El final de Saragosa
 11967	Reunir a los Rojos
 11969	Soltar la trampa
+11972	Fragmentos de Ahune	Objeto que inicia la misión: Fragmentos de Ahune
 11973	Prisionera de guerra
 11984	Llenar las jaulas
 11989	¿Tregua?
@@ -5448,6 +6580,8 @@ local packed = {
 12037	Búsqueda y rescate
 12042	Corazón de los ancestros	Imagen de Drakuru
 12068	Voces entre las ruinas	Imagen de Drakuru
+12208	La caza de trols	Sargento Thurkin
+12210	¡Temporada de trols!	Teniente Dumont
 12238	Limpiar Drak'Tharon	Imagen de Drakuru
 12484	Kebab de Plaga
 12507	Mojo extraño	Objeto que inicia la misión: Mojo extraño
@@ -5501,8 +6635,13 @@ local packed = {
 12983	La última de su raza
 12996	El calentamiento
 12997	Al foso
+13005	El juramento terráneo
 13009	Un nuevo comienzo
 13010	Krolmir, el Martillo de las Tormentas
+13017	Jarten el Ancestro	Ancestro Jarten
+13021	Igasho el Ancestro	Ancestro Igasho
+13022	Nurgen el Ancestro	Ancestro Nurgen
+13023	Kilias el Ancestro	Ancestro Kilias
 13035	Los lacayos de Loken
 13047	La venganza
 13050	Veranus
@@ -5512,6 +6651,9 @@ local packed = {
 13062	El regalo de despedida de Lok'lira	Lok'lira la Vieja Bruja
 13063	Demostrar el valor
 13064	Rivalidad fraternal
+13065	Ohanzee el Ancestro	Ancestro Ohanzee
+13066	Yurauk el Ancestro	Ancestro Yurauk
+13067	Chogan'gada el Ancestro	Ancestro Chogan'gada
 13094	¿No tienen vergüenza?	Bibliotecaria Serrah
 13095	¿No tienen vergüenza?	Bibliotecaria Serrah
 13096	Gal'darah debe pagar
@@ -5572,6 +6714,7 @@ local packed = {
 14443	La empuñadura maltrecha	Objeto que inicia la misión: Empuñadura maltrecha
 14444	Lo que saben los dragones	Caladis Lanza Reluciente
 14457	El plan de los Atracasol	Arcanista Tybalin
+14488	¡Citado!	Investigador Fezzen Arreolatón
 20438	Un disfraz apropiado	Arcanista Tybalin
 20439	Reunión con el magister	Arcanista Tybalin
 24428	Una circunstancia desconcertante	Objeto que inicia la misión: Cabeza de Onyxia
@@ -5633,6 +6776,8 @@ local packed = {
 24749	Infusión profana	Alto señor Darion Mograine
 24756	Infusión de sangre	Alto señor Darion Mograine
 24757	Infusión de Escarcha	Alto señor Darion Mograine
+24792	El topo	Inspector Snip Tuerceganzúas
+24793	El topo	Detective Snap Tuerceganzúas
 24802	La cólera del Rey Exánime	Forestal oscura Loralen
 24815	Elige tu camino	Ormus el Penitente
 24819	Cambio de opinión	Aronen
@@ -5846,9 +6991,19 @@ local packed = {
 3341	Да сгинет Хладовей	Эндрю Браунелл
 3373	Сущность Эраникуса	Предмет, начинающий задание: Сущность Эраникуса
 3380	Затонувший храм	Знахарь Узер'и
+3441	Божественное воздаяние	Веларок Ветрорез
+3442	Неугасимое пламя	Веларок Ветрорез
+3443	Древко факела	Веларок Ветрорез
 3444	Круглый камень	Марвон Клепальщик
+3445	Затонувший храм	Ангелас Лунный Бриз
 3446	Во глубине болот	Марвон Клепальщик
 3447	Тайна камня	Марвон Клепальщик
+3452	Защита пламени	Веларок Ветрорез
+3453	Факел воздаяния	Веларок Ветрорез
+3454	Факел воздаяния	Веларок Ветрорез
+3462	Оруженосец Малтрейк	Веларок Ветрорез
+3463	Задай им жару!	Оруженосец Малтрейк
+3481	Безделушки...	Сокровищница черных драконов
 3520	Духи крикунов	Йе'кинья
 3523	Плеть в холмах	Белнистраз
 3525	Уничтожить идола	Белнистраз
@@ -5868,6 +7023,7 @@ local packed = {
 4002	Восточные королевства	Тралл
 4003	Спасение принцессы	Тралл
 4004	Спасенная принцесса	Принцесса Мойра Бронзобород
+4022	Вкус пламени	Цирус Раскаиватель
 4023	Вкус пламени	Цирус Раскаиватель
 4024	Вкус пламени	Цирус Раскаиватель
 4061	Восстание машин	Верховная Жрица Теодора Мальвадания
@@ -5913,10 +7069,17 @@ local packed = {
 4726	Сущность детеныша дракона	Тинки Кипеллер
 4729	Редкие звери Киблера	Киблер
 4734	Заморозка яйца	Тинки Кипеллер
+4735	Сбор яиц	Тинки Кипеллер
 4742	Печать вознесения	Ваэлан
 4743	Печать вознесения	Ваэлан
+4764	Пряжка Роковой оснастки	Майра Светлое Крыло
+4765	Доставить Риджвеллу	Майра Светлое Крыло
+4766	Майра Светлое Крыло	Граф Ремингтон Риджвелл
+4768	Табличка Темнокамня	Темный маг Вивиана Лягроб
+4769	Вивиан Лягроб и табличка Темнокамня	Аптекарь Зинг
 4771	Рассветный гамбит	Бетина Биггльцинк
 4787	Древнее яйцо	Йе'кинья
+4788	Последние таблички	Геолог Железный Башмак
 4808	Фелнок Сталлист	Тинки Кипеллер
 4809	Рога хладнокрылов	Фелнок Сталлист
 4810	Возвращение к Тинки	Фелнок Сталлист
@@ -5924,6 +7087,9 @@ local packed = {
 4866	Материнское молоко	Джон-Оборванец
 4867	Аррок Смертный Вопль	Варош
 4903	Приказ полководца	Полководец Клинозуб
+4907	Тинки Кипеллер	Фелнок Сталлист
+4941	Мудрость Эйтригга	Полководец Клинозуб
+4974	За Орду!	Тралл
 4981	Агент Блестяшка	Лекслорт
 4982	Вещи Блестяшки	Блестяшка
 4983	Донесение Блестяшки	Блестяшка
@@ -5931,9 +7097,24 @@ local packed = {
 5002	Донесение Максвелла	Блестяшка
 5047	Айс Вентурон, к вашим услугам!	Пип Шустрикс
 5063	Шапка Алого Ученого	Каталог Малифоя
+5065	Утраченные таблички Мошару	Геолог Железный Башмак
+5067	Поножи Тайны	Каталог Малифоя
+5068	Кираса кровавой жажды	Каталог Малифоя
 5081	Миссия Максвелла	Маршал Максвелл
+5089	Приказ генерала Драккисата	Предмет, начинающий задание: Приказ генерала Драккисата
+5102	Кончина генерала Драккисата	Маршал Максвелл
+5103	Смерть в огне	Человеческие останки
 5122	Медальон веры	Аурий
+5124	Огненные латные рукавицы	Малифой Черномолот
 5125	Слова Аурия	Аурий
+5126	История Лоракса	Лоракс
+5127	Демонова кузня	Лоракс
+5160	Матрона-защитница	Ауби
+5161	Гнев синих драконов	Хале
+5162	Гнев синих драконов	Хале
+5164	Перечень Заблудших	Джезиба
+5166	Кираса хроматических полетов	Перечень Заблудших
+5167	Ножные латы всецветного воина	Перечень Заблудших
 5212	Плоть не лжет	Бетина Биггльцинк
 5213	Вирус чумы	Бетина Биггльцинк
 5214	Великий Фрас Сиаби	Смоки Ля Рю
@@ -5964,6 +7145,9 @@ local packed = {
 5528	Лучшее пойло Гордока	Топотун Криг
 5529	Зачумленные детеныши дракона	Бетина Биггльцинк
 5531	Бетина Биггльцинк	Леонид Барталомей Чтимый
+5542	Псы-демоны	Тирион Фордринг
+5543	Окровавленные небеса	Тирион Фордринг
+5544	Мясо личинок-трупоедов	Тирион Фордринг
 5582	Здоровая чешуя дракона	Предмет, начинающий задание: Здоровая чешуя дракона
 5722	В поисках потерянного ранца	Рахауро
 5723	Испытание силы врага	Рахауро
@@ -5979,6 +7163,7 @@ local packed = {
 5848	Символ семейной любви	Художница Ренфри
 6021	Зельдарр Изгой	Управляющий Ален
 6022	Убийство во благо	Натанос Гнилостень
+6042	Мелочи нежизни	Натанос Гнилостень
 6133	Охота на cледопытов	Натанос Гнилостень
 6135	Проклятый Тенекрыл	Натанос Гнилостень
 6163	Рамштайн	Натанос Гнилостень
@@ -5987,6 +7172,17 @@ local packed = {
 6563	Сущность Аку'май	Дже'неу Санкри
 6564	Верность древним богам	Предмет, начинающий задание: Отсыревшая записка
 6565	Верность древним богам	Дже'неу Санкри
+6566	Что принес ветер	Тралл
+6567	Защитник Орды	Тралл
+6568	Мастерица обмана	Рокаро
+6569	Иллюзии ока	Миранда Колдунья
+6570	Огнебор	Миранда Колдунья
+6582	Черепа: Провидец	Огнебор
+6583	Черепа: Сомнус	Огнебор
+6584	Черепа: Хроналис	Огнебор
+6585	Черепа: Акстроз	Огнебор
+6601	Вознесение	Огнебор
+6602	Кровь могучего черного дракона	Рокаро
 6626	Воинство зла	Мириам Лунная Певица
 6627	Испытание знаний	Брауг Тусклый Дух
 6642	Покровительство братства, черное железо	Локтос Зловещий Торговец
@@ -5994,6 +7190,9 @@ local packed = {
 6644	Покровительство братства, ядро лавы	Локтос Зловещий Торговец
 6645	Покровительство братства, кожа Недр	Локтос Зловещий Торговец
 6646	Покровительство братства, кровь горы	Локтос Зловещий Торговец
+6804	Отравленная вода
+6805	Буря в пустыне	Герцог Гидраксис
+6821	Око Углевзора	Герцог Гидраксис
 6822	Огненные Недра	Герцог Гидраксис
 6823	Агент Гидраксиса	Герцог Гидраксис
 6824	Руки врага	Герцог Гидраксис
@@ -6035,11 +7234,23 @@ local packed = {
 7504	Святая Болонья: О чем не говорит Свет	Предмет, начинающий задание: Святая Болонья: О чем не говорит Свет
 7505	Ледяной шок и вы	Предмет, начинающий задание: "Ледяной шок и вы"
 7506	Изумрудный Сон	Предмет, начинающий задание: Изумрудный Сон
+7562	Мор'зул Вестник Крови
+7563	Ярость крови	Мор'зул Вестник Крови
+7564	Дикоглаз	Мор'зул Вестник Крови
 7581	Тюремные кандалы	Дайо Дряхлый
+7604	Заключение договора	Предмет, начинающий задание: Контракт Братства Тория
+7623	Лорд Гиблопуст	Горзиеки Дикоглаз
+7624	Улатек Предатель	Лорд Гиблопуст
+7625	Зоротианская звездная пыль	Лорд Гиблопуст
+7626	Колокол Детмуры	Мор'зул Вестник Крови
+7627	Колесо Черного Похода	Мор'зул Вестник Крови
+7628	Свеча Судного дня	Мор'зул Вестник Крови
 7629	Доставка беса	Горзиеки Дикоглаз
+7630	Арканит	Горзиеки Дикоглаз
 7631	Зоротианский конь погибели	Мор'зул Вестник Крови
 7632	Древний лист	Предмет, начинающий задание: Древний окаменелый древесный лист
 7637	Жертва необходима	Лорд Грейсон Тенелом
+7638	Лорд Грейсон Тенелом	Даториан Ралл
 7639	Демонстрация истинного правосудия	Верховный жрец Рохан
 7640	Изгнание призраков из Долины Ужаса	Лорд Грейсон Тенелом
 7641	Работа Гриманда Элмора	Лорд Грейсон Тенелом
@@ -6049,7 +7260,11 @@ local packed = {
 7646	Магический кристалл	Лорд Грейсон Тенелом
 7647	Суд и расплата	Лорд Грейсон Тенелом
 7648	Шедевр Гриманда	Гриманд Элмор
+7649	"Зачарованная ториевая броня", том I	Предмет, начинающий задание: Зачарованная ториевая броня
+7650	"Зачарованная ториевая броня", том II	Предмет, начинающий задание: Зачарованная ториевая броня
+7651	"Зачарованная ториевая броня", том III	Предмет, начинающий задание: Зачарованная ториевая броня
 7667	Существенная помощь	Сагорн Гривастый Странник
+7670	Лорд Грейсон Тенелом	Брандар Железный Молот
 7703	Неоконченное дело Гордоков	Капитан Давигром
 7761	Распоряжения Ренда Чернорука	Предмет, начинающий задание: Приказ Чернорука
 7848	Сродство с недрами	Лотос Хранитель Портала
@@ -6164,6 +7379,8 @@ local packed = {
 8414	Борьба со злом	Командир Ашлам Отважный Кулак
 8416	Бездействующие камни Плети	Верховный жрец Тель'данис
 8418	Создание камня силы	Командир Ашлам Отважный Кулак
+8419	Просьба беса
+8420	Пробирает!	Бесенок
 8421	Бросовый материал	Бесенок
 8422	Тролли Пера	Бесенок
 8423	Воинское испытание	Павший герой Орды
@@ -6262,14 +7479,62 @@ local packed = {
 8791	Повергнутый Оссириан	Предмет, начинающий задание: Голова Оссириана Неуязвимого
 8801	Наследие К'Туна	Предмет, начинающий задание: Око К'Туна
 8802	Спаситель Калимдора	Калестраз
+8905	Серьезное предложение	Делиана
+8906	Серьезное предложение	Делиана
+8907	Серьезное предложение	Делиана
+8908	Серьезное предложение	Делиана
+8909	Серьезное предложение	Делиана
+8910	Серьезное предложение	Делиана
+8911	Серьезное предложение	Делиана
+8912	Серьезное предложение	Делиана
+8913	Серьезное предложение	Моквар
+8914	Серьезное предложение	Моквар
+8915	Серьезное предложение	Моквар
+8916	Серьезное предложение	Моквар
+8917	Серьезное предложение	Моквар
+8918	Серьезное предложение	Моквар
+8919	Серьезное предложение	Моквар
+8920	Серьезное предложение	Моквар
+8921	Эктоплазматический дистиллятор	Мукс Маноскреб
+8922	Сверхъестественное устройство	Делиана
+8923	Сверхъестественное устройство	Моквар
+8924	В поисках эктоплазмы	Мукс Маноскреб
+8925	Портативный источник энергии	Мукс Маноскреб
+8926	Справедливое вознаграждение	Делиана
+8927	Справедливое вознаграждение	Моквар
+8928	Сомнительный торговец	Мукс Маноскреб
 8929	В поисках Антиона	Делиана
 8930	В поисках Антиона	Моквар
+8931	Справедливое вознаграждение	Делиана
+8932	Справедливое вознаграждение	Делиана
+8933	Справедливое вознаграждение	Делиана
+8934	Справедливое вознаграждение	Делиана
+8935	Справедливое вознаграждение	Делиана
+8936	Справедливое вознаграждение	Делиана
+8937	Справедливое вознаграждение	Делиана
+8938	Справедливое вознаграждение	Моквар
+8939	Справедливое вознаграждение	Моквар
+8940	Справедливое вознаграждение	Моквар
+8941	Справедливое вознаграждение	Моквар
+8942	Справедливое вознаграждение	Моквар
+8943	Справедливое вознаграждение	Моквар
+8944	Справедливое вознаграждение	Моквар
 8945	Просьба мертвеца	Антион Хармон
 8946	Доказательство жизни	Исида Хармон
 8947	Странная просьба Антиона	Антион Хармон
 8948	Старый приятель Антиона	Антион Хармон
 8949	Кровная месть Фарлина	Фалрин Садовник
 8950	Чары подстрекателя	Фалрин Садовник
+8951	Прощальные слова Антиона	Антион Хармон
+8952	Прощальные слова Антиона	Антион Хармон
+8953	Прощальные слова Антиона	Антион Хармон
+8954	Прощальные слова Антиона	Антион Хармон
+8955	Прощальные слова Антиона	Антион Хармон
+8956	Прощальные слова Антиона	Антион Хармон
+8957	Прощальные слова Антиона	Антион Хармон
+8958	Прощальные слова Антиона	Антион Хармон
+8959	Прощальные слова Антиона	Антион Хармон
+8960	Злосчастная доля Бодли	Делиана
 8961	Три властелина огня	Бодли
 8962	Важная составляющая заклинания	Бодли
 8963	Важная составляющая заклинания	Бодли
@@ -6280,6 +7545,8 @@ local packed = {
 8968	Левая часть амулета Лорда Вальтхалака	Бодли
 8969	Левая часть амулета Лорда Вальтхалака	Бодли
 8970	Я вижу в твоем будущем остров Алькац...	Бодли
+8977	Возвращение к Делиане	Мукс Маноскреб
+8978	Возвращение к Моквару	Мукс Маноскреб
 8985	Еще одна важная составляющая заклинания	Бодли
 8986	Еще одна важная составляющая заклинания	Бодли
 8987	Еще одна важная составляющая заклинания	Бодли
@@ -6288,8 +7555,19 @@ local packed = {
 8990	Правая часть амулета Лорда Вальтхалака	Бодли
 8991	Правая часть амулета Лорда Вальтхалака	Бодли
 8992	Правая часть амулета Лорда Вальтхалака	Бодли
+8994	Последние приготовления	Бодли
+8995	Mea Culpa, Лорд Вальтхалак	Бодли
+8996	Возвращение к Бодли	Дух Лорда Вальтхалака
 9015	Вызов	Фалрин Садовник
+9016	Прощальные слова Антиона	Антион Хармон
+9017	Прощальные слова Антиона	Антион Хармон
+9018	Прощальные слова Антиона	Антион Хармон
+9019	Прощальные слова Антиона	Антион Хармон
+9020	Прощальные слова Антиона	Антион Хармон
+9021	Прощальные слова Антиона	Антион Хармон
+9022	Прощальные слова Антиона	Антион Хармон
 9023	Идеальный яд	Дирк Громодрев
+9032	Злосчастная доля Бодли	Моквар
 9051	Испытание яда	Землепроходец Торва
 9052	Яд кровоцвета	Землепроходец Торва
 9053	Лучший ингредиент	Землепроходец Торва
@@ -6347,6 +7625,25 @@ local packed = {
 9840	Оценка ситуации	Верховный маг Альтур
 9843	Записи Кинны	Корен
 9844	Присутствие демонов	Верховный маг Альтур
+9868	Тотем Кардаша	Пленный маг'хар
+9888	Слабосильный владыка	Джорин Мертвый Глаз
+9889	Толстяка не убивать	Килрат
+9890	Успех!	Анкор Безжалостный
+9891	Потому что Килрат – трус	Килрат
+9906	Клинок вместо слов	Джорин Мертвый Глаз
+9907	Дерзкий набег	Джорин Мертвый Глаз
+9917	Не верь глазам своим	Охотница Бинтук
+9918	Только не в мою смену!	Охотница Бинтук
+9920	Мо'мор Разрушитель	Охотница Бинтук
+9921	Руины Пылающего Клинка	Мо'мор Разрушитель
+9922	Расселины Награнда	Мо'мор Разрушитель
+9927	Безжалостное коварство	Лантрезор Клинок
+9928	Военная хитрость	Лантрезор Клинок
+9931	Взаимная вежливость	Лантрезор Клинок
+9932	Вещественное доказательство	Лантрезор Клинок
+9934	Послание в Гарадар	Лантрезор Клинок
+9982	Его звали Алтруис...	Охотница Кима
+9983	Его звали Алтруис...	Сестра Целестина
 9991	Разведка	Алтруис Страдалец
 9999	Выиграть время	Алтруис Страдалец
 10001	Главный планировщик	Алтруис Страдалец
@@ -6360,11 +7657,14 @@ local packed = {
 10082	Покой предков	Мать Кашур
 10085	Навестить предков	Мать Кашур
 10091	Инструменты души	Шпион То'гун
+10094	Кодекс Крови	Боевой командир Мафуун
 10095	В самом сердце Лабиринта	Кодекс Крови
 10097	Брат против брата	Исфар
 10098	Наследство Терокка	Исфар
 10101	Когда говорят духи	Мать Кашур
 10102	Раскрытая тайна	К'уре
+10107	Дипломатическая миссия	Джорин Мертвый Глаз
+10108	Дипломатическая миссия	Мо'мор Разрушитель
 10120	Прибытие в Запределье	Генерал-лейтенант Орион
 10121	Истребить Пылающий Легион	Назгрел
 10123	Лощина Вспышки Скверны	Сержант Лободроб
@@ -6388,6 +7688,8 @@ local packed = {
 10256	Найти Хранителя Ключей	Верховный маг Варгот
 10257	Захват краеугольного камня	Верховный маг Варгот
 10262	Груда духов Астрала	Ловчий Пустоты Кай'джи
+10263	Содействие Консорциуму	Анахоретка Каржа
+10264	Содействие Консорциуму	Патрон шпионов Талодиен
 10265	Добыча артефакта для Консорциума	Ловчий Пустоты Кай'джи
 10266	Запрос о содействии	Ловчий Пустоты Кай'джи
 10267	Изъятие по праву	Гарудж
@@ -6409,6 +7711,7 @@ local packed = {
 10298	Герой драконьего племени	Са'ат
 10300	Восстановление посоха	Равандвир
 10301	Открыть Компендиум	Проекция верховного мага Варгота
+10458	Разъяренные бесы пламени и земли	Целитель земли Торлок
 10460	Посвящение в защитники	Соридорми
 10461	Посвящение в целители	Соридорми
 10462	Посвящение в герои	Соридорми
@@ -6425,19 +7728,72 @@ local packed = {
 10473	Договор целителя	Соридорми
 10474	Договор героя	Соридорми
 10475	Договор защитника	Соридорми
+10480	Разъяренные бесы воды	Целитель земли Торлок
+10481	Разъяренные бесы воздуха	Целитель земли Торлок
+10492	Серьезное предложение	Делиана
+10493	Серьезное предложение	Моквар
+10494	Справедливое вознаграждение	Делиана
+10495	Справедливое вознаграждение	Моквар
+10496	Прощальные слова Антиона	Антион Хармон
+10497	Прощальные слова Антиона	Антион Хармон
+10513	Оронок Горемычный	Целитель земли Торлок
+10514	Кем только я не был...	Оронок Горемычный
+10515	Усвоенный урок	Оронок Горемычный
+10519	Код Проклятия – правда и миф	Оронок Горемычный
+10521	Гром'тор, сын Оронока	Оронок Горемычный
+10522	Код Проклятия: Вклад Гром'тора	Гром'тор, сын Оронока
+10523	Код Проклятия: Первый Фрагмент	Гром'тор, сын Оронока
+10527	Ар'тор, сын Оронока	Оронок Горемычный
+10528	Тюрьма из демонических кристаллов	Ар'тор, сын Оронока
+10537	Лон'горон, лук Горемычного	Дух Ар'тора
+10540	Код Проклятия: Вклад Ар'тора	Дух Ар'тора
+10541	Код Проклятия – Второй фрагмент	Дух Ар'тора
+10546	Борак, сын Оронока	Оронок Горемычный
+10547	Выгодный обмен	Борак, сын Оронока
+10550	Пучок кровопийки	Тобиас Грязежор
+10568	Таблички Баа'ри	Анахоретка Сейла
+10570	Охота на Посла	Борак, сын Оронока
+10571	Старец Орону	Анахоретка Сейла
+10574	Осквернители из клана Пеплоустов	Анахоретка Сейла
+10575	Клеть Стражницы	Анахоретка Сейла
+10576	Уловки Призрачной Луны	Борак, сын Оронока
+10577	Чего Иллидан хочет, Иллидан получит...	Борак, сын Оронока
+10578	Код Проклятия – Вклад Борака	Борак, сын Оронока
+10579	Код Проклятия – Третий фрагмент	Борак, сын Оронока
+10587	Тренировочная площадка Карабора	Экзарх Онаала
 10588	Код Проклятия	Оронок Горемычный
 10590	Доказательство ненависти	Мелар Клинок Рассвета
 10592	Мудрость королевы банши	Мелар Клинок Рассвета
 10593	Древнее зло	Леди Сильвана Ветрокрылая
+10621	Осколок погибели Иллидари	Предмет, начинающий задание: Осколок погибели Иллидари
 10622	Доказательство верности	Санору
+10623	Осколок погибели Иллидари	Предмет, начинающий задание: Осколок погибели Иллидари
+10626	Сдать оружие!	Ординн Громовой Кулак
+10627	Сдать оружие!	Гроком Мертвый Глаз
 10628	Акама	Санору
+10637	Необходимая уловка	Экзарх Онаала
+10640	Алтруис	Экзарх Онаала
+10641	Против Легиона	Алтруис Страдалец
 10646	Ученик Иллидана	Алтруис Страдалец
 10649	Книга Имен Скверны	Алтруис Страдалец
+10662	Кузнец–отшельник	Ординн Громовой Кулак
+10663	Кузнец–отшельник	Гроком Мертвый Глаз
 10664	Дополнительные материалы	Дэвид Уэйн
 10665	Новинка из Механара	Дэвид Уэйн
 10666	Лексикон демоника	Дэвид Уэйн
 10667	Суглинок из Нижнего мира	Дэвид Уэйн
+10668	Против иллидари	Алтруис Страдалец
+10669	Вопреки всему	Алтруис Страдалец
 10670	Слеза Матери-Земли	Дэвид Уэйн
+10680	Рука Гул'дана	Целитель земли Софурус
+10681	Рука Гул'дана	Целитель земли Расщепленное копыто
+10683	Таблички Баа'ри	Чародей Тэлис
+10684	Старец Орону	Чародей Тэлис
+10685	Осквернители из клана Пеплоустов	Чародей Тэлис
+10686	Клеть Стражницы	Чародей Тэлис
+10687	Тренировочная площадка Карабора	Ларисса Солнцесвет
+10688	Необходимая уловка	Ларисса Солнцесвет
+10689	Алтруис	Ларисса Солнцесвет
 10704	Как проникнуть в Аркатрац	А'дал
 10705	Провидец Адало	Акама
 10706	Таинственное знамение	Адало
@@ -6455,6 +7811,7 @@ local packed = {
 10734	Путь Аметистового Ока	Верховный маг Лерида
 10735	Путь Аметистового Ока	Верховный маг Лерида
 10736	Путь Аметистового Ока	Верховный маг Лерида
+10737	Разрешение учителя
 10738	Достойное служение	Верховный маг Лерида
 10739	Достойное служение	Верховный маг Лерида
 10740	Достойное служение	Верховный маг Лерида
@@ -6565,6 +7922,8 @@ local packed = {
 11492	Страшный противник	Калесгос
 11499	Заказ: перстень-печатка принца Кель'таса	Торговец ветром Зарим
 11500	Разыскиваются: сестры Терзаний	Ловчий Пустоты Ма'дуун
+11691	Призовите Ахуна
+11696	Ахун явился!
 11900	Что показывают приборы?	Верховный маг Беринард
 11905	Отсрочка неизбежного	Верховный маг Беринард
 11910	Тайны Древних	Верховный маг Беринард
@@ -6573,9 +7932,11 @@ local packed = {
 11943	Магическая клетка	Релораз
 11946	Керистраза	Керистраза
 11951	Приманка	Керистраза
+11955	Ахун, Повелитель Холода
 11957	Смерть Сарагосе!	Керистраза
 11967	Сбор красных драконов	Керистраза
 11969	Сработавший капкан	Релораз
+11972	Осколки Ахуна	Предмет, начинающий задание: Осколки Ахуна
 11973	Пленница	Релораз
 11984	Захлопнуть клетку	Самир
 11989	Перемирие?	Дракуру
@@ -6586,6 +7947,8 @@ local packed = {
 12037	Спасательная операция	Мак Фирсен
 12042	Сердце древних	Проекция Дракуру
 12068	Голоса прошлого	Проекция Дракуру
+12208	Удачи в охоте за троллями!	Сержант Туркин
+12210	Сезон охоты на троллей!	Лейтенант Думонт
 12238	Очищение Драк'Тарона	Проекция Дракуру
 12484	Шашлык из Плети	Пригмон
 12507	Странная настойка	Предмет, начинающий задание: Странная настойка
@@ -6639,8 +8002,13 @@ local packed = {
 12983	Последняя из рода	Астрид Бьорнриттар
 12996	Тренировочный заезд	Астрид Бьорнриттар
 12997	В Яму!	Астрид Бьорнриттар
+13005	Клятва детей земли	Торим
 13009	Новое начало	Ньормельд
 13010	Кролмир, Молот Бурь	Торим
+13017	Предок Яртен	Предок Яртен
+13021	Предок Игашо	Предок Игашо
+13022	Предок Нурген	Предок Нурген
+13023	Предок Килиас	Предок Килиас
 13035	Прислужники Локена	Торим
 13047	Расплата	Торим
 13050	Веранус	Торим
@@ -6650,6 +8018,9 @@ local packed = {
 13062	Прощальный подарок Лок'лиры	Лок'лира Карга
 13063	Посмотрим, чего ты стоишь	Бриджана
 13064	Соперничество братьев	Торим
+13065	Предок Оханзи	Предок Оханзи
+13066	Предок Яруак	Предок Яруак
+13067	Предок Чоган'гада	Предок Чоган'гада
 13094	Ни стыда, ни совести	Библиотекарь Серра
 13095	Ни стыда, ни совести	Библиотекарь Серра
 13096	Гал'дара заплатит за все	Тол'мар
@@ -6710,6 +8081,7 @@ local packed = {
 14443	Потертая рукоять	Предмет, начинающий задание: Потертая рукоять
 14444	То, что знают драконы	Каладис Сияющее Копье
 14457	План Похитителей Солнца	Чародей Тибалин
+14488	Получите, распишитесь	Испытатель Феззен Клейстр
 20438	Подходящая маскировка	Чародей Тибалин
 20439	Встреча с магистром Хаторелем	Чародей Тибалин
 24428	Странное стечение обстоятельств	Предмет, начинающий задание: Голова Ониксии
@@ -6771,6 +8143,8 @@ local packed = {
 24749	Сила нечестивости	Верховный лорд Дарион Могрейн
 24756	Сила крови	Верховный лорд Дарион Могрейн
 24757	Сила льда	Верховный лорд Дарион Могрейн
+24792	Засланный шпион	Инспектор Кромс Гвоздезуб
+24793	Засланный шпион	Детектив Крямс Гвоздезуб
 24802	Гнев Короля-лича	Темный следопыт Лорален
 24815	Выбери свой путь	Орм Кающийся
 24819	Перемены в душе	Аронен
@@ -6984,9 +8358,19 @@ local packed = {
 3341		앤드류 브로넬
 3373		퀘스트 시작 아이템: 에라니쿠스의 정수
 3380		의술사 우제리
+3441		벨라로크 윈드블레이드
+3442		벨라로크 윈드블레이드
+3443		벨라로크 윈드블레이드
 3444		마본 리벳시커
+3445		안젤라스 문브리즈
 3446		마본 리벳시커
 3447		마본 리벳시커
+3452		벨라로크 윈드블레이드
+3453		벨라로크 윈드블레이드
+3454		벨라로크 윈드블레이드
+3462		벨라로크 윈드블레이드
+3463		수습기사 몰트레이크
+3481		검은용군단의 보물
 3520		예킨야
 3523		벨리스트라즈
 3525		벨리스트라즈
@@ -7006,6 +8390,7 @@ local packed = {
 4002		스랄
 4003		스랄
 4004		공주 모이라 브론즈비어드
+4022		키루스 테레펜터스
 4023		키루스 테레펜터스
 4024		키루스 테레펜터스
 4061		제사장 테오도라 뮬바다니아
@@ -7051,10 +8436,17 @@ local packed = {
 4726		팅키 스팀보일
 4729		키블러
 4734		팅키 스팀보일
+4735		팅키 스팀보일
 4742		밸란
 4743		밸란
+4764		마야라 브라이트윙
+4765		마야라 브라이트윙
+4766		백작 레밍턴 리지웰
+4768		어둠마법사 비비안 라그레이브
+4769		연금술사 진게
 4771		베티나 비글징크
 4787		예킨야
+4788		발굴조사단장 아이언부트
 4808		팅키 스팀보일
 4809		펠노크 스틸스프링
 4810		펠노크 스틸스프링
@@ -7062,6 +8454,9 @@ local packed = {
 4866		털보 존
 4867		와로쉬
 4903		장군 고어투스
+4907		펠노크 스틸스프링
+4941		장군 고어투스
+4974		스랄
 4981		렉스로트
 4982		비쥬
 4983		비쥬
@@ -7069,9 +8464,24 @@ local packed = {
 5002		비쥬
 5047		핀클 에인혼
 5063		말리퍼스의 상품목록
+5065		발굴조사단장 아이언부트
+5067		말리퍼스의 상품목록
+5068		말리퍼스의 상품목록
 5081		치안대장 맥스웰
+5089		퀘스트 시작 아이템: 사령관 드라키사스의 명령서
+5102		치안대장 맥스웰
+5103		인간 해골
 5122		아우리우스
+5124		말리퍼스 다크해머
 5125		아우리우스
+5126		로락스
+5127		로락스
+5160		아우비
+5161		헬레
+5162		헬레
+5164		제지바
+5166		무법의 시대 일람
+5167		무법의 시대 일람
 5212		베티나 비글징크
 5213		베티나 비글징크
 5214		스모키 라루
@@ -7102,6 +8512,9 @@ local packed = {
 5528		천둥발 크리그
 5529		베티나 비글징크
 5531		존경받는 리어니드 바돌로매
+5542		티리온 폴드링
+5543		티리온 폴드링
+5544		티리온 폴드링
 5582		퀘스트 시작 아이템: 생기 있는 용비늘
 5722		라하우로
 5723		라하우로
@@ -7117,6 +8530,7 @@ local packed = {
 5848		화가 렌프레이
 6021		관리인 알렌
 6022		나타노스 블라이트콜러
+6042		나타노스 블라이트콜러
 6133		나타노스 블라이트콜러
 6135		나타노스 블라이트콜러
 6163		나타노스 블라이트콜러
@@ -7125,6 +8539,17 @@ local packed = {
 6563		제네우 생크리
 6564		퀘스트 시작 아이템: 축축한 쪽지
 6565		제네우 생크리
+6566		스랄
+6567		스랄
+6568		로카로
+6569		노파 미란다
+6570		노파 미란다
+6582		엠버스트라이프
+6583		엠버스트라이프
+6584		엠버스트라이프
+6585		엠버스트라이프
+6601		엠버스트라이프
+6602		로카로
 6626		미리암 문싱어
 6627		브라우그 딤스피릿
 6642		로크토스 다크바게이너
@@ -7132,6 +8557,8 @@ local packed = {
 6644		로크토스 다크바게이너
 6645		로크토스 다크바게이너
 6646		로크토스 다크바게이너
+6805		군주 히드락시스
+6821		군주 히드락시스
 6822		군주 히드락시스
 6823		군주 히드락시스
 6824		군주 히드락시스
@@ -7173,11 +8600,22 @@ local packed = {
 7504		퀘스트 시작 아이템: 성스러운 볼로냐: 빛이 알려주지 않는 것들
 7505		퀘스트 시작 아이템: 냉기 충격과 주술
 7506		퀘스트 시작 아이템: 에메랄드의 꿈
+7563		모르줄 블러드브링어
+7564		모르줄 블러드브링어
 7581		노쇠한 다이오
+7604		퀘스트 시작 아이템: 토륨 대장조합 계약서
+7623		고르지키 와일드아이즈
+7624		군주 베인할로우
+7625		군주 베인할로우
+7626		모르줄 블러드브링어
+7627		모르줄 블러드브링어
+7628		모르줄 블러드브링어
 7629		고르지키 와일드아이즈
+7630		고르지키 와일드아이즈
 7631		모르줄 블러드브링어
 7632		퀘스트 시작 아이템: 단단한 고대의 잎사귀
 7637		그레이슨 섀도브레이커 경
+7638		두소리안 랄
 7639		대사제 로한
 7640		그레이슨 섀도브레이커 경
 7641		그레이슨 섀도브레이커 경
@@ -7187,7 +8625,11 @@ local packed = {
 7646		그레이슨 섀도브레이커 경
 7647		그레이슨 섀도브레이커 경
 7648		그리만트 엘모어
+7649		퀘스트 시작 아이템: 마력 깃든 토륨 갑옷
+7650		퀘스트 시작 아이템: 마력 깃든 토륨 갑옷
+7651		퀘스트 시작 아이템: 마력 깃든 토륨 갑옷
 7667		사고른 크레스트스트라이더
+7670		브란두르 아이언해머
 7703		대장 크롬크러쉬
 7761		퀘스트 시작 아이템: 블랙핸드의 명령서
 7848		로소스 리프트웨이커
@@ -7302,6 +8744,7 @@ local packed = {
 8414		사령관 아쉬람 발러피스트
 8416		대사제 텔다니스
 8418		사령관 아쉬람 발러피스트
+8420		임프시
 8421		임프시
 8422		임프시
 8423		호드 영웅의 넋
@@ -7400,14 +8843,62 @@ local packed = {
 8791		퀘스트 시작 아이템: 무적의 오시리안의 머리
 8801		퀘스트 시작 아이템: 쑨의 눈
 8802		캘레스트라즈
+8905		델리아나
+8906		델리아나
+8907		델리아나
+8908		델리아나
+8909		델리아나
+8910		델리아나
+8911		델리아나
+8912		델리아나
+8913		모크바르
+8914		모크바르
+8915		모크바르
+8916		모크바르
+8917		모크바르
+8918		모크바르
+8919		모크바르
+8920		모크바르
+8921		먹스 마나스크램블러
+8922		델리아나
+8923		모크바르
+8924		먹스 마나스크램블러
+8925		먹스 마나스크램블러
+8926		델리아나
+8927		모크바르
+8928		먹스 마나스크램블러
 8929		델리아나
 8930		모크바르
+8931		델리아나
+8932		델리아나
+8933		델리아나
+8934		델리아나
+8935		델리아나
+8936		델리아나
+8937		델리아나
+8938		모크바르
+8939		모크바르
+8940		모크바르
+8941		모크바르
+8942		모크바르
+8943		모크바르
+8944		모크바르
 8945		안시온 하몬
 8946		이시다 하몬
 8947		안시온 하몬
 8948		안시온 하몬
 8949		팔린 트리셰이퍼
 8950		팔린 트리셰이퍼
+8951		안시온 하몬
+8952		안시온 하몬
+8953		안시온 하몬
+8954		안시온 하몬
+8955		안시온 하몬
+8956		안시온 하몬
+8957		안시온 하몬
+8958		안시온 하몬
+8959		안시온 하몬
+8960		델리아나
 8961		보들리
 8962		보들리
 8963		보들리
@@ -7418,6 +8909,8 @@ local packed = {
 8968		보들리
 8969		보들리
 8970		보들리
+8977		먹스 마나스크램블러
+8978		먹스 마나스크램블러
 8985		보들리
 8986		보들리
 8987		보들리
@@ -7426,8 +8919,19 @@ local packed = {
 8990		보들리
 8991		보들리
 8992		보들리
+8994		보들리
+8995		보들리
+8996		군주 발타라크의 영혼
 9015		팔린 트리셰이퍼
+9016		안시온 하몬
+9017		안시온 하몬
+9018		안시온 하몬
+9019		안시온 하몬
+9020		안시온 하몬
+9021		안시온 하몬
+9022		안시온 하몬
 9023		더크 썬더우드
+9032		모크바르
 9051		토르와 패스파인더
 9052		토르와 패스파인더
 9053		토르와 패스파인더
@@ -7485,6 +8989,25 @@ local packed = {
 9840		대마법사 알투루스
 9843		코렌
 9844		대마법사 알투루스
+9868		마그하르 포로
+9888		요린 데드아이
+9889		킬라스
+9890		학살자 운코르
+9891		킬라스
+9906		요린 데드아이
+9907		요린 데드아이
+9917		여사냥꾼 빈투크
+9918		여사냥꾼 빈투크
+9920		여사냥꾼 빈투크
+9921		파괴자 모모르
+9922		파괴자 모모르
+9927		칼날의 란트레서
+9928		칼날의 란트레서
+9931		칼날의 란트레서
+9932		칼날의 란트레서
+9934		칼날의 란트레서
+9982		여사냥꾼 키마
+9983		간호사 켈레스틴
 9991		고뇌의 알트루이스
 9999		고뇌의 알트루이스
 10001		고뇌의 알트루이스
@@ -7498,11 +9021,14 @@ local packed = {
 10082		대모 카슈르
 10085		대모 카슈르
 10091		비밀요원 토군
+10094		야전사령관 마수드
 10095		피의 고서
 10097		이스파르
 10098		이스파르
 10101		대모 카슈르
 10102		크우레
+10107		요린 데드아이
+10108		파괴자 모모르
 10120		부사령관 오리온
 10121		나즈그렐
 10123		하사관 쉐터스컬
@@ -7526,6 +9052,8 @@ local packed = {
 10256		대마법사 바르고스
 10257		대마법사 바르고스
 10262		황천의 추적자 케이지
+10263		수도사 카르자
+10264		첩보단장 탈로디엔
 10265		황천의 추적자 케이지
 10266		황천의 추적자 케이지
 10267		가루즈
@@ -7547,6 +9075,7 @@ local packed = {
 10298		사트
 10300		라반드위르
 10301		대마법사 바르고스의 환영
+10458		대지의 치유사 토르록
 10460		소리도르미
 10461		소리도르미
 10462		소리도르미
@@ -7563,19 +9092,72 @@ local packed = {
 10473		소리도르미
 10474		소리도르미
 10475		소리도르미
+10480		대지의 치유사 토르록
+10481		대지의 치유사 토르록
+10492		델리아나
+10493		모크바르
+10494		델리아나
+10495		모크바르
+10496		안시온 하몬
+10497		안시온 하몬
+10513		대지의 치유사 토르록
+10514		비통의 오로노크
+10515		비통의 오로노크
+10519		비통의 오로노크
+10521		비통의 오로노크
+10522		오로노크의 아들 그롬토르
+10523		오로노크의 아들 그롬토르
+10527		비통의 오로노크
+10528		오로노크의 아들 알토르
+10537		알토르의 영혼
+10540		알토르의 영혼
+10541		알토르의 영혼
+10546		비통의 오로노크
+10547		오로노크의 아들 보라크
+10550		쓰레기 수집가 토비아스
+10568		수도사 케일라
+10570		오로노크의 아들 보라크
+10571		수도사 케일라
+10574		수도사 케일라
+10575		수도사 케일라
+10576		오로노크의 아들 보라크
+10577		오로노크의 아들 보라크
+10578		오로노크의 아들 보라크
+10579		오로노크의 아들 보라크
+10587		총독 오날라
 10588		비통의 오로노크
 10590		메라 돈블레이드
 10592		메라 돈블레이드
 10593		여군주 실바나스 윈드러너
+10621		퀘스트 시작 아이템: 일리다리 파멸의 파편
 10622		사노루
+10623		퀘스트 시작 아이템: 일리다리 파멸의 파편
+10626		오르딘 썬더피스트
+10627		그로콤 데스아이
 10628		사노루
+10637		총독 오날라
+10640		총독 오날라
+10641		고뇌의 알트루이스
 10646		고뇌의 알트루이스
 10649		고뇌의 알트루이스
+10662		오르딘 썬더피스트
+10663		그로콤 데스아이
 10664		다비드 웨인
 10665		다비드 웨인
 10666		다비드 웨인
 10667		다비드 웨인
+10668		고뇌의 알트루이스
+10669		고뇌의 알트루이스
 10670		다비드 웨인
+10680		대지의 치유사 소푸루스
+10681		대지의 치유사 스플린트후프
+10683		비전술사 텔리스
+10684		비전술사 텔리스
+10685		비전술사 텔리스
+10686		비전술사 텔리스
+10687		라리사 선스트라이크
+10688		라리사 선스트라이크
+10689		라리사 선스트라이크
 10704		아달
 10705		아카마
 10706		우달로
@@ -7714,6 +9296,7 @@ local packed = {
 11957		케리스트라자
 11967		케리스트라자
 11969		라엘로라즈
+11972		퀘스트 시작 아이템: 아훈의 파편
 11973		라엘로라즈
 11984		사미르
 11989		드라쿠루
@@ -7724,6 +9307,8 @@ local packed = {
 12037		맥 피어센
 12042		드라쿠루의 환영
 12068		드라쿠루의 환영
+12208		하사관 투르킨
+12210		부관 듀몬트
 12238		드라쿠루의 환영
 12484		프리그몬
 12507		퀘스트 시작 아이템: 기묘한 모조
@@ -7777,8 +9362,13 @@ local packed = {
 12983		아스트리드 비요른리타
 12996		아스트리드 비요른리타
 12997		아스트리드 비요른리타
+13005		토림
 13009		요르멜드
 13010		토림
+13017		장로 자르텐
+13021		장로 이가쇼
+13022		장로 누르겐
+13023		장로 키리아스
 13035		토림
 13047		토림
 13050		토림
@@ -7788,6 +9378,9 @@ local packed = {
 13062		마녀 로크리라
 13063		브리야나
 13064		토림
+13065		장로 오한지
+13066		장로 유라우크
+13067		장로 초간가다
 13094		사서 세라
 13095		사서 세라
 13096		톨마르
@@ -7848,6 +9441,7 @@ local packed = {
 14443		퀘스트 시작 아이템: 마모된 칼자루
 14444		칼라디스 브라이트스피어
 14457		신비술사 티발린
+14488		수사관 페젠 브래스택스
 20438		신비술사 티발린
 20439		신비술사 티발린
 24428		퀘스트 시작 아이템: 오닉시아의 머리
@@ -7909,6 +9503,8 @@ local packed = {
 24749		대영주 다리온 모그레인
 24756		대영주 다리온 모그레인
 24757		대영주 다리온 모그레인
+24792		수사반장 스닙 스내글볼트
+24793		명탐정 스냅 스내글볼트
 24802		어둠 순찰자 로랄렌
 24815		참회자 오르무스
 24819		아로넨
@@ -8122,9 +9718,19 @@ local packed = {
 3341	寒冰之王	安德鲁·布隆奈尔
 3373	伊兰尼库斯精华	任务起始物品：伊兰尼库斯精华
 3380	沉没的神庙	巫医尤克里
+3441	神圣的惩戒	威拉罗克·温布雷
+3442	无瑕之焰	威拉罗克·温布雷
+3443	铸造火炬杆	威拉罗克·温布雷
 3444	石环	玛尔冯·瑞文斯克
+3445	沉没的神庙	安吉拉斯·月风
 3446	深入神庙	玛尔冯·瑞文斯克
 3447	雕像群的秘密	玛尔冯·瑞文斯克
+3452	烈焰之盒	威拉罗克·温布雷
+3453	惩戒火炬	威拉罗克·温布雷
+3454	惩戒火炬	威拉罗克·温布雷
+3462	侍卫玛特拉克	威拉罗克·温布雷
+3463	烧掉它们！	侍卫玛特拉克
+3481	打开箱子…	黑龙的财宝
 3520	尖啸者的灵魂	叶基亚
 3523	剃刀高地的亡灵天灾	奔尼斯特拉兹
 3525	封印神像	奔尼斯特拉兹
@@ -8144,6 +9750,7 @@ local packed = {
 4002	东部王国	萨尔
 4003	拯救公主	萨尔
 4004	拯救公主？	铁炉堡公主茉艾拉·铜须
+4022	烈焰精华	塞勒斯·萨雷芬图斯
 4023	烈焰精华	塞勒斯·萨雷芬图斯
 4024	烈焰精华	塞勒斯·萨雷芬图斯
 4061	机器的崛起	塞朵拉·穆瓦丹尼
@@ -8189,10 +9796,17 @@ local packed = {
 4726	雏龙精华	丁奇·斯迪波尔
 4729	基布雷尔的特殊宠物	基布雷尔
 4734	冷冻龙蛋	丁奇·斯迪波尔
+4735	收集龙蛋	丁奇·斯迪波尔
 4742	晋升印章	维埃兰
 4743	晋升印章	维埃兰
+4764	末日扣环	玛亚拉·布莱特文
+4765	瑞治维尔的箱子	玛亚拉·布莱特文
+4766	玛亚拉·布莱特文	雷明顿·瑞治维尔伯爵
+4768	黑暗石板	暗法师薇薇安·拉格雷
+4769	薇薇安·拉格雷和黑暗石板	药剂师金格
 4771	黎明先锋	贝蒂娜·比格辛克
 4787	远古之卵	叶基亚
+4788	最后的石板	勘查员詹斯·铁靴
 4808	菲诺克	丁奇·斯迪波尔
 4809	冰风奇美拉角	菲诺克
 4810	返回丁奇身边	菲诺克
@@ -8200,6 +9814,9 @@ local packed = {
 4866	蛛后的乳汁	狼狈不堪的约翰
 4867	乌洛克	瓦罗什
 4903	高图斯的命令	军官高图斯
+4907	丁奇·斯迪波尔	菲诺克
+4941	伊崔格的智慧	军官高图斯
+4974	为部落而战！	萨尔
 4981	狡猾的比修	雷克斯洛特
 4982	比修的装置	比修
 4983	比修的侦察报告	比修
@@ -8207,9 +9824,24 @@ local packed = {
 5002	给麦克斯韦尔的消息	比修
 5047	芬克·恩霍尔，为您效劳！	芬克·恩霍尔
 5063	血色学者之帽	玛雷弗斯的目录
+5065	失落的摩沙鲁石板	勘查员詹斯·铁靴
+5067	阿卡纳护腿	玛雷弗斯的目录
+5068	嗜血胸甲	玛雷弗斯的目录
 5081	麦克斯韦尔的任务	麦克斯韦尔元帅
+5089	达基萨斯将军的命令	任务起始物品：达基萨斯将军的命令
+5102	达基萨斯将军之死	麦克斯韦尔元帅
+5103	火热的死亡	人类遗骸
 5122	信仰奖章	奥里克斯
+5124	炽热板甲护手	玛雷弗斯·暗锤
 5125	奥里克斯的清算	奥里克斯
+5126	罗拉克斯的故事	罗拉克斯
+5127	恶魔熔炉	罗拉克斯
+5160	监护者	奥比
+5161	蓝龙之怒	哈尔琳
+5162	蓝龙之怒	哈尔琳
+5164	游荡者目录	耶兹巴
+5166	多彩巨龙胸甲	游荡者目录
+5167	多彩挑战者腿甲	游荡者目录
 5212	血肉不会撒谎	贝蒂娜·比格辛克
 5213	活跃的探子	贝蒂娜·比格辛克
 5214	弗拉斯·希亚比	烟鬼拉鲁恩
@@ -8240,6 +9872,9 @@ local packed = {
 5528	戈多克好酒	践踏者克雷格
 5529	瘟疫之龙	贝蒂娜·比格辛克
 5531	贝蒂娜·比格辛克	莱尼德·巴萨罗梅
+5542	恶魔之犬	提里奥·弗丁
+5543	血染的天空	提里奥·弗丁
+5544	腐肉虫	提里奥·弗丁
 5582	健康的龙鳞	任务起始物品：健康的龙鳞
 5722	寻找背包	拉哈罗
 5723	试探敌人	拉哈罗
@@ -8255,6 +9890,7 @@ local packed = {
 5848	爱与家庭	画家瑞弗蕾
 6021	流亡者塞达尔	护理者奥林
 6022	杀戮的理由	纳萨诺斯·凋零者
+6042	讨厌的蝙蝠	纳萨诺斯·凋零者
 6133	游侠之王的命令	纳萨诺斯·凋零者
 6135	暗翼蝠	纳萨诺斯·凋零者
 6163	吞咽者拉姆斯登	纳萨诺斯·凋零者
@@ -8263,6 +9899,17 @@ local packed = {
 6563	阿库麦尔水晶	耶努萨克雷
 6564	上古之神的仆从	任务起始物品：潮湿的便笺
 6565	上古之神的仆从	耶努萨克雷
+6566	风吹来的消息	萨尔
+6567	部落的勇士	萨尔
+6568	幻术的欺诈	罗卡鲁
+6569	黑龙幻象	巫女麦兰达
+6570	埃博斯塔夫	巫女麦兰达
+6582	龙骨试炼，斯克利尔	埃博斯塔夫
+6583	龙骨试炼，索姆努斯	埃博斯塔夫
+6584	龙骨试炼，克鲁纳里斯	埃博斯塔夫
+6585	龙骨试炼，埃克托兹	埃博斯塔夫
+6601	晋升……	埃博斯塔夫
+6602	黑龙勇士之血	罗卡鲁
 6626	邪恶之地	麦雷姆·月歌
 6627	知识试炼	布劳格·幽魂
 6642	兄弟会的好感 - 黑铁矿石	罗克图斯·暗契
@@ -8270,6 +9917,9 @@ local packed = {
 6644	兄弟会的好感 - 熔岩之核	罗克图斯·暗契
 6645	兄弟会的好感 - 熔火犬皮	罗克图斯·暗契
 6646	兄弟会的好感 - 山脉之血	罗克图斯·暗契
+6804	被囚禁的水元素
+6805	雷暴和磐石	海达克西斯公爵
+6821	艾博希尔之眼	海达克西斯公爵
 6822	熔火之心	海达克西斯公爵
 6823	海达克西斯的使者	海达克西斯公爵
 6824	敌人之手	海达克西斯公爵
@@ -8311,11 +9961,23 @@ local packed = {
 7504	光明不会告诉你的事情	任务起始物品：光明不会告诉你的事情
 7505	你与冰霜震击	任务起始物品：你与冰霜震击
 7506	翡翠梦境……	任务起始物品：翡翠梦境
+7562	莫苏尔·召血者
+7563	血之狂暴	莫苏尔·召血者
+7564	戈瑟奇·邪眼	莫苏尔·召血者
 7581	监牢之链	衰老的戴奥
+7604	瑟银兄弟会契约	任务起始物品：瑟银兄弟会契约
+7623	魔王贝恩霍勒	戈瑟奇·邪眼
+7624	背叛者乌拉泰克	魔王贝恩霍勒
+7625	克索诺斯星尘	魔王贝恩霍勒
+7626	达斯莫拉之铃	莫苏尔·召血者
+7627	黑暗战车之轮	莫苏尔·召血者
+7628	末日蜡烛	莫苏尔·召血者
 7629	瓶中的小鬼	戈瑟奇·邪眼
+7630	奥金锭	戈瑟奇·邪眼
 7631	克索诺斯恐惧战马	莫苏尔·召血者
 7632	远古石叶	任务起始物品：远古石叶
 7637	牺牲精神	格雷森·沙东布瑞克公爵
+7638	格雷森·沙东布瑞克公爵	达索瑞恩·拉尔
 7639	圣骑士的审判	高阶牧师洛汉
 7640	恐惧谷的灵魂	格雷森·沙东布瑞克公爵
 7641	格瑞曼德·艾尔默	格雷森·沙东布瑞克公爵
@@ -8325,7 +9987,11 @@ local packed = {
 7646	预言水晶球	格雷森·沙东布瑞克公爵
 7647	审判和救赎	格雷森·沙东布瑞克公爵
 7648	艾尔默的手艺	格瑞曼德·艾尔默
+7649	魔化瑟银板甲：第一卷	任务起始物品：魔化瑟银板甲
+7650	魔化瑟银板甲：第二卷	任务起始物品：魔化瑟银板甲
+7651	魔化瑟银板甲第三卷	任务起始物品：魔化瑟银板甲
 7667	收集材料	萨格尼
+7670	格雷森·沙东布瑞克公爵	布兰度尔·铁锤
 7703	戈多克食人魔的事务	克罗卡斯
 7761	黑手的命令	任务起始物品：黑手的命令
 7848	熔火之心的传送门	洛索斯·天痕
@@ -8440,6 +10106,8 @@ local packed = {
 8414	驱散邪恶	指挥官阿什拉姆·瓦罗菲斯特
 8416	惰性天灾石	高阶牧师赛尔丹尼斯
 8418	铸造力量之石	指挥官阿什拉姆·瓦罗菲斯特
+8419	小鬼的要求
+8420	灼热的疼痛	伊普斯
 8421	奇怪的材料	伊普斯
 8422	巨魔的羽毛	伊普斯
 8423	战士的血脉	部落英雄的灵魂
@@ -8538,14 +10206,62 @@ local packed = {
 8791	奥斯里安之死	任务起始物品：无疤者奥斯里安的徽记
 8801	克苏恩的遗产	任务起始物品：克苏恩之眼
 8802	卡利姆多的救世主	凯雷斯特拉兹
+8905	热心的建议	德莉亚娜
+8906	热心的建议	德莉亚娜
+8907	热心的建议	德莉亚娜
+8908	热心的建议	德莉亚娜
+8909	热心的建议	德莉亚娜
+8910	热心的建议	德莉亚娜
+8911	诚挚的建议	德莉亚娜
+8912	热心的建议	德莉亚娜
+8913	热心的建议	莫克瓦尔
+8914	热心的建议	莫克瓦尔
+8915	热心的建议	莫克瓦尔
+8916	诚挚的建议	莫克瓦尔
+8917	热心的建议	莫克瓦尔
+8918	热心的建议	莫克瓦尔
+8919	热心的建议	莫克瓦尔
+8920	热心的建议	莫克瓦尔
+8921	灵质提纯器	穆克斯·玛纳斯卡波
+8922	超自然的设备	德莉亚娜
+8923	超自然的设备	莫克瓦尔
+8924	猎取灵质	穆克斯·玛纳斯卡波
+8925	便携的能量源	穆克斯·玛纳斯卡波
+8926	公平的补偿	德莉亚娜
+8927	公平的补偿	莫克瓦尔
+8928	小巧的商人	穆克斯·玛纳斯卡波
 8929	寻找安泰恩	德莉亚娜
 8930	寻找安泰恩	莫克瓦尔
+8931	小小的补偿	德莉亚娜
+8932	公平的补偿	德莉亚娜
+8933	小小的补偿	德莉亚娜
+8934	公平的补偿	德莉亚娜
+8935	小小的补偿	德莉亚娜
+8936	小小的补偿	德莉亚娜
+8937	公平的补偿	德莉亚娜
+8938	公平的补偿	莫克瓦尔
+8939	公平的补偿	莫克瓦尔
+8940	公平的补偿	莫克瓦尔
+8941	公平的补偿	莫克瓦尔
+8942	公平的补偿	莫克瓦尔
+8943	公平的补偿	莫克瓦尔
+8944	公平的补偿	莫克瓦尔
 8945	死人的请求	安泰恩·哈尔蒙
 8946	生命的证据	伊思达·哈尔蒙
 8947	安泰恩的奇怪请求	安泰恩·哈尔蒙
 8948	安泰恩的老朋友	安泰恩·哈尔蒙
 8949	法尔林的复仇	法尔林·树影
 8950	旗帜上的附魔	法尔林·树影
+8951	安希恩的离别感言	安泰恩·哈尔蒙
+8952	安希恩的离别感言	安泰恩·哈尔蒙
+8953	安希恩的离别感言	安泰恩·哈尔蒙
+8954	告别安泰恩	安泰恩·哈尔蒙
+8955	安希恩的离别感言	安泰恩·哈尔蒙
+8956	告别安泰恩	安泰恩·哈尔蒙
+8957	安希恩的离别感言	安泰恩·哈尔蒙
+8958	告别安泰恩	安泰恩·哈尔蒙
+8959	安希恩的离别感言	安泰恩·哈尔蒙
+8960	伯德雷的不幸	德莉亚娜
 8961	烈焰之王	伯德雷
 8962	重要的材料	伯德雷
 8963	重要的材料	伯德雷
@@ -8556,6 +10272,8 @@ local packed = {
 8968	瓦萨拉克护符的左半块	伯德雷
 8969	瓦塔拉克饰品的左瓣	伯德雷
 8970	奥卡兹岛在你前方……	伯德雷
+8977	向德莉亚娜回复	穆克斯·玛纳斯卡波
+8978	回到莫克瓦那里	穆克斯·玛纳斯卡波
 8985	更多重要的材料	伯德雷
 8986	更多重要的材料	伯德雷
 8987	更多重要的材料	伯德雷
@@ -8564,8 +10282,19 @@ local packed = {
 8990	瓦塔拉克饰品的右瓣	伯德雷
 8991	瓦塔拉克饰品的右瓣	伯德雷
 8992	瓦萨拉克护符的右半块	伯德雷
+8994	最后的准备	伯德雷
+8995	瓦塔拉克公爵	伯德雷
+8996	回到布德利那里	瓦塔拉克公爵之魂
 9015	挑战	法尔林·树影
+9016	安希恩的离别感言	安泰恩·哈尔蒙
+9017	安希恩的离别感言	安泰恩·哈尔蒙
+9018	安希恩的离别感言	安泰恩·哈尔蒙
+9019	告别安泰恩	安泰恩·哈尔蒙
+9020	安希恩的离别感言	安泰恩·哈尔蒙
+9021	安希恩的离别感言	安泰恩·哈尔蒙
+9022	安希恩的离别感言	安泰恩·哈尔蒙
 9023	完美的毒药	德尔克·雷木
+9032	布德利不幸的命运	莫克瓦尔
 9051	毒性测试	托尔瓦·寻路者
 9052	血瓣毒药	托尔瓦·寻路者
 9053	更好的材料	托尔瓦·寻路者
@@ -8623,6 +10352,25 @@ local packed = {
 9840	评估事态	大法师奥图鲁斯
 9843	金娜的日记	库雷恩
 9844	恶魔的气息	大法师奥图鲁斯
+9868	卡达什图腾	玛格汉俘虏
+9888	落魄的领袖	约林·死眼
+9889	别杀那个胖家伙！	吉尔拉斯
+9890	成功了！	无情的安克尔
+9891	吉尔拉斯这个懦夫！	吉尔拉斯
+9906	粗暴的信号	约林·死眼
+9907	大胆的攻势	约林·死眼
+9917	是我眼花了？	女猎手彬图克
+9918	这是我的地盘！	女猎手彬图克
+9920	击碎者姆摩尔	女猎手彬图克
+9921	火刃废墟	击碎者姆摩尔
+9922	纳格兰的峡谷	击碎者姆摩尔
+9927	无情的计谋	兰特瑞索·火刃
+9928	欺诈所需的军备	兰特瑞索·火刃
+9931	以牙还牙	兰特瑞索·火刃
+9932	尸证	兰特瑞索·火刃
+9934	回到加拉达尔	兰特瑞索·火刃
+9982	他叫奥图里斯……	女猎手琪玛
+9983	他叫奥图里斯……	塞雷斯蒂
 9991	侦查大地	受难者奥图里斯
 9999	争取时间	受难者奥图里斯
 10001	主规划师	受难者奥图里斯
@@ -8636,11 +10384,14 @@ local packed = {
 10082	激动的灵魂	卡舒尔宗母
 10085	拜访先祖之魂	卡舒尔宗母
 10091	灵魂装置	间谍托古恩
+10094	鲜血法典	战地指挥官玛弗恩
 10095	深入迷宫	鲜血法典
 10097	兄弟反目	伊斯法尔
 10098	泰罗克的传说	伊斯法尔
 10101	灵魂之语	卡舒尔宗母
 10102	谜底揭晓	克乌雷
+10107	外交手段	约林·死眼
+10108	外交手段	击碎者姆摩尔
 10120	抵达外域	沃雷恩中将
 10121	消灭燃烧军团	纳兹格雷尔
 10123	魔火峡谷	斯古尔·碎颅者中士
@@ -8664,6 +10415,8 @@ local packed = {
 10256	钥匙的主人	大法师瓦格斯
 10257	夺回钥石	大法师瓦格斯
 10262	叛徒的徽记	虚空猎手卡尔伊
+10263	协助星界财团	学者卡尔亚
+10264	协助星界财团	间谍大师萨罗迪恩
 10265	星界财团的水晶	虚空猎手卡尔伊
 10266	寻求帮助	虚空猎手卡尔伊
 10267	贸易终结	加鲁斯
@@ -8685,6 +10438,7 @@ local packed = {
 10298	龙族的英雄	萨艾特
 10300	修复法杖	拉文德维尔
 10301	魔法纲要的防护	大法师瓦格斯的影像
+10458	愤怒的火灵和地灵	大地治愈者托洛克
 10460	防御者的契约	索莉多米
 10461	治愈者的契约	索莉多米
 10462	勇士的契约	索莉多米
@@ -8701,19 +10455,72 @@ local packed = {
 10473	治愈者的盟约	索莉多米
 10474	勇士的盟约	索莉多米
 10475	防御者的盟约	索莉多米
+10480	愤怒的水灵	大地治愈者托洛克
+10481	愤怒的气灵	大地治愈者托洛克
+10492	热心的建议	德莉亚娜
+10493	热心的建议	莫克瓦尔
+10494	小小的补偿	德莉亚娜
+10495	小小的补偿	莫克瓦尔
+10496	告别安泰恩	安泰恩·哈尔蒙
+10497	告别安泰恩	安泰恩·哈尔蒙
+10513	欧鲁诺克·裂心	大地治愈者托洛克
+10514	历经沧桑……	欧鲁诺克-裂心
+10515	严厉的教训	欧鲁诺克-裂心
+10519	诅咒密码 - 真相和历史	欧鲁诺克-裂心
+10521	格洛姆托，欧鲁诺克之子	欧鲁诺克-裂心
+10522	诅咒密码 - 格洛姆托的命令	格洛姆托，欧鲁诺克之子
+10523	诅咒密码 - 第一块碎片	格洛姆托，欧鲁诺克之子
+10527	阿托尔，欧鲁诺克之子	欧鲁诺克-裂心
+10528	恶魔的水晶牢笼	阿托尔，欧鲁诺克之子
+10537	洛恩戈鲁，裂心之弓	阿托尔的灵魂
+10540	诅咒密码 - 阿托尔的命令	阿托尔的灵魂
+10541	诅咒密码 - 第二块碎片	阿托尔的灵魂
+10546	伯拉克，欧鲁诺克之子	欧鲁诺克-裂心
+10547	血蓟交易……	伯拉克，欧鲁诺克之子
+10550	一捆血蓟	暴食者托比亚斯
+10568	巴尔里石板	学者希拉
+10570	血蓟瘾君子	伯拉克，欧鲁诺克之子
+10571	长者奥洛努	学者希拉
+10574	灰舌腐蚀者	学者希拉
+10575	守望者的牢笼	学者希拉
+10576	影月谷的乔装者	伯拉克，欧鲁诺克之子
+10577	伊利丹的信使……	伯拉克，欧鲁诺克之子
+10578	诅咒密码 - 伯拉克的命令	伯拉克，欧鲁诺克之子
+10579	诅咒密码 - 第三块碎片	伯拉克，欧鲁诺克之子
+10587	卡拉波训练场	大主教欧纳拉
 10588	诅咒密码	欧鲁诺克-裂心
 10590	仇恨的证明	麦拉·黎明之刃
 10592	女妖之王的智慧	麦拉·黎明之刃
 10593	远古的邪恶	希尔瓦娜斯·风行者
+10621	伊利达雷斩除碎片	任务起始物品：伊利达雷斩除碎片
 10622	忠诚的证明	萨诺鲁
+10623	伊利达雷斩除碎片	任务起始物品：伊利达雷斩除碎片
+10626	夺取武器	奥丁·雷拳
+10627	夺取武器	格罗克姆·死眼
 10628	阿卡玛	萨诺鲁
+10637	必要的混乱	大主教欧纳拉
+10640	奥图里斯	大主教欧纳拉
+10641	对抗军团	受难者奥图里斯
 10646	伊利丹的学生	受难者奥图里斯
 10649	恶魔名册	受难者奥图里斯
+10662	隐居的铁匠	奥丁·雷拳
+10663	隐居的铁匠	格罗克姆·死眼
 10664	其它的材料	戴维·韦恩
 10665	能源舰的热源	戴维·韦恩
 10666	魔语辞典	戴维·韦恩
 10667	地下的土壤	戴维·韦恩
+10668	对抗伊利丹	受难者奥图里斯
+10669	扫除馀孽	受难者奥图里斯
 10670	大地之母的眼泪	戴维·韦恩
+10680	古尔丹之手	大地治愈者索弗鲁斯
+10681	古尔丹之手	大地治愈者斯普林·裂蹄
+10683	巴尔里石板	奥术师塞里斯
+10684	长者奥洛努	奥术师塞里斯
+10685	灰舌腐蚀者	奥术师塞里斯
+10686	守望者的牢笼	奥术师塞里斯
+10687	卡拉波训练场	拉瑞萨·射日者
+10688	必要的混乱	拉瑞萨·射日者
+10689	奥图里斯	拉瑞萨·射日者
 10704	如何杀入禁魔监狱	阿达尔
 10705	先知乌达鲁	阿卡玛
 10706	神秘的征兆	乌达鲁
@@ -8731,6 +10538,7 @@ local packed = {
 10734	紫罗兰之路	大法师蕾尔达
 10735	紫罗兰之路	大法师蕾尔达
 10736	紫罗兰之路	大法师蕾尔达
+10737	大师之触
 10738	卓越的贡献	大法师蕾尔达
 10739	卓越的贡献	大法师蕾尔达
 10740	卓越的贡献	大法师蕾尔达
@@ -8841,6 +10649,8 @@ local packed = {
 11492	大难不死	卡雷苟斯
 11499	悬赏：凯尔萨斯王子的徽记之戒	商人扎雷姆
 11500	悬赏：痛苦妖女	虚空猎手玛哈杜恩
+11691	召唤埃霍恩
+11696	埃霍恩就在这里！
 11900	监测数据	大法师伯林纳德
 11905	延缓灾难	大法师伯林纳德
 11910	古树的秘密	大法师伯林纳德
@@ -8849,9 +10659,11 @@ local packed = {
 11943	牢笼	莱洛拉斯
 11946	克莉斯塔萨	克莉斯塔萨
 11951	诱饵	克莉斯塔萨
+11955	冰霜之王埃霍恩
 11957	莎拉苟萨的末日	克莉斯塔萨
 11967	集结红龙	克莉斯塔萨
 11969	触动陷阱	莱洛拉斯
+11972	埃霍恩的碎片	任务起始物品：埃霍恩的碎片
 11973	战争的囚徒	莱洛拉斯
 11984	抓巨魔	萨米尔
 11989	停战？	达库鲁
@@ -8862,6 +10674,8 @@ local packed = {
 12037	搜寻和营救	马克·菲尔森
 12042	古树精华宝石	达库鲁的影像
 12068	灰尘之声	达库鲁的影像
+12208	狩猎巨魔	苏尔肯中士
+12210	狩猎巨魔的季节！	杜蒙特中尉
 12238	净化达克萨隆	达库鲁的影像
 12484	清理天灾	普雷蒙
 12507	奇怪的魔精	任务起始物品：奇怪的魔精
@@ -8915,8 +10729,13 @@ local packed = {
 12983	最后的母熊	艾丝崔·约利塔尔
 12996	热身赛	艾丝崔·约利塔尔
 12997	进入利齿之坑	艾丝崔·约利塔尔
+13005	土灵的誓言	托里姆
 13009	新的开始	亚米尔德
 13010	科洛米尔，风暴之锤	托里姆
+13017	长者亚尔特恩	长者亚尔特恩
+13021	长者伊加苏	长者伊加苏
+13022	长者努尔根	长者努尔根
+13023	长者基里亚斯	长者基里亚斯
 13035	洛肯的副官	托里姆
 13047	清算之战	托里姆
 13050	维拉努斯	托里姆
@@ -8926,6 +10745,9 @@ local packed = {
 13062	洛莉拉的离别赠礼	女巫洛莉拉
 13063	证明价值	布莉亚娜
 13064	骨肉相残	托里姆
+13065	长者奥哈齐	长者奥哈齐
+13066	长者尤拉克	长者尤拉克
+13067	长者库甘达加	长者库甘达加
 13094	他们丝毫不感到羞愧吗？	图书馆员塞尔拉
 13095	他们丝毫不感到羞愧吗？	图书馆员塞尔拉
 13096	迦尔达拉之死	托玛尔
@@ -8986,6 +10808,7 @@ local packed = {
 14443	残破的剑柄	任务起始物品：残破的剑柄
 14444	巨龙所知道的	卡莱迪斯·亮矛
 14457	夺日者的计划	奥术师泰拜林
+14488	递送传票	调查员费岑·布莱斯塔克
 20438	适当的伪装	奥术师泰拜林
 20439	与魔导师会面	奥术师泰拜林
 24428	诡秘的事件	任务起始物品：奥妮克希亚的头颅
@@ -9047,6 +10870,8 @@ local packed = {
 24749	注入邪恶	大领主达里安·莫格莱尼
 24756	鲜血灌注	大领主达里安·莫格莱尼
 24757	冰霜灌注	大领主达里安·莫格莱尼
+24792	打入内部	探员斯尼普·滑栓
+24793	打入内部	侦探斯奈普·滑栓
 24802	巫妖王之怒	黑暗游侠萝拉兰
 24815	道路的选择	忏悔者欧姆斯
 24819	心灵的改变	艾隆尼
@@ -9260,9 +11085,19 @@ local packed = {
 3341	寒冰之王	安德魯·布隆奈爾
 3373	伊蘭尼庫斯精華	任務起始物品：伊蘭尼庫斯精華
 3380	沉沒的神廟	巫醫尤克里
+3441	神聖的懲戒	維拉若克‧溫布雷
+3442	無瑕之焰	維拉若克‧溫布雷
+3443	鑄造火炬杆	維拉若克‧溫布雷
 3444	石環	瑪爾馮·瑞文斯克
+3445	沉沒的神廟	安吉拉斯·月風
 3446	深入神廟	瑪爾馮·瑞文斯克
 3447	雕像群的秘密	瑪爾馮·瑞文斯克
+3452	烈焰之盒	維拉若克‧溫布雷
+3453	懲戒火炬	維拉若克‧溫布雷
+3454	懲戒火炬	維拉若克‧溫布雷
+3462	侍衛瑪特拉克	維拉若克‧溫布雷
+3463	燒掉它們！	侍衛瑪特拉克
+3481	打開箱子…	黑龍軍團的財寶
 3520	尖嘯者的靈魂	葉基亞
 3523	剃刀高地的亡靈天災	貝尼斯特拉茲
 3525	封印神像	貝尼斯特拉茲
@@ -9282,6 +11117,7 @@ local packed = {
 4002	東部王國	索爾
 4003	拯救公主	索爾
 4004	拯救公主？	茉艾拉·銅鬚公主
+4022	烈焰精華	塞勒斯·薩雷芬圖斯
 4023	烈焰精華	塞勒斯·薩雷芬圖斯
 4024	烈焰精華	塞勒斯·薩雷芬圖斯
 4061	機器的崛起	祭師塞朵拉·穆瓦丹尼
@@ -9327,10 +11163,17 @@ local packed = {
 4726	雛龍精華	丁奇·斯迪波爾
 4729	基佈雷爾的特殊寵物	基布雷爾
 4734	冷凍龍蛋	丁奇·斯迪波爾
+4735	收集龍蛋	丁奇·斯迪波爾
 4742	晉升印章	維埃蘭
 4743	晉升印章	維埃蘭
+4764	末日扣環	瑪亞拉·布萊特文
+4765	瑞治維爾的箱子	瑪亞拉·布萊特文
+4766	瑪亞拉·布萊特文	雷明頓·瑞治維爾伯爵
+4768	黑暗石板	暗影法師薇薇安·拉格雷
+4769	薇薇安·拉格雷和黑暗石板	藥劑師金格
 4771	黎明先鋒	貝蒂娜·比格辛克
 4787	遠古之卵	葉基亞
+4788	最後的石板	勘察員鐵靴
 4808	菲諾克	丁奇·斯迪波爾
 4809	冰風奇美拉角	菲諾克
 4810	返回丁奇身邊	菲諾克
@@ -9338,6 +11181,9 @@ local packed = {
 4866	蛛後的乳汁	狼狽不堪的約翰
 4867	烏洛克	瓦羅什
 4903	高圖斯的命令	督軍高圖斯
+4907	丁奇·斯迪波爾	菲諾克
+4941	伊崔格的智慧	督軍高圖斯
+4974	為部落而戰！	索爾
 4981	狡猾的比修	雷克斯洛特
 4982	比修的裝置	比修
 4983	比修的偵察報告	比修
@@ -9345,9 +11191,24 @@ local packed = {
 5002	給麥克斯韋爾的消息	比修
 5047	芬克·恩霍爾，為您效勞！	芬克·恩霍爾
 5063	血色學者之帽	瑪雷弗斯的目錄
+5065	失落的摩沙魯石板	勘察員鐵靴
+5067	阿卡納護腿	瑪雷弗斯的目錄
+5068	嗜血胸甲	瑪雷弗斯的目錄
 5081	麥克斯韋爾的任務	麥克斯韋爾元帥
+5089	達基薩斯將軍的命令	任務起始物品：達基薩斯將軍的命令
+5102	達基薩斯將軍之死	麥克斯韋爾元帥
+5103	火熱的死亡	人類遺骸
 5122	信仰獎章	奧里克斯
+5124	熾熱板甲護手	瑪雷弗斯·暗錘
 5125	奧裡克斯的清算	奧里克斯
+5126	羅拉克斯的故事	羅拉克斯
+5127	惡魔熔爐	羅拉克斯
+5160	監護者	奧比
+5161	藍龍之怒	哈爾琳
+5162	藍龍之怒	哈爾琳
+5164	遊蕩者目錄	耶茲巴
+5166	多彩巨龍胸甲	遊蕩者目錄
+5167	多彩挑戰者腿甲	遊蕩者目錄
 5212	血肉不會撒謊	貝蒂娜·比格辛克
 5213	活躍的探子	貝蒂娜·比格辛克
 5214	弗拉斯·希亞比	煙鬼拉魯恩
@@ -9378,6 +11239,9 @@ local packed = {
 5528	戈多克好酒	踐踏者克雷格
 5529	瘟疫之龍	貝蒂娜·比格辛克
 5531	貝蒂娜·比格辛克	可敬的萊尼德·巴薩羅梅
+5542	惡魔之犬	提里恩·弗丁
+5543	血染的天空	提里恩·弗丁
+5544	腐肉蟲	提里恩·弗丁
 5582	健康的龍鱗	任務起始物品：健康的龍鱗
 5722	尋找背包	拉哈羅
 5723	試探敵人	拉哈羅
@@ -9393,6 +11257,7 @@ local packed = {
 5848	愛與家庭	畫家瑞弗蕾
 6021	『流亡者』塞達爾	護理者奧林
 6022	殺戮的理由	納薩諾斯·凋零者
+6042	討厭的蝙蝠	納薩諾斯·凋零者
 6133	遊俠之王的命令	納薩諾斯·凋零者
 6135	暗翼蝠	納薩諾斯·凋零者
 6163	吞咽者拉姆斯登	納薩諾斯·凋零者
@@ -9401,6 +11266,17 @@ local packed = {
 6563	阿庫麥爾水晶	耶努薩克雷
 6564	上古之神的僕從	任務起始物品：潮濕的便箋
 6565	上古之神的僕從	耶努薩克雷
+6566	風吹來的消息	索爾
+6567	部落的勇士	索爾
+6568	幻術的欺詐	羅卡洛
+6569	黑龍幻象	巫女米蘭達
+6570	埃博斯塔夫	巫女米蘭達
+6582	龍骨試煉，斯克利爾	艾博斯塔夫
+6583	龍骨試煉，索姆努斯	艾博斯塔夫
+6584	龍骨試煉，克魯納裡斯	艾博斯塔夫
+6585	龍骨試煉，埃克托茲	艾博斯塔夫
+6601	晉升……	艾博斯塔夫
+6602	黑龍勇士之血	羅卡洛
 6626	邪惡之地	麥雷姆·月歌
 6627	知識試煉	布勞格·幽魂
 6642	兄弟會的好感 - 黑鐵礦石	羅克圖斯·暗契
@@ -9408,6 +11284,9 @@ local packed = {
 6644	兄弟會的好感 - 熔岩之核	羅克圖斯·暗契
 6645	兄弟會的好感 - 熔火犬皮	羅克圖斯·暗契
 6646	兄弟會的好感 - 山脈之血	羅克圖斯·暗契
+6804	被囚禁的水元素
+6805	雷暴和磐石	海達克西斯公爵
+6821	艾博希爾之眼	海達克西斯公爵
 6822	熔火之心	海達克西斯公爵
 6823	海達克西斯的使者	海達克西斯公爵
 6824	敵人之手	海達克西斯公爵
@@ -9449,11 +11328,23 @@ local packed = {
 7504	光明不會告訴你的事情	任務起始物品：光明不會告訴你的事情
 7505	你與冰霜震擊	任務起始物品：你與冰霜震擊
 7506	翡翠夢境……	任務起始物品：翡翠夢境
+7562	莫蘇爾·召血者
+7563	血之狂暴	莫蘇爾·召血者
+7564	戈瑟奇·邪眼	莫蘇爾·召血者
 7581	監牢之鏈	衰老的戴奧
+7604	瑟銀兄弟會契約	任務起始物品：瑟銀兄弟會契約
+7623	魔王貝恩霍勒	戈瑟奇·邪眼
+7624	背叛者烏拉泰克	貝恩霍勒領主
+7625	克索諾斯星塵	貝恩霍勒領主
+7626	達斯莫拉之鈴	莫蘇爾·召血者
+7627	黑暗戰車之輪	莫蘇爾·召血者
+7628	末日蠟燭	莫蘇爾·召血者
 7629	瓶中的小鬼	戈瑟奇·邪眼
+7630	奧金錠	戈瑟奇·邪眼
 7631	克索諾斯恐懼戰馬	莫蘇爾·召血者
 7632	遠古石葉	任務起始物品：遠古石葉
 7637	犧牲精神	格雷森·破影者領主
+7638	格雷森·沙東布瑞克公爵	達索瑞恩·拉爾
 7639	聖騎士的審判	高階牧師洛漢
 7640	恐懼穀的靈魂	格雷森·破影者領主
 7641	格瑞曼德·艾爾默	格雷森·破影者領主
@@ -9463,7 +11354,11 @@ local packed = {
 7646	預言水晶球	格雷森·破影者領主
 7647	審判和救贖	格雷森·破影者領主
 7648	艾爾默的手藝	格瑞曼德·艾爾默
+7649	魔化瑟銀板甲：第一卷	任務起始物品：附魔瑟銀鎧甲
+7650	魔化瑟銀板甲：第二卷	任務起始物品：附魔瑟銀鎧甲
+7651	魔化瑟銀板甲：第三卷	任務起始物品：附魔瑟銀鎧甲
 7667	收集材料	薩格尼
+7670	格雷森·沙東布瑞克公爵	布蘭度爾·鐵錘
 7703	戈多克食人魔的事務	克羅卡斯
 7761	黑手的命令	任務起始物品：黑手的命令
 7848	熔火之心的傳送門	洛索斯·天痕
@@ -9578,6 +11473,8 @@ local packed = {
 8414	驅散邪惡	指揮官阿胥拉姆·瓦羅菲斯特
 8416	惰性天災石	高階牧師賽爾鄧尼斯
 8418	鑄造力量之石	指揮官阿胥拉姆·瓦羅菲斯特
+8419	小鬼的要求
+8420	灼熱的疼痛	伊普斯
 8421	奇怪的材料	伊普斯
 8422	巨魔的羽毛	伊普斯
 8423	戰士的血脈	部落英雄的靈魂
@@ -9676,14 +11573,62 @@ local packed = {
 8791	奧斯裡安之死	任務起始物品：『無疤者』奧斯里安的頭顱
 8801	克蘇恩的遺產	任務起始物品：克蘇恩之眼
 8802	卡利姆多的救世主	凱雷斯特拉茲
+8905	熱心的建議	德莉娜
+8906	熱心的建議	德莉娜
+8907	熱心的建議	德莉娜
+8908	熱心的建議	德莉娜
+8909	熱心的建議	德莉娜
+8910	熱心的建議	德莉娜
+8911	熱心的建議	德莉娜
+8912	熱心的建議	德莉娜
+8913	熱心的建議	莫克瓦
+8914	熱心的建議	莫克瓦
+8915	熱心的建議	莫克瓦
+8916	熱心的建議	莫克瓦
+8917	熱心的建議	莫克瓦
+8918	熱心的建議	莫克瓦
+8919	熱心的建議	莫克瓦
+8920	熱心的建議	莫克瓦
+8921	靈質提純器	莫克斯·法力爭奪者
+8922	超自然的設備	德莉娜
+8923	超自然的設備	莫克瓦
+8924	獵取靈質	莫克斯·法力爭奪者
+8925	便攜的能量源	莫克斯·法力爭奪者
+8926	小小的補償	德莉娜
+8927	小小的補償	莫克瓦
+8928	小巧的商人	莫克斯·法力爭奪者
 8929	尋找安泰恩	德莉娜
 8930	尋找安泰恩	莫克瓦
+8931	小小的補償	德莉娜
+8932	小小的補償	德莉娜
+8933	小小的補償	德莉娜
+8934	小小的補償	德莉娜
+8935	小小的補償	德莉娜
+8936	小小的補償	德莉娜
+8937	小小的補償	德莉娜
+8938	小小的補償	莫克瓦
+8939	小小的補償	莫克瓦
+8940	小小的補償	莫克瓦
+8941	小小的補償	莫克瓦
+8942	小小的補償	莫克瓦
+8943	小小的補償	莫克瓦
+8944	小小的補償	莫克瓦
 8945	死人的請求	安希恩·哈莫
 8946	生命的證據	亞希達·哈莫
 8947	安泰恩的奇怪請求	安希恩·哈莫
 8948	安泰恩的老朋友	安希恩·哈莫
 8949	法爾林的復仇	法琳·樹形者
 8950	旗幟上的附魔	法琳·樹形者
+8951	告別安泰恩	安希恩·哈莫
+8952	告別安泰恩	安希恩·哈莫
+8953	告別安泰恩	安希恩·哈莫
+8954	告別安泰恩	安希恩·哈莫
+8955	告別安泰恩	安希恩·哈莫
+8956	告別安泰恩	安希恩·哈莫
+8957	告別安泰恩	安希恩·哈莫
+8958	告別安泰恩	安希恩·哈莫
+8959	告別安泰恩	安希恩·哈莫
+8960	伯德雷的不幸	德莉娜
 8961	烈焰之王	布德利
 8962	重要的材料	布德利
 8963	重要的材料	布德利
@@ -9694,6 +11639,8 @@ local packed = {
 8968	瓦塔拉克飾品的左瓣	布德利
 8969	瓦塔拉克飾品的左瓣	布德利
 8970	奧卡茲島在你前方……	布德利
+8977	向德莉亞娜回復	莫克斯·法力爭奪者
+8978	向莫克瓦爾回復	莫克斯·法力爭奪者
 8985	更多重要的材料	布德利
 8986	更多重要的材料	布德利
 8987	更多重要的材料	布德利
@@ -9702,8 +11649,19 @@ local packed = {
 8990	瓦塔拉克飾品的右瓣	布德利
 8991	瓦塔拉克飾品的右瓣	布德利
 8992	瓦塔拉克飾品的右瓣	布德利
+8994	最後的準備	布德利
+8995	瓦塔拉克公爵	布德利
+8996	向伯德雷回復	瓦薩拉克的靈魂
 9015	挑戰	法琳·樹形者
+9016	告別安泰恩	安希恩·哈莫
+9017	告別安泰恩	安希恩·哈莫
+9018	告別安泰恩	安希恩·哈莫
+9019	告別安泰恩	安希恩·哈莫
+9020	告別安泰恩	安希恩·哈莫
+9021	告別安泰恩	安希恩·哈莫
+9022	告別安泰恩	安希恩·哈莫
 9023	完美的毒藥	德爾克·雷木
+9032	伯德雷的不幸	莫克瓦
 9051	毒性測試	托爾瓦·尋路者
 9052	血瓣毒藥	托爾瓦·尋路者
 9053	更好的材料	托爾瓦·尋路者
@@ -9761,6 +11719,25 @@ local packed = {
 9840	評估狀況	大法師艾特羅斯
 9843	琪安娜的日誌	卡爾侖
 9844	惡魔存在	大法師艾特羅斯
+9868	卡達許圖騰	瑪格哈俘虜
+9888	無能的領導者	喬林·亡眼
+9889	別殺那個胖子	科伊瑞斯
+9890	成功!	無情的昂庫爾
+9891	科伊瑞斯是懦夫	科伊瑞斯
+9906	戰鬥的訊息	喬林·亡眼
+9907	大膽前進	喬林·亡眼
+9917	我眼花了嗎	女獵人班吐克
+9918	在我的看守下門都沒有!	女獵人班吐克
+9920	『破壞者』哞哞爾	女獵人班吐克
+9921	燃刃廢墟	『破壞者』哞哞爾
+9922	納葛蘭的雙子斷崖	『破壞者』哞哞爾
+9927	殘忍的狡猾	『劍刃』蘭崔索
+9928	欺騙的軍備	『劍刃』蘭崔索
+9931	回報	『劍刃』蘭崔索
+9932	證據的屍體	『劍刃』蘭崔索
+9934	給卡拉達爾的訊息	『劍刃』蘭崔索
+9982	他自稱奧翠司...	女獵人奇瑪
+9983	他自稱奧翠司...	女監護者瑟萊斯丁
 9991	調查土地	『受難者』奧翠司
 9999	爭取時間	『受難者』奧翠司
 10001	規劃大師	『受難者』奧翠司
@@ -9774,11 +11751,14 @@ local packed = {
 10082	焦慮的先祖們	卡修爾母親
 10085	拜訪先祖們	卡修爾母親
 10091	靈魂裝置	間諜·吐剛
+10094	鮮血法典	戰場元帥瑪赫范
 10095	深入迷宮	血之聖典
 10097	兄弟反目	伊斯法
 10098	泰羅克的傳說	伊斯法
 10101	當靈魂們說話時	卡修爾母親
 10102	秘密的揭露	庫爾
+10107	外交的衡量	喬林·亡眼
+10108	外交的衡量	『破壞者』哞哞爾
 10120	抵達外域	歐萊恩中將
 10121	徹底消滅燃燒軍團	納茲格雷爾
 10123	魔焰深谷	碎顱中士
@@ -9802,6 +11782,8 @@ local packed = {
 10256	找到鑰匙持有者	大法師瓦戈斯
 10257	取得拱心石	大法師瓦戈斯
 10262	一堆以太族	虛空行者凱澤
+10263	協助聯合團	隱士卡爾加
+10264	協助聯合團	間諜大師薩洛迪恩
 10265	聯合團水晶收集	虛空行者凱澤
 10266	要求幫助	虛空行者凱澤
 10267	合法的回收	加魯
@@ -9823,6 +11805,7 @@ local packed = {
 10298	世代的拯救者	塞特
 10300	重鑄法杖	羅樊德威
 10301	開啟手冊	大法師瓦戈斯的影像
+10458	火與大地的暴怒之靈	大地治癒者托爾洛克
 10460	防衛者的誓言	索芮朵蜜
 10461	治癒者的契約	索芮朵蜜
 10462	勇士的契約	索芮朵蜜
@@ -9839,19 +11822,72 @@ local packed = {
 10473	治療者的盟約	索芮朵蜜
 10474	勇士的盟約	索芮朵蜜
 10475	防衛者的盟約	索芮朵蜜
+10480	暴怒的水靈	大地治癒者托爾洛克
+10481	暴怒的風之靈	大地治癒者托爾洛克
+10492	熱心的建議	德莉娜
+10493	熱心的建議	莫克瓦
+10494	小小的補償	德莉娜
+10495	小小的補償	莫克瓦
+10496	告別安泰恩	安希恩·哈莫
+10497	告別安泰恩	安希恩·哈莫
+10513	歐朗諾克‧碎心	大地治癒者托爾洛克
+10514	我經歷過很多事...	歐朗諾克·碎心
+10515	學到一課	歐朗諾克·碎心
+10519	毀滅密碼 - 歷史與真相	歐朗諾克·碎心
+10521	葛洛姆特,歐朗諾克之子	歐朗諾克·碎心
+10522	毀滅密碼 - 葛洛姆特的命令	葛洛姆特, 歐朗諾克之子
+10523	毀滅密碼 - 取回第一部	葛洛姆特, 歐朗諾克之子
+10527	阿爾托,歐朗諾克之子	歐朗諾克·碎心
+10528	惡魔水晶囚牢	阿爾托,歐朗諾克之子
+10537	羅恩格隆，碎心之弓	阿爾托之靈
+10540	毀滅密碼 - 阿爾托的命令	阿爾托之靈
+10541	毀滅密碼 - 取回第二部	阿爾托之靈
+10546	柏爾拉克, 歐朗諾克之子	歐朗諾克·碎心
+10547	血薊與蛋	柏爾拉克, 歐朗諾克之子
+10550	一捆血薊	『骯髒吞嚥者』圖比亞斯
+10568	巴瑞碑文	隱士希拉
+10570	血薊花的陷阱	柏爾拉克, 歐朗諾克之子
+10571	長者奧洛努	隱士希拉
+10574	灰舌墮落者	隱士希拉
+10575	典獄官監牢	隱士希拉
+10576	影月谷的潛行	柏爾拉克, 歐朗諾克之子
+10577	予取予求的伊利丹...	柏爾拉克, 歐朗諾克之子
+10578	毀滅密碼 - 柏爾拉克的命令	柏爾拉克, 歐朗諾克之子
+10579	毀滅密碼 - 取回第三部	柏爾拉克, 歐朗諾克之子
+10587	卡拉伯爾訓練場	主教歐納拉
 10588	毀滅密碼	歐朗諾克·碎心
 10590	仇恨的證明	瑪拉·曦刃
 10592	女妖之王的智慧	瑪拉·曦刃
 10593	遠古的邪惡	希瓦娜斯·風行者女士
+10621	伊利達雷斬除碎片	任務起始物品：伊利達瑞毀滅裂片
 10622	忠誠的證明	杉諾魯
+10623	伊利達瑞毀滅裂片	任務起始物品：伊利達瑞毀滅裂片
+10626	奪取武器	歐爾汀·雷拳
+10627	奪取武器	葛羅空·亡眼
 10628	阿卡瑪	杉諾魯
+10637	製造混亂	主教歐納拉
+10640	奧翠司	主教歐納拉
+10641	對抗軍團	『受難者』奧翠司
 10646	伊利丹的學生	『受難者』奧翠司
 10649	惡魔名冊	『受難者』奧翠司
+10662	隱居的鐵匠	歐爾汀·雷拳
+10663	隱居的鐵匠	葛羅空·亡眼
 10664	額外的材料	大衛·偉恩
 10665	麥克納爾的容器	大衛·偉恩
 10666	惡魔詞典	大衛·偉恩
 10667	幽界土壤	大衛·偉恩
+10668	對抗伊利達瑞	『受難者』奧翠司
+10669	挑戰不可能	『受難者』奧翠司
 10670	大地之母的眼淚	大衛·偉恩
+10680	古爾丹火山	大地治癒者索菲魯斯
+10681	古爾丹火山	大地治癒者史賓力胡夫
+10683	巴瑞碑文	秘法師賽利斯
+10684	長者奧朗奴	秘法師賽利斯
+10685	灰舌墮落者	秘法師賽利斯
+10686	守望者的牢籠	秘法師賽利斯
+10687	卡拉伯爾訓練場	拉瑞莎·擊日者
+10688	製造混亂	拉瑞莎·擊日者
+10689	奧翠司	拉瑞莎·擊日者
 10704	闖入亞克崔茲的方法	阿達歐
 10705	先知烏達羅	阿卡瑪
 10706	神秘的前兆	烏達羅
@@ -9869,6 +11905,7 @@ local packed = {
 10734	遵循紫羅蘭之路	大法師利瑞達
 10735	遵循紫羅蘭之路	大法師利瑞達
 10736	遵循紫羅蘭之路	大法師利瑞達
+10737	大師之觸
 10738	傑出的表現	大法師利瑞達
 10739	傑出的表現	大法師利瑞達
 10740	傑出的表現	大法師利瑞達
@@ -9979,6 +12016,8 @@ local packed = {
 11492	難以殺死	卡雷苟斯
 11499	懸賞：凱爾薩斯王子的璽戒	風之貿易者札令姆
 11500	懸賞：折磨之女	虛空行者瑪頓恩
+11691	召喚艾胡恩
+11696	艾胡恩就在這裡!
 11900	檢查讀數	大法師貝瑞那德
 11905	拖延不可避免的毀滅	大法師貝瑞那德
 11910	古樹的秘密	大法師貝瑞那德
@@ -9987,9 +12026,11 @@ local packed = {
 11943	囚籠	瑞洛拉茲
 11946	凱瑞史卓莎	凱瑞史卓莎
 11951	誘餌與攻擊	凱瑞史卓莎
+11955	艾胡恩，冰霜領主
 11957	薩拉苟莎的下場	凱瑞史卓莎
 11967	召集紅龍	凱瑞史卓莎
 11969	發動陷阱	瑞洛拉茲
+11972	艾胡恩裂片	任務起始物品：艾胡恩裂片
 11973	戰俘	瑞洛拉茲
 11984	把籠子裝滿	山米爾
 11989	休戰?	德拉庫魯
@@ -10000,6 +12041,8 @@ local packed = {
 12037	搜救行動	麥客‧菲爾森
 12042	先祖之心	德拉庫魯的影像
 12068	自塵土而來的聲音	德拉庫魯的影像
+12208	食人妖獵捕手	士官蘇爾金
+12210	獵食人妖季!	都蒙特中尉
 12238	淨化德拉克薩隆	德拉庫魯的影像
 12484	天譴烤肉	皮格蒙
 12507	奇怪的魔精	任務起始物品：奇怪的魔精
@@ -10053,8 +12096,13 @@ local packed = {
 12983	最後一頭	艾絲翠德‧畢優利塔
 12996	熱身	艾絲翠德‧畢優利塔
 12997	進入深淵	艾絲翠德‧畢優利塔
+13005	土靈誓約	索林姆
 13009	新的開始	尼約梅爾德
 13010	克洛米爾，風暴之錘	索林姆
+13017	加坦長者	加坦長者
+13021	伊加修長者	伊加修長者
+13022	訥金長者	訥金長者
+13023	奇里亞斯長者	奇里亞斯長者
 13035	洛肯的走狗	索林姆
 13047	清算	索林姆
 13050	維拉努斯	索林姆
@@ -10064,6 +12112,9 @@ local packed = {
 13062	洛莉拉的臨別禮物	『巫婆』洛莉拉
 13063	野人獻曝	布瑞嘉娜
 13064	兄弟反目	索林姆
+13065	歐漢茲長者	歐漢茲長者
+13066	由羅克長者	由羅克長者
+13067	修干加達長者	修干加達長者
 13094	他們不知羞恥嗎?	圖書管理員瑟菈
 13095	他們不知羞恥嗎?	圖書管理員瑟菈
 13096	蓋爾達拉必須付出代價	托爾瑪
@@ -10124,6 +12175,7 @@ local packed = {
 14443	破損的劍柄	任務起始物品：破損的劍柄
 14444	龍族的知識	卡拉迪斯‧亮矛
 14457	奪日者計畫	秘法師泰巴林
+14488	服務到家	調查員菲贊‧銅釘
 20438	適當的偽裝	秘法師泰巴林
 20439	與博學者會面	秘法師泰巴林
 24428	難以置信的挑戰	任務起始物品：奧妮克希亞的頭顱
@@ -10185,6 +12237,8 @@ local packed = {
 24749	穢邪之能	大領主達瑞安·莫格萊尼
 24756	血魄之能	大領主達瑞安·莫格萊尼
 24757	冰霜之能	大領主達瑞安·莫格萊尼
+24792	裡應外合	巡官史尼卜‧凸栓
+24793	裡應外合	警探史內卜‧凸栓
 24802	巫妖王之怒	黑暗遊俠洛拉倫
 24815	擇你所向	『懺悔者』歐姆斯
 24819	改變心意	亞洛尼恩

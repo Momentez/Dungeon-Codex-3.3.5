@@ -4935,6 +4935,192 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	Avoid areas on the ground and entrust the portal to a group responsible for acolyte.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	Avoid its frontal chaining and keep the tank within reach of the healer when an uppercut pushes it back.
 Événement temporaire de l’invasion du Fléau	Temporary Invasion Event
+Examiner le Codex de sang dans le Labyrinthe des ombres.	Examine the Codex of Blood inside Shadow Labyrinth.
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	Examine the Human Remains in Upper Blackrock Spire, then speak with Malyfous Darkhammer.
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	Report to Investigator Fezzen Brasstacks in Shadowfang Keep.
+Parler à Ancien Chogan'gada pendant la fête lunaire.	Speak with Elder Chogan'gada during the Lunar Festival.
+Parler à Ancien Igasho pendant la fête lunaire.	Speak with Elder Igasho during the Lunar Festival.
+Parler à Ancien Jarten pendant la fête lunaire.	Speak with Elder Jarten during the Lunar Festival.
+Parler à Ancien Kilias pendant la fête lunaire.	Speak with Elder Kilias during the Lunar Festival.
+Parler à Ancien Nurgen pendant la fête lunaire.	Speak with Elder Nurgen during the Lunar Festival.
+Parler à Ancien Ohanzee pendant la fête lunaire.	Speak with Elder Ohanzee during the Lunar Festival.
+Parler à Ancien Yurauk pendant la fête lunaire.	Speak with Elder Yurauk during the Lunar Festival.
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	Speak with Tinkee Steamboil in the Burning Steppes.
+Parler à Mayara Luisaile dans les steppes Ardentes.	Speak with Mayara Brightwing in the Burning Steppes.
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	Speak with Numa Cloudsister inside the Slave Pens.
+Parler à l’ombremage Vivian Lagrave à Kargath.	Speak with Shadowmage Vivian Lagrave in Kargath.
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	Take the magma totem to the Ice Stone inside the Slave Pens.
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	Hand in the Shards of Ahune to Luma Skymother.
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	Serve the subpoena on Apothecary Hummel in Shadowfang Keep.
+Remettre « Alambic ectoplasmique ».	Hand in “Ectoplasmic Distiller”.
+Remettre « Amulette drakefeu terne ».	Hand in “Dull Drakefire Amulet”.
+Remettre « Aspect de Neptulon ».	Hand in “Aspect of Neptulon”.
+Remettre « Bannière de Kil'sorrau ».	Hand in “Kil'sorrow Banner”.
+Remettre « Bannière des ogres Cogneguerre ».	Hand in “Warmaul Ogre Banner”.
+Remettre « Boîte de lingots ».	Hand in “Box of Ingots”.
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	Hand in the Brazier of Beckoning to Bodley in Blackrock Mountain.
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	Deliver Ridgewell's Crate to Count Remington Ridgewell in Stormwind.
+Remettre « Caisse de sang ».	Hand in “Case of Blood”.
+Remettre « Clé de l'apprenti réparée ».	Hand in “Restored Apprentice's Key”.
+Remettre « Coffret d'Ar'tor ».	Hand in “Ar'tor's Lockbox”.
+Remettre « Coffret de Borak ».	Hand in “Borak's Lockbox”.
+Remettre « Coffret de Grom'tor ».	Hand in “Grom'tor's Lockbox”.
+Remettre « Contrat de la Confrérie du Thorium ».	Hand in “Thorium Brotherhood Contract”.
+Remettre « Couverture de laine humide ».	Hand in “Damp Woolen Blanket”.
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	Give Awbee's Scale to Haleh in Winterspring.
+Remettre « Eclat plaie-des-Illidari ».	Hand in “Illidari-Bane Shard”.
+Remettre « Fagot de chardons sanglants ».	Hand in “Bundle of Bloodthistle”.
+Remettre « Lance en argent imprégnée ».	Hand in “Imbued Silver Spear”.
+Remettre « Les plates en thorium enchanté ».	Hand in “Enchanted Thorium Platemail”.
+Remettre « Lettre de Rokaro ».	Hand in “Rokaro's Letter”.
+Remettre « Offrande de paix de la Lame ardente ».	Hand in “Burning Blade Peace Offering”.
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	Give Marshal Maxwell General Drakkisath's Command, which drops from Overlord Wyrmthalak.
+Remettre « Récipient de sang scellé ».	Hand in “Sealed Blood Container”.
+Remettre « Récipient de venin scellé ».	Hand in “Sealed Venom Container”.
+Remettre « Révélateur de fantômes extradimensionnel ».	Hand in “Extra-Dimensional Ghost Revealer”.
+Remettre « Sifflet à sanglier d'Oronok ».	Hand in “Oronok's Boar Whistle”.
+Remettre « Totem des esprits ».	Hand in “Totem of Spirits”.
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	Find Luma Skymother inside the Slave Pens.
+Récupérer « Armes de Kil'sorrau » (×10).	Collect “Kil'sorrow Armaments” (×10).
+Récupérer « Armure de l'Eclipsion » (×6).	Collect “Eclipsion Armor” (×6).
+Récupérer « Barre d'arcanite » (×5).	Collect “Arcanite Bar” (×5).
+Récupérer « Barre d'arcanite ».	Collect “Arcanite Bar”.
+Récupérer « Barre de thorium enchanté » (×6).	Collect “Enchanted Thorium Bar” (×6).
+Récupérer « Bottes de Sancteforge ».	Collect “Lightforge Boots”.
+Récupérer « Bottes de bestiaire ».	Collect “Beaststalker's Boots”.
+Récupérer « Bottes de magistère ».	Collect “Magister's Boots”.
+Récupérer « Bottes de vaillance ».	Collect “Boots of Valor”.
+Récupérer « Bottes des éléments ».	Collect “Boots of Elements”.
+Récupérer « Bottes du Coeur-sauvage ».	Collect “Wildheart Boots”.
+Récupérer « Bottes sombreruse ».	Collect “Shadowcraft Boots”.
+Récupérer « Bracelets discordants » (×12).	Collect “Discordant Bracers” (×12).
+Récupérer « Brassards de Brume-funeste ».	Collect “Dreadmist Bracers”.
+Récupérer « Brassards de Sancteforge ».	Collect “Lightforge Bracers”.
+Récupérer « Brassards de dévot ».	Collect “Devout Bracers”.
+Récupérer « Brassards de vaillance ».	Collect “Bracers of Valor”.
+Récupérer « Brassards du Coeur-sauvage ».	Collect “Wildheart Bracers”.
+Récupérer « Brassards rochenoires » (×40).	Collect “Blackrock Bracer” (×40).
+Récupérer « Brassards sombreruse ».	Collect “Shadowcraft Bracers”.
+Récupérer « Bâtonnet élémentaire de corruption ».	Collect “Fel Elemental Rod”.
+Récupérer « Carapace chromatique ».	Collect “Chromatic Carapace”.
+Récupérer « Ceinture de Brume-funeste ».	Collect “Dreadmist Belt”.
+Récupérer « Ceinture de Sancteforge ».	Collect “Lightforge Belt”.
+Récupérer « Ceinture de bestiaire ».	Collect “Beaststalker's Belt”.
+Récupérer « Ceinture de dévot ».	Collect “Devout Belt”.
+Récupérer « Ceinture de magistère ».	Collect “Magister's Belt”.
+Récupérer « Ceinture de vaillance ».	Collect “Belt of Valor”.
+Récupérer « Ceinture du Coeur-sauvage ».	Collect “Wildheart Belt”.
+Récupérer « Ceinture sombreruse ».	Collect “Shadowcraft Belt”.
+Récupérer « Cendre volcanique » (×25).	Collect “Volcanic Ash” (×25).
+Récupérer « Chair de ver putride » (×15).	Collect “Slab of Carrion Worm Meat” (×15).
+Récupérer « Cinquième tablette Mosh'aru ».	Collect “Fifth Mosh'aru Tablet”.
+Récupérer « Clé cristalline ».	Collect “Crystalline Key”.
+Récupérer « Convertisseur d'arcanite délicat ».	Collect “Delicate Arcanite Converter”.
+Récupérer « Corde des éléments ».	Collect “Cord of Elements”.
+Récupérer « Couture d'Abomination effilochée » (×10).	Collect “Frayed Abomination Stitching” (×10).
+Récupérer « Cuirasse couverte de runes inachevée ».	Collect “Unforged Rune Covered Breastplate”.
+Récupérer « Cuissards de Sancteforge ».	Collect “Lightforge Legplates”.
+Récupérer « Cuissards de vaillance ».	Collect “Legplates of Valor”.
+Récupérer « Cœur de magma ».	Collect “Magma Core”.
+Récupérer « Cœur des flammes » (×4).	Collect “Heart of Flame” (×4).
+Récupérer « Dague plaquée en thorium » (×8).	Collect “Thorium Plated Dagger” (×8).
+Récupérer « Ecaille chromatique brillante » (×10).	Collect “Brilliant Chromatic Scale” (×10).
+Récupérer « Ecaille de dragon noir » (×3).	Collect “Black Dragonscale” (×3).
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	Collect “Winterspring Blood Sample” (×15).
+Récupérer « Echantillon de venin de Silithus » (×15).	Collect “Silithus Venom Sample” (×15).
+Récupérer « Ectoplasme brûlé » (×12).	Collect “Scorched Ectoplasm” (×12).
+Récupérer « Ectoplasme glacé » (×12).	Collect “Frozen Ectoplasm” (×12).
+Récupérer « Ectoplasme stable » (×12).	Collect “Stable Ectoplasm” (×12).
+Récupérer « Elixir de puissance de l'Ombre » (×2).	Collect “Elixir of Shadow Power” (×2).
+Récupérer « Espauliers des éléments ».	Collect “Pauldrons of Elements”.
+Récupérer « Essence de feu » (×2).	Collect “Essence of Fire” (×2).
+Récupérer « Essence éternelle supérieure » (×4).	Collect “Greater Eternal Essence” (×4).
+Récupérer « Fermoir de Frèteruine ».	Collect “Doomrigger's Clasp”.
+Récupérer « Flacon de pouvoir suprême ».	Collect “Flask of Supreme Power”.
+Récupérer « Fragment de tablette de Baa'ri » (×12).	Collect “Baa'ri Tablet Fragment” (×12).
+Récupérer « Fragment du médaillon d'Eykenen ».	Collect “Eykenen's Medallion Fragment”.
+Récupérer « Fragment du médaillon d'Haalum ».	Collect “Haalum's Medallion Fragment”.
+Récupérer « Fragment du médaillon d'Uylaru ».	Collect “Uylaru's Medallion Fragment”.
+Récupérer « Fragment du médaillon de Lakaan ».	Collect “Lakaan's Medallion Fragment”.
+Récupérer « Gangrétoffe ».	Collect “Felcloth”.
+Récupérer « Gantelets de Sancteforge ».	Collect “Lightforge Gauntlets”.
+Récupérer « Gantelets de vaillance ».	Collect “Gauntlets of Valor”.
+Récupérer « Gantelets des éléments ».	Collect “Gauntlets of Elements”.
+Récupérer « Gantelets en plaques inachevés ».	Collect “Unfired Plate Gauntlets”.
+Récupérer « Gants de bestiaire ».	Collect “Beaststalker's Gloves”.
+Récupérer « Gants de dévot ».	Collect “Devout Gloves”.
+Récupérer « Gants de magistère ».	Collect “Magister's Gloves”.
+Récupérer « Gants du Coeur-sauvage ».	Collect “Wildheart Gloves”.
+Récupérer « Gants sombreruse ».	Collect “Shadowcraft Gloves”.
+Récupérer « Glaive de Makazradon ».	Collect “Makazradon's Glaive”.
+Récupérer « Glaive de Morgroron ».	Collect “Morgroron's Glaive”.
+Récupérer « Glaive solfurie » (×8).	Collect “Sunfury Glaive” (×8).
+Récupérer « Grand éclat brillant » (×6).	Collect “Large Brilliant Shard” (×6).
+Récupérer « Huile de golem » (×4).	Collect “Golem Oil” (×4).
+Récupérer « Huile de pierre-écaille » (×10).	Collect “Stonescale Oil” (×10).
+Récupérer « Jambières de Brume-funeste ».	Collect “Dreadmist Leggings”.
+Récupérer « Jambières de magistère ».	Collect “Magister's Leggings”.
+Récupérer « Jupe de dévot ».	Collect “Devout Skirt”.
+Récupérer « Kilt des éléments ».	Collect “Kilt of Elements”.
+Récupérer « Kilt du Coeur-sauvage ».	Collect “Wildheart Kilt”.
+Récupérer « Le Cœur du traître ».	Collect “The Traitor's Heart”.
+Récupérer « Le crâne d'Axtroz ».	Collect “The Skull of Axtroz”.
+Récupérer « Le crâne de Chronalis ».	Collect “The Skull of Chronalis”.
+Récupérer « Le crâne de Clairvoyant ».	Collect “The Skull of Scryer”.
+Récupérer « Le crâne de Somnus ».	Collect “The Skull of Somnus”.
+Récupérer « Lingot de sulfuron ».	Collect “Sulfuron Ingot”.
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	Collect “Frostwhisper's Embalming Fluid” (×5).
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	Collect “Lohn'goron, Bow of the Torn-heart”.
+Récupérer « Manchettes de bestiaire ».	Collect “Beaststalker's Bindings”.
+Récupérer « Manchettes de magistère ».	Collect “Magister's Bindings”.
+Récupérer « Manchettes des éléments ».	Collect “Bindings of Elements”.
+Récupérer « Mantelet de Brume-funeste ».	Collect “Dreadmist Mantle”.
+Récupérer « Mantelet de bestiaire ».	Collect “Beaststalker's Mantle”.
+Récupérer « Mantelet de dévot ».	Collect “Devout Mantle”.
+Récupérer « Mantelet de magistère ».	Collect “Magister's Mantle”.
+Récupérer « Minerai de sombrefer » (×25).	Collect “Dark Iron Ore” (×25).
+Récupérer « Missive de Hurlorage ».	Collect “Stormrage Missive”.
+Récupérer « Oeil de draconide noir » (×20).	Collect “Black Dragonspawn Eye” (×20).
+Récupérer « Oeil du Prophète ardent ».	Collect “Eye of the Emberseer”.
+Récupérer « Oeuf d'arakkoa pourri ».	Collect “Rotten Arakkoa Egg”.
+Récupérer « Oeuf de dragon collecté » (×8).	Collect “Collected Dragon Egg” (×8).
+Récupérer « Ordres d'Akama ».	Collect “Orders From Akama”.
+Récupérer « Pantalon de bestiaire ».	Collect “Beaststalker's Pants”.
+Récupérer « Pantalon sombreruse ».	Collect “Shadowcraft Pants”.
+Récupérer « Peau des ombres » (×5).	Collect “Skin of Shadow” (×5).
+Récupérer « Pique tachée d'âme ».	Collect “Soul Stained Pike”.
+Récupérer « Plans rochepoing ».	Collect “Boulderfist Plans”.
+Récupérer « Poussière d'étoile xorothienne ».	Collect “Xorothian Stardust”.
+Récupérer « Premier fragment de la formule de damnation ».	Collect “First Fragment of the Cipher of Damnation”.
+Récupérer « Protège-mains de Brume-funeste ».	Collect “Dreadmist Wraps”.
+Récupérer « Quatrième Tablette Mosh'aru ».	Collect “Fourth Mosh'aru Tablet”.
+Récupérer « Rubis étoilé » (×4).	Collect “Star Ruby” (×4).
+Récupérer « Sandales de Brume-funeste ».	Collect “Dreadmist Sandals”.
+Récupérer « Sandales de dévot ».	Collect “Devout Sandals”.
+Récupérer « Sang de bêtes déchaînées » (×30).	Collect “Raging Beast's Blood” (×30).
+Récupérer « Sang des héros » (×10).	Collect “Blood of Heroes” (×10).
+Récupérer « Sang du Champion des dragons noirs ».	Collect “Blood of the Black Dragon Champion”.
+Récupérer « Second fragment de la formule de damnation ».	Collect “Second Fragment of the Cipher of Damnation”.
+Récupérer « Sixième tablette Mosh'aru ».	Collect “Sixth Mosh'aru Tablet”.
+Récupérer « Spallières de Sancteforge ».	Collect “Lightforge Spaulders”.
+Récupérer « Spallières de vaillance ».	Collect “Spaulders of Valor”.
+Récupérer « Spallières du Coeur-sauvage ».	Collect “Wildheart Spaulders”.
+Récupérer « Spallières sombreruse ».	Collect “Shadowcraft Spaulders”.
+Récupérer « Symbole de Ragnaros ».	Collect “Symbol of Ragnaros”.
+Récupérer « Tablette de Sombrepierre ».	Collect “Darkstone Tablet”.
+Récupérer « Troisième fragment de la formule de damnation ».	Collect “Third Fragment of the Cipher of Damnation”.
+Récupérer « Troisième tablette Mosh'aru ».	Collect “Third Mosh'aru Tablet”.
+Récupérer « Tubercule d'Ombrelune » (×10).	Collect “Shadowmoon Tuber” (×10).
+Récupérer « Tête de Rend Main-noire ».	Collect “Head of Rend Blackhand”.
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	Use Lord Valthalak's Amulet on his corpse and hand it in to his spirit.
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	Use the Brazier of Beckoning in the Beast's room to summon Lord Valthalak.
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	Use the collection module in the Blackrock Spire rookery.
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	Defeat Goraluk Anvilcrack and use the Blood Stained Pike on his corpse.
+Vaincre « Chef de guerre Rend Main-noire ».	Defeat “Warchief Rend Blackhand”.
+Vaincre « Crédit assaillant nain de fer » (×20).	Defeat “Iron Dwarf Assailant Credit” (×20).
+Vaincre « Crédit sentinelle de fer » (×7).	Defeat “Iron Sentinel Credit” (×7).
+Vaincre « Général Drakkisath ».	Defeat “General Drakkisath”.
+Vaincre « Seigneur Valthalak ».	Defeat “Lord Valthalak”.
 ]====],
     deDE = [====[
 1 po · 30 pa · Réputation	1 Gold · 30 Silber · Ruf
@@ -9870,6 +10056,192 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	Vermeiden Sie Bereiche am Boden und vertrauen Sie das Portal einer Gruppe an, die für Akolyte verantwortlich ist.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	Vermeiden Sie seine frontale Verkettung und halten Sie den Tank in Reichweite des Heilers, wenn ein Oberschnitt ihn zurückschiebt.
 Événement temporaire de l’invasion du Fléau	Vorübergehendes Invasionsereignis
+Examiner le Codex de sang dans le Labyrinthe des ombres.	Untersucht den Kodex des Blutes im Schattenlabyrinth.
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	Untersucht die Menschlichen Überreste in der Oberen Schwarzfelsspitze und sprecht dann mit Malyfous Düsterhammer.
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	Erstattet Ermittler Fezzen Kupferstapel in Burg Schattenfang Bericht.
+Parler à Ancien Chogan'gada pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Chogan'gada.
+Parler à Ancien Igasho pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Igasho.
+Parler à Ancien Jarten pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Jarten.
+Parler à Ancien Kilias pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Kilias.
+Parler à Ancien Nurgen pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Nurgen.
+Parler à Ancien Ohanzee pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Ohanzee.
+Parler à Ancien Yurauk pendant la fête lunaire.	Sprecht während des Mondfests mit Urahne Yurauk.
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	Sprecht mit Tinkee Kesseldampf in der Brennenden Steppe.
+Parler à Mayara Luisaile dans les steppes Ardentes.	Sprecht mit Mayara Wolkenglanz in der Brennenden Steppe.
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	Sprecht in den Sklavenunterkünften mit Numa Wolkenschwester.
+Parler à l’ombremage Vivian Lagrave à Kargath.	Sprecht mit Schattenmagierin Vivian Lagrave in Kargath.
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	Bringt das Magmatotem zum Eisbrocken in den Sklavenunterkünften.
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	Bringt die Splitter von Ahune zu Luma Himmelsmutter.
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	Übergebt Apotheker Hummel in Burg Schattenfang die gerichtliche Vorladung.
+Remettre « Alambic ectoplasmique ».	Übergebt „Ektoplasmadestillierer“.
+Remettre « Amulette drakefeu terne ».	Übergebt „Glanzloses Drachenfeueramulett“.
+Remettre « Aspect de Neptulon ».	Übergebt „Aspekt von Neptulon“.
+Remettre « Bannière de Kil'sorrau ».	Übergebt „Banner von Kil'sorge“.
+Remettre « Bannière des ogres Cogneguerre ».	Übergebt „Ogerbanner der Totschläger“.
+Remettre « Boîte de lingots ».	Übergebt „Kasten mit Barren“.
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	Bringt die Kohlenpfanne der Herbeirufung zu Bodley im Schwarzfels.
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	Bringt Kronenbrunns Kiste zu Graf Remington Kronenbrunn in Sturmwind.
+Remettre « Caisse de sang ».	Übergebt „Behälter mit Blut“.
+Remettre « Clé de l'apprenti réparée ».	Übergebt „Wiederhergestellter Schlüssel des Lehrlings“.
+Remettre « Coffret d'Ar'tor ».	Übergebt „Ar'tors Schließkassette“.
+Remettre « Coffret de Borak ».	Übergebt „Boraks Schließkassette“.
+Remettre « Coffret de Grom'tor ».	Übergebt „Grom'tors Schließkassette“.
+Remettre « Contrat de la Confrérie du Thorium ».	Übergebt „Vertrag der Thoriumbruderschaft“.
+Remettre « Couverture de laine humide ».	Übergebt „Feuchte Wolldecke“.
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	Bringt Awbees Schuppe zu Haleh in Winterquell.
+Remettre « Eclat plaie-des-Illidari ».	Übergebt „Splitter des Illidaribanns“.
+Remettre « Fagot de chardons sanglants ».	Übergebt „Blutdistelbündel“.
+Remettre « Lance en argent imprégnée ».	Übergebt „Magieerfüllter Silberspeer“.
+Remettre « Les plates en thorium enchanté ».	Übergebt „Verzauberter Thoriumplattenpanzer“.
+Remettre « Lettre de Rokaro ».	Übergebt „Rokaros Brief“.
+Remettre « Offrande de paix de la Lame ardente ».	Übergebt „Friedensangebot der Brennenden Klinge“.
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	Bringt Marschall Maxwell General Drakkisaths Befehl, den ihr beim Oberanführer Wyrmthalak findet.
+Remettre « Récipient de sang scellé ».	Übergebt „Versiegelter Blutbehälter“.
+Remettre « Récipient de venin scellé ».	Übergebt „Versiegelter Giftbehälter“.
+Remettre « Révélateur de fantômes extradimensionnel ».	Übergebt „Extradimensionaler Geisterdetektor“.
+Remettre « Sifflet à sanglier d'Oronok ».	Übergebt „Oronoks Eberpfeife“.
+Remettre « Totem des esprits ».	Übergebt „Totem der Geister“.
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	Sucht Luma Himmelsmutter in den Sklavenunterkünften auf.
+Récupérer « Armes de Kil'sorrau » (×10).	Sammelt „Waffen von Kil'sorge“ (×10).
+Récupérer « Armure de l'Eclipsion » (×6).	Sammelt „Rüstung der Mondfinsternis“ (×6).
+Récupérer « Barre d'arcanite » (×5).	Sammelt „Arkanitbarren“ (×5).
+Récupérer « Barre d'arcanite ».	Sammelt „Arkanitbarren“.
+Récupérer « Barre de thorium enchanté » (×6).	Sammelt „Verzauberter Thoriumbarren“ (×6).
+Récupérer « Bottes de Sancteforge ».	Sammelt „Stiefel des Lichts“.
+Récupérer « Bottes de bestiaire ».	Sammelt „Bestienjägerstiefel“.
+Récupérer « Bottes de magistère ».	Sammelt „Stiefel des Magisters“.
+Récupérer « Bottes de vaillance ».	Sammelt „Stiefel der Ehre“.
+Récupérer « Bottes des éléments ».	Sammelt „Stiefel der Elemente“.
+Récupérer « Bottes du Coeur-sauvage ».	Sammelt „Stiefel des Wildherzens“.
+Récupérer « Bottes sombreruse ».	Sammelt „Stiefel der Schattenkunst“.
+Récupérer « Bracelets discordants » (×12).	Sammelt „Disharmonische Armschienen“ (×12).
+Récupérer « Brassards de Brume-funeste ».	Sammelt „Armschienen der Furcht“.
+Récupérer « Brassards de Sancteforge ».	Sammelt „Armschienen des Lichts“.
+Récupérer « Brassards de dévot ».	Sammelt „Armschienen des Gläubigen“.
+Récupérer « Brassards de vaillance ».	Sammelt „Armschienen der Ehre“.
+Récupérer « Brassards du Coeur-sauvage ».	Sammelt „Armschienen des Wildherzens“.
+Récupérer « Brassards rochenoires » (×40).	Sammelt „Schwarzfelsarmschienen“ (×40).
+Récupérer « Brassards sombreruse ».	Sammelt „Armschienen der Schattenkunst“.
+Récupérer « Bâtonnet élémentaire de corruption ».	Sammelt „Teufelselementarer Brennstab“.
+Récupérer « Carapace chromatique ».	Sammelt „Chromatischer Knochenpanzer“.
+Récupérer « Ceinture de Brume-funeste ».	Sammelt „Gürtel der Furcht“.
+Récupérer « Ceinture de Sancteforge ».	Sammelt „Gürtel des Lichts“.
+Récupérer « Ceinture de bestiaire ».	Sammelt „Bestienjägergürtel“.
+Récupérer « Ceinture de dévot ».	Sammelt „Gürtel des Gläubigen“.
+Récupérer « Ceinture de magistère ».	Sammelt „Gürtel des Magisters“.
+Récupérer « Ceinture de vaillance ».	Sammelt „Gürtel der Ehre“.
+Récupérer « Ceinture du Coeur-sauvage ».	Sammelt „Gürtel des Wildherzens“.
+Récupérer « Ceinture sombreruse ».	Sammelt „Gürtel der Schattenkunst“.
+Récupérer « Cendre volcanique » (×25).	Sammelt „Vulkanasche“ (×25).
+Récupérer « Chair de ver putride » (×15).	Sammelt „Scheibe Aaswurmfleisch“ (×15).
+Récupérer « Cinquième tablette Mosh'aru ».	Sammelt „Fünfte Schrifttafel von Mosh'aru“.
+Récupérer « Clé cristalline ».	Sammelt „Kristallener Schlüssel“.
+Récupérer « Convertisseur d'arcanite délicat ».	Sammelt „Empfindlicher Arkanitwandler“.
+Récupérer « Corde des éléments ».	Sammelt „Kordel der Elemente“.
+Récupérer « Couture d'Abomination effilochée » (×10).	Sammelt „Ausgefranste Monstrositätenstickerei“ (×10).
+Récupérer « Cuirasse couverte de runes inachevée ».	Sammelt „Ungeschmiedete runenbedeckte Brustplatte“.
+Récupérer « Cuissards de Sancteforge ».	Sammelt „Beinplatten des Lichts“.
+Récupérer « Cuissards de vaillance ».	Sammelt „Beinplatten der Ehre“.
+Récupérer « Cœur de magma ».	Sammelt „Magmakern“.
+Récupérer « Cœur des flammes » (×4).	Sammelt „Herz der Flamme“ (×4).
+Récupérer « Dague plaquée en thorium » (×8).	Sammelt „Thoriumbeschichteter Dolch“ (×8).
+Récupérer « Ecaille chromatique brillante » (×10).	Sammelt „Glänzende chromatische Schuppe“ (×10).
+Récupérer « Ecaille de dragon noir » (×3).	Sammelt „Schwarze Drachenschuppe“ (×3).
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	Sammelt „Blutprobe aus Winterquell“ (×15).
+Récupérer « Echantillon de venin de Silithus » (×15).	Sammelt „Giftprobe aus Silithus“ (×15).
+Récupérer « Ectoplasme brûlé » (×12).	Sammelt „Versengtes Ektoplasma“ (×12).
+Récupérer « Ectoplasme glacé » (×12).	Sammelt „Gefrorenes Ektoplasma“ (×12).
+Récupérer « Ectoplasme stable » (×12).	Sammelt „Stabiles Ektoplasma“ (×12).
+Récupérer « Elixir de puissance de l'Ombre » (×2).	Sammelt „Elixier der Schattenmacht“ (×2).
+Récupérer « Espauliers des éléments ».	Sammelt „Schulterstücke der Elemente“.
+Récupérer « Essence de feu » (×2).	Sammelt „Essenz des Feuers“ (×2).
+Récupérer « Essence éternelle supérieure » (×4).	Sammelt „Große ewige Essenz“ (×4).
+Récupérer « Fermoir de Frèteruine ».	Sammelt „Doomriggers Schnalle“.
+Récupérer « Flacon de pouvoir suprême ».	Sammelt „Fläschchen der obersten Macht“.
+Récupérer « Fragment de tablette de Baa'ri » (×12).	Sammelt „Schrifttafelfragment von Baa'ri“ (×12).
+Récupérer « Fragment du médaillon d'Eykenen ».	Sammelt „Eykenens Medaillonfragment“.
+Récupérer « Fragment du médaillon d'Haalum ».	Sammelt „Haalums Medaillonfragment“.
+Récupérer « Fragment du médaillon d'Uylaru ».	Sammelt „Uylarus Medaillonfragment“.
+Récupérer « Fragment du médaillon de Lakaan ».	Sammelt „Lakaans Medaillonfragment“.
+Récupérer « Gangrétoffe ».	Sammelt „Teufelsstoff“.
+Récupérer « Gantelets de Sancteforge ».	Sammelt „Stulpen des Lichts“.
+Récupérer « Gantelets de vaillance ».	Sammelt „Stulpen der Ehre“.
+Récupérer « Gantelets des éléments ».	Sammelt „Stulpen der Elemente“.
+Récupérer « Gantelets en plaques inachevés ».	Sammelt „Ungebrannte Plattenstulpen“.
+Récupérer « Gants de bestiaire ».	Sammelt „Bestienjägerhandschuhe“.
+Récupérer « Gants de dévot ».	Sammelt „Handschuhe des Gläubigen“.
+Récupérer « Gants de magistère ».	Sammelt „Handschuhe des Magisters“.
+Récupérer « Gants du Coeur-sauvage ».	Sammelt „Handschuhe des Wildherzens“.
+Récupérer « Gants sombreruse ».	Sammelt „Handschuhe der Schattenkunst“.
+Récupérer « Glaive de Makazradon ».	Sammelt „Makazradons Gleve“.
+Récupérer « Glaive de Morgroron ».	Sammelt „Morgrorons Gleve“.
+Récupérer « Glaive solfurie » (×8).	Sammelt „Gleve des Sonnenzorns“ (×8).
+Récupérer « Grand éclat brillant » (×6).	Sammelt „Großer glänzender Splitter“ (×6).
+Récupérer « Huile de golem » (×4).	Sammelt „Golemöl“ (×4).
+Récupérer « Huile de pierre-écaille » (×10).	Sammelt „Steinschuppenöl“ (×10).
+Récupérer « Jambières de Brume-funeste ».	Sammelt „Gamaschen der Furcht“.
+Récupérer « Jambières de magistère ».	Sammelt „Gamaschen des Magisters“.
+Récupérer « Jupe de dévot ».	Sammelt „Rock des Gläubigen“.
+Récupérer « Kilt des éléments ».	Sammelt „Kilt der Elemente“.
+Récupérer « Kilt du Coeur-sauvage ».	Sammelt „Kilt des Wildherzens“.
+Récupérer « Le Cœur du traître ».	Sammelt „Das Herz des Verräters“.
+Récupérer « Le crâne d'Axtroz ».	Sammelt „Der Schädel von Axtroz“.
+Récupérer « Le crâne de Chronalis ».	Sammelt „Der Schädel von Chronalis“.
+Récupérer « Le crâne de Clairvoyant ».	Sammelt „Der Schädel von Seher“.
+Récupérer « Le crâne de Somnus ».	Sammelt „Der Schädel von Somnus“.
+Récupérer « Lingot de sulfuron ».	Sammelt „Sulfuronblock“.
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	Sammelt „Frostraunens Balsamierungsflüssigkeit“ (×5).
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	Sammelt „Lohn'goron, Bogen des Herzeleids“.
+Récupérer « Manchettes de bestiaire ».	Sammelt „Bestienjägerbindungen“.
+Récupérer « Manchettes de magistère ».	Sammelt „Bindungen des Magisters“.
+Récupérer « Manchettes des éléments ».	Sammelt „Bindungen der Elemente“.
+Récupérer « Mantelet de Brume-funeste ».	Sammelt „Mantel der Furcht“.
+Récupérer « Mantelet de bestiaire ».	Sammelt „Bestienjägermantel“.
+Récupérer « Mantelet de dévot ».	Sammelt „Mantel des Gläubigen“.
+Récupérer « Mantelet de magistère ».	Sammelt „Mantel des Magisters“.
+Récupérer « Minerai de sombrefer » (×25).	Sammelt „Dunkeleisenerz“ (×25).
+Récupérer « Missive de Hurlorage ».	Sammelt „Sturmgrimms Schriftwechsel“.
+Récupérer « Oeil de draconide noir » (×20).	Sammelt „Schwarzes Drachenbrutauge“ (×20).
+Récupérer « Oeil du Prophète ardent ».	Sammelt „Auge des Glutsehers“.
+Récupérer « Oeuf d'arakkoa pourri ».	Sammelt „Verfaultes Arakkoaei“.
+Récupérer « Oeuf de dragon collecté » (×8).	Sammelt „Eingesammeltes Großdrachenei“ (×8).
+Récupérer « Ordres d'Akama ».	Sammelt „Befehle von Akama“.
+Récupérer « Pantalon de bestiaire ».	Sammelt „Bestienjägerhose“.
+Récupérer « Pantalon sombreruse ».	Sammelt „Hose der Schattenkunst“.
+Récupérer « Peau des ombres » (×5).	Sammelt „Schattenhaut“ (×5).
+Récupérer « Pique tachée d'âme ».	Sammelt „Seelenbefleckte Pike“.
+Récupérer « Plans rochepoing ».	Sammelt „Pläne der Felsfäuste“.
+Récupérer « Poussière d'étoile xorothienne ».	Sammelt „Xorothianischer Sternenstaub“.
+Récupérer « Premier fragment de la formule de damnation ».	Sammelt „Litanei der Verdammnis - Erster Teil“.
+Récupérer « Protège-mains de Brume-funeste ».	Sammelt „Wickeltücher der Furcht“.
+Récupérer « Quatrième Tablette Mosh'aru ».	Sammelt „Vierte Schrifttafel von Mosh'aru“.
+Récupérer « Rubis étoilé » (×4).	Sammelt „Sternrubin“ (×4).
+Récupérer « Sandales de Brume-funeste ».	Sammelt „Sandalen der Furcht“.
+Récupérer « Sandales de dévot ».	Sammelt „Sandalen des Gläubigen“.
+Récupérer « Sang de bêtes déchaînées » (×30).	Sammelt „Blut tobender Bestien“ (×30).
+Récupérer « Sang des héros » (×10).	Sammelt „Blut von Helden“ (×10).
+Récupérer « Sang du Champion des dragons noirs ».	Sammelt „Blut des schwarzen Großdrachenhelden“.
+Récupérer « Second fragment de la formule de damnation ».	Sammelt „Litanei der Verdammnis - Zweiter Teil“.
+Récupérer « Sixième tablette Mosh'aru ».	Sammelt „Sechste Schrifttafel von Mosh'aru“.
+Récupérer « Spallières de Sancteforge ».	Sammelt „Schiftung des Lichts“.
+Récupérer « Spallières de vaillance ».	Sammelt „Schiftung der Ehre“.
+Récupérer « Spallières du Coeur-sauvage ».	Sammelt „Schiftung des Wildherzens“.
+Récupérer « Spallières sombreruse ».	Sammelt „Schiftung der Schattenkunst“.
+Récupérer « Symbole de Ragnaros ».	Sammelt „Symbol von Ragnaros“.
+Récupérer « Tablette de Sombrepierre ».	Sammelt „Dunkelsteinschrifttafel“.
+Récupérer « Troisième fragment de la formule de damnation ».	Sammelt „Litanei der Verdammnis - Dritter Teil“.
+Récupérer « Troisième tablette Mosh'aru ».	Sammelt „Dritte Schrifttafel von Mosh'aru“.
+Récupérer « Tubercule d'Ombrelune » (×10).	Sammelt „Schattenmondknolle“ (×10).
+Récupérer « Tête de Rend Main-noire ».	Sammelt „Rend Schwarzfausts Kopf“.
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	Benutzt Lord Valthalaks Amulett an seiner Leiche und übergebt es seinem Geist.
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	Benutzt die Kohlenpfanne der Herbeirufung im Raum der Bestie, um Lord Valthalak zu beschwören.
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	Benutzt das Sammelmodul in der Brutstätte der Schwarzfelsspitze.
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	Besiegt Goraluk Hammerbruch und benutzt die blutbefleckte Pike an seiner Leiche.
+Vaincre « Chef de guerre Rend Main-noire ».	Besiegt „Kriegshäuptling Rend Schwarzfaust“.
+Vaincre « Crédit assaillant nain de fer » (×20).	Besiegt „Iron Dwarf Assailant Credit“ (×20).
+Vaincre « Crédit sentinelle de fer » (×7).	Besiegt „Iron Sentinel Credit“ (×7).
+Vaincre « Général Drakkisath ».	Besiegt „General Drakkisath“.
+Vaincre « Seigneur Valthalak ».	Besiegt „Lord Valthalak“.
 ]====],
     esES = [====[
 1 po · 30 pa · Réputation	1 oro · 30 plata · Reputación
@@ -14805,6 +15177,192 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	Evite las áreas en el suelo y confíe el portal a un grupo responsable del acolyte.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	Evite su encadenamiento frontal y mantenga el tanque al alcance del sanador cuando un corte superior lo empuja hacia atrás.
 Événement temporaire de l’invasion du Fléau	Evento de Invasión Temporal
+Examiner le Codex de sang dans le Labyrinthe des ombres.	Examina el Códice de Sangre en el Laberinto de las Sombras.
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	Examina los Restos humanos en la Cumbre de Roca Negra superior y habla después con Malyfous Martilloscuro.
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	Informa al Investigador Fezzen Arreolatón en el Castillo de Colmillo Oscuro.
+Parler à Ancien Chogan'gada pendant la fête lunaire.	Habla con Ancestro Chogan'gada durante el Festival Lunar.
+Parler à Ancien Igasho pendant la fête lunaire.	Habla con Ancestro Igasho durante el Festival Lunar.
+Parler à Ancien Jarten pendant la fête lunaire.	Habla con Ancestro Jarten durante el Festival Lunar.
+Parler à Ancien Kilias pendant la fête lunaire.	Habla con Ancestro Kilias durante el Festival Lunar.
+Parler à Ancien Nurgen pendant la fête lunaire.	Habla con Ancestro Nurgen durante el Festival Lunar.
+Parler à Ancien Ohanzee pendant la fête lunaire.	Habla con Ancestro Ohanzee durante el Festival Lunar.
+Parler à Ancien Yurauk pendant la fête lunaire.	Habla con Ancestro Yurauk durante el Festival Lunar.
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	Habla con Tinkee Vaporio en las Estepas Ardientes.
+Parler à Mayara Luisaile dans les steppes Ardentes.	Habla con Mayara Alasol en las Estepas Ardientes.
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	Habla con Numa Nubesoror en el Recinto de los Esclavos.
+Parler à l’ombremage Vivian Lagrave à Kargath.	Habla con la Maga oscura Vivian Lagrave en Kargath.
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	Lleva el tótem de magma a la Piedra de hielo del Recinto de los Esclavos.
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	Entrega los Fragmentos de Ahune a Luma Cielomater.
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	Entrega la citación judicial al Boticario Hummel en el Castillo de Colmillo Oscuro.
+Remettre « Alambic ectoplasmique ».	Entrega «Destilador ectoplásmico».
+Remettre « Amulette drakefeu terne ».	Entrega «Amuleto Pirodraco apagado».
+Remettre « Aspect de Neptulon ».	Entrega «Aspecto de Neptulon».
+Remettre « Bannière de Kil'sorrau ».	Entrega «Estandarte de Mata'penas».
+Remettre « Bannière des ogres Cogneguerre ».	Entrega «Estandarte ogro de Mazo de Guerra».
+Remettre « Boîte de lingots ».	Entrega «Caja de lingotes».
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	Entrega el Blandón de Señalización a Bodley en la Montaña Roca Negra.
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	Entrega la caja de Bonacresta al Conde Remington Bonacresta en Ventormenta.
+Remettre « Caisse de sang ».	Entrega «Caja de sangre».
+Remettre « Clé de l'apprenti réparée ».	Entrega «Llave de aprendiz restaurada».
+Remettre « Coffret d'Ar'tor ».	Entrega «Caja fuerte de Ar'tor».
+Remettre « Coffret de Borak ».	Entrega «Caja fuerte de Borak».
+Remettre « Coffret de Grom'tor ».	Entrega «Caja fuerte de Grom'tor».
+Remettre « Contrat de la Confrérie du Thorium ».	Entrega «Contrato de la Hermandad del Torio».
+Remettre « Couverture de laine humide ».	Entrega «Manta de lana húmeda».
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	Entrega la escama de Awbee a Haleh en Cuna del Invierno.
+Remettre « Eclat plaie-des-Illidari ».	Entrega «Fragmento aterraillidari».
+Remettre « Fagot de chardons sanglants ».	Entrega «Fardo de cardos de sangre».
+Remettre « Lance en argent imprégnée ».	Entrega «Lanza de plata imbuida».
+Remettre « Les plates en thorium enchanté ».	Entrega «Malla de placas de torio encantado».
+Remettre « Lettre de Rokaro ».	Entrega «Carta de Rokaro».
+Remettre « Offrande de paix de la Lame ardente ».	Entrega «Ofrenda de paz del Filo Ardiente».
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	Entrega al Mariscal Maxwell la Orden del general Drakkisath que deja el Señor Supremo Wyrmthalak.
+Remettre « Récipient de sang scellé ».	Entrega «Contenedor de sangre sellado».
+Remettre « Récipient de venin scellé ».	Entrega «Contenedor de veneno sellado».
+Remettre « Révélateur de fantômes extradimensionnel ».	Entrega «Detector de fantasmas extradimensional».
+Remettre « Sifflet à sanglier d'Oronok ».	Entrega «Silbato de jabalíes de Oronok».
+Remettre « Totem des esprits ».	Entrega «Tótem de espíritus».
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	Busca a Luma Cielomater en el Recinto de los Esclavos.
+Récupérer « Armes de Kil'sorrau » (×10).	Recoge «Armamentos de Mata'penas» (×10).
+Récupérer « Armure de l'Eclipsion » (×6).	Recoge «Armadura eclipsion» (×6).
+Récupérer « Barre d'arcanite » (×5).	Recoge «Barra de arcanita» (×5).
+Récupérer « Barre d'arcanite ».	Recoge «Barra de arcanita».
+Récupérer « Barre de thorium enchanté » (×6).	Recoge «Barra de torio encantado» (×6).
+Récupérer « Bottes de Sancteforge ».	Recoge «Botas Forjaluz».
+Récupérer « Bottes de bestiaire ».	Recoge «Botas de acechabestias».
+Récupérer « Bottes de magistère ».	Recoge «Botas de magister».
+Récupérer « Bottes de vaillance ».	Recoge «Botas de valor».
+Récupérer « Bottes des éléments ».	Recoge «Botas de elementos».
+Récupérer « Bottes du Coeur-sauvage ».	Recoge «Botas Corazón Salvaje».
+Récupérer « Bottes sombreruse ».	Recoge «Botas arte sombrío».
+Récupérer « Bracelets discordants » (×12).	Recoge «Brazales que no van a juego» (×12).
+Récupérer « Brassards de Brume-funeste ».	Recoge «Brazales calígine».
+Récupérer « Brassards de Sancteforge ».	Recoge «Brazales Forjaluz».
+Récupérer « Brassards de dévot ».	Recoge «Brazales de devoto».
+Récupérer « Brassards de vaillance ».	Recoge «Brazales de valor».
+Récupérer « Brassards du Coeur-sauvage ».	Recoge «Brazales Corazón Salvaje».
+Récupérer « Brassards rochenoires » (×40).	Recoge «Brazal Roca Negra» (×40).
+Récupérer « Brassards sombreruse ».	Recoge «Brazales arte sombrío».
+Récupérer « Bâtonnet élémentaire de corruption ».	Recoge «Vara elemental vil».
+Récupérer « Carapace chromatique ».	Recoge «Caparazón cromático».
+Récupérer « Ceinture de Brume-funeste ».	Recoge «Cinturón calígine».
+Récupérer « Ceinture de Sancteforge ».	Recoge «Cinturón Forjaluz».
+Récupérer « Ceinture de bestiaire ».	Recoge «Cinturón de acechabestias».
+Récupérer « Ceinture de dévot ».	Recoge «Cinturón de devoto».
+Récupérer « Ceinture de magistère ».	Recoge «Cinturón de magister».
+Récupérer « Ceinture de vaillance ».	Recoge «Cinturón de valor».
+Récupérer « Ceinture du Coeur-sauvage ».	Recoge «Cinturón Corazón Salvaje».
+Récupérer « Ceinture sombreruse ».	Recoge «Cinturón arte sombrío».
+Récupérer « Cendre volcanique » (×25).	Recoge «Ceniza volcánica» (×25).
+Récupérer « Chair de ver putride » (×15).	Recoge «Trozo de carne de gusano carroñero» (×15).
+Récupérer « Cinquième tablette Mosh'aru ».	Recoge «Quinta tablilla Mosh'aru».
+Récupérer « Clé cristalline ».	Recoge «Llave cristalina».
+Récupérer « Convertisseur d'arcanite délicat ».	Recoge «Conversor de arcanita delicado».
+Récupérer « Corde des éléments ».	Recoge «Cordón de elementos».
+Récupérer « Couture d'Abomination effilochée » (×10).	Recoge «Costuras desgarradas de abominación» (×10).
+Récupérer « Cuirasse couverte de runes inachevée ».	Recoge «Coraza cubierta de runas sin forjar».
+Récupérer « Cuissards de Sancteforge ».	Recoge «Quijotes Forjaluz».
+Récupérer « Cuissards de vaillance ».	Recoge «Quijotes de valor».
+Récupérer « Cœur de magma ».	Recoge «Núcleo de arrabio».
+Récupérer « Cœur des flammes » (×4).	Recoge «Corazón de llama» (×4).
+Récupérer « Dague plaquée en thorium » (×8).	Recoge «Daga bañada en torio» (×8).
+Récupérer « Ecaille chromatique brillante » (×10).	Recoge «Escamas cromáticas luminosas» (×10).
+Récupérer « Ecaille de dragon noir » (×3).	Recoge «Escamas de dragón negro» (×3).
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	Recoge «Muestra de sangre de Cuna del Invierno» (×15).
+Récupérer « Echantillon de venin de Silithus » (×15).	Recoge «Muestra de veneno de Silithus» (×15).
+Récupérer « Ectoplasme brûlé » (×12).	Recoge «Ectoplasma agostado» (×12).
+Récupérer « Ectoplasme glacé » (×12).	Recoge «Ectoplasma congelado» (×12).
+Récupérer « Ectoplasme stable » (×12).	Recoge «Ectoplasma estable» (×12).
+Récupérer « Elixir de puissance de l'Ombre » (×2).	Recoge «Elixir de poder de las Sombras» (×2).
+Récupérer « Espauliers des éléments ».	Recoge «Espaldares de elementos».
+Récupérer « Essence de feu » (×2).	Recoge «Esencia de Fuego» (×2).
+Récupérer « Essence éternelle supérieure » (×4).	Recoge «Esencia eterna superior» (×4).
+Récupérer « Fermoir de Frèteruine ».	Recoge «Broche de Equipasino».
+Récupérer « Flacon de pouvoir suprême ».	Recoge «Frasco de poder supremo».
+Récupérer « Fragment de tablette de Baa'ri » (×12).	Recoge «Trozo de tablilla Baa'ri» (×12).
+Récupérer « Fragment du médaillon d'Eykenen ».	Recoge «Trozo de medallón Eykenen».
+Récupérer « Fragment du médaillon d'Haalum ».	Recoge «Trozo de medallón Haalum».
+Récupérer « Fragment du médaillon d'Uylaru ».	Recoge «Trozo de medallón Uylaru».
+Récupérer « Fragment du médaillon de Lakaan ».	Recoge «Trozo de medallón Lakaan».
+Récupérer « Gangrétoffe ».	Recoge «Tela vil».
+Récupérer « Gantelets de Sancteforge ».	Recoge «Guanteletes Forjaluz».
+Récupérer « Gantelets de vaillance ».	Recoge «Guanteletes de valor».
+Récupérer « Gantelets des éléments ».	Recoge «Guanteletes de elementos».
+Récupérer « Gantelets en plaques inachevés ».	Recoge «Guanteletes de placas sin templar».
+Récupérer « Gants de bestiaire ».	Recoge «Guantes de acechabestias».
+Récupérer « Gants de dévot ».	Recoge «Guantes de devoto».
+Récupérer « Gants de magistère ».	Recoge «Guantes de magister».
+Récupérer « Gants du Coeur-sauvage ».	Recoge «Guantes Corazón Salvaje».
+Récupérer « Gants sombreruse ».	Recoge «Guantes arte sombrío».
+Récupérer « Glaive de Makazradon ».	Recoge «Guja de Makazradon».
+Récupérer « Glaive de Morgroron ».	Recoge «Guja de Morgroron».
+Récupérer « Glaive solfurie » (×8).	Recoge «Guja de Furia del Sol» (×8).
+Récupérer « Grand éclat brillant » (×6).	Recoge «Fragmento luminoso grande» (×6).
+Récupérer « Huile de golem » (×4).	Recoge «Aceite gólem» (×4).
+Récupérer « Huile de pierre-écaille » (×10).	Recoge «Aceite de escama pétrea» (×10).
+Récupérer « Jambières de Brume-funeste ».	Recoge «Leotardos calígine».
+Récupérer « Jambières de magistère ».	Recoge «Leotardos de magister».
+Récupérer « Jupe de dévot ».	Recoge «Saya de devoto».
+Récupérer « Kilt des éléments ».	Recoge «Falda de elementos».
+Récupérer « Kilt du Coeur-sauvage ».	Recoge «Falda Corazón Salvaje».
+Récupérer « Le Cœur du traître ».	Recoge «El corazón del traidor».
+Récupérer « Le crâne d'Axtroz ».	Recoge «El cráneo de Axtroz».
+Récupérer « Le crâne de Chronalis ».	Recoge «El cráneo de Chronalis».
+Récupérer « Le crâne de Clairvoyant ».	Recoge «El cráneo de arúspice».
+Récupérer « Le crâne de Somnus ».	Recoge «El cráneo de Somnus».
+Récupérer « Lingot de sulfuron ».	Recoge «Lingote de sulfuron».
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	Recoge «Líquido de embalsamar de Murmuhielo» (×5).
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	Recoge «Lohn'goron, arco del corazón roto».
+Récupérer « Manchettes de bestiaire ».	Recoge «Ataduras de acechabestias».
+Récupérer « Manchettes de magistère ».	Recoge «Ataduras de magister».
+Récupérer « Manchettes des éléments ».	Recoge «Ataduras de elementos».
+Récupérer « Mantelet de Brume-funeste ».	Recoge «Manto calígine».
+Récupérer « Mantelet de bestiaire ».	Recoge «Manto de acechabestias».
+Récupérer « Mantelet de dévot ».	Recoge «Manto de devoto».
+Récupérer « Mantelet de magistère ».	Recoge «Manto de magister».
+Récupérer « Minerai de sombrefer » (×25).	Recoge «Mena de hierro negro» (×25).
+Récupérer « Missive de Hurlorage ».	Recoge «Misiva de Tempestira».
+Récupérer « Oeil de draconide noir » (×20).	Recoge «Ojo de dragauro negro» (×20).
+Récupérer « Oeil du Prophète ardent ».	Recoge «Ojo del Brasadivino».
+Récupérer « Oeuf d'arakkoa pourri ».	Recoge «Huevo de arakkoa podrido».
+Récupérer « Oeuf de dragon collecté » (×8).	Recoge «Huevo de dragón recogido» (×8).
+Récupérer « Ordres d'Akama ».	Recoge «Órdenes de Akama».
+Récupérer « Pantalon de bestiaire ».	Recoge «Pantalones de acechabestias».
+Récupérer « Pantalon sombreruse ».	Recoge «Pantalones arte sombrío».
+Récupérer « Peau des ombres » (×5).	Recoge «Piel de Sombra» (×5).
+Récupérer « Pique tachée d'âme ».	Recoge «Pica manchada de alma».
+Récupérer « Plans rochepoing ».	Recoge «Planes de Puño de Roca».
+Récupérer « Poussière d'étoile xorothienne ».	Recoge «Polvo estelar xorothiano».
+Récupérer « Premier fragment de la formule de damnation ».	Recoge «Primer trozo de la Clave de Condenación».
+Récupérer « Protège-mains de Brume-funeste ».	Recoge «Guantes calígine».
+Récupérer « Quatrième Tablette Mosh'aru ».	Recoge «Cuarta tablilla Mosh'aru».
+Récupérer « Rubis étoilé » (×4).	Recoge «Rubí estrella» (×4).
+Récupérer « Sandales de Brume-funeste ».	Recoge «Botas calígine».
+Récupérer « Sandales de dévot ».	Recoge «Zapatos de devoto».
+Récupérer « Sang de bêtes déchaînées » (×30).	Recoge «Sangre de bestia enfurecida» (×30).
+Récupérer « Sang des héros » (×10).	Recoge «Sangre de héroes» (×10).
+Récupérer « Sang du Champion des dragons noirs ».	Recoge «Sangre de dragón negro Campeón».
+Récupérer « Second fragment de la formule de damnation ».	Recoge «Segundo trozo de la Clave de Condenación».
+Récupérer « Sixième tablette Mosh'aru ».	Recoge «Sexta tablilla Mosh'aru».
+Récupérer « Spallières de Sancteforge ».	Recoge «Bufas Forjaluz».
+Récupérer « Spallières de vaillance ».	Recoge «Bufas de valor».
+Récupérer « Spallières du Coeur-sauvage ».	Recoge «Bufas Corazón Salvaje».
+Récupérer « Spallières sombreruse ».	Recoge «Bufas arte sombrío».
+Récupérer « Symbole de Ragnaros ».	Recoge «Símbolo de Ragnaros».
+Récupérer « Tablette de Sombrepierre ».	Recoge «Tablilla de Rocanegra».
+Récupérer « Troisième fragment de la formule de damnation ».	Recoge «Tercer trozo de la Clave de Condenación».
+Récupérer « Troisième tablette Mosh'aru ».	Recoge «Tercera tablilla Mosh'aru».
+Récupérer « Tubercule d'Ombrelune » (×10).	Recoge «Tubérculo de Sombraluna» (×10).
+Récupérer « Tête de Rend Main-noire ».	Recoge «Cabeza de Rend Puño Negro».
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	Usa el amuleto de Lord Valthalak sobre su cadáver y entrégalo a su espíritu.
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	Usa el blandón en la sala de la Bestia para invocar a Lord Valthalak.
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	Usa el módulo de recolección en el criadero de la Cumbre de Roca Negra.
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	Derrota a Goraluk Yunquegrieta y usa la pica manchada de sangre sobre su cadáver.
+Vaincre « Chef de guerre Rend Main-noire ».	Derrota «Jefe de Guerra Rend Puño Negro».
+Vaincre « Crédit assaillant nain de fer » (×20).	Derrota «Iron Dwarf Assailant Credit» (×20).
+Vaincre « Crédit sentinelle de fer » (×7).	Derrota «Iron Sentinel Credit» (×7).
+Vaincre « Général Drakkisath ».	Derrota «General Drakkisath».
+Vaincre « Seigneur Valthalak ».	Derrota «Lord Valthalak».
 ]====],
     ruRU = [====[
 1 po · 30 pa · Réputation	1 золота · 30 серебра · Репутация
@@ -19740,6 +20298,192 @@ Zuramat l’Oblitérateur	Зурамат l'Obliterator
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	Избегайте областей на местах и доверьте портал группе, ответственной за помощника.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	Избегайте его лобной цепи и держите резервуар в пределах досягаемости целителя, когда апперкот отталкивает его назад.
 Événement temporaire de l’invasion du Fléau	Временное Вторжение
+Examiner le Codex de sang dans le Labyrinthe des ombres.	Осмотрите Кодекс Крови в Темном лабиринте.
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	Осмотрите Человеческие останки в верхней части пика Черной горы, затем поговорите с Малифоем Черномолотом.
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	Доложите Испытателю Феззену Клейстру в Крепости Темного Клыка.
+Parler à Ancien Chogan'gada pendant la fête lunaire.	Поговорите с Предок Чоган'гада во время Лунного фестиваля.
+Parler à Ancien Igasho pendant la fête lunaire.	Поговорите с Предок Игашо во время Лунного фестиваля.
+Parler à Ancien Jarten pendant la fête lunaire.	Поговорите с Предок Яртен во время Лунного фестиваля.
+Parler à Ancien Kilias pendant la fête lunaire.	Поговорите с Предок Килиас во время Лунного фестиваля.
+Parler à Ancien Nurgen pendant la fête lunaire.	Поговорите с Предок Нурген во время Лунного фестиваля.
+Parler à Ancien Ohanzee pendant la fête lunaire.	Поговорите с Предок Оханзи во время Лунного фестиваля.
+Parler à Ancien Yurauk pendant la fête lunaire.	Поговорите с Предок Яруак во время Лунного фестиваля.
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	Поговорите с Тинки Кипеллер в Пылающих степях.
+Parler à Mayara Luisaile dans les steppes Ardentes.	Поговорите с Майрой Светлое Крыло в Пылающих степях.
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	Поговорите с Нумой Сестрой Облаков в Узилище.
+Parler à l’ombremage Vivian Lagrave à Kargath.	Поговорите с темным магом Вивианой Лягроб в Каргате.
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	Отнесите тотем магмы к Камню Льда в Узилище.
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	Передайте Осколки Ахуна Луме Матери Небес.
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	Вручите судебную повестку аптекарю Хаммелу в Крепости Темного Клыка.
+Remettre « Alambic ectoplasmique ».	Передайте «Дистиллятор эктоплазмы».
+Remettre « Amulette drakefeu terne ».	Передайте «Амулет угасающего пламени дракона».
+Remettre « Aspect de Neptulon ».	Передайте «Аспект Нептулона».
+Remettre « Bannière de Kil'sorrau ».	Передайте «Знамя Вечной Скорби».
+Remettre « Bannière des ogres Cogneguerre ».	Передайте «Знамя огров Боевого Молота».
+Remettre « Boîte de lingots ».	Передайте «Ящик со слитками».
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	Передайте жаровню для призыва Бодли в Черной горе.
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	Доставьте ящик Риджвела графу Ремингтону Риджвелу в Штормград.
+Remettre « Caisse de sang ».	Передайте «Ларец Крови».
+Remettre « Clé de l'apprenti réparée ».	Передайте «Восстановленный ключ ученика».
+Remettre « Coffret d'Ar'tor ».	Передайте «Запертый сейф Ар'тора».
+Remettre « Coffret de Borak ».	Передайте «Запертый сейф Борака».
+Remettre « Coffret de Grom'tor ».	Передайте «Сейф Гром'тора».
+Remettre « Contrat de la Confrérie du Thorium ».	Передайте «Контракт Братства Тория».
+Remettre « Couverture de laine humide ».	Передайте «Мокрое шерстяное одеяло».
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	Передайте чешуйку Оби Халех в Зимних Ключах.
+Remettre « Eclat plaie-des-Illidari ».	Передайте «Осколок погибели Иллидари».
+Remettre « Fagot de chardons sanglants ».	Передайте «Сверток кровопийки».
+Remettre « Lance en argent imprégnée ».	Передайте «Прочное серебряное копье».
+Remettre « Les plates en thorium enchanté ».	Передайте «Зачарованная ториевая броня».
+Remettre « Lettre de Rokaro ».	Передайте «Письмо Рокаро».
+Remettre « Offrande de paix de la Lame ardente ».	Передайте «Мирное подношение клана Пылающего Клинка».
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	Передайте маршалу Максвеллу приказ генерала Драккисата, полученный с Владыки Змейталака.
+Remettre « Récipient de sang scellé ».	Передайте «Запечатанный ларчик с кровью».
+Remettre « Récipient de venin scellé ».	Передайте «Запечатанный ларчик с ядом».
+Remettre « Révélateur de fantômes extradimensionnel ».	Передайте «Спектральный сканер иных измерений».
+Remettre « Sifflet à sanglier d'Oronok ».	Передайте «Вепревый свисток Оронока».
+Remettre « Totem des esprits ».	Передайте «Тотем духов».
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	Найдите Луму Мать Небес в Узилище.
+Récupérer « Armes de Kil'sorrau » (×10).	Соберите «Оружие Вечной Скорби» (×10).
+Récupérer « Armure de l'Eclipsion » (×6).	Соберите «Броня лагеря Затмения» (×6).
+Récupérer « Barre d'arcanite » (×5).	Соберите «Арканитовый слиток» (×5).
+Récupérer « Barre d'arcanite ».	Соберите «Арканитовый слиток».
+Récupérer « Barre de thorium enchanté » (×6).	Соберите «Зачарованный ториевый слиток» (×6).
+Récupérer « Bottes de Sancteforge ».	Соберите «Сапоги из светлостали».
+Récupérer « Bottes de bestiaire ».	Соберите «Сапоги загонщика».
+Récupérer « Bottes de magistère ».	Соберите «Сапоги магистра».
+Récupérer « Bottes de vaillance ».	Соберите «Сапоги доблести».
+Récupérer « Bottes des éléments ».	Соберите «Сапоги Стихий».
+Récupérer « Bottes du Coeur-sauvage ».	Соберите «Сапоги дикого сердца».
+Récupérer « Bottes sombreruse ».	Соберите «Сапоги незаметности».
+Récupérer « Bracelets discordants » (×12).	Соберите «Наручи обезумевших духов воды» (×12).
+Récupérer « Brassards de Brume-funeste ».	Соберите «Наручи Багрового Тумана».
+Récupérer « Brassards de Sancteforge ».	Соберите «Наручи из светлостали».
+Récupérer « Brassards de dévot ».	Соберите «Наручи преданности».
+Récupérer « Brassards de vaillance ».	Соберите «Наручи доблести».
+Récupérer « Brassards du Coeur-sauvage ».	Соберите «Наручи дикого сердца».
+Récupérer « Brassards rochenoires » (×40).	Соберите «Боевые наручи Черной горы» (×40).
+Récupérer « Brassards sombreruse ».	Соберите «Наручи незаметности».
+Récupérer « Bâtonnet élémentaire de corruption ».	Соберите «Жезл скверны стихий».
+Récupérer « Carapace chromatique ».	Соберите «Всецветный панцирь».
+Récupérer « Ceinture de Brume-funeste ».	Соберите «Пояс Багрового Тумана».
+Récupérer « Ceinture de Sancteforge ».	Соберите «Пояс из светлостали».
+Récupérer « Ceinture de bestiaire ».	Соберите «Пояс загонщика».
+Récupérer « Ceinture de dévot ».	Соберите «Пояс преданности».
+Récupérer « Ceinture de magistère ».	Соберите «Пояс Магистра».
+Récupérer « Ceinture de vaillance ».	Соберите «Пояс доблести».
+Récupérer « Ceinture du Coeur-sauvage ».	Соберите «Пояс дикого сердца».
+Récupérer « Ceinture sombreruse ».	Соберите «Пояс незаметности».
+Récupérer « Cendre volcanique » (×25).	Соберите «Вулканический пепел» (×25).
+Récupérer « Chair de ver putride » (×15).	Соберите «Кусок мяса червя-трупоеда» (×15).
+Récupérer « Cinquième tablette Mosh'aru ».	Соберите «Пятая табличка Мошару».
+Récupérer « Clé cristalline ».	Соберите «Кристаллический ключ».
+Récupérer « Convertisseur d'arcanite délicat ».	Соберите «Сверхточный арканитовый преобразователь».
+Récupérer « Corde des éléments ».	Соберите «Шнурованный ремень Стихий».
+Récupérer « Couture d'Abomination effilochée » (×10).	Соберите «Истлевшая шовная нить поганища» (×10).
+Récupérer « Cuirasse couverte de runes inachevée ».	Соберите «Заготовка рунической кирасы».
+Récupérer « Cuissards de Sancteforge ».	Соберите «Ножные латы из светлостали».
+Récupérer « Cuissards de vaillance ».	Соберите «Ножные латы доблести».
+Récupérer « Cœur de magma ».	Соберите «Магмовое ядро».
+Récupérer « Cœur des flammes » (×4).	Соберите «Сердце Пламени» (×4).
+Récupérer « Dague plaquée en thorium » (×8).	Соберите «Окованный торием кинжал» (×8).
+Récupérer « Ecaille chromatique brillante » (×10).	Соберите «Сверкающая многоцветная чешуя» (×10).
+Récupérer « Ecaille de dragon noir » (×3).	Соберите «Чешуя черного дракона» (×3).
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	Соберите «Образец крови из Зимних Ключей» (×15).
+Récupérer « Echantillon de venin de Silithus » (×15).	Соберите «Образец яда силитида» (×15).
+Récupérer « Ectoplasme brûlé » (×12).	Соберите «Опаленная эктоплазма» (×12).
+Récupérer « Ectoplasme glacé » (×12).	Соберите «Замороженная эктоплазма» (×12).
+Récupérer « Ectoplasme stable » (×12).	Соберите «Стабильная эктоплазма» (×12).
+Récupérer « Elixir de puissance de l'Ombre » (×2).	Соберите «Эликсир силы тьмы» (×2).
+Récupérer « Espauliers des éléments ».	Соберите «Наплечье Стихий».
+Récupérer « Essence de feu » (×2).	Соберите «Субстанция Огня» (×2).
+Récupérer « Essence éternelle supérieure » (×4).	Соберите «Великая вечная субстанция» (×4).
+Récupérer « Fermoir de Frèteruine ».	Соберите «Пряжка Роковой оснастки».
+Récupérer « Flacon de pouvoir suprême ».	Соберите «Настой великой силы».
+Récupérer « Fragment de tablette de Baa'ri » (×12).	Соберите «Фрагмент таблички Баа'ри» (×12).
+Récupérer « Fragment du médaillon d'Eykenen ».	Соберите «Фрагмент медальона Айкенена».
+Récupérer « Fragment du médaillon d'Haalum ».	Соберите «Фрагмент медальона Хаалума».
+Récupérer « Fragment du médaillon d'Uylaru ».	Соберите «Фрагмент медальона Уйлару».
+Récupérer « Fragment du médaillon de Lakaan ».	Соберите «Фрагмент медальона Лакаана».
+Récupérer « Gangrétoffe ».	Соберите «Ткань Скверны».
+Récupérer « Gantelets de Sancteforge ».	Соберите «Рукавицы из светлостали».
+Récupérer « Gantelets de vaillance ».	Соберите «Рукавицы доблести».
+Récupérer « Gantelets des éléments ».	Соберите «Рукавицы Стихий».
+Récupérer « Gantelets en plaques inachevés ».	Соберите «Неопалимые латные рукавицы».
+Récupérer « Gants de bestiaire ».	Соберите «Перчатки загонщика».
+Récupérer « Gants de dévot ».	Соберите «Перчатки преданности».
+Récupérer « Gants de magistère ».	Соберите «Перчатки Магистра».
+Récupérer « Gants du Coeur-sauvage ».	Соберите «Перчатки дикого сердца».
+Récupérer « Gants sombreruse ».	Соберите «Перчатки незаметности».
+Récupérer « Glaive de Makazradon ».	Соберите «Глефа Маказрадона».
+Récupérer « Glaive de Morgroron ».	Соберите «Глефа Моргророна».
+Récupérer « Glaive solfurie » (×8).	Соберите «Глефа Ярости Солнца» (×8).
+Récupérer « Grand éclat brillant » (×6).	Соберите «Большой сверкающий осколок» (×6).
+Récupérer « Huile de golem » (×4).	Соберите «Масло големов» (×4).
+Récupérer « Huile de pierre-écaille » (×10).	Соберите «Масло каменного угря» (×10).
+Récupérer « Jambières de Brume-funeste ».	Соберите «Поножи Багрового Тумана».
+Récupérer « Jambières de magistère ».	Соберите «Поножи Магистра».
+Récupérer « Jupe de dévot ».	Соберите «Юбка преданности».
+Récupérer « Kilt des éléments ».	Соберите «Килт Стихий».
+Récupérer « Kilt du Coeur-sauvage ».	Соберите «Килт дикого сердца».
+Récupérer « Le Cœur du traître ».	Соберите «Сердце предателя».
+Récupérer « Le crâne d'Axtroz ».	Соберите «Череп Акстроза».
+Récupérer « Le crâne de Chronalis ».	Соберите «Череп Хроналиса».
+Récupérer « Le crâne de Clairvoyant ».	Соберите «Череп Провидца».
+Récupérer « Le crâne de Somnus ».	Соберите «Череп Сомнуса».
+Récupérer « Lingot de sulfuron ».	Соберите «Сульфуронский слиток».
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	Соберите «Бальзамировочный состав Ледяного Шепота» (×5).
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	Соберите «Лон'горон, лук Горемычного».
+Récupérer « Manchettes de bestiaire ».	Соберите «Наручники загонщика».
+Récupérer « Manchettes de magistère ».	Соберите «Наручники Магистра».
+Récupérer « Manchettes des éléments ».	Соберите «Наручники Стихий».
+Récupérer « Mantelet de Brume-funeste ».	Соберите «Оплечье Багрового Тумана».
+Récupérer « Mantelet de bestiaire ».	Соберите «Оплечье загонщика».
+Récupérer « Mantelet de dévot ».	Соберите «Оплечье Преданности».
+Récupérer « Mantelet de magistère ».	Соберите «Оплечье Магистра».
+Récupérer « Minerai de sombrefer » (×25).	Соберите «Руда черного железа» (×25).
+Récupérer « Missive de Hurlorage ».	Соберите «Послание Ярости Бури».
+Récupérer « Oeil de draconide noir » (×20).	Соберите «Глаз черного драконида» (×20).
+Récupérer « Oeil du Prophète ardent ».	Соберите «Око Углеглаза».
+Récupérer « Oeuf d'arakkoa pourri ».	Соберите «Тухлое яйцо араккоа».
+Récupérer « Oeuf de dragon collecté » (×8).	Соберите «Коллекционное яйцо дракона» (×8).
+Récupérer « Ordres d'Akama ».	Соберите «Распоряжения Акамы».
+Récupérer « Pantalon de bestiaire ».	Соберите «Штаны загонщика».
+Récupérer « Pantalon sombreruse ».	Соберите «Штаны незаметности».
+Récupérer « Peau des ombres » (×5).	Соберите «Шкура тени» (×5).
+Récupérer « Pique tachée d'âme ».	Соберите «Окрашенная душой пика».
+Récupérer « Plans rochepoing ».	Соберите «Планы клана Тяжелого Кулака».
+Récupérer « Poussière d'étoile xorothienne ».	Соберите «Зоротианская звездная пыль».
+Récupérer « Premier fragment de la formule de damnation ».	Соберите «Первый фрагмент Кода Проклятия».
+Récupérer « Protège-mains de Brume-funeste ».	Соберите «Повязки Багрового Тумана».
+Récupérer « Quatrième Tablette Mosh'aru ».	Соберите «Четвертая табличка Мошару».
+Récupérer « Rubis étoilé » (×4).	Соберите «Звездный рубин» (×4).
+Récupérer « Sandales de Brume-funeste ».	Соберите «Сандалии Багрового Тумана».
+Récupérer « Sandales de dévot ».	Соберите «Сандалии преданности».
+Récupérer « Sang de bêtes déchaînées » (×30).	Соберите «Кровь яростного зверя» (×30).
+Récupérer « Sang des héros » (×10).	Соберите «Кровь героев» (×10).
+Récupérer « Sang du Champion des dragons noirs ».	Соберите «Кровь могучего черного дракона».
+Récupérer « Second fragment de la formule de damnation ».	Соберите «Второй фрагмент Кода Проклятия».
+Récupérer « Sixième tablette Mosh'aru ».	Соберите «Шестая табличка Мошару».
+Récupérer « Spallières de Sancteforge ».	Соберите «Наплеч из светлостали».
+Récupérer « Spallières de vaillance ».	Соберите «Наплеч доблести».
+Récupérer « Spallières du Coeur-sauvage ».	Соберите «Наплеч дикого сердца».
+Récupérer « Spallières sombreruse ».	Соберите «Наплеч незаметности».
+Récupérer « Symbole de Ragnaros ».	Соберите «Знак Рагнароса».
+Récupérer « Tablette de Sombrepierre ».	Соберите «Табличка Темного Камня».
+Récupérer « Troisième fragment de la formule de damnation ».	Соберите «Третий фрагмент Кода Проклятия».
+Récupérer « Troisième tablette Mosh'aru ».	Соберите «Третья табличка Мошару».
+Récupérer « Tubercule d'Ombrelune » (×10).	Соберите «Клубни долины Призрачной Луны» (×10).
+Récupérer « Tête de Rend Main-noire ».	Соберите «Голова Ренда Чернорука».
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	Используйте амулет лорда Вальтхалака на его теле и отдайте его появившемуся духу.
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	Используйте жаровню в зале Зверя, чтобы призвать лорда Вальтхалака.
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	Используйте модуль для сбора в гнездовье пика Черной горы.
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	Одолейте Горалука Треснувшую Наковальню и используйте окровавленную пику на его теле.
+Vaincre « Chef de guerre Rend Main-noire ».	Победите «Вождь Ренд Чернорук».
+Vaincre « Crédit assaillant nain de fer » (×20).	Победите «Iron Dwarf Assailant Credit» (×20).
+Vaincre « Crédit sentinelle de fer » (×7).	Победите «Iron Sentinel Credit» (×7).
+Vaincre « Général Drakkisath ».	Победите «Генерал Драккисат».
+Vaincre « Seigneur Valthalak ».	Победите «Лорд Вальтхалак».
 ]====],
     zhCN = [====[
 1 po · 30 pa · Réputation	1 金 · 30 银 · 声望
@@ -24675,6 +25419,192 @@ Zuramat l’Oblitérateur	苏拉马特图书馆
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	避开地面区域,委托门户网站负责acolyte组.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	避免其正面链条,当上切口将其推回时,将油箱控制在医护者的手边.
 Événement temporaire de l’invasion du Fléau	临时入侵事件
+Examiner le Codex de sang dans le Labyrinthe des ombres.	查看暗影迷宫中的鲜血法典。
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	查看黑石塔上层的人类遗骸，然后与玛雷弗斯·暗锤交谈。
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	向影牙城堡的调查员费岑·布莱斯塔克报告。
+Parler à Ancien Chogan'gada pendant la fête lunaire.	春节期间与长者库甘达加交谈。
+Parler à Ancien Igasho pendant la fête lunaire.	春节期间与长者伊加苏交谈。
+Parler à Ancien Jarten pendant la fête lunaire.	春节期间与长者亚尔特恩交谈。
+Parler à Ancien Kilias pendant la fête lunaire.	春节期间与长者基里亚斯交谈。
+Parler à Ancien Nurgen pendant la fête lunaire.	春节期间与长者努尔根交谈。
+Parler à Ancien Ohanzee pendant la fête lunaire.	春节期间与长者奥哈齐交谈。
+Parler à Ancien Yurauk pendant la fête lunaire.	春节期间与长者尤拉克交谈。
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	与燃烧平原的丁奇·斯迪波尔交谈。
+Parler à Mayara Luisaile dans les steppes Ardentes.	与燃烧平原的玛亚拉·布莱特文交谈。
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	在奴隶围栏里与努玛·云女交谈。
+Parler à l’ombremage Vivian Lagrave à Kargath.	在卡加斯与暗法师薇薇安·拉格雷交谈。
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	把熔岩图腾带到奴隶围栏的寒冰之石。
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	把埃霍恩的碎片交给鲁玛·天母。
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	在影牙城堡把传票递交给药剂师汉摩尔。
+Remettre « Alambic ectoplasmique ».	交付「灵质提纯器」。
+Remettre « Amulette drakefeu terne ».	交付「黯淡的龙火护符」。
+Remettre « Aspect de Neptulon ».	交付「海神之水」。
+Remettre « Bannière de Kil'sorrau ».	交付「基尔索罗军旗」。
+Remettre « Bannière des ogres Cogneguerre ».	交付「战槌食人魔军旗」。
+Remettre « Boîte de lingots ».	交付「一箱铁锭」。
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	把召唤火盆交给黑石山的伯德雷。
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	把瑞治维尔的箱子交给暴风城的雷明顿·瑞治维尔伯爵。
+Remettre « Caisse de sang ».	交付「血箱」。
+Remettre « Clé de l'apprenti réparée ».	交付「复原的学徒钥匙」。
+Remettre « Coffret d'Ar'tor ».	交付「阿托尔的箱子」。
+Remettre « Coffret de Borak ».	交付「伯拉克的箱子」。
+Remettre « Coffret de Grom'tor ».	交付「格洛姆托的箱子」。
+Remettre « Contrat de la Confrérie du Thorium ».	交付「瑟银兄弟会契约」。
+Remettre « Couverture de laine humide ».	交付「潮湿的毛毯」。
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	把奥比的鳞片交给冬泉谷的哈尔琳。
+Remettre « Eclat plaie-des-Illidari ».	交付「伊利达雷斩除碎片」。
+Remettre « Fagot de chardons sanglants ».	交付「一捆血蓟」。
+Remettre « Lance en argent imprégnée ».	交付「银色魔枪」。
+Remettre « Les plates en thorium enchanté ».	交付「魔化瑟银板甲」。
+Remettre « Lettre de Rokaro ».	交付「罗卡鲁的信」。
+Remettre « Offrande de paix de la Lame ardente ».	交付「火刃的议和礼物」。
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	把从维姆萨拉克身上取得的达基萨斯将军的命令交给麦克斯韦尔元帅。
+Remettre « Récipient de sang scellé ».	交付「封起来的血液容器」。
+Remettre « Récipient de venin scellé ».	交付「封起来的毒液容器」。
+Remettre « Révélateur de fantômes extradimensionnel ».	交付「超维度幽灵显形器」。
+Remettre « Sifflet à sanglier d'Oronok ».	交付「欧鲁诺克的野猪哨」。
+Remettre « Totem des esprits ».	交付「灵魂图腾」。
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	在奴隶围栏里找到鲁玛·天母。
+Récupérer « Armes de Kil'sorrau » (×10).	收集「基尔索罗军备」 (×10)。
+Récupérer « Armure de l'Eclipsion » (×6).	收集「日蚀护甲」 (×6)。
+Récupérer « Barre d'arcanite » (×5).	收集「奥金锭」 (×5)。
+Récupérer « Barre d'arcanite ».	收集「奥金锭」。
+Récupérer « Barre de thorium enchanté » (×6).	收集「附魔瑟银锭」 (×6)。
+Récupérer « Bottes de Sancteforge ».	收集「光铸战靴」。
+Récupérer « Bottes de bestiaire ».	收集「野兽追猎者长靴」。
+Récupérer « Bottes de magistère ».	收集「博学者长靴」。
+Récupérer « Bottes de vaillance ».	收集「勇气战靴」。
+Récupérer « Bottes des éléments ».	收集「元素长靴」。
+Récupérer « Bottes du Coeur-sauvage ».	收集「野性之心长靴」。
+Récupérer « Bottes sombreruse ».	收集「迅影长靴」。
+Récupérer « Bracelets discordants » (×12).	收集「不谐护腕」 (×12)。
+Récupérer « Brassards de Brume-funeste ».	收集「鬼雾护腕」。
+Récupérer « Brassards de Sancteforge ».	收集「光铸护腕」。
+Récupérer « Brassards de dévot ».	收集「虔诚护腕」。
+Récupérer « Brassards de vaillance ».	收集「勇气护腕」。
+Récupérer « Brassards du Coeur-sauvage ».	收集「野性之心护腕」。
+Récupérer « Brassards rochenoires » (×40).	收集「黑石护腕」 (×40)。
+Récupérer « Brassards sombreruse ».	收集「迅影护腕」。
+Récupérer « Bâtonnet élémentaire de corruption ».	收集「恶魔元素之杖」。
+Récupérer « Carapace chromatique ».	收集「多彩龙鳞」。
+Récupérer « Ceinture de Brume-funeste ».	收集「鬼雾腰带」。
+Récupérer « Ceinture de Sancteforge ».	收集「光铸腰带」。
+Récupérer « Ceinture de bestiaire ».	收集「野兽追猎者腰带」。
+Récupérer « Ceinture de dévot ».	收集「虔诚腰带」。
+Récupérer « Ceinture de magistère ».	收集「博学者腰带」。
+Récupérer « Ceinture de vaillance ».	收集「勇气腰带」。
+Récupérer « Ceinture du Coeur-sauvage ».	收集「野性之心腰带」。
+Récupérer « Ceinture sombreruse ».	收集「迅影腰带」。
+Récupérer « Cendre volcanique » (×25).	收集「火山灰」 (×25)。
+Récupérer « Chair de ver putride » (×15).	收集「食腐虫肉块」 (×15)。
+Récupérer « Cinquième tablette Mosh'aru ».	收集「第五块摩沙鲁石板」。
+Récupérer « Clé cristalline ».	收集「晶体钥匙」。
+Récupérer « Convertisseur d'arcanite délicat ».	收集「精密奥金转换器」。
+Récupérer « Corde des éléments ».	收集「元素束腰」。
+Récupérer « Couture d'Abomination effilochée » (×10).	收集「磨损的憎恶缝合线」 (×10)。
+Récupérer « Cuirasse couverte de runes inachevée ».	收集「未铸造的符文覆饰胸甲」。
+Récupérer « Cuissards de Sancteforge ».	收集「光铸腿铠」。
+Récupérer « Cuissards de vaillance ».	收集「勇气腿铠」。
+Récupérer « Cœur de magma ».	收集「岩浆核心」。
+Récupérer « Cœur des flammes » (×4).	收集「烈焰之心」 (×4)。
+Récupérer « Dague plaquée en thorium » (×8).	收集「瑟银匕首」 (×8)。
+Récupérer « Ecaille chromatique brillante » (×10).	收集「闪亮的彩色龙鳞」 (×10)。
+Récupérer « Ecaille de dragon noir » (×3).	收集「黑龙鳞片」 (×3)。
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	收集「冬泉谷血样」 (×15)。
+Récupérer « Echantillon de venin de Silithus » (×15).	收集「希利苏斯毒液样品」 (×15)。
+Récupérer « Ectoplasme brûlé » (×12).	收集「烧焦的灵质」 (×12)。
+Récupérer « Ectoplasme glacé » (×12).	收集「冰冻的灵质」 (×12)。
+Récupérer « Ectoplasme stable » (×12).	收集「稳定的灵质」 (×12)。
+Récupérer « Elixir de puissance de l'Ombre » (×2).	收集「暗影之力药剂」 (×2)。
+Récupérer « Espauliers des éléments ».	收集「元素护肩」。
+Récupérer « Essence de feu » (×2).	收集「火焰精华」 (×2)。
+Récupérer « Essence éternelle supérieure » (×4).	收集「强效不灭精华」 (×4)。
+Récupérer « Fermoir de Frèteruine ».	收集「末日扣环」。
+Récupérer « Flacon de pouvoir suprême ».	收集「超级能量合剂」。
+Récupérer « Fragment de tablette de Baa'ri » (×12).	收集「巴尔里石板碎块」 (×12)。
+Récupérer « Fragment du médaillon d'Eykenen ».	收集「埃肯尼的勋章碎片」。
+Récupérer « Fragment du médaillon d'Haalum ».	收集「哈鲁姆的勋章碎片」。
+Récupérer « Fragment du médaillon d'Uylaru ».	收集「乌拉鲁的勋章碎片」。
+Récupérer « Fragment du médaillon de Lakaan ».	收集「拉坎恩的勋章碎片」。
+Récupérer « Gangrétoffe ».	收集「恶魔布」。
+Récupérer « Gantelets de Sancteforge ».	收集「光铸护手」。
+Récupérer « Gantelets de vaillance ».	收集「勇气护手」。
+Récupérer « Gantelets des éléments ».	收集「元素护手」。
+Récupérer « Gantelets en plaques inachevés ».	收集「未淬火的板甲护手」。
+Récupérer « Gants de bestiaire ».	收集「野兽追猎者手套」。
+Récupérer « Gants de dévot ».	收集「虔诚护手」。
+Récupérer « Gants de magistère ».	收集「博学者手套」。
+Récupérer « Gants du Coeur-sauvage ».	收集「野性之心手套」。
+Récupérer « Gants sombreruse ».	收集「迅影手套」。
+Récupérer « Glaive de Makazradon ».	收集「玛卡扎顿之刃」。
+Récupérer « Glaive de Morgroron ».	收集「莫戈洛隆之刃」。
+Récupérer « Glaive solfurie » (×8).	收集「日怒阔剑」 (×8)。
+Récupérer « Grand éclat brillant » (×6).	收集「大块魔光碎片」 (×6)。
+Récupérer « Huile de golem » (×4).	收集「傀儡之油」 (×4)。
+Récupérer « Huile de pierre-écaille » (×10).	收集「石鳞鱼油」 (×10)。
+Récupérer « Jambières de Brume-funeste ».	收集「鬼雾护腿」。
+Récupérer « Jambières de magistère ».	收集「博学者护腿」。
+Récupérer « Jupe de dévot ».	收集「虔诚长裙」。
+Récupérer « Kilt des éléments ».	收集「元素护腿」。
+Récupérer « Kilt du Coeur-sauvage ».	收集「野性之心褶裙」。
+Récupérer « Le Cœur du traître ».	收集「叛徒的精华」。
+Récupérer « Le crâne d'Axtroz ».	收集「埃克托兹的徽记」。
+Récupérer « Le crâne de Chronalis ».	收集「克鲁纳里斯的徽记」。
+Récupérer « Le crâne de Clairvoyant ».	收集「斯克利尔的徽记」。
+Récupérer « Le crâne de Somnus ».	收集「索姆努斯的徽记」。
+Récupérer « Lingot de sulfuron ».	收集「萨弗隆铁锭」。
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	收集「莱斯·霜语的防腐液」 (×5)。
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	收集「洛恩戈鲁，裂心之弓」。
+Récupérer « Manchettes de bestiaire ».	收集「野兽追猎者护腕」。
+Récupérer « Manchettes de magistère ».	收集「博学者腕轮」。
+Récupérer « Manchettes des éléments ».	收集「元素腕轮」。
+Récupérer « Mantelet de Brume-funeste ».	收集「鬼雾衬肩」。
+Récupérer « Mantelet de bestiaire ».	收集「野兽追猎者衬肩」。
+Récupérer « Mantelet de dévot ».	收集「虔诚衬肩」。
+Récupérer « Mantelet de magistère ».	收集「博学者衬肩」。
+Récupérer « Minerai de sombrefer » (×25).	收集「黑铁矿石」 (×25)。
+Récupérer « Missive de Hurlorage ».	收集「怒风的信件」。
+Récupérer « Oeil de draconide noir » (×20).	收集「黑色龙人的眼球」 (×20)。
+Récupérer « Oeil du Prophète ardent ».	收集「艾博希尔之眼」。
+Récupérer « Oeuf d'arakkoa pourri ».	收集「腐烂的鸦人之卵」。
+Récupérer « Oeuf de dragon collecté » (×8).	收集「收集到的龙蛋」 (×8)。
+Récupérer « Ordres d'Akama ».	收集「阿卡玛的命令」。
+Récupérer « Pantalon de bestiaire ».	收集「野兽追猎者短裤」。
+Récupérer « Pantalon sombreruse ».	收集「迅影短裤」。
+Récupérer « Peau des ombres » (×5).	收集「暗影之皮」 (×5)。
+Récupérer « Pique tachée d'âme ».	收集「穿魂长矛」。
+Récupérer « Plans rochepoing ».	收集「石拳计划书」。
+Récupérer « Poussière d'étoile xorothienne ».	收集「克索诺斯星尘」。
+Récupérer « Premier fragment de la formule de damnation ».	收集「诅咒密码的第一块碎片」。
+Récupérer « Protège-mains de Brume-funeste ».	收集「鬼雾手套」。
+Récupérer « Quatrième Tablette Mosh'aru ».	收集「第四块摩沙鲁石板」。
+Récupérer « Rubis étoilé » (×4).	收集「红宝石」 (×4)。
+Récupérer « Sandales de Brume-funeste ».	收集「鬼雾便鞋」。
+Récupérer « Sandales de dévot ».	收集「虔诚软鞋」。
+Récupérer « Sang de bêtes déchaînées » (×30).	收集「狂暴野兽的血」 (×30)。
+Récupérer « Sang des héros » (×10).	收集「英雄之血」 (×10)。
+Récupérer « Sang du Champion des dragons noirs ».	收集「黑龙勇士之血」。
+Récupérer « Second fragment de la formule de damnation ».	收集「诅咒密码的第二块碎片」。
+Récupérer « Sixième tablette Mosh'aru ».	收集「第六块摩沙鲁石板」。
+Récupérer « Spallières de Sancteforge ».	收集「光铸肩铠」。
+Récupérer « Spallières de vaillance ».	收集「勇气肩甲」。
+Récupérer « Spallières du Coeur-sauvage ».	收集「野性之心肩甲」。
+Récupérer « Spallières sombreruse ».	收集「迅影肩甲」。
+Récupérer « Symbole de Ragnaros ».	收集「拉格纳罗斯符记」。
+Récupérer « Tablette de Sombrepierre ».	收集「黑暗石板」。
+Récupérer « Troisième fragment de la formule de damnation ».	收集「诅咒密码的第三块碎片」。
+Récupérer « Troisième tablette Mosh'aru ».	收集「第三块摩沙鲁石板」。
+Récupérer « Tubercule d'Ombrelune » (×10).	收集「影月块茎」 (×10)。
+Récupérer « Tête de Rend Main-noire ».	收集「雷德·黑手的徽记」。
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	对瓦塔拉克公爵的尸体使用他的护符，然后交给他的灵魂。
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	在比斯巨兽的房间使用召唤火盆，召唤瓦塔拉克公爵。
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	在黑石塔的孵化间使用收集模块。
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	击败古拉鲁克，然后对他的尸体使用染血的长矛。
+Vaincre « Chef de guerre Rend Main-noire ».	击败「大酋长雷德·黑手」。
+Vaincre « Crédit assaillant nain de fer » (×20).	击败「Iron Dwarf Assailant Credit」 (×20)。
+Vaincre « Crédit sentinelle de fer » (×7).	击败「Iron Sentinel Credit」 (×7)。
+Vaincre « Général Drakkisath ».	击败「达基萨斯将军」。
+Vaincre « Seigneur Valthalak ».	击败「瓦塔拉克公爵」。
 ]====],
     zhTW = [====[
 1 po · 30 pa · Réputation	1 金 · 30 銀 · 聲望
@@ -29610,6 +30540,192 @@ Zuramat l’Oblitérateur	蘇拉馬特圖書館
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	避開地面區域,委託門戶網站負責acolyte組.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	避免其正面鏈條,當上切口將其推回時,將油箱控制在醫護者的手邊.
 Événement temporaire de l’invasion du Fléau	臨時入侵事件
+Examiner le Codex de sang dans le Labyrinthe des ombres.	查看暗影迷宮中的血之聖典。
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	查看黑石塔上層的人類遺骸，然後與瑪雷弗斯·暗錘交談。
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	向影牙城堡的調查員菲贊‧銅釘報告。
+Parler à Ancien Chogan'gada pendant la fête lunaire.	新年慶典期間與修干加達長者交談。
+Parler à Ancien Igasho pendant la fête lunaire.	新年慶典期間與伊加修長者交談。
+Parler à Ancien Jarten pendant la fête lunaire.	新年慶典期間與加坦長者交談。
+Parler à Ancien Kilias pendant la fête lunaire.	新年慶典期間與奇里亞斯長者交談。
+Parler à Ancien Nurgen pendant la fête lunaire.	新年慶典期間與訥金長者交談。
+Parler à Ancien Ohanzee pendant la fête lunaire.	新年慶典期間與歐漢茲長者交談。
+Parler à Ancien Yurauk pendant la fête lunaire.	新年慶典期間與由羅克長者交談。
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	與燃燒平原的丁奇·斯迪波爾交談。
+Parler à Mayara Luisaile dans les steppes Ardentes.	與燃燒平原的瑪亞拉·布萊特文交談。
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	在奴隸監獄裡與紐瑪·雲女交談。
+Parler à l’ombremage Vivian Lagrave à Kargath.	在卡加斯與暗影法師薇薇安·拉格雷交談。
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	把熔岩圖騰帶到奴隸監獄的冰石。
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	把艾胡恩裂片交給魯瑪·天空之母。
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	在影牙城堡把傳票交給藥劑師胡默爾。
+Remettre « Alambic ectoplasmique ».	交付「魂能蒸餾器」。
+Remettre « Amulette drakefeu terne ».	交付「黯淡的龍火護符」。
+Remettre « Aspect de Neptulon ».	交付「奈普圖隆之水」。
+Remettre « Bannière de Kil'sorrau ».	交付「吉爾索洛旌旗」。
+Remettre « Bannière des ogres Cogneguerre ».	交付「戰槌巨魔旌旗」。
+Remettre « Boîte de lingots ».	交付「一箱鑄塊」。
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	把召喚火盆交給黑石山的布德利。
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	把瑞治維爾的箱子交給暴風城的雷明頓·瑞治維爾伯爵。
+Remettre « Caisse de sang ».	交付「血箱」。
+Remettre « Clé de l'apprenti réparée ».	交付「復原的初生之鑰」。
+Remettre « Coffret d'Ar'tor ».	交付「阿爾托的帶鎖箱」。
+Remettre « Coffret de Borak ».	交付「柏爾拉克的帶鎖箱」。
+Remettre « Coffret de Grom'tor ».	交付「葛洛姆特的帶鎖箱」。
+Remettre « Contrat de la Confrérie du Thorium ».	交付「瑟銀兄弟會契約」。
+Remettre « Couverture de laine humide ».	交付「潮濕的羊毛披毯」。
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	把奧比的鱗片交給冬泉谷的哈勒。
+Remettre « Eclat plaie-des-Illidari ».	交付「伊利達瑞毀滅裂片」。
+Remettre « Fagot de chardons sanglants ».	交付「一捆血薊」。
+Remettre « Lance en argent imprégnée ».	交付「灌魔銀矛」。
+Remettre « Les plates en thorium enchanté ».	交付「附魔瑟銀鎧甲」。
+Remettre « Lettre de Rokaro ».	交付「羅卡洛的證明」。
+Remettre « Offrande de paix de la Lame ardente ».	交付「燃刃和平禮物」。
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	把從維姆薩拉克身上取得的達基薩斯將軍的命令交給麥克斯韋爾元帥。
+Remettre « Récipient de sang scellé ».	交付「密封的鮮血」。
+Remettre « Récipient de venin scellé ».	交付「密封的毒液」。
+Remettre « Révélateur de fantômes extradimensionnel ».	交付「超空間鬼魂顯像機」。
+Remettre « Sifflet à sanglier d'Oronok ».	交付「歐朗諾克的野豬哨」。
+Remettre « Totem des esprits ».	交付「靈魂圖騰」。
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	在奴隸監獄裡找到魯瑪·天空之母。
+Récupérer « Armes de Kil'sorrau » (×10).	收集「吉爾索洛裝備」 (×10)。
+Récupérer « Armure de l'Eclipsion » (×6).	收集「日蝕護甲」 (×6)。
+Récupérer « Barre d'arcanite » (×5).	收集「奧金錠」 (×5)。
+Récupérer « Barre d'arcanite ».	收集「奧金錠」。
+Récupérer « Barre de thorium enchanté » (×6).	收集「附魔瑟銀錠」 (×6)。
+Récupérer « Bottes de Sancteforge ».	收集「光鑄長靴」。
+Récupérer « Bottes de bestiaire ».	收集「獸巡者的靴子」。
+Récupérer « Bottes de magistère ».	收集「博學者的靴子」。
+Récupérer « Bottes de vaillance ».	收集「勇氣之靴」。
+Récupérer « Bottes des éléments ».	收集「元素之靴」。
+Récupérer « Bottes du Coeur-sauvage ».	收集「野性之心長靴」。
+Récupérer « Bottes sombreruse ».	收集「迅影長靴」。
+Récupérer « Bracelets discordants » (×12).	收集「不諧腕索」 (×12)。
+Récupérer « Brassards de Brume-funeste ».	收集「鬼霧護腕」。
+Récupérer « Brassards de Sancteforge ».	收集「光鑄護腕」。
+Récupérer « Brassards de dévot ».	收集「虔誠護腕」。
+Récupérer « Brassards de vaillance ».	收集「勇氣護腕」。
+Récupérer « Brassards du Coeur-sauvage ».	收集「野性之心護腕」。
+Récupérer « Brassards rochenoires » (×40).	收集「黑石護腕」 (×40)。
+Récupérer « Brassards sombreruse ».	收集「迅影護腕」。
+Récupérer « Bâtonnet élémentaire de corruption ».	收集「惡魔元素魔棒」。
+Récupérer « Carapace chromatique ».	收集「炫彩龍鱗」。
+Récupérer « Ceinture de Brume-funeste ».	收集「鬼霧腰帶」。
+Récupérer « Ceinture de Sancteforge ».	收集「光鑄腰帶」。
+Récupérer « Ceinture de bestiaire ».	收集「獸巡者腰帶」。
+Récupérer « Ceinture de dévot ».	收集「虔誠腰帶」。
+Récupérer « Ceinture de magistère ».	收集「博學者腰帶」。
+Récupérer « Ceinture de vaillance ».	收集「勇氣腰帶」。
+Récupérer « Ceinture du Coeur-sauvage ».	收集「野性之心腰帶」。
+Récupérer « Ceinture sombreruse ».	收集「迅影腰帶」。
+Récupérer « Cendre volcanique » (×25).	收集「火山灰」 (×25)。
+Récupérer « Chair de ver putride » (×15).	收集「食腐蟲肉塊」 (×15)。
+Récupérer « Cinquième tablette Mosh'aru ».	收集「第五塊摩沙魯石板」。
+Récupérer « Clé cristalline ».	收集「結晶鑰匙」。
+Récupérer « Convertisseur d'arcanite délicat ».	收集「精密奧金轉換器」。
+Récupérer « Corde des éléments ».	收集「元素之索」。
+Récupérer « Couture d'Abomination effilochée » (×10).	收集「磨損的憎惡體縫合線」 (×10)。
+Récupérer « Cuirasse couverte de runes inachevée ».	收集「未鑄造的符文覆飾胸甲」。
+Récupérer « Cuissards de Sancteforge ».	收集「光鑄腿鎧」。
+Récupérer « Cuissards de vaillance ».	收集「勇氣腿鎧」。
+Récupérer « Cœur de magma ».	收集「岩漿之核」。
+Récupérer « Cœur des flammes » (×4).	收集「烈焰之心」 (×4)。
+Récupérer « Dague plaquée en thorium » (×8).	收集「瑟銀匕首」 (×8)。
+Récupérer « Ecaille chromatique brillante » (×10).	收集「閃亮的炫彩龍鱗」 (×10)。
+Récupérer « Ecaille de dragon noir » (×3).	收集「黑龍鱗片」 (×3)。
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	收集「冬泉谷血樣本」 (×15)。
+Récupérer « Echantillon de venin de Silithus » (×15).	收集「希利蘇斯毒液樣本」 (×15)。
+Récupérer « Ectoplasme brûlé » (×12).	收集「燒焦的魂能」 (×12)。
+Récupérer « Ectoplasme glacé » (×12).	收集「冰凍的魂能」 (×12)。
+Récupérer « Ectoplasme stable » (×12).	收集「穩定的魂能」 (×12)。
+Récupérer « Elixir de puissance de l'Ombre » (×2).	收集「暗影之力藥劑」 (×2)。
+Récupérer « Espauliers des éléments ».	收集「元素肩鎧」。
+Récupérer « Essence de feu » (×2).	收集「火焰精華」 (×2)。
+Récupérer « Essence éternelle supérieure » (×4).	收集「強效不滅精華」 (×4)。
+Récupérer « Fermoir de Frèteruine ».	收集「末日扣環」。
+Récupérer « Flacon de pouvoir suprême ».	收集「超級能量精鍊藥劑」。
+Récupérer « Fragment de tablette de Baa'ri » (×12).	收集「巴瑞碑文碎片」 (×12)。
+Récupérer « Fragment du médaillon d'Eykenen ».	收集「伊肯尼恩的勳章碎片」。
+Récupérer « Fragment du médaillon d'Haalum ».	收集「哈盧姆的勳章碎片」。
+Récupérer « Fragment du médaillon d'Uylaru ».	收集「烏拉魯的勳章碎片」。
+Récupérer « Fragment du médaillon de Lakaan ».	收集「拉卡恩的勳章碎片」。
+Récupérer « Gangrétoffe ».	收集「惡魔布」。
+Récupérer « Gantelets de Sancteforge ».	收集「光鑄護手」。
+Récupérer « Gantelets de vaillance ».	收集「勇氣護手」。
+Récupérer « Gantelets des éléments ».	收集「元素護手」。
+Récupérer « Gantelets en plaques inachevés ».	收集「未淬火的鎧甲護手」。
+Récupérer « Gants de bestiaire ».	收集「獸巡者手套」。
+Récupérer « Gants de dévot ».	收集「虔誠手套」。
+Récupérer « Gants de magistère ».	收集「博學者手套」。
+Récupérer « Gants du Coeur-sauvage ».	收集「野性之心手套」。
+Récupérer « Gants sombreruse ».	收集「迅影手套」。
+Récupérer « Glaive de Makazradon ».	收集「馬卡瑞登的大刀」。
+Récupérer « Glaive de Morgroron ».	收集「莫爾葛洛朗的大刀」。
+Récupérer « Glaive solfurie » (×8).	收集「日怒大刀」 (×8)。
+Récupérer « Grand éclat brillant » (×6).	收集「大塊魔光裂片」 (×6)。
+Récupérer « Huile de golem » (×4).	收集「魔像之油」 (×4)。
+Récupérer « Huile de pierre-écaille » (×10).	收集「石鱗魚油」 (×10)。
+Récupérer « Jambières de Brume-funeste ».	收集「鬼霧護腿」。
+Récupérer « Jambières de magistère ».	收集「博學者護腿」。
+Récupérer « Jupe de dévot ».	收集「虔誠長裙」。
+Récupérer « Kilt des éléments ».	收集「元素褶裙」。
+Récupérer « Kilt du Coeur-sauvage ».	收集「野性之心褶裙」。
+Récupérer « Le Cœur du traître ».	收集「叛徒之心」。
+Récupérer « Le crâne d'Axtroz ».	收集「埃克托茲的顱骨」。
+Récupérer « Le crâne de Chronalis ».	收集「克魯納里斯的顱骨」。
+Récupérer « Le crâne de Clairvoyant ».	收集「斯克利爾的顱骨」。
+Récupérer « Le crâne de Somnus ».	收集「索姆努斯的顱骨」。
+Récupérer « Lingot de sulfuron ».	收集「薩弗隆鐵錠」。
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	收集「萊斯·霜語的防腐液」 (×5)。
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	收集「羅恩格隆，碎心之弓」。
+Récupérer « Manchettes de bestiaire ».	收集「獸巡者束腕」。
+Récupérer « Manchettes de magistère ».	收集「博學者束腕」。
+Récupérer « Manchettes des éléments ».	收集「元素束腕」。
+Récupérer « Mantelet de Brume-funeste ».	收集「鬼霧披肩」。
+Récupérer « Mantelet de bestiaire ».	收集「獸巡者披肩」。
+Récupérer « Mantelet de dévot ».	收集「虔誠披肩」。
+Récupérer « Mantelet de magistère ».	收集「博學者披肩」。
+Récupérer « Minerai de sombrefer » (×25).	收集「黑鐵礦石」 (×25)。
+Récupérer « Missive de Hurlorage ».	收集「怒風信件」。
+Récupérer « Oeil de draconide noir » (×20).	收集「黑色龍裔的眼球」 (×20)。
+Récupérer « Oeil du Prophète ardent ».	收集「艾博希爾之眼」。
+Récupérer « Oeuf d'arakkoa pourri ».	收集「腐爛的阿拉卡蛋」。
+Récupérer « Oeuf de dragon collecté » (×8).	收集「收集到的龍蛋」 (×8)。
+Récupérer « Ordres d'Akama ».	收集「阿卡瑪的命令」。
+Récupérer « Pantalon de bestiaire ».	收集「獸巡者束褲」。
+Récupérer « Pantalon sombreruse ».	收集「迅影束褲」。
+Récupérer « Peau des ombres » (×5).	收集「暗影之皮」 (×5)。
+Récupérer « Pique tachée d'âme ».	收集「穿魂長矛」。
+Récupérer « Plans rochepoing ».	收集「石拳計畫」。
+Récupérer « Poussière d'étoile xorothienne ».	收集「克索諾斯星塵」。
+Récupérer « Premier fragment de la formule de damnation ».	收集「毀滅密碼第一部」。
+Récupérer « Protège-mains de Brume-funeste ».	收集「鬼霧裹手」。
+Récupérer « Quatrième Tablette Mosh'aru ».	收集「第四塊摩沙魯石板」。
+Récupérer « Rubis étoilé » (×4).	收集「紅寶石」 (×4)。
+Récupérer « Sandales de Brume-funeste ».	收集「鬼霧便鞋」。
+Récupérer « Sandales de dévot ».	收集「虔誠便鞋」。
+Récupérer « Sang de bêtes déchaînées » (×30).	收集「狂怒野獸的血」 (×30)。
+Récupérer « Sang des héros » (×10).	收集「英雄之血」 (×10)。
+Récupérer « Sang du Champion des dragons noirs ».	收集「黑龍勇士之血」。
+Récupérer « Second fragment de la formule de damnation ».	收集「毀滅密碼第二部」。
+Récupérer « Sixième tablette Mosh'aru ».	收集「第六塊摩沙魯石板」。
+Récupérer « Spallières de Sancteforge ».	收集「光鑄肩甲」。
+Récupérer « Spallières de vaillance ».	收集「勇氣肩甲」。
+Récupérer « Spallières du Coeur-sauvage ».	收集「野性之心肩甲」。
+Récupérer « Spallières sombreruse ».	收集「迅影肩甲」。
+Récupérer « Symbole de Ragnaros ».	收集「拉格納羅斯符記」。
+Récupérer « Tablette de Sombrepierre ».	收集「黑暗石板」。
+Récupérer « Troisième fragment de la formule de damnation ».	收集「毀滅密碼第三部」。
+Récupérer « Troisième tablette Mosh'aru ».	收集「第三塊摩沙魯石板」。
+Récupérer « Tubercule d'Ombrelune » (×10).	收集「影月塊莖」 (×10)。
+Récupérer « Tête de Rend Main-noire ».	收集「雷德·黑手的頭顱」。
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	對瓦薩拉克的屍體使用他的護符，然後交給他的靈魂。
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	在比斯巨獸的房間使用召喚火盆，召喚瓦薩拉克。
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	在黑石塔的孵化間使用收集模組。
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	擊敗古拉魯克，然後對他的屍體使用染血長矛。
+Vaincre « Chef de guerre Rend Main-noire ».	擊敗「大酋長雷德·黑手」。
+Vaincre « Crédit assaillant nain de fer » (×20).	擊敗「鐵矮人襲擊者獎勵」 (×20)。
+Vaincre « Crédit sentinelle de fer » (×7).	擊敗「鐵哨兵獎勵」 (×7)。
+Vaincre « Général Drakkisath ».	擊敗「達基薩斯將軍」。
+Vaincre « Seigneur Valthalak ».	擊敗「瓦薩拉克」。
 ]====],
     koKR = [====[
 1 po · 30 pa · Réputation	1 골드 · 30 실버 · 평판
@@ -34545,6 +35661,192 @@ Zuramat l’Oblitérateur	Zuramat의 l'Obliterator
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	지상에 지역을 피하고 acolyte 책임있는 그룹에 포털을 위탁하십시오.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	프론트 체인을 피하고 위쪽이 뒤로 밀어 때 헤럴러의 도달 내에서 탱크를 유지하십시오.
 Événement temporaire de l’invasion du Fléau	임시 침략 사건
+Examiner le Codex de sang dans le Labyrinthe des ombres.	어둠의 미궁에서 피의 고서를 조사하세요.
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	검은바위 첨탑 상층에서 인간 해골을 조사한 뒤 말리퍼스 다크해머에게 말을 거세요.
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	그림자송곳니 성채의 수사관 페젠 브래스택스에게 보고하세요.
+Parler à Ancien Chogan'gada pendant la fête lunaire.	달의 축제 기간에 장로 초간가다에게 말을 거세요.
+Parler à Ancien Igasho pendant la fête lunaire.	달의 축제 기간에 장로 이가쇼에게 말을 거세요.
+Parler à Ancien Jarten pendant la fête lunaire.	달의 축제 기간에 장로 자르텐에게 말을 거세요.
+Parler à Ancien Kilias pendant la fête lunaire.	달의 축제 기간에 장로 키리아스에게 말을 거세요.
+Parler à Ancien Nurgen pendant la fête lunaire.	달의 축제 기간에 장로 누르겐에게 말을 거세요.
+Parler à Ancien Ohanzee pendant la fête lunaire.	달의 축제 기간에 장로 오한지에게 말을 거세요.
+Parler à Ancien Yurauk pendant la fête lunaire.	달의 축제 기간에 장로 유라우크에게 말을 거세요.
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	불타는 평원에서 팅키 스팀보일에게 말을 거세요.
+Parler à Mayara Luisaile dans les steppes Ardentes.	불타는 평원에서 마야라 브라이트윙에게 말을 거세요.
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	노예 우리에서 누마 클라우드시스터에게 말을 거세요.
+Parler à l’ombremage Vivian Lagrave à Kargath.	카르가스에서 어둠마법사 비비안 라그레이브에게 말을 거세요.
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	용암 토템을 노예 우리의 얼음 기둥으로 가져가세요.
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	아훈의 파편을 루마 스카이마더에게 전달하세요.
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	그림자송곳니 성채의 연금술사 훔멜에게 소환장을 전달하세요.
+Remettre « Alambic ectoplasmique ».	「심령체 추출기」 전달.
+Remettre « Amulette drakefeu terne ».	「흐릿한 비룡불꽃 아뮬렛」 전달.
+Remettre « Aspect de Neptulon ».	「넵튤론의 상」 전달.
+Remettre « Bannière de Kil'sorrau ».	「킬소로우 깃발」 전달.
+Remettre « Bannière des ogres Cogneguerre ».	「전쟁망치 오우거 깃발」 전달.
+Remettre « Boîte de lingots ».	「주괴 상자」 전달.
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	소환의 화로를 검은바위 산의 보들리에게 전달하세요.
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	스톰윈드의 백작 레밍턴 리지웰에게 리지웰의 상자를 전달하세요.
+Remettre « Caisse de sang ».	「피가 담긴 상자」 전달.
+Remettre « Clé de l'apprenti réparée ».	「복원된 수습생의 열쇠」 전달.
+Remettre « Coffret d'Ar'tor ».	「알토르의 금고」 전달.
+Remettre « Coffret de Borak ».	「보라크의 금고」 전달.
+Remettre « Coffret de Grom'tor ».	「그롬토르의 금고」 전달.
+Remettre « Contrat de la Confrérie du Thorium ».	「토륨 대장조합 계약서」 전달.
+Remettre « Couverture de laine humide ».	「축축한 양모 담요」 전달.
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	여명의 설원에서 아우비의 비늘을 할레에게 전달하세요.
+Remettre « Eclat plaie-des-Illidari ».	「일리다리 파멸의 파편」 전달.
+Remettre « Fagot de chardons sanglants ».	「피엉겅퀴 묶음」 전달.
+Remettre « Lance en argent imprégnée ».	「마력 깃든 은빛창」 전달.
+Remettre « Les plates en thorium enchanté ».	「마력 깃든 토륨 갑옷」 전달.
+Remettre « Lettre de Rokaro ».	「로카로의 편지」 전달.
+Remettre « Offrande de paix de la Lame ardente ».	「평화의 불타는 칼날단 공물」 전달.
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	대군주 웜타라크에게서 드라키사스의 명령서를 얻어 치안대장 맥스웰에게 전달하세요.
+Remettre « Récipient de sang scellé ».	「봉인된 혈액 용기」 전달.
+Remettre « Récipient de venin scellé ».	「봉인된 독액 용기」 전달.
+Remettre « Révélateur de fantômes extradimensionnel ».	「4차원 유령 탐색기」 전달.
+Remettre « Sifflet à sanglier d'Oronok ».	「오로노크의 멧돼지 호루라기」 전달.
+Remettre « Totem des esprits ».	「정기의 토템」 전달.
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	노예 우리에서 루마 스카이마더를 찾으세요.
+Récupérer « Armes de Kil'sorrau » (×10).	「킬소로우 무기」 (×10) 획득.
+Récupérer « Armure de l'Eclipsion » (×6).	「해그늘 방어구」 (×6) 획득.
+Récupérer « Barre d'arcanite » (×5).	「아케이나이트 주괴」 (×5) 획득.
+Récupérer « Barre d'arcanite ».	「아케이나이트 주괴」 획득.
+Récupérer « Barre de thorium enchanté » (×6).	「마력 깃든 토륨 주괴」 (×6) 획득.
+Récupérer « Bottes de Sancteforge ».	「성전사 장화」 획득.
+Récupérer « Bottes de bestiaire ».	「야수추적자 장화」 획득.
+Récupérer « Bottes de magistère ».	「원소술사 장화」 획득.
+Récupérer « Bottes de vaillance ».	「용맹의 장화」 획득.
+Récupérer « Bottes des éléments ».	「정령의 장화」 획득.
+Récupérer « Bottes du Coeur-sauvage ».	「자연의정수 장화」 획득.
+Récupérer « Bottes sombreruse ».	「어둠추적자 장화」 획득.
+Récupérer « Bracelets discordants » (×12).	「불협의 팔보호구」 (×12) 획득.
+Récupérer « Brassards de Brume-funeste ».	「공포의안개 팔보호구」 획득.
+Récupérer « Brassards de Sancteforge ».	「성전사 팔보호구」 획득.
+Récupérer « Brassards de dévot ».	「기원의 팔보호구」 획득.
+Récupérer « Brassards de vaillance ».	「용맹의 팔보호구」 획득.
+Récupérer « Brassards du Coeur-sauvage ».	「자연의정수 팔보호구」 획득.
+Récupérer « Brassards rochenoires » (×40).	「검은바위 팔보호구」 (×40) 획득.
+Récupérer « Brassards sombreruse ».	「어둠추적자 팔보호구」 획득.
+Récupérer « Bâtonnet élémentaire de corruption ».	「악령의 제어봉」 획득.
+Récupérer « Carapace chromatique ».	「오색 등껍질」 획득.
+Récupérer « Ceinture de Brume-funeste ».	「공포의안개 허리띠」 획득.
+Récupérer « Ceinture de Sancteforge ».	「성전사 허리띠」 획득.
+Récupérer « Ceinture de bestiaire ».	「야수추적자 허리띠」 획득.
+Récupérer « Ceinture de dévot ».	「기원의 허리띠」 획득.
+Récupérer « Ceinture de magistère ».	「원소술사 허리띠」 획득.
+Récupérer « Ceinture de vaillance ».	「용맹의 허리띠」 획득.
+Récupérer « Ceinture du Coeur-sauvage ».	「자연의정수 허리띠」 획득.
+Récupérer « Ceinture sombreruse ».	「어둠추적자 허리띠」 획득.
+Récupérer « Cendre volcanique » (×25).	「화산재」 (×25) 획득.
+Récupérer « Chair de ver putride » (×15).	「청소부구더기 고기덩어리」 (×15) 획득.
+Récupérer « Cinquième tablette Mosh'aru ».	「다섯번째 모쉬아루 서판」 획득.
+Récupérer « Clé cristalline ».	「수정 열쇠」 획득.
+Récupérer « Convertisseur d'arcanite délicat ».	「정교한 아케이나이트 변환기」 획득.
+Récupérer « Corde des éléments ».	「정령의 장식끈」 획득.
+Récupérer « Couture d'Abomination effilochée » (×10).	「닳아해진 누더기골렘 조각」 (×10) 획득.
+Récupérer « Cuirasse couverte de runes inachevée ».	「벼리지 않은 룬문자 흉갑」 획득.
+Récupérer « Cuissards de Sancteforge ».	「성전사 다리갑옷」 획득.
+Récupérer « Cuissards de vaillance ».	「용맹의 다리갑옷」 획득.
+Récupérer « Cœur de magma ».	「용암 핵」 획득.
+Récupérer « Cœur des flammes » (×4).	「화염의 심장」 (×4) 획득.
+Récupérer « Dague plaquée en thorium » (×8).	「토륨 도금 단검」 (×8) 획득.
+Récupérer « Ecaille chromatique brillante » (×10).	「반짝이는 오색 비늘」 (×10) 획득.
+Récupérer « Ecaille de dragon noir » (×3).	「검은용 비늘」 (×3) 획득.
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	「여명의 설원 혈액 견본」 (×15) 획득.
+Récupérer « Echantillon de venin de Silithus » (×15).	「실리시드 독 견본」 (×15) 획득.
+Récupérer « Ectoplasme brûlé » (×12).	「불타버린 심령체」 (×12) 획득.
+Récupérer « Ectoplasme glacé » (×12).	「얼어붙은 심령체」 (×12) 획득.
+Récupérer « Ectoplasme stable » (×12).	「안정적인 심령체」 (×12) 획득.
+Récupérer « Elixir de puissance de l'Ombre » (×2).	「암흑 강화의 비약」 (×2) 획득.
+Récupérer « Espauliers des éléments ».	「정령의 어깨갑옷」 획득.
+Récupérer « Essence de feu » (×2).	「불의 정수」 (×2) 획득.
+Récupérer « Essence éternelle supérieure » (×4).	「상급 영원의 정수」 (×4) 획득.
+Récupérer « Fermoir de Frèteruine ».	「파멸의 기념물」 획득.
+Récupérer « Flacon de pouvoir suprême ».	「강력한 마력의 영약」 획득.
+Récupérer « Fragment de tablette de Baa'ri » (×12).	「바아리 서판 조각」 (×12) 획득.
+Récupérer « Fragment du médaillon d'Eykenen ».	「에이케넨의 메달 조각」 획득.
+Récupérer « Fragment du médaillon d'Haalum ».	「할룸의 메달 조각」 획득.
+Récupérer « Fragment du médaillon d'Uylaru ».	「우일라루의 메달 조각」 획득.
+Récupérer « Fragment du médaillon de Lakaan ».	「라칸의 메달 조각」 획득.
+Récupérer « Gangrétoffe ».	「지옥 옷감」 획득.
+Récupérer « Gantelets de Sancteforge ».	「성전사 건틀릿」 획득.
+Récupérer « Gantelets de vaillance ».	「용맹의 건틀릿」 획득.
+Récupérer « Gantelets des éléments ».	「정령의 건틀릿」 획득.
+Récupérer « Gantelets en plaques inachevés ».	「불타지 않은 판금 건틀릿」 획득.
+Récupérer « Gants de bestiaire ».	「야수추적자 장갑」 획득.
+Récupérer « Gants de dévot ».	「기원의 장갑」 획득.
+Récupérer « Gants de magistère ».	「원소술사 장갑」 획득.
+Récupérer « Gants du Coeur-sauvage ».	「자연의정수 장갑」 획득.
+Récupérer « Gants sombreruse ».	「어둠추적자 장갑」 획득.
+Récupérer « Glaive de Makazradon ».	「마카즈라돈의 대검」 획득.
+Récupérer « Glaive de Morgroron ».	「모르그로론의 대검」 획득.
+Récupérer « Glaive solfurie » (×8).	「성난태양 글레이브」 (×8) 획득.
+Récupérer « Grand éclat brillant » (×6).	「눈부신 큰 결정」 (×6) 획득.
+Récupérer « Huile de golem » (×4).	「골렘 기름」 (×4) 획득.
+Récupérer « Huile de pierre-écaille » (×10).	「돌비늘 기름」 (×10) 획득.
+Récupérer « Jambières de Brume-funeste ».	「공포의안개 다리보호구」 획득.
+Récupérer « Jambières de magistère ».	「원소술사 다리보호구」 획득.
+Récupérer « Jupe de dévot ».	「기원의 스커트」 획득.
+Récupérer « Kilt des éléments ».	「정령의 킬트」 획득.
+Récupérer « Kilt du Coeur-sauvage ».	「자연의정수 킬트」 획득.
+Récupérer « Le Cœur du traître ».	「배신의 증거」 획득.
+Récupérer « Le crâne d'Axtroz ».	「악트로즈의 해골」 획득.
+Récupérer « Le crâne de Chronalis ».	「크로날리스의 해골」 획득.
+Récupérer « Le crâne de Clairvoyant ».	「감시자의 해골」 획득.
+Récupérer « Le crâne de Somnus ».	「솜누스의 해골」 획득.
+Récupérer « Lingot de sulfuron ».	「설퍼론 주괴」 획득.
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	「프로스트위스퍼의 불변의 영액」 (×5) 획득.
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	「론고른 - 비통의 장궁」 획득.
+Récupérer « Manchettes de bestiaire ».	「야수추적자 손목띠」 획득.
+Récupérer « Manchettes de magistère ».	「원소술사 손목띠」 획득.
+Récupérer « Manchettes des éléments ».	「정령의 손목띠」 획득.
+Récupérer « Mantelet de Brume-funeste ».	「공포의안개 어깨보호대」 획득.
+Récupérer « Mantelet de bestiaire ».	「야수추적자 어깨보호대」 획득.
+Récupérer « Mantelet de dévot ».	「기원의 어깨보호대」 획득.
+Récupérer « Mantelet de magistère ».	「원소술사 어깨보호대」 획득.
+Récupérer « Minerai de sombrefer » (×25).	「검은무쇠 광석」 (×25) 획득.
+Récupérer « Missive de Hurlorage ».	「스톰레이지의 서신」 획득.
+Récupérer « Oeil de draconide noir » (×20).	「검은 용혈족의 눈동자」 (×20) 획득.
+Récupérer « Oeil du Prophète ardent ».	「엠버시어의 눈」 획득.
+Récupérer « Oeuf d'arakkoa pourri ».	「썩은 아라코아 알」 획득.
+Récupérer « Oeuf de dragon collecté » (×8).	「수집한 용의 알」 (×8) 획득.
+Récupérer « Ordres d'Akama ».	「아카마의 명령서」 획득.
+Récupérer « Pantalon de bestiaire ».	「야수추적자 바지」 획득.
+Récupérer « Pantalon sombreruse ».	「어둠추적자 바지」 획득.
+Récupérer « Peau des ombres » (×5).	「어둠의 허물」 (×5) 획득.
+Récupérer « Pique tachée d'âme ».	「영혼이 깃든 창」 획득.
+Récupérer « Plans rochepoing ».	「돌주먹일족 계획서」 획득.
+Récupérer « Poussière d'étoile xorothienne ».	「소로시안 별가루」 획득.
+Récupérer « Premier fragment de la formule de damnation ».	「첫 번째 파멸의 암호 조각」 획득.
+Récupérer « Protège-mains de Brume-funeste ».	「공포의안개 장갑」 획득.
+Récupérer « Quatrième Tablette Mosh'aru ».	「네번째 모쉬아루 서판」 획득.
+Récupérer « Rubis étoilé » (×4).	「별루비」 (×4) 획득.
+Récupérer « Sandales de Brume-funeste ».	「공포의안개 신발」 획득.
+Récupérer « Sandales de dévot ».	「기원의 덧신」 획득.
+Récupérer « Sang de bêtes déchaînées » (×30).	「흉포한 올빼미야수의 피」 (×30) 획득.
+Récupérer « Sang des héros » (×10).	「영웅의 피」 (×10) 획득.
+Récupérer « Sang du Champion des dragons noirs ».	「검은용 용사의 피」 획득.
+Récupérer « Second fragment de la formule de damnation ».	「두 번째 파멸의 암호 조각」 획득.
+Récupérer « Sixième tablette Mosh'aru ».	「여섯번째 모쉬아루 서판」 획득.
+Récupérer « Spallières de Sancteforge ».	「성전사 어깨갑옷」 획득.
+Récupérer « Spallières de vaillance ».	「용맹의 어깨갑옷」 획득.
+Récupérer « Spallières du Coeur-sauvage ».	「자연의정수 어깨갑옷」 획득.
+Récupérer « Spallières sombreruse ».	「어둠추적자 어깨갑옷」 획득.
+Récupérer « Symbole de Ragnaros ».	「라그나로스의 상징」 획득.
+Récupérer « Tablette de Sombrepierre ».	「다크스톤 서판」 획득.
+Récupérer « Troisième fragment de la formule de damnation ».	「세 번째 파멸의 암호 조각」 획득.
+Récupérer « Troisième tablette Mosh'aru ».	「세번째 모쉬아루 서판」 획득.
+Récupérer « Tubercule d'Ombrelune » (×10).	「어둠달 덩이줄기」 (×10) 획득.
+Récupérer « Tête de Rend Main-noire ».	「렌드 블랙핸드의 머리카락」 획득.
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	군주 발타라크의 시체에 그의 아뮬렛을 사용한 뒤 영혼에게 전달하세요.
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	괴수의 방에서 소환의 화로를 사용해 군주 발타라크를 소환하세요.
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	검은바위 첨탑의 부화장에서 수집 모듈을 사용하세요.
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	고랄루크를 처치한 뒤 시체에 피 묻은 창을 사용하세요.
+Vaincre « Chef de guerre Rend Main-noire ».	「대족장 렌드 블랙핸드」 처치.
+Vaincre « Crédit assaillant nain de fer » (×20).	「무쇠 드워프 습격자 점수」 (×20) 처치.
+Vaincre « Crédit sentinelle de fer » (×7).	「무쇠 파수꾼 점수」 (×7) 처치.
+Vaincre « Général Drakkisath ».	「사령관 드라키사스」 처치.
+Vaincre « Seigneur Valthalak ».	「군주 발타라크」 처치.
 ]====],
     ptBR = [====[
 1 po · 30 pa · Réputation	1 ouro · 30 prata · Reputação
@@ -39480,6 +40782,192 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Évitez les zones au sol et confiez le portail à un groupe chargé de l'acolyte.	Evitar áreas no terreno e confiar o portal a um grupo responsável pelo acólito.
 Évitez son enchaînement frontal et gardez le tank à portée du soigneur lorsqu’un uppercut le repousse.	Evite o seu encadeamento frontal e mantenha o tanque ao alcance do curador quando um uppercut empurra-lo de volta.
 Événement temporaire de l’invasion du Fléau	Evento de Invasão Temporária
+Examiner le Codex de sang dans le Labyrinthe des ombres.	Examine o Codex of Blood no Labirinto Soturno.
+Examiner les cadavres humains dans l’aile haute puis parler à Malyfous Sombremartel.	Examine os restos humanos na Ala Superior do Pico da Rocha Negra e depois fale com Malyfous Darkhammer.
+Faire son rapport à l’enquêteur Fezzen Desfaits dans le donjon d’Ombrecroc.	Apresente seu relatório a Investigator Fezzen Brasstacks no Castelo da Presa Negra.
+Parler à Ancien Chogan'gada pendant la fête lunaire.	Fale com Elder Chogan'gada durante o Festival da Lua.
+Parler à Ancien Igasho pendant la fête lunaire.	Fale com Elder Igasho durante o Festival da Lua.
+Parler à Ancien Jarten pendant la fête lunaire.	Fale com Elder Jarten durante o Festival da Lua.
+Parler à Ancien Kilias pendant la fête lunaire.	Fale com Elder Kilias durante o Festival da Lua.
+Parler à Ancien Nurgen pendant la fête lunaire.	Fale com Elder Nurgen durante o Festival da Lua.
+Parler à Ancien Ohanzee pendant la fête lunaire.	Fale com Elder Ohanzee durante o Festival da Lua.
+Parler à Ancien Yurauk pendant la fête lunaire.	Fale com Elder Yurauk durante o Festival da Lua.
+Parler à Brikolette Toutevapeur dans les steppes Ardentes.	Fale com Tinkee Steamboil nas Estepes Ardentes.
+Parler à Mayara Luisaile dans les steppes Ardentes.	Fale com Mayara Brightwing nas Estepes Ardentes.
+Parler à Numa Sœur-des-nuages dans les Enclos aux esclaves.	Fale com Numa Cloudsister no Recinto dos Escravos.
+Parler à l’ombremage Vivian Lagrave à Kargath.	Fale com Shadowmage Vivian Lagrave em Kargath.
+Remettre le totem de magma à la pierre de glace des Enclos aux esclaves.	Leve o totem de magma à Ice Stone no Recinto dos Escravos.
+Remettre les éclats d’Ahune à Luma Mère-des-cieux.	Entregue os Shards of Ahune a Luma Skymother.
+Remettre l’assignation à comparaître à l’apothicaire Hummel dans le donjon d’Ombrecroc.	Entregue a intimação judicial a Apothecary Hummel no Castelo da Presa Negra.
+Remettre « Alambic ectoplasmique ».	Entregue «Ectoplasmic Distiller».
+Remettre « Amulette drakefeu terne ».	Entregue «Dull Drakefire Amulet».
+Remettre « Aspect de Neptulon ».	Entregue «Aspect of Neptulon».
+Remettre « Bannière de Kil'sorrau ».	Entregue «Kil'sorrow Banner».
+Remettre « Bannière des ogres Cogneguerre ».	Entregue «Warmaul Ogre Banner».
+Remettre « Boîte de lingots ».	Entregue «Box of Ingots».
+Remettre « Brasero de signal » à Bodley au mont Rochenoire.	Entregue o Brazier of Beckoning a Bodley na Montanha Rocha Negra.
+Remettre « Caisse de Bellornière » au comte Remington Bellornière à Hurlevent.	Entregue o caixote a Count Remington Ridgewell em Ventobravo.
+Remettre « Caisse de sang ».	Entregue «Case of Blood».
+Remettre « Clé de l'apprenti réparée ».	Entregue «Restored Apprentice's Key».
+Remettre « Coffret d'Ar'tor ».	Entregue «Ar'tor's Lockbox».
+Remettre « Coffret de Borak ».	Entregue «Borak's Lockbox».
+Remettre « Coffret de Grom'tor ».	Entregue «Grom'tor's Lockbox».
+Remettre « Contrat de la Confrérie du Thorium ».	Entregue «Thorium Brotherhood Contract».
+Remettre « Couverture de laine humide ».	Entregue «Damp Woolen Blanket».
+Remettre « Ecaille d'Awbee » à Haleh au Berceau-de-l’Hiver.	Entregue Awbee's Scale a Haleh em Hibérnia.
+Remettre « Eclat plaie-des-Illidari ».	Entregue «Illidari-Bane Shard».
+Remettre « Fagot de chardons sanglants ».	Entregue «Bundle of Bloodthistle».
+Remettre « Lance en argent imprégnée ».	Entregue «Imbued Silver Spear».
+Remettre « Les plates en thorium enchanté ».	Entregue «Enchanted Thorium Platemail».
+Remettre « Lettre de Rokaro ».	Entregue «Rokaro's Letter».
+Remettre « Offrande de paix de la Lame ardente ».	Entregue «Burning Blade Peace Offering».
+Remettre « Ordres du général Drakkisath », trouvé sur le seigneur Wyrmthalak, au maréchal Maxwell.	Entregue a Marshal Maxwell a ordem do General Drakkisath obtida de Overlord Wyrmthalak.
+Remettre « Récipient de sang scellé ».	Entregue «Sealed Blood Container».
+Remettre « Récipient de venin scellé ».	Entregue «Sealed Venom Container».
+Remettre « Révélateur de fantômes extradimensionnel ».	Entregue «Extra-Dimensional Ghost Revealer».
+Remettre « Sifflet à sanglier d'Oronok ».	Entregue «Oronok's Boar Whistle».
+Remettre « Totem des esprits ».	Entregue «Totem of Spirits».
+Retrouver Luma Mère-des-cieux dans les Enclos aux esclaves.	Encontre Luma Skymother no Recinto dos Escravos.
+Récupérer « Armes de Kil'sorrau » (×10).	Recolha «Kil'sorrow Armaments» (×10).
+Récupérer « Armure de l'Eclipsion » (×6).	Recolha «Eclipsion Armor» (×6).
+Récupérer « Barre d'arcanite » (×5).	Recolha «Arcanite Bar» (×5).
+Récupérer « Barre d'arcanite ».	Recolha «Arcanite Bar».
+Récupérer « Barre de thorium enchanté » (×6).	Recolha «Enchanted Thorium Bar» (×6).
+Récupérer « Bottes de Sancteforge ».	Recolha «Lightforge Boots».
+Récupérer « Bottes de bestiaire ».	Recolha «Beaststalker's Boots».
+Récupérer « Bottes de magistère ».	Recolha «Magister's Boots».
+Récupérer « Bottes de vaillance ».	Recolha «Boots of Valor».
+Récupérer « Bottes des éléments ».	Recolha «Boots of Elements».
+Récupérer « Bottes du Coeur-sauvage ».	Recolha «Wildheart Boots».
+Récupérer « Bottes sombreruse ».	Recolha «Shadowcraft Boots».
+Récupérer « Bracelets discordants » (×12).	Recolha «Discordant Bracers» (×12).
+Récupérer « Brassards de Brume-funeste ».	Recolha «Dreadmist Bracers».
+Récupérer « Brassards de Sancteforge ».	Recolha «Lightforge Bracers».
+Récupérer « Brassards de dévot ».	Recolha «Devout Bracers».
+Récupérer « Brassards de vaillance ».	Recolha «Bracers of Valor».
+Récupérer « Brassards du Coeur-sauvage ».	Recolha «Wildheart Bracers».
+Récupérer « Brassards rochenoires » (×40).	Recolha «Blackrock Bracer» (×40).
+Récupérer « Brassards sombreruse ».	Recolha «Shadowcraft Bracers».
+Récupérer « Bâtonnet élémentaire de corruption ».	Recolha «Fel Elemental Rod».
+Récupérer « Carapace chromatique ».	Recolha «Chromatic Carapace».
+Récupérer « Ceinture de Brume-funeste ».	Recolha «Dreadmist Belt».
+Récupérer « Ceinture de Sancteforge ».	Recolha «Lightforge Belt».
+Récupérer « Ceinture de bestiaire ».	Recolha «Beaststalker's Belt».
+Récupérer « Ceinture de dévot ».	Recolha «Devout Belt».
+Récupérer « Ceinture de magistère ».	Recolha «Magister's Belt».
+Récupérer « Ceinture de vaillance ».	Recolha «Belt of Valor».
+Récupérer « Ceinture du Coeur-sauvage ».	Recolha «Wildheart Belt».
+Récupérer « Ceinture sombreruse ».	Recolha «Shadowcraft Belt».
+Récupérer « Cendre volcanique » (×25).	Recolha «Volcanic Ash» (×25).
+Récupérer « Chair de ver putride » (×15).	Recolha «Slab of Carrion Worm Meat» (×15).
+Récupérer « Cinquième tablette Mosh'aru ».	Recolha «Fifth Mosh'aru Tablet».
+Récupérer « Clé cristalline ».	Recolha «Crystalline Key».
+Récupérer « Convertisseur d'arcanite délicat ».	Recolha «Delicate Arcanite Converter».
+Récupérer « Corde des éléments ».	Recolha «Cord of Elements».
+Récupérer « Couture d'Abomination effilochée » (×10).	Recolha «Frayed Abomination Stitching» (×10).
+Récupérer « Cuirasse couverte de runes inachevée ».	Recolha «Unforged Rune Covered Breastplate».
+Récupérer « Cuissards de Sancteforge ».	Recolha «Lightforge Legplates».
+Récupérer « Cuissards de vaillance ».	Recolha «Legplates of Valor».
+Récupérer « Cœur de magma ».	Recolha «Magma Core».
+Récupérer « Cœur des flammes » (×4).	Recolha «Heart of Flame» (×4).
+Récupérer « Dague plaquée en thorium » (×8).	Recolha «Thorium Plated Dagger» (×8).
+Récupérer « Ecaille chromatique brillante » (×10).	Recolha «Brilliant Chromatic Scale» (×10).
+Récupérer « Ecaille de dragon noir » (×3).	Recolha «Black Dragonscale» (×3).
+Récupérer « Echantillon de sang de Berceau-de-l'Hiver » (×15).	Recolha «Winterspring Blood Sample» (×15).
+Récupérer « Echantillon de venin de Silithus » (×15).	Recolha «Silithus Venom Sample» (×15).
+Récupérer « Ectoplasme brûlé » (×12).	Recolha «Scorched Ectoplasm» (×12).
+Récupérer « Ectoplasme glacé » (×12).	Recolha «Frozen Ectoplasm» (×12).
+Récupérer « Ectoplasme stable » (×12).	Recolha «Stable Ectoplasm» (×12).
+Récupérer « Elixir de puissance de l'Ombre » (×2).	Recolha «Elixir of Shadow Power» (×2).
+Récupérer « Espauliers des éléments ».	Recolha «Pauldrons of Elements».
+Récupérer « Essence de feu » (×2).	Recolha «Essence of Fire» (×2).
+Récupérer « Essence éternelle supérieure » (×4).	Recolha «Greater Eternal Essence» (×4).
+Récupérer « Fermoir de Frèteruine ».	Recolha «Doomrigger's Clasp».
+Récupérer « Flacon de pouvoir suprême ».	Recolha «Flask of Supreme Power».
+Récupérer « Fragment de tablette de Baa'ri » (×12).	Recolha «Baa'ri Tablet Fragment» (×12).
+Récupérer « Fragment du médaillon d'Eykenen ».	Recolha «Eykenen's Medallion Fragment».
+Récupérer « Fragment du médaillon d'Haalum ».	Recolha «Haalum's Medallion Fragment».
+Récupérer « Fragment du médaillon d'Uylaru ».	Recolha «Uylaru's Medallion Fragment».
+Récupérer « Fragment du médaillon de Lakaan ».	Recolha «Lakaan's Medallion Fragment».
+Récupérer « Gangrétoffe ».	Recolha «Felcloth».
+Récupérer « Gantelets de Sancteforge ».	Recolha «Lightforge Gauntlets».
+Récupérer « Gantelets de vaillance ».	Recolha «Gauntlets of Valor».
+Récupérer « Gantelets des éléments ».	Recolha «Gauntlets of Elements».
+Récupérer « Gantelets en plaques inachevés ».	Recolha «Unfired Plate Gauntlets».
+Récupérer « Gants de bestiaire ».	Recolha «Beaststalker's Gloves».
+Récupérer « Gants de dévot ».	Recolha «Devout Gloves».
+Récupérer « Gants de magistère ».	Recolha «Magister's Gloves».
+Récupérer « Gants du Coeur-sauvage ».	Recolha «Wildheart Gloves».
+Récupérer « Gants sombreruse ».	Recolha «Shadowcraft Gloves».
+Récupérer « Glaive de Makazradon ».	Recolha «Makazradon's Glaive».
+Récupérer « Glaive de Morgroron ».	Recolha «Morgroron's Glaive».
+Récupérer « Glaive solfurie » (×8).	Recolha «Sunfury Glaive» (×8).
+Récupérer « Grand éclat brillant » (×6).	Recolha «Large Brilliant Shard» (×6).
+Récupérer « Huile de golem » (×4).	Recolha «Golem Oil» (×4).
+Récupérer « Huile de pierre-écaille » (×10).	Recolha «Stonescale Oil» (×10).
+Récupérer « Jambières de Brume-funeste ».	Recolha «Dreadmist Leggings».
+Récupérer « Jambières de magistère ».	Recolha «Magister's Leggings».
+Récupérer « Jupe de dévot ».	Recolha «Devout Skirt».
+Récupérer « Kilt des éléments ».	Recolha «Kilt of Elements».
+Récupérer « Kilt du Coeur-sauvage ».	Recolha «Wildheart Kilt».
+Récupérer « Le Cœur du traître ».	Recolha «The Traitor's Heart».
+Récupérer « Le crâne d'Axtroz ».	Recolha «The Skull of Axtroz».
+Récupérer « Le crâne de Chronalis ».	Recolha «The Skull of Chronalis».
+Récupérer « Le crâne de Clairvoyant ».	Recolha «The Skull of Scryer».
+Récupérer « Le crâne de Somnus ».	Recolha «The Skull of Somnus».
+Récupérer « Lingot de sulfuron ».	Recolha «Sulfuron Ingot».
+Récupérer « Liquide d'embaumement de Murmegivre » (×5).	Recolha «Frostwhisper's Embalming Fluid» (×5).
+Récupérer « Lohn'goron, arc du Cœur-fendu ».	Recolha «Lohn'goron, Bow of the Torn-heart».
+Récupérer « Manchettes de bestiaire ».	Recolha «Beaststalker's Bindings».
+Récupérer « Manchettes de magistère ».	Recolha «Magister's Bindings».
+Récupérer « Manchettes des éléments ».	Recolha «Bindings of Elements».
+Récupérer « Mantelet de Brume-funeste ».	Recolha «Dreadmist Mantle».
+Récupérer « Mantelet de bestiaire ».	Recolha «Beaststalker's Mantle».
+Récupérer « Mantelet de dévot ».	Recolha «Devout Mantle».
+Récupérer « Mantelet de magistère ».	Recolha «Magister's Mantle».
+Récupérer « Minerai de sombrefer » (×25).	Recolha «Dark Iron Ore» (×25).
+Récupérer « Missive de Hurlorage ».	Recolha «Stormrage Missive».
+Récupérer « Oeil de draconide noir » (×20).	Recolha «Black Dragonspawn Eye» (×20).
+Récupérer « Oeil du Prophète ardent ».	Recolha «Eye of the Emberseer».
+Récupérer « Oeuf d'arakkoa pourri ».	Recolha «Rotten Arakkoa Egg».
+Récupérer « Oeuf de dragon collecté » (×8).	Recolha «Collected Dragon Egg» (×8).
+Récupérer « Ordres d'Akama ».	Recolha «Orders From Akama».
+Récupérer « Pantalon de bestiaire ».	Recolha «Beaststalker's Pants».
+Récupérer « Pantalon sombreruse ».	Recolha «Shadowcraft Pants».
+Récupérer « Peau des ombres » (×5).	Recolha «Skin of Shadow» (×5).
+Récupérer « Pique tachée d'âme ».	Recolha «Soul Stained Pike».
+Récupérer « Plans rochepoing ».	Recolha «Boulderfist Plans».
+Récupérer « Poussière d'étoile xorothienne ».	Recolha «Xorothian Stardust».
+Récupérer « Premier fragment de la formule de damnation ».	Recolha «First Fragment of the Cipher of Damnation».
+Récupérer « Protège-mains de Brume-funeste ».	Recolha «Dreadmist Wraps».
+Récupérer « Quatrième Tablette Mosh'aru ».	Recolha «Fourth Mosh'aru Tablet».
+Récupérer « Rubis étoilé » (×4).	Recolha «Star Ruby» (×4).
+Récupérer « Sandales de Brume-funeste ».	Recolha «Dreadmist Sandals».
+Récupérer « Sandales de dévot ».	Recolha «Devout Sandals».
+Récupérer « Sang de bêtes déchaînées » (×30).	Recolha «Raging Beast's Blood» (×30).
+Récupérer « Sang des héros » (×10).	Recolha «Blood of Heroes» (×10).
+Récupérer « Sang du Champion des dragons noirs ».	Recolha «Blood of the Black Dragon Champion».
+Récupérer « Second fragment de la formule de damnation ».	Recolha «Second Fragment of the Cipher of Damnation».
+Récupérer « Sixième tablette Mosh'aru ».	Recolha «Sixth Mosh'aru Tablet».
+Récupérer « Spallières de Sancteforge ».	Recolha «Lightforge Spaulders».
+Récupérer « Spallières de vaillance ».	Recolha «Spaulders of Valor».
+Récupérer « Spallières du Coeur-sauvage ».	Recolha «Wildheart Spaulders».
+Récupérer « Spallières sombreruse ».	Recolha «Shadowcraft Spaulders».
+Récupérer « Symbole de Ragnaros ».	Recolha «Symbol of Ragnaros».
+Récupérer « Tablette de Sombrepierre ».	Recolha «Darkstone Tablet».
+Récupérer « Troisième fragment de la formule de damnation ».	Recolha «Third Fragment of the Cipher of Damnation».
+Récupérer « Troisième tablette Mosh'aru ».	Recolha «Third Mosh'aru Tablet».
+Récupérer « Tubercule d'Ombrelune » (×10).	Recolha «Shadowmoon Tuber» (×10).
+Récupérer « Tête de Rend Main-noire ».	Recolha «Head of Rend Blackhand».
+Utiliser « Amulette du seigneur Valthalak » sur son cadavre et la remettre à son esprit.	Use o amuleto de Lord Valthalak em seu cadáver e entregue-o ao espírito dele.
+Utiliser « Brasero de signal » dans la salle de la Bête pour invoquer le seigneur Valthalak.	Use o braseiro na sala da Fera para invocar Lord Valthalak.
+Utiliser « Module collectronique » dans la colonie du Pic Rochenoire.	Use o módulo de coleta no viveiro do Pico da Rocha Negra.
+Vaincre Goraluk Brisenclume et utiliser « Pique tachée de sang » sur son cadavre.	Derrote Goraluk Anvilcrack e use a lança manchada de sangue no cadáver dele.
+Vaincre « Chef de guerre Rend Main-noire ».	Derrote «Warchief Rend Blackhand».
+Vaincre « Crédit assaillant nain de fer » (×20).	Derrote «Iron Dwarf Assailant Credit» (×20).
+Vaincre « Crédit sentinelle de fer » (×7).	Derrote «Iron Sentinel Credit» (×7).
+Vaincre « Général Drakkisath ».	Derrote «General Drakkisath».
+Vaincre « Seigneur Valthalak ».	Derrote «Lord Valthalak».
 ]====],
 }
 

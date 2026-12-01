@@ -1,7 +1,7 @@
 local addonName = ...
 local JD = DungeonCodex
 local L = JD.L
-JD.VERSION = "1.2.1"
+JD.VERSION = "1.3.0"
 JD.Instances = {}
 JD.BossInstanceMapIDs = {}
 
@@ -610,6 +610,10 @@ end
 local function findInstanceByName(name, kind)
     local names = instancesByName[kind]
     return names and name and names[instanceNameKey(name)]
+end
+
+function JD:GetInstanceByMapID(mapID)
+    return instancesByMap[mapID]
 end
 
 local function indexDatabase()

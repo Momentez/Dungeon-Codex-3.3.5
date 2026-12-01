@@ -79,7 +79,10 @@ end
 
 function JD:LocalizedText(original)
     if original == nil or activeLocale == "frFR" then return original end
-    return withEnglish(self.NarrativeLocales, original) or original
+    return translated(self.CatalogueText, activeLocale, original)
+        or translated(self.NarrativeLocales, activeLocale, original)
+        or translated(self.CatalogueText, "enUS", original)
+        or translated(self.NarrativeLocales, "enUS", original) or original
 end
 
 local function worldName(journal, locale, field, id)
@@ -112,10 +115,22 @@ function JD:GetLocalizedZoneName(id, fallback)
         or self:LocalizedText(fallback)
 end
 
+local wingKeys = { lower = "Lower Blackrock Spire", upper = "Upper Blackrock Spire" }
+
+function JD:GetWingName(record)
+    local key = wingKeys[record.wingID or record.id]
+    return key and self.L[key] or self:LocalizedText(record.wing or record.name)
+end
+
 function JD:GetCreatureName(id, fallback)
     return localizedWorldName(self, activeLocale, "npcNames", id)
         or (activeLocale == "frFR" and fallback) or localizedWorldName(self, "enUS", "npcNames", id)
         or self:LocalizedText(fallback)
+end
+
+function JD:GetWorldObjectName(id, fallback)
+    return localizedWorldName(self, activeLocale, "objectNames", id)
+        or localizedWorldName(self, "enUS", "objectNames", id) or fallback
 end
 
 function JD:GetBossName(boss)
@@ -138,10 +153,12 @@ function JD:GetBossName(boss)
     return self:LocalizedText(boss.name)
 end
 
-function JD:GetLocalizedSpell(id, fallback)
+function JD:GetLocalizedSpell(id, fallback, baseID)
     local native = id and GetSpellInfo and self:UsesClientLocale() and GetSpellInfo(id)
     return native or localizedWorldName(self, activeLocale, "spellNames", id)
+        or localizedWorldName(self, activeLocale, "spellNames", baseID)
         or (activeLocale == "frFR" and fallback) or localizedWorldName(self, "enUS", "spellNames", id)
+        or localizedWorldName(self, "enUS", "spellNames", baseID)
         or self:LocalizedText(fallback) or self.L["Spell %d"]:format(id)
 end
 

@@ -27,59 +27,59 @@
     "table": "quest_template_locale",
     "field": "LogTitle",
     "locale": "zhTW",
-    "questTitles": 730,
+    "questTitles": 935,
     "verifiedBuildMarker": 0
   },
   "totals": {
-    "quests": 1136,
-    "questsWithGiver": 1136,
-    "items": 8049
+    "quests": 1365,
+    "questsWithGiver": 1361,
+    "items": 8478
   },
   "locales": {
     "enUS": {
-      "questTitles": 1136,
-      "questGivers": 1136,
-      "items": 8049
+      "questTitles": 1365,
+      "questGivers": 1358,
+      "items": 8478
     },
     "frFR": {
-      "questTitles": 1136,
-      "questGivers": 1136,
-      "items": 8024
+      "questTitles": 1365,
+      "questGivers": 1361,
+      "items": 8452
     },
     "deDE": {
-      "questTitles": 1136,
-      "questGivers": 926,
-      "items": 8032
+      "questTitles": 1365,
+      "questGivers": 1074,
+      "items": 8461
     },
     "esES": {
-      "questTitles": 1136,
-      "questGivers": 933,
-      "items": 8038
+      "questTitles": 1365,
+      "questGivers": 1085,
+      "items": 8466
     },
     "esMX": {
-      "questTitles": 1136,
-      "questGivers": 934,
-      "items": 8038
+      "questTitles": 1365,
+      "questGivers": 1086,
+      "items": 8466
     },
     "ruRU": {
-      "questTitles": 1136,
-      "questGivers": 1136,
-      "items": 8049
+      "questTitles": 1365,
+      "questGivers": 1358,
+      "items": 8478
     },
     "koKR": {
       "questTitles": 0,
-      "questGivers": 1136,
-      "items": 8049
+      "questGivers": 1358,
+      "items": 8478
     },
     "zhCN": {
-      "questTitles": 1136,
-      "questGivers": 1136,
-      "items": 8049
+      "questTitles": 1365,
+      "questGivers": 1358,
+      "items": 8478
     },
     "zhTW": {
-      "questTitles": 1136,
-      "questGivers": 1136,
-      "items": 8049
+      "questTitles": 1365,
+      "questGivers": 1358,
+      "items": 8478
     }
   }
 }

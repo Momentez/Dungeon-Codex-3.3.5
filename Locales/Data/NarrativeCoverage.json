@@ -1,24 +1,29 @@
 {
-  "total": 4933,
+  "total": 5119,
   "localized": {
-    "frFR": 4933,
-    "enUS": 4933,
-    "deDE": 4933,
-    "esES": 4933,
-    "ruRU": 4933,
-    "zhCN": 4933,
-    "zhTW": 4933,
-    "koKR": 4933,
-    "ptBR": 4933
+    "frFR": 5119,
+    "enUS": 5119,
+    "deDE": 5119,
+    "esES": 5119,
+    "ruRU": 5119,
+    "zhCN": 5119,
+    "zhTW": 5119,
+    "koKR": 5119,
+    "ptBR": 5119
   },
   "curatedTemplates": {
-    "enUS": 783,
-    "deDE": 785,
-    "esES": 785,
-    "ruRU": 786,
-    "zhCN": 804,
-    "zhTW": 804,
-    "koKR": 786,
-    "ptBR": 785
+    "enUS": 950,
+    "deDE": 952,
+    "esES": 952,
+    "ruRU": 953,
+    "zhCN": 971,
+    "zhTW": 971,
+    "koKR": 953,
+    "ptBR": 952
+  },
+  "additionalQuestNotes": {
+    "sourceKeys": 186,
+    "structuredOrActorTemplates": 167,
+    "reviewedAuthored": 19
   }
 }
