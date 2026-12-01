@@ -1,5 +1,5 @@
 local addonName = ...
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L = JD.L
 JD.VERSION = "1.2.0"
 JD.Instances = {}
@@ -71,6 +71,7 @@ JD.VariantLimits = {
 
 local defaults = { discovery = false, tracker = true, minimap = true }
 local events = CreateFrame("Frame")
+-- Keep the action ID referenced by existing account and character binding caches.
 local binding = "JOURNALDEDONJON_TOGGLE"
 local characterBindingSet = 2 -- Blizzard_BindingUI defines its own constant only when loaded.
 local instancesByName, instancesByMap = { dungeon = {}, raid = {} }, {}
@@ -84,10 +85,10 @@ local currentInstance, currentDifficulty, run
 local ready, loggedIn
 
 function JD:Print(message)
-    DEFAULT_CHAT_FRAME:AddMessage("|cff79c9ef" .. L["Dungeon Journal"] .. "|r " .. message)
+    DEFAULT_CHAT_FRAME:AddMessage("|cff79c9ef" .. L["Dungeon Codex"] .. "|r " .. message)
 end
 
-function JournalDeDonjon_Toggle()
+function DungeonCodex_Toggle()
     if ready then
         JD:ToggleMainFrame()
     end
@@ -542,6 +543,7 @@ local function resetTrackedInstance(message)
 end
 
 local function loadSettings()
+    -- The client loads the renamed addon's SavedVariables file. Keep its Lua keys so a copy of the previous file is readable as-is.
     if type(JournalDeDonjonDB) ~= "table" then
         JournalDeDonjonDB = {}
     end
@@ -566,7 +568,7 @@ end
 local function slashHandler(message)
     local command = message:lower():match("^%s*(.-)%s*$")
     if command == "" then
-        JournalDeDonjon_Toggle()
+        DungeonCodex_Toggle()
     elseif command == "options" then
         JD:ShowOptions()
     elseif command == "minimap" or command == "tracker" then
@@ -574,7 +576,7 @@ local function slashHandler(message)
         local label = command == "minimap" and L["Minimap button"] or L["Instance tracker"]
         JD:Print(L[JD.DB.options[command] and "%s enabled." or "%s disabled."]:format(label))
     else
-        JD:Print(L["Commands: /jd, /jd options, /jd minimap, /jd tracker."])
+        JD:Print(L["Commands: /dc, /dc options, /dc minimap, /dc tracker."])
     end
 end
 
@@ -585,9 +587,11 @@ events:SetScript("OnEvent", function(self, event, ...)
         self:UnregisterEvent("ADDON_LOADED")
         loadSettings()
         indexDatabase()
-        SLASH_JOURNALDEDONJON1 = "/jd"
-        SLASH_JOURNALDEDONJON2 = "/journaldedonjon"
-        SlashCmdList.JOURNALDEDONJON = slashHandler
+        SLASH_DUNGEONCODEX1 = "/dc"
+        SLASH_DUNGEONCODEX2 = "/dungeoncodex"
+        SLASH_DUNGEONCODEX3 = "/jd"
+        SLASH_DUNGEONCODEX4 = "/journaldedonjon"
+        SlashCmdList.DUNGEONCODEX = slashHandler
         JD:CreateMinimapAndTracker()
         ready = true
     elseif event == "PLAYER_LOGIN" and ready then

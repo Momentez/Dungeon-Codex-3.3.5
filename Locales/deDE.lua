@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("deDE", {
+DungeonCodex:RegisterLocale("deDE", {
     ["%d available"] = "%d verfügbar",
     ["%d completed"] = "%d abgeschlossen",
     ["%d in progress"] = "%d aktiv",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("deDE", {
     ["Cloak"] = "Rücken",
     ["Close"] = "Schließen",
     ["Cloth"] = "Stoff",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "Befehle: /jd, /jd options, /jd minimap, /jd tracker.",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "Befehle: /dc, /dc options, /dc minimap, /dc tracker.",
     ["Common"] = "Gewöhnlich",
     ["Complete “%s”"] = "„%s“ abschließen",
     ["Completed"] = "Abgeschlossen",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("deDE", {
     ["Discovery mode"] = "Entdeckermodus",
     ["Drag to move around the minimap."] = "Ziehe das Symbol um die Minikarte.",
     ["Drag to move the button. Right-click to hide it."] = "Ziehe die Schaltfläche, um sie zu verschieben. Blende sie per Rechtsklick aus.",
-    ["Dungeon Journal"] = "Dungeonkompendium",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "Dungeons",
     ["Dungeons (%d)"] = "Dungeons (%d)",
     ["Earn the achievement “%s”"] = "Erfolg „%s“ erringen",

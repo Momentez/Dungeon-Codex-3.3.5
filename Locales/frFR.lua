@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("frFR", {
+DungeonCodex:RegisterLocale("frFR", {
     ["%d available"] = "%d à prendre",
     ["%d completed"] = "%d terminées",
     ["%d in progress"] = "%d en cours",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("frFR", {
     ["Cloak"] = "Dos",
     ["Close"] = "Fermer",
     ["Cloth"] = "Tissu",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "Commandes disponibles — /jd, /jd options, /jd minimap, /jd tracker.",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "Commandes disponibles — /dc, /dc options, /dc minimap, /dc tracker.",
     ["Common"] = "Commun",
     ["Complete “%s”"] = "Terminer « %s »",
     ["Completed"] = "Terminée",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("frFR", {
     ["Discovery mode"] = "Mode Découverte",
     ["Drag to move around the minimap."] = "Glisser pour déplacer le bouton autour de la minicarte.",
     ["Drag to move the button. Right-click to hide it."] = "Glisser pour déplacer le bouton. Clic droit pour le masquer.",
-    ["Dungeon Journal"] = "Journal de Donjon",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "Donjons",
     ["Dungeons (%d)"] = "Donjons (%d)",
     ["Earn the achievement “%s”"] = "Obtenir le haut fait « %s »",

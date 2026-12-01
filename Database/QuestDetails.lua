@@ -1,6 +1,6 @@
 -- Objectifs résumés à partir des exigences de quête d’AzerothCore pour le client 3.3.5a.
 -- Les coordonnées extérieures et les plans disponibles utilisent les données cartographiques 12340.
-JournalDeDonjon.QuestDetails = {
+DungeonCodex.QuestDetails = {
     [65] = {name = "La Confrérie défias", level = 14, giver = "Gryan Roidemantel", map = {areaID = 39, x = 0.56327, y = 0.4752, label = "Gryan Roidemantel"}, objectives = {"Parler à Wiley le noir."}},
     [132] = {name = "La Confrérie défias", level = 14, giver = "Wiley le noir", map = {areaID = 36, x = 0.26478, y = 0.45347, label = "Wiley le noir"}, objectives = {"Remettre « Note de Wiley » à Gryan Roidemantel."}, prerequisites = {{id = 65, name = "La Confrérie défias"}}},
     [135] = {name = "La Confrérie défias", level = 14, giver = "Gryan Roidemantel", map = {areaID = 39, x = 0.56327, y = 0.4752, label = "Gryan Roidemantel"}, objectives = {"Remettre « Note de Wiley » à Maître Mathias Shaw."}, prerequisites = {{id = 132, name = "La Confrérie défias"}}},

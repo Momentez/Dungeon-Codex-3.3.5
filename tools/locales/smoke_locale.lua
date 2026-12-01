@@ -2,7 +2,7 @@
 -- Charge le TOC à chaque démarrage simulé. Le calcul des glyphes est approximatif.
 assert(_VERSION == "Lua 5.1", "Exécuter ce test avec Lua 5.1")
 
-local addonName = "Journal-de-donjon-3.3.5"
+local addonName = "DungeonCodex"
 local function noop() end
 
 local objects = {}
@@ -136,15 +136,24 @@ local function boot(clientLocale, account, character)
         GetNumQuestLogEntries = function() return 0, 0 end,
         InCombatLockdown = function() return false end,
         IsInInstance = function() return false end,
-        GetBindingKey = function() return "SHIFT-J" end,
-        GetBindingAction = function() return "JOURNALDEDONJON_TOGGLE" end,
+        GetBindingKey = function(action)
+            if action == "JOURNALDEDONJON_TOGGLE" then return "CTRL-K" end
+        end,
+        GetBindingAction = function(key) return key == "CTRL-K" and "JOURNALDEDONJON_TOGGLE" or "" end,
         GetBindingText = function(key) return key end,
         GetCurrentBindingSet = function() return 1 end,
         tinsert = table.insert,
         reloads = 0,
+        bindingWrites = 0,
+        bindingSaves = 0,
     }, {__index = _G})
     env._G = env
     env.ReloadUI = function() env.reloads = env.reloads + 1 end
+    env.SetBinding = function()
+        env.bindingWrites = env.bindingWrites + 1
+        return true
+    end
+    env.SaveBindings = function() env.bindingSaves = env.bindingSaves + 1 end
     local frames = {}
     local function create(kind, name, parent, template)
         local widget = setmetatable({
@@ -269,15 +278,36 @@ local function search(frame, query)
 end
 
 local function newSave()
-    return {options = {locale = "auto", discovery = true, minimap = false}, discovered = {deadmines = {[639] = true}}, minimapAngle = 91},
+    return {
+        options = {locale = "auto", discovery = true, minimap = false},
+        discovered = {deadmines = {[639] = true}}, minimapAngle = 91, bindingInitialized = true,
+    },
         {filters = {expansion = "wotlk", kind = "dungeon", difficulty = "n5"}, questStatusOverrides = {[373] = "complete"}}
+end
+
+local function runSlash(client, command, argument)
+    for action, handler in pairs(client.SlashCmdList) do
+        local aliasPrefix = "SLASH_" .. action
+        local index = 1
+        while client[aliasPrefix .. index] do
+            if client[aliasPrefix .. index] == command then
+                assert(action == "DUNGEONCODEX")
+                handler(argument or "")
+                return
+            end
+            index = index + 1
+        end
+    end
+    error("Commande de journal absente " .. command)
 end
 
 local account, character = newSave()
 local client, choose = boot("frFR", account, character)
-local journal = client.JournalDeDonjon
+local journal = client.DungeonCodex
 assert(journal:GetLocale() == "frFR" and journal:GetLocaleSetting() == "auto")
-client.SlashCmdList.JOURNALDEDONJON("options")
+assert(journal:GetBindingKey() == "CTRL-K" and account.bindingInitialized)
+assert(client.bindingWrites == 0 and client.bindingSaves == 0)
+runSlash(client, "/jd", "options")
 assert(journal.mainFrame.options.languageMenu:GetText() == "Langue du jeu")
 choose(journal.mainFrame.options.languageMenu, "auto")
 assert(client.reloads == 0)
@@ -286,12 +316,13 @@ assert(client.reloads == 1 and journal:GetLocale() == "frFR")
 assert(account.options.locale == "ruRU")
 
 client, choose = boot("frFR", account, character)
-journal = client.JournalDeDonjon
+journal = client.DungeonCodex
 assert(journal:GetLocale() == "ruRU" and journal.DB == account and journal.CharDB == character)
+assert(journal:GetBindingKey() == "CTRL-K" and client.bindingWrites == 0 and client.bindingSaves == 0)
 assert(account.discovered.deadmines[639] and account.minimapAngle == 91 and account.options.discovery and not account.options.minimap)
 assert(character.questStatusOverrides[373] == "complete" and character.filters.expansion == "wotlk"
     and character.filters.kind == "dungeon" and character.filters.difficulty == "n5")
-client.SlashCmdList.JOURNALDEDONJON("")
+runSlash(client, "/journaldedonjon")
 local frame = journal.mainFrame
 assert(search(frame, "МЁРТВЫЕ КОПИ").title:GetText() == "Мертвые копи")
 assert(search(frame, "НЕОТПРАВЛЕННОЕ ПИСЬМО").searchResult.quest.id == 373)
@@ -302,7 +333,11 @@ assert(client.reloads == 0)
 choose(frame.options.languageMenu, "auto")
 assert(client.reloads == 1 and account.options.locale == "auto")
 client = boot("frFR", account, character)
-assert(client.JournalDeDonjon:GetLocale() == "frFR" and client.JournalDeDonjon.CharDB.questStatusOverrides[373] == "complete")
+assert(client.DungeonCodex:GetLocale() == "frFR" and client.DungeonCodex.CharDB.questStatusOverrides[373] == "complete")
+runSlash(client, "/dc")
+assert(client.DungeonCodex.mainFrame:IsShown())
+runSlash(client, "/dungeoncodex")
+assert(not client.DungeonCodex.mainFrame:IsShown())
 
 local checks = {
     {"enUS", "The Deadmines", "The Deadmines"},
@@ -318,9 +353,9 @@ local checks = {
 for _, check in ipairs(checks) do
     local locale, query, title, quest = unpack(check)
     client = boot(locale, newSave())
-    journal = client.JournalDeDonjon
+    journal = client.DungeonCodex
     assert(journal:GetLocale() == locale and journal:GetLocaleSetting() == "auto")
-    client.SlashCmdList.JOURNALDEDONJON("")
+    runSlash(client, "/dc")
     frame = journal.mainFrame
     checkQuestCounts(frame, locale)
     local card = search(frame, query)

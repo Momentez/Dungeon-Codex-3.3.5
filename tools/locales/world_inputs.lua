@@ -13,8 +13,8 @@ local function emit(kind, ...)
 end
 
 if arg[1] == "catalogue" then
-    JournalDeDonjon = { Instances = {} }
-    for line in io.lines("Journal-de-donjon-3.3.5.toc") do
+    DungeonCodex = { Instances = {} }
+    for line in io.lines("DungeonCodex.toc") do
         local path = line:gsub("\\", "/"):match("^%s*(Database/[^\r\n]+%.lua)%s*$")
         if path then
             dofile(path)
@@ -28,7 +28,7 @@ if arg[1] == "catalogue" then
             collectPoint(point.fallback)
         end
     end
-    for _, instance in ipairs(JournalDeDonjon.Instances) do
+    for _, instance in ipairs(DungeonCodex.Instances) do
         emit("instance", instance.mapID, instance.name,
             instance.names and instance.names.enUS or "", instance.id)
         collectPoint(instance.entrance)
@@ -46,7 +46,7 @@ if arg[1] == "catalogue" then
             collectPoint(quest.map)
         end
     end
-    for id, quest in pairs(JournalDeDonjon.QuestDetails or {}) do
+    for id, quest in pairs(DungeonCodex.QuestDetails or {}) do
         quests[id] = true
         collectPoint(quest.map)
     end

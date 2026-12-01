@@ -2,7 +2,7 @@
 -- Les entrées de carte proviennent des tables client AreaTrigger, WorldMapArea et DungeonMap (12340).
 -- Dans les lignes de butin : {id, masque de difficultés, conditions éventuelles par difficulté}.
 local ref = {}
-JournalDeDonjon.WotLKReference = ref
+DungeonCodex.WotLKReference = ref
 
 ref.items = {
     [18705] = {"Tendon de dragon noir adulte", "Autre", 0, 0},

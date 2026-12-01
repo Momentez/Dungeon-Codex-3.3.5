@@ -1,5 +1,5 @@
 <Bindings>
-    <Binding name="JOURNALDEDONJON_TOGGLE" header="JOURNALDEDONJON">
-        JournalDeDonjon_Toggle()
+    <Binding name="JOURNALDEDONJON_TOGGLE" header="DUNGEONCODEX">
+        DungeonCodex_Toggle()
     </Binding>
 </Bindings>

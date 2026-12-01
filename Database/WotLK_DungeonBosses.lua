@@ -1,8 +1,8 @@
 -- Rencontres des donjons de Wrath of the Lich King, client 3.3.5a.
 -- Identifiants vérifiés dans les scripts et tables de référence d’AzerothCore.
 -- Les descriptions et conseils tactiques sont rédigés pour ce journal.
-JournalDeDonjon.BossData = JournalDeDonjon.BossData or {}
-local bosses = JournalDeDonjon.BossData
+DungeonCodex.BossData = DungeonCodex.BossData or {}
+local bosses = DungeonCodex.BossData
 
 -- Donjon d’Utgarde
 bosses[574] = {

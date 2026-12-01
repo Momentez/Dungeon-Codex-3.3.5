@@ -1,6 +1,6 @@
 -- Conditions issues des tables dungeon_access_template et dungeon_access_requirements.
 -- Référence AzerothCore 3.3.5a, révision 0cb60ead1d8458f9f00df67d9444e71f29038894.
-JournalDeDonjon.AccessConditions = {
+DungeonCodex.AccessConditions = {
     [269] = {
         h5 = {
             { kind = "quest", id = 10285, name = "Retour vers Andormu", leaderOnly = true },

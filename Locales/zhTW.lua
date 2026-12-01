@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("zhTW", {
+DungeonCodex:RegisterLocale("zhTW", {
     ["%d available"] = "%d 可接取",
     ["%d completed"] = "%d 已完成",
     ["%d in progress"] = "%d 進行中",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("zhTW", {
     ["Cloak"] = "背部",
     ["Close"] = "關閉",
     ["Cloth"] = "布甲",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "指令：/jd、/jd options、/jd minimap、/jd tracker。",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "指令：/dc、/dc options、/dc minimap、/dc tracker。",
     ["Common"] = "普通",
     ["Complete “%s”"] = "完成「%s」",
     ["Completed"] = "已完成",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("zhTW", {
     ["Discovery mode"] = "探索模式",
     ["Drag to move around the minimap."] = "拖曳按鈕可沿小地圖移動。",
     ["Drag to move the button. Right-click to hide it."] = "拖曳按鈕可移動，按右鍵可隱藏。",
-    ["Dungeon Journal"] = "地城日誌",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "地城",
     ["Dungeons (%d)"] = "地城（%d）",
     ["Earn the achievement “%s”"] = "獲得成就「%s」",

@@ -3,7 +3,7 @@
 -- Les entrées de carte proviennent des tables client AreaTrigger, WorldMapArea et DungeonMap (12340).
 -- Dans les lignes de butin : {id, masque de difficultés, conditions éventuelles par difficulté}.
 local ref = {}
-JournalDeDonjon.LegacyReference = ref
+DungeonCodex.LegacyReference = ref
 
 ref.instances = {
     { -- Gouffre de Ragefeu

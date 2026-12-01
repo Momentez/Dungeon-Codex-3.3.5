@@ -1,6 +1,6 @@
 -- Métadonnées de butin et de récompenses issues de item_template (AzerothCore WotLK).
 -- Icônes de l’inventaire d’après ItemDisplayInfo.dbc (client 12340).
-JournalDeDonjon.ItemMetadata = {
+DungeonCodex.ItemMetadata = {
     icons = {
         "ability_creature_poison_04",
         "ability_druid_demoralizingroar",

@@ -10248,7 +10248,7 @@ local packed = {
 }
 
 local activeLocale, activeRecords, englishRecords
-JournalDeDonjon.PublishedQuestLocales = setmetatable({}, {
+DungeonCodex.PublishedQuestLocales = setmetatable({}, {
     __index = function(_, locale)
         local payload = packed[locale]
         if not payload then return end

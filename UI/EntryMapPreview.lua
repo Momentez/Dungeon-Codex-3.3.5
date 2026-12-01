@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L = JD.L
 
 -- Les noms et les rectangles proviennent de WorldMapArea.dbc et WorldMapOverlay.dbc (12340).

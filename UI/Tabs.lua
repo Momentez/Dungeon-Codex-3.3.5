@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L = JD.L
 local Theme = JD.Theme
 local LootFilters = JD.LootFilters
@@ -83,7 +83,7 @@ local function makeWell(parent, fill, style)
 end
 
 local function makeScroll(frame, suffix, topInset)
-    local scroll = CreateFrame("ScrollFrame", "JournalDeDonjon" .. suffix, frame, "UIPanelScrollFrameTemplate")
+    local scroll = CreateFrame("ScrollFrame", "DungeonCodex" .. suffix, frame, "UIPanelScrollFrameTemplate")
     scroll:SetPoint("TOPLEFT", frame, "TOPLEFT", PANE_INSET, -(topInset or PANE_INSET))
     scroll:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -29, PANE_INSET)
     scroll.scrollBarHideable = true
@@ -1521,7 +1521,7 @@ function JD:CreateTabs(parent)
         return self.questID == questID
     end
     view.tabButtons = {}
-    view.menu = CreateFrame("Frame", "JournalDeDonjonDetailFilter", view, "UIDropDownMenuTemplate")
+    view.menu = CreateFrame("Frame", "DungeonCodexDetailFilter", view, "UIDropDownMenuTemplate")
 
     local strip = makeWell(view, COLORS.inset, "banner")
     strip:SetPoint("TOPLEFT", view, "TOPLEFT")

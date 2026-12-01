@@ -1,4 +1,4 @@
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 
 journal.WotLKInstances = {
     {

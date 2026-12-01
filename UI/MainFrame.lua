@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L = JD.L
 local Theme = JD.Theme
 local Colors = Theme.colors
@@ -618,7 +618,7 @@ local function CreateOptions(frame)
             label = choice.label,
         }
     end
-    panel.languageMenu = CreateDropdown(language, "JournalDeDonjonLanguageMenu", 290,
+    panel.languageMenu = CreateDropdown(language, "DungeonCodexLanguageMenu", 290,
         function() return panel.languageChoices end,
         function() return JD:GetLocaleSetting() end,
         function(value)
@@ -665,7 +665,7 @@ function JD:CreateMainFrame()
         return self.mainFrame
     end
 
-    local frame = CreateFrame("Frame", "JournalDeDonjonFrame", UIParent)
+    local frame = CreateFrame("Frame", "DungeonCodexFrame", UIParent)
     frame:SetSize(WIDTH, HEIGHT)
     FitFrame(frame)
     frame:SetScript("OnShow", FitFrame)
@@ -706,7 +706,7 @@ function JD:CreateMainFrame()
     local title = Text(header, "GameFontNormalHuge", "LEFT", crest, "RIGHT", 12, 0, Colors.gold)
     local face, _, flags = title:GetFont()
     title:SetFont(face, 26, flags)
-    title:SetText(L["Dungeon Journal"])
+    title:SetText(L["Dungeon Codex"])
 
     local headerRule = Theme.Rule(frame)
     headerRule:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -62)
@@ -737,21 +737,21 @@ function JD:CreateMainFrame()
     frame.filterBar = CreateFrame("Frame", nil, frame)
     frame.filterBar:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -71)
     frame.filterBar:SetSize(CONTENT_WIDTH, 49)
-    frame.expansionMenu = FilterDropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", L["Expansion"], "expansion", 1,
+    frame.expansionMenu = FilterDropdown(frame.filterBar, "DungeonCodexExpansionMenu", L["Expansion"], "expansion", 1,
         function() return expansions end, function() return filters.expansion end, function(value)
             filters.expansion = value
             CloseDetail(frame)
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.kindMenu = FilterDropdown(frame.filterBar, "JournalDeDonjonKindMenu", L["Type"], "type", 2,
+    frame.kindMenu = FilterDropdown(frame.filterBar, "DungeonCodexKindMenu", L["Type"], "type", 2,
         function() return kinds end, function() return filters.kind end, function(value)
             filters.kind = value
             CloseDetail(frame)
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.difficultyMenu = FilterDropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", L["Difficulty"], "difficulty", 3,
+    frame.difficultyMenu = FilterDropdown(frame.filterBar, "DungeonCodexDifficultyMenu", L["Difficulty"], "difficulty", 3,
         function() return frame.difficultyChoices end,
         function() return frame.searchSelection and frame.searchSelection.difficulty or filters.difficulty end, function(value)
             if frame.searchSelection then
@@ -766,7 +766,7 @@ function JD:CreateMainFrame()
             self:RefreshMainFrame()
         end)
 
-    frame.grid = CreateFrame("ScrollFrame", "JournalDeDonjonGridScroll", frame, "UIPanelScrollFrameTemplate")
+    frame.grid = CreateFrame("ScrollFrame", "DungeonCodexGridScroll", frame, "UIPanelScrollFrameTemplate")
     frame.grid:EnableMouseWheel(true)
     frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -184)
     frame.grid:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PADDING - SCROLLBAR_SPACE, PADDING)

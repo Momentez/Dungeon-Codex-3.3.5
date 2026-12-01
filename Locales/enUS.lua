@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("enUS", {
+DungeonCodex:RegisterLocale("enUS", {
     ["%d available"] = "%d available",
     ["%d completed"] = "%d completed",
     ["%d in progress"] = "%d in progress",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("enUS", {
     ["Cloak"] = "Cloak",
     ["Close"] = "Close",
     ["Cloth"] = "Cloth",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "Commands: /jd, /jd options, /jd minimap, /jd tracker.",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "Commands: /dc, /dc options, /dc minimap, /dc tracker.",
     ["Common"] = "Common",
     ["Complete “%s”"] = "Complete “%s”",
     ["Completed"] = "Completed",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("enUS", {
     ["Discovery mode"] = "Discovery mode",
     ["Drag to move around the minimap."] = "Drag to move around the minimap.",
     ["Drag to move the button. Right-click to hide it."] = "Drag to move the button. Right-click to hide it.",
-    ["Dungeon Journal"] = "Dungeon Journal",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "Dungeons",
     ["Dungeons (%d)"] = "Dungeons (%d)",
     ["Earn the achievement “%s”"] = "Earn the achievement “%s”",

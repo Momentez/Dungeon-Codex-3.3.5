@@ -1,6 +1,6 @@
 -- Rencontres des raids de Burning Crusade dans le client 3.3.5a.
 -- Identifiants recoupés avec les données du client et les rencontres AzerothCore.
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 journal.BossData = journal.BossData or {}
 local bosses = journal.BossData
 

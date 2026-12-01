@@ -1,5 +1,5 @@
 -- Généré par tools/locales/generate_world_locales.py. Sources et couverture dans WorldSources.md.
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 journal.PublishedWorldLocales = {
     frFR = {
         instanceNames = {

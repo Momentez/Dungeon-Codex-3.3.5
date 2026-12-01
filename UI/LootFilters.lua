@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L = JD.L
 local LootFilters = {}
 JD.LootFilters = LootFilters

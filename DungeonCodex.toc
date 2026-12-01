@@ -1,14 +1,5 @@
 ## Interface: 30300
-## Title: Dungeon Journal (WotLK 3.3.5a)
-## Title-frFR: Journal de Donjon (WotLK 3.3.5a)
-## Title-deDE: Dungeonkompendium (WotLK 3.3.5a)
-## Title-esES: Diario de mazmorras (WotLK 3.3.5a)
-## Title-esMX: Diario de mazmorras (WotLK 3.3.5a)
-## Title-ruRU: Атлас подземелий (WotLK 3.3.5a)
-## Title-zhCN: 地下城手册 (WotLK 3.3.5a)
-## Title-zhTW: 地城日誌 (WotLK 3.3.5a)
-## Title-koKR: 던전 도감 (WotLK 3.3.5a)
-## Title-ptBR: Diário de Masmorras (WotLK 3.3.5a)
+## Title: Dungeon Codex
 ## Notes: Dungeon and raid guide with bosses, loot, quests and entrance maps for 3.3.5a.
 ## Notes-frFR: Guide des donjons et raids de 3.3.5a avec boss, butin, quêtes et cartes d’accès.
 ## Notes-deDE: Dungeon- und Schlachtzugsführer für 3.3.5a mit Bossen, Beute, Quests und Eingangskarten.

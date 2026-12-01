@@ -1,6 +1,6 @@
 -- Rencontres des donjons de Burning Crusade dans le client 3.3.5a.
 -- Identifiants de créatures et de sorts issus des données 3.3.5a et des rencontres AzerothCore.
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 journal.BossData = journal.BossData or {}
 local bosses = journal.BossData
 

@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("koKR", {
+DungeonCodex:RegisterLocale("koKR", {
     ["%d available"] = "%d개 수락 가능",
     ["%d completed"] = "%d개 완료",
     ["%d in progress"] = "%d개 진행 중",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("koKR", {
     ["Cloak"] = "등",
     ["Close"] = "닫기",
     ["Cloth"] = "천",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "명령어: /jd, /jd options, /jd minimap, /jd tracker.",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "명령어: /dc, /dc options, /dc minimap, /dc tracker.",
     ["Common"] = "일반",
     ["Complete “%s”"] = "‘%s’ 완료",
     ["Completed"] = "완료",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("koKR", {
     ["Discovery mode"] = "발견 모드",
     ["Drag to move around the minimap."] = "드래그하여 미니맵 가장자리에서 이동합니다.",
     ["Drag to move the button. Right-click to hide it."] = "버튼을 끌어 이동할 수 있습니다. 오른쪽 클릭하면 숨깁니다.",
-    ["Dungeon Journal"] = "던전 도감",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "던전",
     ["Dungeons (%d)"] = "던전 (%d)",
     ["Earn the achievement “%s”"] = "‘%s’ 업적 달성",

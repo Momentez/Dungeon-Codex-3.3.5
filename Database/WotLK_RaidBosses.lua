@@ -1,5 +1,5 @@
 -- Identifiants recoupés avec les scripts de rencontres d'AzerothCore pour Wrath.
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 journal.BossData = journal.BossData or {}
 local bosses = journal.BossData
 

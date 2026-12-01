@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("ptBR", {
+DungeonCodex:RegisterLocale("ptBR", {
     ["%d available"] = "%d disponíveis",
     ["%d completed"] = "%d concluídas",
     ["%d in progress"] = "%d em andamento",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("ptBR", {
     ["Cloak"] = "Costas",
     ["Close"] = "Fechar",
     ["Cloth"] = "Tecido",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "Comandos: /jd, /jd options, /jd minimap, /jd tracker.",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "Comandos: /dc, /dc options, /dc minimap, /dc tracker.",
     ["Common"] = "Comum",
     ["Complete “%s”"] = "Concluir “%s”",
     ["Completed"] = "Concluída",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("ptBR", {
     ["Discovery mode"] = "Modo Descoberta",
     ["Drag to move around the minimap."] = "Arraste para mover ao redor do minimapa.",
     ["Drag to move the button. Right-click to hide it."] = "Arraste para mover o botão. Clique com o botão direito para ocultá-lo.",
-    ["Dungeon Journal"] = "Diário de Masmorras",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "Masmorras",
     ["Dungeons (%d)"] = "Masmorras (%d)",
     ["Earn the achievement “%s”"] = "Obter a conquista “%s”",

@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 
 -- Portraits propres aux personnages, relevés dans SpellIcon.dbc du client 3.3.5a.
 local PORTRAIT_ICONS = {

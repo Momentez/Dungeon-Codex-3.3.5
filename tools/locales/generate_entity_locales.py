@@ -218,7 +218,7 @@ local packed = {{
         stream.write(f"""}}
 
 local activeLocale, activeRecords, englishRecords
-JournalDeDonjon.{key} = setmetatable({{}}, {{
+DungeonCodex.{key} = setmetatable({{}}, {{
     __index = function(_, locale)
         local payload = packed[locale]
         if not payload then return end

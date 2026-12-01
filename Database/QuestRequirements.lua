@@ -1,6 +1,6 @@
 -- Conditions de remise déduites des liens et conditions de quête d’AzerothCore pour la 3.3.5a.
 -- Seules les exigences communes à toutes les voies possibles alimentent le statut automatique.
-JournalDeDonjon.QuestRequirements = {
+DungeonCodex.QuestRequirements = {
     [132] = {65},
     [135] = {132},
     [141] = {135},

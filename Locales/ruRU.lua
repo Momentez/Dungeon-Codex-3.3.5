@@ -1,4 +1,4 @@
-JournalDeDonjon:RegisterLocale("ruRU", {
+DungeonCodex:RegisterLocale("ruRU", {
     ["%d available"] = "%d доступно",
     ["%d completed"] = "%d выполнено",
     ["%d in progress"] = "%d в процессе",
@@ -43,7 +43,7 @@ JournalDeDonjon:RegisterLocale("ruRU", {
     ["Cloak"] = "Спина",
     ["Close"] = "Закрыть",
     ["Cloth"] = "Ткань",
-    ["Commands: /jd, /jd options, /jd minimap, /jd tracker."] = "Команды: /jd, /jd options, /jd minimap, /jd tracker.",
+    ["Commands: /dc, /dc options, /dc minimap, /dc tracker."] = "Команды: /dc, /dc options, /dc minimap, /dc tracker.",
     ["Common"] = "Обычное",
     ["Complete “%s”"] = "Выполнить «%s»",
     ["Completed"] = "Выполнено",
@@ -61,7 +61,7 @@ JournalDeDonjon:RegisterLocale("ruRU", {
     ["Discovery mode"] = "Режим исследования",
     ["Drag to move around the minimap."] = "Перетащите значок вокруг мини-карты.",
     ["Drag to move the button. Right-click to hide it."] = "Перетащите кнопку, чтобы переместить её. Нажмите правой кнопкой, чтобы скрыть.",
-    ["Dungeon Journal"] = "Атлас подземелий",
+    ["Dungeon Codex"] = "Dungeon Codex",
     ["Dungeons"] = "Подземелья",
     ["Dungeons (%d)"] = "Подземелья (%d)",
     ["Earn the achievement “%s”"] = "Получить достижение «%s»",

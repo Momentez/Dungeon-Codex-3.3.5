@@ -72400,7 +72400,7 @@ local packed = {
 }
 
 local activeLocale, activeRecords, englishRecords
-JournalDeDonjon.PublishedItemLocales = setmetatable({}, {
+DungeonCodex.PublishedItemLocales = setmetatable({}, {
     __index = function(_, locale)
         local payload = packed[locale]
         if not payload then return end

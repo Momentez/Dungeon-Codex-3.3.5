@@ -17,7 +17,7 @@ PLACEHOLDER = re.compile(r'%(?:%|[-+ #0]*\d*(?:\.\d+)?[cdiouxXeEfgGqs]|\d+\$[a-z
 
 def load_dictionary(path):
     dictionary, issues = {}, []
-    header = f'JournalDeDonjon:RegisterLocale("{path.stem}", {{'
+    header = f'DungeonCodex:RegisterLocale("{path.stem}", {{'
     lines = [(number, line.strip()) for number, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1)
              if line.strip() and not line.lstrip().startswith('--')]
     if len(lines) < 2 or lines[0][1] != header or lines[-1][1] != '})':

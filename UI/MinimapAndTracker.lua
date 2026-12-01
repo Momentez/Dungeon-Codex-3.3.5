@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L, Theme = JD.L, JD.Theme
 local minimapButton
 local tracker
@@ -47,7 +47,7 @@ local function DragMinimapButton()
 end
 
 local function CreateMinimapButton()
-    local button = CreateFrame("Button", "JournalDeDonjonMinimapButton", Minimap)
+    local button = CreateFrame("Button", "DungeonCodexMinimapButton", Minimap)
     button:SetWidth(32)
     button:SetHeight(32)
     button:SetFrameStrata("MEDIUM")
@@ -74,7 +74,7 @@ local function CreateMinimapButton()
         end
         local tooltip = Theme.Tooltip()
         tooltip:SetOwner(self, "ANCHOR_LEFT")
-        tooltip:SetText(L["Dungeon Journal"])
+        tooltip:SetText(L["Dungeon Codex"])
         tooltip:AddLine(L["Left-click to open the journal."], 1, 1, 1, true)
         tooltip:AddLine(L["Right-click to hide the button."], 1, 1, 1, true)
         tooltip:AddLine(L["Drag to move around the minimap."], 1, 1, 1, true)
@@ -167,7 +167,7 @@ local function CollectRemainingBosses(instance, difficulty)
 end
 
 local function CreateTracker()
-    local panel = CreateFrame("Frame", "JournalDeDonjonTracker", UIParent)
+    local panel = CreateFrame("Frame", "DungeonCodexTracker", UIParent)
     panel:SetWidth(TRACKER_WIDTH)
     panel:SetHeight(100)
     panel:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 18, -176)
@@ -192,7 +192,7 @@ local function CreateTracker()
     difficulty:SetTextColor(0.76, 0.76, 0.76)
     panel.difficulty = difficulty
 
-    local scroll = CreateFrame("ScrollFrame", "JournalDeDonjonTrackerScroll", panel, "UIPanelScrollFrameTemplate")
+    local scroll = CreateFrame("ScrollFrame", "DungeonCodexTrackerScroll", panel, "UIPanelScrollFrameTemplate")
     scroll:SetPoint("BOTTOMRIGHT", panel, "BOTTOMRIGHT", -28, 8)
     scroll.scrollBarHideable = true
     local content = CreateFrame("Frame", nil, scroll)

@@ -1,11 +1,11 @@
-JournalDeDonjon = { Instances = {} }
-for path in io.lines("Journal-de-donjon-3.3.5.toc") do
+DungeonCodex = { Instances = {} }
+for path in io.lines("DungeonCodex.toc") do
     if path:match("^Database[\\/]") then
         dofile((path:gsub("\\", "/")))
     end
 end
 
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 local function emit(kind, ...)
     io.write(kind)
     for index = 1, select("#", ...) do

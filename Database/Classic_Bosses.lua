@@ -1,7 +1,7 @@
 -- Rencontres des donjons classiques dans le client 3.3.5a.
 -- Identifiants recoupés avec les tables de créatures et scripts d’AzerothCore et le client 12340.
-JournalDeDonjon.BossData = JournalDeDonjon.BossData or {}
-local bosses = JournalDeDonjon.BossData
+DungeonCodex.BossData = DungeonCodex.BossData or {}
+local bosses = DungeonCodex.BossData
 
 local function encounter(ids, name, description, abilities, options)
     local boss = options or {}

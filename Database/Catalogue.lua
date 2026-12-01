@@ -1,4 +1,4 @@
-local journal = JournalDeDonjon
+local journal = DungeonCodex
 
 local roleKeys = { "tank", "heal", "dps" }
 

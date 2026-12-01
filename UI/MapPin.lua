@@ -1,4 +1,4 @@
-local JD = JournalDeDonjon
+local JD = DungeonCodex
 local L = JD.L
 local pin
 local mapEvents
@@ -35,7 +35,7 @@ local function RefreshPin()
 end
 
 local function CreatePin()
-    pin = CreateFrame("Frame", "JournalDeDonjonMapPin", WorldMapButton)
+    pin = CreateFrame("Frame", "DungeonCodexMapPin", WorldMapButton)
     pin:SetWidth(22)
     pin:SetHeight(22)
     pin:EnableMouse(true)
@@ -154,7 +154,7 @@ function JD:ShowMapPin(location, label)
     pin.point = {
         areaID = location.areaID, continent = GetCurrentMapContinent(), zone = GetCurrentMapZone(),
         floor = GetCurrentMapDungeonLevel(),
-        x = location.x, y = location.y, label = pinLabel or L["Dungeon Journal"],
+        x = location.x, y = location.y, label = pinLabel or L["Dungeon Codex"],
     }
     if self.mainFrame and self.mainFrame:IsShown() then
         hiddenJournal = self.mainFrame

@@ -1,5 +1,5 @@
-local addonName = (...) or "Journal-de-donjon-3.3.5"
-local JD = JournalDeDonjon
+local addonName = (...) or "DungeonCodex"
+local JD = DungeonCodex
 local Theme = {}
 JD.Theme = Theme
 
@@ -45,7 +45,7 @@ function Theme.FontObject(template, forceUnicode)
     local key = fallback .. template
     if not fontObjects[key] then
         local _, size, flags = native:GetFont()
-        local font = CreateFont("JournalDeDonjon" .. key)
+        local font = CreateFont("DungeonCodex" .. key)
         font:SetFontObject(native)
         fontObjects[key] = font:SetFont(FONT_ROOT .. fallback .. ".ttf", size or 12, flags) and font or native
     end
@@ -62,7 +62,7 @@ end
 function Theme.Tooltip()
     if not fallbackFaces[JD:GetLocale()] or JD:UsesClientLocale() or not CreateFont then return GameTooltip end
     if not Theme.localizedTooltip then
-        Theme.localizedTooltip = CreateFrame("GameTooltip", "JournalDeDonjonLocalizedTooltip", UIParent, "GameTooltipTemplate")
+        Theme.localizedTooltip = CreateFrame("GameTooltip", "DungeonCodexLocalizedTooltip", UIParent, "GameTooltipTemplate")
     end
     return Theme.localizedTooltip
 end

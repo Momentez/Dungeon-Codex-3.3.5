@@ -1,19 +1,19 @@
-# Journal de Donjon pour WoW 3.3.5a
+# Dungeon Codex
 
 [English documentation](README.md)
 
-Un guide en jeu multilingue pour les donjons et raids de **Classic**, **Burning Crusade** et **Wrath of the Lich King** présents dans le client **3.3.5a**. Cette version cible l’interface **30300** et fonctionne sans bibliothèque d’addon externe.
+Dungeon Codex **1.2.0** est un guide en jeu multilingue pour les donjons et raids de **Classic**, **Burning Crusade** et **Wrath of the Lich King** présents dans le client **3.3.5a**. Cette version cible l’interface **30300** et fonctionne sans bibliothèque d’addon externe.
 
 ## Installation
 
-1. Quittez complètement WoW. Ouvrez le dossier du client 3.3.5a que vous lancez et placez le dossier de l’addon dans son répertoire `Interface/AddOns/`.
-2. Vérifiez que le dossier se nomme exactement `Journal-de-donjon-3.3.5` et qu’il contient directement `Journal-de-donjon-3.3.5.toc`. Si vous avez utilisé **Code → Download ZIP** sur GitHub, renommez le dossier extrait pour retirer le suffixe `-main`. Si votre outil d’extraction crée un dossier supplémentaire, déplacez directement le dossier qui contient le fichier `.toc`.
-3. Relancez WoW. À la sélection du personnage, ouvrez **Add-ons** et cochez **Journal de Donjon (WotLK 3.3.5a)**.
-4. En jeu, saisissez `/jd` ou cliquez sur l’icône de la minicarte.
+1. Quittez complètement WoW et ouvrez le dossier du client 3.3.5a que vous lancez.
+2. Téléchargez l’archive de la version publiée et décompressez-la dans `Interface/AddOns/`. Vérifiez que le manifeste se trouve à l’emplacement `Interface/AddOns/DungeonCodex/DungeonCodex.toc`. [Télécharger DungeonCodex.zip](https://github.com/Momentez/Journal-de-donjon-3.3.5/releases/latest/download/DungeonCodex.zip)
+3. Relancez WoW. À la sélection du personnage, ouvrez **Add-ons** et cochez **Dungeon Codex**.
+4. En jeu, saisissez `/dc` ou cliquez sur l’icône de la minicarte.
 
 ```text
-Interface/AddOns/Journal-de-donjon-3.3.5/
-├── Journal-de-donjon-3.3.5.toc
+Interface/AddOns/DungeonCodex/
+├── DungeonCodex.toc
 ├── Bindings.xml
 ├── Core.lua
 ├── Assets/
@@ -22,13 +22,31 @@ Interface/AddOns/Journal-de-donjon-3.3.5/
 └── UI/
 ```
 
-Si le journal est absent de la liste, vérifiez ce chemin depuis le dossier qui contient l’exécutable de WoW. Sous Windows, affichez les extensions de fichiers pour vérifier que le manifeste se termine bien par `.toc`. Si le journal est listé et activé mais que `/jd` reste sans effet, saisissez `/console scriptErrors 1` puis `/reload` pour afficher une éventuelle erreur Lua au chargement.
+Si Dungeon Codex est absent de la liste, vérifiez ce chemin depuis le dossier qui contient l’exécutable de WoW. Sous Windows, affichez les extensions de fichiers pour vérifier que le manifeste se termine bien par `.toc`. Si l’addon est activé et que `/dc` reste sans effet, saisissez `/console scriptErrors 1` puis `/reload` pour afficher une éventuelle erreur Lua au chargement.
+
+## Mises à jour et migration
+
+Pour mettre à jour Dungeon Codex, quittez WoW, sauvegardez votre dossier `WTF/` et remplacez `Interface/AddOns/DungeonCodex/` par le dossier de la dernière archive publiée. Conservez votre dossier `WTF/` pour retrouver vos réglages et votre progression. [Télécharger DungeonCodex.zip](https://github.com/Momentez/Journal-de-donjon-3.3.5/releases/latest/download/DungeonCodex.zip)
+
+Si vous utilisiez **Journal de Donjon**, son dossier d’installation était `Interface/AddOns/Journal-de-donjon-3.3.5/`. WoW charge `DungeonCodex.lua` pour le nouvel addon. Copiez vos anciens fichiers sous ce nom pour retrouver vos réglages et votre progression.
+
+1. Quittez complètement WoW et sauvegardez votre dossier `WTF/`.
+2. Dans chaque dossier concerné ci-dessous, copiez `Journal-de-donjon-3.3.5.lua` vers `DungeonCodex.lua` dans le même dossier. Conservez le fichier d’origine. Passez les dossiers où l’ancien fichier est absent. Si `DungeonCodex.lua` existe déjà, sauvegardez les deux fichiers et passez ce dossier pour préserver les réglages déjà utilisés par Dungeon Codex.
+
+   | Données | Dossier |
+   | --- | --- |
+   | Préférences et découvertes du compte | `WTF/Account/<compte>/SavedVariables/` |
+   | Filtres et corrections de quêtes de chaque personnage | `WTF/Account/<compte>/<royaume>/<personnage>/SavedVariables/` |
+
+3. Installez Dungeon Codex. Désactivez l’ancien addon dans la liste **Add-ons** à la sélection du personnage. Vous pouvez aussi sauvegarder puis retirer uniquement son dossier `Interface/AddOns/Journal-de-donjon-3.3.5/`. Conservez les sauvegardes d’origine dans `WTF/`.
+
+Dungeon Codex reconnaît les anciennes tables de données dans les fichiers copiés. Votre raccourci est conservé automatiquement grâce au même identifiant de raccourci. Laissez `bindings-cache.wtf` à son emplacement.
 
 ## Langue du journal
 
-À l’installation, **Langue du jeu** suit la langue du client lorsqu’elle est prise en charge. Pour choisir une autre langue, ouvrez **Options → Langue** avec `/jd options`. Le choix est enregistré pour le compte et l’interface se recharge automatiquement. Sélectionnez **Langue du jeu** pour revenir au réglage automatique.
+À l’installation, **Langue du jeu** suit la langue du client lorsqu’elle est prise en charge. Pour choisir une autre langue, ouvrez **Options → Langue** avec `/dc options`. Le choix est enregistré pour le compte et l’interface se recharge automatiquement. Sélectionnez **Langue du jeu** pour revenir au réglage automatique.
 
-Le journal propose le français, l’anglais, l’espagnol, l’allemand, le russe, le chinois simplifié et traditionnel, le coréen et le portugais brésilien. Le réglage automatique reconnaît aussi l’anglais britannique et l’espagnol du Mexique. Quand un libellé manque dans la langue choisie, le journal utilise l’anglais lorsqu’il est disponible.
+Dungeon Codex propose neuf langues. Choisissez le français, l’anglais, l’espagnol, l’allemand, le russe, le chinois simplifié, le chinois traditionnel, le coréen ou le portugais brésilien. Le réglage automatique reconnaît aussi l’anglais britannique et l’espagnol du Mexique. Quand un libellé manque dans la langue choisie, le journal utilise l’anglais lorsqu’il est disponible.
 
 Les infobulles natives d’objets et de sorts, les liens du jeu et la carte du monde affichent le texte fourni par le client WoW. Ils peuvent donc apparaître dans une autre langue que le journal.
 
@@ -47,12 +65,14 @@ Les infobulles natives d’objets et de sorts, les liens du jeu et la carte du m
 
 | Commande | Action |
 | --- | --- |
-| `/jd` ou `/journaldedonjon` | Ouvrir ou fermer le journal |
-| `/jd options` | Ouvrir les réglages, dont la langue, le mode Découverte et le raccourci |
-| `/jd minimap` | Afficher ou masquer le bouton de la minicarte |
-| `/jd tracker` | Activer ou désactiver le suivi en instance |
+| `/dc` ou `/dungeoncodex` | Ouvrir ou fermer Dungeon Codex |
+| `/dc options` | Ouvrir les réglages, dont la langue, le mode Découverte et le raccourci |
+| `/dc minimap` | Afficher ou masquer le bouton de la minicarte |
+| `/dc tracker` | Activer ou désactiver le suivi en instance |
 
-Déplacez le journal par sa barre supérieure et fermez-le avec **Échap**. Faites glisser le bouton autour de la minicarte. Le clic droit le masque, et `/jd minimap` le réaffiche. Le journal assigne **Maj+J** à la première initialisation du jeu de raccourcis si cette combinaison est libre et si le journal n’a pas déjà de touche. Vous pouvez modifier l’affectation depuis **Options** ou les raccourcis Blizzard.
+Les alias `/jd` et `/journaldedonjon` acceptent toujours les mêmes commandes et options.
+
+Déplacez le journal par sa barre supérieure et fermez-le avec **Échap**. Faites glisser le bouton autour de la minicarte. Le clic droit le masque, et `/dc minimap` le réaffiche. Le journal assigne **Maj+J** à la première initialisation du jeu de raccourcis si cette combinaison est libre et si le journal n’a pas déjà de touche. Vous pouvez modifier l’affectation depuis **Options** ou les raccourcis Blizzard.
 
 ## Découverte et suivi
 

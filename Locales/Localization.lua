@@ -1,5 +1,5 @@
 local JD = {}
-JournalDeDonjon = JD
+DungeonCodex = JD
 
 local clientLocale = GetLocale and GetLocale() or "enUS"
 local activeLocale = "enUS"
@@ -73,7 +73,7 @@ end
 function JD:InitializeLocale()
     local setting = self:GetLocaleSetting()
     activeLocale = setting == "auto" and (supported[clientLocale] and clientLocale or "enUS") or setting
-    BINDING_HEADER_JOURNALDEDONJON = self.L["Dungeon Journal"]
+    BINDING_HEADER_DUNGEONCODEX = self.L["Dungeon Codex"]
     BINDING_NAME_JOURNALDEDONJON_TOGGLE = self.L["Open or close the journal"]
 end
 

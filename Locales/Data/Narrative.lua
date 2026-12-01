@@ -39494,7 +39494,7 @@ local function unpackStrings(locale)
     return entries
 end
 
-JournalDeDonjon.NarrativeLocales = setmetatable({}, {
+DungeonCodex.NarrativeLocales = setmetatable({}, {
     __index = function(_, locale)
         if locale == "enUS" then
             english = english or unpackStrings(locale)

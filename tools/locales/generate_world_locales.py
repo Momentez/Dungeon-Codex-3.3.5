@@ -339,7 +339,7 @@ def generate(lua, sources, babble, output_path):
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with output_path.open("w", encoding="utf-8") as stream:
         stream.write("-- Généré par tools/locales/generate_world_locales.py. Sources et couverture dans WorldSources.md.\n")
-        stream.write("local journal = JournalDeDonjon\n")
+        stream.write("local journal = DungeonCodex\n")
         stream.write("journal.PublishedWorldLocales = {\n")
         for locale in LOCALES:
             stream.write(f"    {locale} = {{\n")
