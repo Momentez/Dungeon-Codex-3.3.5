@@ -1,10 +1,16 @@
 local JD = JournalDeDonjon
+local L = JD.L
 local pin
 local mapEvents
 local hiddenJournal
 
+local function PinTooltip()
+    local tooltip = JD.Theme.Tooltip()
+    return tooltip == GameTooltip and WorldMapTooltip or tooltip
+end
+
 local function HidePinTooltip()
-    local tooltip = WorldMapTooltip or GameTooltip
+    local tooltip = PinTooltip()
     if tooltip:IsOwned(pin) then
         tooltip:Hide()
     end
@@ -40,11 +46,11 @@ local function CreatePin()
     icon:SetTexture("Interface\\TargetingFrame\\UI-RaidTargetingIcon_1")
 
     pin:SetScript("OnEnter", function(self)
-        local tooltip = WorldMapTooltip or GameTooltip
+        local tooltip = PinTooltip()
         tooltip:SetOwner(self, "ANCHOR_RIGHT")
         tooltip:SetText(self.point.label, 1, 0.82, 0)
         tooltip:AddLine(("%.1f, %.1f"):format(self.point.x * 100, self.point.y * 100), 1, 1, 1)
-        tooltip:Show()
+        JD.Theme.ShowTooltip(tooltip)
     end)
     pin:SetScript("OnLeave", HidePinTooltip)
     pin:SetScript("OnHide", HidePinTooltip)
@@ -78,19 +84,19 @@ end
 
 local function SelectMap(location)
     if not location or not IsCoordinate(location.x) or not IsCoordinate(location.y) then
-        return nil, "Coordonnées indisponibles pour ce lieu."
+        return nil, L["Coordinates are unavailable for this location."]
     end
     local areaID = location.areaID
     local continent, zone = location.continent, location.zone
     if not areaID and not (continent and zone) then
-        return nil, "La zone de ce lieu est inconnue."
+        return nil, L["The zone for this location is unknown."]
     end
 
     if areaID then
         -- SetMapByID lit l’ID de WorldMapArea.dbc. GetCurrentMapAreaID renvoie cet ID augmenté de 1.
         SetMapByID(areaID)
         if GetCurrentMapAreaID() ~= areaID + 1 then
-            return nil, "Cette zone est indisponible sur la carte du monde."
+            return nil, L["This zone is unavailable on the world map."]
         end
         continent, zone = GetCurrentMapContinent(), GetCurrentMapZone()
     end
@@ -102,17 +108,17 @@ local function SelectMap(location)
             SetMapByID(areaID)
         end
     elseif not areaID then
-        return nil, "Cette zone ne figure pas sur la carte d’un continent."
+        return nil, L["This zone does not appear on a continent map."]
     end
 
     if (areaID and GetCurrentMapAreaID() ~= areaID + 1)
         or (not areaID and (GetCurrentMapContinent() ~= continent or GetCurrentMapZone() ~= zone)) then
-        return nil, "Cette zone est indisponible sur la carte du monde."
+        return nil, L["This zone is unavailable on the world map."]
     end
     if location.floor then
         SetDungeonMapLevel(location.floor)
         if GetCurrentMapDungeonLevel() ~= location.floor then
-            return nil, "Cet étage de la carte du monde est indisponible."
+            return nil, L["This floor of the world map is unavailable."]
         end
     end
     return true
@@ -120,20 +126,22 @@ end
 
 function JD:ShowMapPin(location, label)
     if not WorldMapFrame or not WorldMapButton then
-        return nil, "La carte du monde est indisponible."
+        return nil, L["The world map is unavailable."]
     end
     if not location then
-        return nil, "Coordonnées indisponibles pour ce lieu."
+        return nil, L["Coordinates are unavailable for this location."]
     end
 
     ShowUIPanel(WorldMapFrame)
     if not WorldMapFrame:IsShown() then
-        return nil, "La carte du monde n’a pas pu s’ouvrir."
+        return nil, L["The world map could not open."]
     end
 
+    local pinLabel = label or self:LocalizedText(location.label)
     local selected, failure = SelectMap(location)
     if not selected and location.fallback then
         location = location.fallback
+        pinLabel = self:LocalizedText(location.label) or pinLabel
         selected, failure = SelectMap(location)
     end
     if not selected then
@@ -146,7 +154,7 @@ function JD:ShowMapPin(location, label)
     pin.point = {
         areaID = location.areaID, continent = GetCurrentMapContinent(), zone = GetCurrentMapZone(),
         floor = GetCurrentMapDungeonLevel(),
-        x = location.x, y = location.y, label = location.label or label or "Journal de Donjon",
+        x = location.x, y = location.y, label = pinLabel or L["Dungeon Journal"],
     }
     if self.mainFrame and self.mainFrame:IsShown() then
         hiddenJournal = self.mainFrame

@@ -1,19 +1,19 @@
 local JD = JournalDeDonjon
+local L, Theme = JD.L, JD.Theme
 local minimapButton
 local tracker
 
 local DEFAULT_ANGLE = 185
 local TRACKER_WIDTH = 288
 local TRACKER_MAX_CONTENT_HEIGHT = 234
-local TRACKER_HEADER_HEIGHT = 46
 
 local variantNames = {
-    ["violet-prisoner"] = "Prisonniers du fort Pourpre",
-    ["argent-challenge"] = "Adversaire de la Croisade d’argent",
-    ["ring-of-law"] = "Cercle de la Loi",
-    ["zul-gurub-madness"] = "Lisière de la Folie",
-    ["karazhan-opera"] = "Spectacle de l’opéra",
-    ["karazhan-basement"] = "Quartiers des serviteurs",
+    ["violet-prisoner"] = "Violet Hold prisoners",
+    ["argent-challenge"] = "Argent Crusade challenger",
+    ["ring-of-law"] = "Ring of Law",
+    ["zul-gurub-madness"] = "Edge of Madness",
+    ["karazhan-opera"] = "Opera event",
+    ["karazhan-basement"] = "Servants' Quarters",
 }
 
 local function PositionMinimapButton(angle)
@@ -25,8 +25,9 @@ local function PositionMinimapButton(angle)
 end
 
 local function HideMinimapTooltip(self)
-    if GameTooltip:IsOwned(self) then
-        GameTooltip:Hide()
+    local tooltip = Theme.Tooltip()
+    if tooltip:IsOwned(self) then
+        tooltip:Hide()
     end
 end
 
@@ -71,12 +72,13 @@ local function CreateMinimapButton()
         if self:GetScript("OnUpdate") then
             return
         end
-        GameTooltip:SetOwner(self, "ANCHOR_LEFT")
-        GameTooltip:SetText("Journal de Donjon")
-        GameTooltip:AddLine("Clic gauche pour ouvrir le journal.", 1, 1, 1)
-        GameTooltip:AddLine("Clic droit pour masquer le bouton.", 1, 1, 1)
-        GameTooltip:AddLine("Glisser pour le déplacer autour de la minimap.", 1, 1, 1)
-        GameTooltip:Show()
+        local tooltip = Theme.Tooltip()
+        tooltip:SetOwner(self, "ANCHOR_LEFT")
+        tooltip:SetText(L["Dungeon Journal"])
+        tooltip:AddLine(L["Left-click to open the journal."], 1, 1, 1, true)
+        tooltip:AddLine(L["Right-click to hide the button."], 1, 1, 1, true)
+        tooltip:AddLine(L["Drag to move around the minimap."], 1, 1, 1, true)
+        Theme.ShowTooltip(tooltip)
     end)
     button:SetScript("OnLeave", HideMinimapTooltip)
     button:SetScript("OnClick", function(self, mouseButton)
@@ -142,8 +144,8 @@ local function CollectRemainingBosses(instance, difficulty)
                 end
                 if not defeated then
                     rows[#rows + 1] = {
-                        name = JD:IsBossDiscovered(instance, boss) and boss.name or "??? – Non découvert",
-                        status = boss.optional and "Facultatif" or nil,
+                        name = JD:IsBossDiscovered(instance, boss) and JD:GetBossName(boss) or L["??? – Undiscovered"],
+                        status = boss.optional and L["Optional"] or nil,
                     }
                 end
             end
@@ -156,9 +158,8 @@ local function CollectRemainingBosses(instance, difficulty)
         end
         if count > 0 then
             rows[#rows + 1] = {
-                name = variantNames[group.key] or "Rencontre variable",
-                status = group.optional and "Facultatif"
-                    or ("%d/%d restant%s"):format(count, group.limit, count > 1 and "s" or ""),
+                name = L[variantNames[group.key] or "Random encounter"],
+                status = group.optional and L["Optional"] or L["Remaining %d/%d"]:format(count, group.limit),
             }
         end
     end
@@ -180,19 +181,18 @@ local function CreateTracker()
     panel:SetBackdropColor(0.07, 0.08, 0.11, 0.92)
     panel:SetBackdropBorderColor(0.65, 0.51, 0.30, 0.95)
 
-    local title = panel:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    local title = Theme.FontString(panel, "OVERLAY", "GameFontNormal")
     title:SetPoint("TOPLEFT", panel, "TOPLEFT", 12, -9)
     title:SetPoint("TOPRIGHT", panel, "TOPRIGHT", -12, -9)
     title:SetJustifyH("LEFT")
     panel.title = title
 
-    local difficulty = panel:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    local difficulty = Theme.FontString(panel, "OVERLAY", "GameFontHighlightSmall")
     difficulty:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4)
     difficulty:SetTextColor(0.76, 0.76, 0.76)
     panel.difficulty = difficulty
 
     local scroll = CreateFrame("ScrollFrame", "JournalDeDonjonTrackerScroll", panel, "UIPanelScrollFrameTemplate")
-    scroll:SetPoint("TOPLEFT", panel, "TOPLEFT", 12, -TRACKER_HEADER_HEIGHT)
     scroll:SetPoint("BOTTOMRIGHT", panel, "BOTTOMRIGHT", -28, 8)
     scroll.scrollBarHideable = true
     local content = CreateFrame("Frame", nil, scroll)
@@ -210,14 +210,14 @@ local function GetTrackerRow(index)
     local row = tracker.rows[index]
     if not row then
         row = CreateFrame("Frame", nil, tracker.content)
-        local status = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+        local status = Theme.FontString(row, "OVERLAY", "GameFontHighlightSmall")
         status:SetPoint("TOPRIGHT", row, "TOPRIGHT")
         status:SetPoint("BOTTOMRIGHT", row, "BOTTOMRIGHT")
-        status:SetWidth(82)
+        status:SetJustifyV("TOP")
         status:SetJustifyH("RIGHT")
         row.status = status
 
-        local label = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+        local label = Theme.FontString(row, "OVERLAY", "GameFontHighlightSmall")
         label:SetPoint("TOPLEFT", row, "TOPLEFT")
         label:SetJustifyH("LEFT")
         row.label = label
@@ -230,24 +230,27 @@ local function SetTrackerRows(entries)
     local offset = 0
     for index, entry in ipairs(entries) do
         local row = GetTrackerRow(index)
-        local height = entry.heading and 21 or 27
+        local statusWidth = entry.status and 100 or 0
         row:ClearAllPoints()
         row:SetPoint("TOPLEFT", tracker.content, "TOPLEFT", 0, -offset)
         row:SetPoint("TOPRIGHT", tracker.content, "TOPRIGHT", 0, -offset)
-        row:SetHeight(height)
-        row.label:SetPoint("BOTTOMRIGHT", row, "BOTTOMRIGHT", entry.status and -89 or 0, 0)
+        row.label:SetWidth(TRACKER_WIDTH - 40 - statusWidth)
         row.label:SetText(entry.name)
         if entry.heading then
             row.label:SetTextColor(1, 0.82, 0)
         else
             row.label:SetTextColor(1, 1, 1)
         end
+        row.status:SetWidth(math.max(1, statusWidth - 8))
         row.status:SetText(entry.status or "")
         if entry.complete then
             row.status:SetTextColor(0.40, 0.85, 0.50)
         else
             row.status:SetTextColor(0.81, 0.80, 0.78)
         end
+        local minHeight = entry.heading and 21 or 27
+        local height = math.max(minHeight, row.label:GetStringHeight() + 6, row.status:GetStringHeight() + 6)
+        row:SetHeight(height)
         row:Show()
         offset = offset + height
     end
@@ -255,7 +258,9 @@ local function SetTrackerRows(entries)
         tracker.rows[index]:Hide()
     end
     tracker.content:SetHeight(offset)
-    tracker:SetHeight(TRACKER_HEADER_HEIGHT + math.min(offset, TRACKER_MAX_CONTENT_HEIGHT) + 8)
+    local header = math.max(46, tracker.title:GetStringHeight() + tracker.difficulty:GetStringHeight() + 20)
+    tracker.scroll:SetPoint("TOPLEFT", tracker, "TOPLEFT", 12, -header)
+    tracker:SetHeight(header + math.min(offset, TRACKER_MAX_CONTENT_HEIGHT) + 8)
     tracker.scroll:UpdateScrollChildRect()
 end
 
@@ -274,9 +279,9 @@ function JD:RefreshTracker()
     end
 
     local bossRows, remaining, total = CollectRemainingBosses(instance, difficulty)
-    local rows = { { name = ("Boss restants (%d/%d)"):format(remaining, total), heading = true } }
+    local rows = { { name = L["Bosses remaining (%d/%d)"]:format(remaining, total), heading = true } }
     if #bossRows == 0 then
-        rows[#rows + 1] = { name = "Aucun boss restant." }
+        rows[#rows + 1] = { name = L["No bosses remaining."] }
     else
         for _, entry in ipairs(bossRows) do
             rows[#rows + 1] = entry
@@ -294,17 +299,17 @@ function JD:RefreshTracker()
             completed = completed + 1
         end
         rows[#rows + 1] = {
-            name = quest.name or ("Quête %d"):format(quest.id),
+            name = self:GetQuestName(quest),
             status = self:GetQuestProgress(quest.id) or self.QuestStatusNames[state],
             complete = complete,
         }
     end
-    questHeading.name = ("Quêtes d’instance (%d/%d)"):format(completed, #quests)
+    questHeading.name = L["Instance quests (%d/%d)"]:format(completed, #quests)
     if #quests == 0 then
-        rows[#rows + 1] = { name = "Aucune quête répertoriée." }
+        rows[#rows + 1] = { name = L["No quests listed."] }
     end
 
-    tracker.title:SetText(instance.name)
+    tracker.title:SetText(self:GetInstanceName(instance))
     tracker.difficulty:SetText(self.DifficultyNames[difficulty] or "")
     SetTrackerRows(rows)
     if tracker.instance ~= instance or tracker.lastDifficulty ~= difficulty then

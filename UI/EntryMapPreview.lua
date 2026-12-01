@@ -1,4 +1,5 @@
 local JD = JournalDeDonjon
+local L = JD.L
 
 -- Les noms et les rectangles proviennent de WorldMapArea.dbc et WorldMapOverlay.dbc (12340).
 -- Chaque calque indique le nom de texture, puis largeur, hauteur, x et y en pixels natifs.
@@ -811,20 +812,20 @@ local function render(preview, point, width, height)
         end
         guide:Show()
         caption:SetPoint("BOTTOM", preview, "BOTTOM", 0, 5)
-        caption:SetText("Repère schématique")
+        caption:SetText(L["Schematic marker"])
         caption:Show()
     else
         guide:Hide()
         caption:SetPoint("CENTER", preview, "CENTER")
-        caption:SetText("Coordonnées indisponibles")
+        caption:SetText(L["Coordinates unavailable"])
         caption:Show()
     end
 
-    return not not artwork, point and zoneNames[point.areaID] or nil
+    return not not artwork, JD:GetMapAreaName(point)
 end
 
 function JD:GetMapAreaName(point)
-    return point and zoneNames[point.areaID]
+    return point and self:GetLocalizedZoneName(point.areaID, point.zoneName or zoneNames[point.areaID])
 end
 
 function JD:CreateEntryMapPreview(parent)
@@ -865,7 +866,7 @@ function JD:CreateEntryMapPreview(parent)
     marker:SetTexture("Interface\\TargetingFrame\\UI-RaidTargetingIcon_1")
     preview.marker = marker
 
-    local caption = preview:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    local caption = theme.FontString(preview, "OVERLAY", "GameFontHighlightSmall")
     caption:SetTextColor(unpack(colors.muted))
     caption:Hide()
     preview.fallbackText = caption

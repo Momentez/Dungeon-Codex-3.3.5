@@ -1,0 +1,85 @@
+{
+  "source": {
+    "repository": "https://github.com/azerothcore/azerothcore-wotlk",
+    "commit": "0cb60ead1d8458f9f00df67d9444e71f29038894",
+    "tables": [
+      "creature_queststarter",
+      "creature_template",
+      "creature_template_locale",
+      "gameobject_queststarter",
+      "gameobject_template",
+      "gameobject_template_locale",
+      "item_template",
+      "item_template_locale",
+      "quest_template",
+      "quest_template_locale"
+    ],
+    "projectLicense": "GPL-2.0"
+  },
+  "supplementalSource": {
+    "repository": "https://github.com/TrinityCore/TrinityCore",
+    "commit": "fbd20a3cd829617a64c27cdf65ed6cfb5f304a8a",
+    "release": "TDB335.26091",
+    "asset": "TDB_full_world_335.26091_2026_09_09.7z",
+    "archiveSha256": "ed0c50177da912b50c9f386ba8a26254cecfb997ca7fd2e992c25b344e11274f",
+    "extractedSqlSha256": "1a6cc61f52ae9e5022a8b91758abc23183297ebd0d7ff24f3a30ceb49c72252e",
+    "projectLicense": "GPL-2.0",
+    "table": "quest_template_locale",
+    "field": "LogTitle",
+    "locale": "zhTW",
+    "questTitles": 730,
+    "verifiedBuildMarker": 0
+  },
+  "totals": {
+    "quests": 1136,
+    "questsWithGiver": 1136,
+    "items": 8049
+  },
+  "locales": {
+    "enUS": {
+      "questTitles": 1136,
+      "questGivers": 1136,
+      "items": 8049
+    },
+    "frFR": {
+      "questTitles": 1136,
+      "questGivers": 1136,
+      "items": 8024
+    },
+    "deDE": {
+      "questTitles": 1136,
+      "questGivers": 926,
+      "items": 8032
+    },
+    "esES": {
+      "questTitles": 1136,
+      "questGivers": 933,
+      "items": 8038
+    },
+    "esMX": {
+      "questTitles": 1136,
+      "questGivers": 934,
+      "items": 8038
+    },
+    "ruRU": {
+      "questTitles": 1136,
+      "questGivers": 1136,
+      "items": 8049
+    },
+    "koKR": {
+      "questTitles": 0,
+      "questGivers": 1136,
+      "items": 8049
+    },
+    "zhCN": {
+      "questTitles": 1136,
+      "questGivers": 1136,
+      "items": 8049
+    },
+    "zhTW": {
+      "questTitles": 1136,
+      "questGivers": 1136,
+      "items": 8049
+    }
+  }
+}

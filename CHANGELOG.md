@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## 1.2.0
+
+- Interface du journal traduite en français, anglais, espagnol, allemand, russe, chinois simplifié et traditionnel, coréen et portugais brésilien.
+- Réglage **Langue** dans `/jd options`, avec détection de la langue du client par défaut, choix enregistré pour le compte et rechargement automatique.
+- Libellés localisés pour les instances, rencontres, sorts, quêtes et objets selon les données disponibles. Repli anglais pour les libellés manquants et conservation de la langue du client dans les infobulles natives.
+- Traductions automatiques préliminaires des stratégies et des résumés de quête, avec libellés de référence pour les objectifs structurés vérifiés.
+- Recherche adaptée aux caractères cyrilliques, chinois et coréens, avec des polices de secours et des ajustements pour les libellés longs.
+- Documentation d’installation en anglais et en français, couverture par langue, guide de contribution et outil de contrôle des traductions.
+
 ## 1.1.0
 
 - Nouveau thème bleu nuit et or sur le catalogue et les quatre onglets, avec textures originales, boutons, onglets et défilement personnalisés.

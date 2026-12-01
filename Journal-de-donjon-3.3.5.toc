@@ -1,11 +1,39 @@
 ## Interface: 30300
-## Title: Journal de Donjon (WotLK 3.3.5a)
-## Notes: Guide complet des donjons et raids (Boss, Butins, Quêtes, Carte et Mode Découverte) pour 3.3.5a.
+## Title: Dungeon Journal (WotLK 3.3.5a)
+## Title-frFR: Journal de Donjon (WotLK 3.3.5a)
+## Title-deDE: Dungeonkompendium (WotLK 3.3.5a)
+## Title-esES: Diario de mazmorras (WotLK 3.3.5a)
+## Title-esMX: Diario de mazmorras (WotLK 3.3.5a)
+## Title-ruRU: Атлас подземелий (WotLK 3.3.5a)
+## Title-zhCN: 地下城手册 (WotLK 3.3.5a)
+## Title-zhTW: 地城日誌 (WotLK 3.3.5a)
+## Title-koKR: 던전 도감 (WotLK 3.3.5a)
+## Title-ptBR: Diário de Masmorras (WotLK 3.3.5a)
+## Notes: Dungeon and raid guide with bosses, loot, quests and entrance maps for 3.3.5a.
+## Notes-frFR: Guide des donjons et raids de 3.3.5a avec boss, butin, quêtes et cartes d’accès.
+## Notes-deDE: Dungeon- und Schlachtzugsführer für 3.3.5a mit Bossen, Beute, Quests und Eingangskarten.
+## Notes-esES: Guía de mazmorras y bandas para 3.3.5a con jefes, botín, misiones y mapas de entrada.
+## Notes-esMX: Guía de mazmorras y bandas para 3.3.5a con jefes, botín, misiones y mapas de entrada.
+## Notes-ruRU: Путеводитель по подземельям и рейдам 3.3.5a с боссами, добычей, заданиями и картами входов.
+## Notes-zhCN: 3.3.5a 地下城与团队副本指南，包含首领、掉落、任务和入口地图。
+## Notes-zhTW: 3.3.5a 地城與團隊副本指南，包含首領、掉落、任務和入口地圖。
+## Notes-koKR: 3.3.5a 던전 및 공격대의 우두머리, 전리품, 퀘스트, 입구 지도 안내.
+## Notes-ptBR: Guia de masmorras e raides de 3.3.5a com chefes, saque, missões e mapas de entrada.
 ## Author: Momentez
-## Version: 1.1.0
+## Version: 1.2.0
 ## SavedVariables: JournalDeDonjonDB
 ## SavedVariablesPerCharacter: JournalDeDonjonCharDB
 
+Locales\Localization.lua
+Locales\enUS.lua
+Locales\frFR.lua
+Locales\esES.lua
+Locales\deDE.lua
+Locales\ruRU.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+Locales\koKR.lua
+Locales\ptBR.lua
 Core.lua
 Database\WotLK_DungeonBosses.lua
 Database\WotLK_RaidBosses.lua
@@ -22,6 +50,10 @@ Database\QuestRequirements.lua
 Database\AccessConditions.lua
 Database\ItemMetadata.lua
 Database\Catalogue.lua
+Locales\Data\Items.lua
+Locales\Data\Quests.lua
+Locales\Data\World.lua
+Locales\Data\Narrative.lua
 UI\Theme.lua
 UI\MapPin.lua
 UI\EntryMapPreview.lua

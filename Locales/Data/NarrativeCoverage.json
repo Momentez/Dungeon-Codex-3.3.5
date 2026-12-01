@@ -1,0 +1,24 @@
+{
+  "total": 4933,
+  "localized": {
+    "frFR": 4933,
+    "enUS": 4933,
+    "deDE": 4933,
+    "esES": 4933,
+    "ruRU": 4933,
+    "zhCN": 4933,
+    "zhTW": 4933,
+    "koKR": 4933,
+    "ptBR": 4933
+  },
+  "curatedTemplates": {
+    "enUS": 783,
+    "deDE": 785,
+    "esES": 785,
+    "ruRU": 786,
+    "zhCN": 804,
+    "zhTW": 804,
+    "koKR": 786,
+    "ptBR": 785
+  }
+}

@@ -1,22 +1,39 @@
 local addonName = ...
-local JD = { VERSION = "1.1.0", Instances = {} }
-JournalDeDonjon = JD
+local JD = JournalDeDonjon
+local L = JD.L
+JD.VERSION = "1.2.0"
+JD.Instances = {}
+JD.BossInstanceMapIDs = {}
 
 local accentedLetters = {}
 for replacement, letters in pairs({
     a = "ÀÁÂÃÄÅàáâãäå", ae = "Ææ", c = "Çç", e = "ÈÉÊËèéêë",
     i = "ÌÍÎÏìíîï", n = "Ññ", o = "ÒÓÔÕÖØòóôõöø", oe = "Œœ",
     u = "ÙÚÛÜùúûü", y = "ÝŸýÿ", ss = "ẞß",
-    [""] = "’‘",
+    [""] = "’‘ʼ＇",
+    [" "] = "　·・•–—−、。，；：！？（）［］【】《》「」『』〈〉«»“”„…  ",
 }) do
     for letter in letters:gmatch("[\194-\244][\128-\191]*") do
         accentedLetters[letter] = replacement
     end
 end
+local cyrillicUpper = "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯЁё"
+local cyrillicLower = "абвгдежзийклмнопрстуфхцчшщъыьэюяее"
+for index = 1, #cyrillicUpper, 2 do
+    accentedLetters[cyrillicUpper:sub(index, index + 1)] = cyrillicLower:sub(index, index + 1)
+end
+for index = 1, 26 do
+    accentedLetters[string.char(239, 188, 160 + index)] = string.char(96 + index)
+    accentedLetters[string.char(239, 189, 128 + index)] = string.char(96 + index)
+end
+for index = 0, 9 do
+    accentedLetters[string.char(239, 188, 144 + index)] = string.char(48 + index)
+end
 
 function JD.NormalizeSearch(text)
-    text = (text or ""):gsub("[\194-\244][\128-\191]*", accentedLetters)
-    text = text:lower():gsub("\204[\128-\191]", ""):gsub("'", ""):gsub("[^%w]+", " ")
+    text = (text or ""):gsub("[\204][\128-\191]", ""):gsub("[\205][\128-\175]", "")
+    text = text:gsub("[\194-\244][\128-\191]*", accentedLetters)
+    text = text:lower():gsub("'", ""):gsub("[^a-z0-9\128-\244]+", " ")
     return text:match("^%s*(.-)%s*$")
 end
 
@@ -24,24 +41,25 @@ JD.Difficulties = {
     dungeon = { "n5", "h5" },
     raid = { "n10", "h10", "n20", "n25", "h25", "n40" },
 }
-JD.DifficultyNames = {
-    n5 = "Normal 5",
-    h5 = "Héroïque 5",
-    n10 = "Raid 10 Normal",
-    h10 = "Raid 10 Héroïque",
+local difficultyLabels = {
+    n5 = "Normal (5)",
+    h5 = "Heroic (5)",
+    n10 = "Normal raid (10)",
+    h10 = "Heroic raid (10)",
     n20 = "Raid 20",
-    n25 = "Raid 25 Normal",
-    h25 = "Raid 25 Héroïque",
+    n25 = "Normal raid (25)",
+    h25 = "Heroic raid (25)",
     n40 = "Raid 40",
 }
-JD.QuestStatusNames = {
-    available = "À prendre",
-    active = "En cours",
-    ready = "À rendre",
-    complete = "Terminée",
-    locked = "Bloquée",
-    unknown = "État inconnu",
+local statusLabels = {
+    available = "Available",
+    active = "In progress",
+    ready = "Ready to turn in",
+    complete = "Completed",
+    locked = "Locked",
+    unknown = "Unknown",
 }
+JD.DifficultyNames, JD.QuestStatusNames = {}, {}
 JD.VariantLimits = {
     ["violet-prisoner"] = 2,
     ["argent-challenge"] = 1,
@@ -55,7 +73,7 @@ local defaults = { discovery = false, tracker = true, minimap = true }
 local events = CreateFrame("Frame")
 local binding = "JOURNALDEDONJON_TOGGLE"
 local characterBindingSet = 2 -- Blizzard_BindingUI defines its own constant only when loaded.
-local instancesByName, instancesByMap = {}, {}
+local instancesByName, instancesByMap = { dungeon = {}, raid = {} }, {}
 local bossByNPC, bossByCreditSpell, creditSpellsByBoss = {}, {}, {}
 local activeQuests, completedQuests = {}, nil
 local previousQuestCount
@@ -65,11 +83,8 @@ local questQueryAt, lastQuestQuery
 local currentInstance, currentDifficulty, run
 local ready, loggedIn
 
-BINDING_HEADER_JOURNALDEDONJON = "Journal de Donjon"
-BINDING_NAME_JOURNALDEDONJON_TOGGLE = "Ouvrir ou fermer le journal"
-
 function JD:Print(message)
-    DEFAULT_CHAT_FRAME:AddMessage("|cff79c9efJournal de Donjon|r " .. message)
+    DEFAULT_CHAT_FRAME:AddMessage("|cff79c9ef" .. L["Dungeon Journal"] .. "|r " .. message)
 end
 
 function JournalDeDonjon_Toggle()
@@ -84,7 +99,7 @@ end
 
 function JD:SetBindingKey(key)
     if InCombatLockdown() then
-        return nil, "Modifiez le raccourci hors combat."
+        return nil, L["Change the key binding out of combat."]
     end
 
     local previous = { GetBindingKey(binding) }
@@ -92,10 +107,10 @@ function JD:SetBindingKey(key)
         key = key:upper()
         local action = GetBindingAction(key)
         if action and action ~= "" and action ~= binding then
-            return nil, "Cette touche est déjà attribuée."
+            return nil, L["That key is already bound."]
         end
         if not SetBinding(key, binding) then
-            return nil, "Cette touche ne peut pas être attribuée."
+            return nil, L["That key cannot be bound."]
         end
     end
 
@@ -178,14 +193,14 @@ end
 function JD:GetQuestStatusOverride(questID)
     local overrides = self.CharDB and self.CharDB.questStatusOverrides
     local status = overrides and overrides[questID]
-    if self.QuestStatusNames[status] then
+    if statusLabels[status] then
         return status
     end
 end
 
 function JD:SetQuestStatusOverride(questID, status)
     if not self.CharDB or type(questID) ~= "number" or questID <= 0 or questID % 1 ~= 0
-        or (status ~= nil and not self.QuestStatusNames[status]) then
+        or (status ~= nil and not statusLabels[status]) then
         return nil
     end
 
@@ -298,16 +313,19 @@ end
 local function scanQuests()
     local snapshot, visible = {}, 0
     local entries, numQuests = GetNumQuestLogEntries()
+    local names = JD.ClientQuestNames or {}
+    JD.ClientQuestNames = names
     for i = 1, entries do
-        local _, _, _, _, isHeader, _, isComplete, _, questID = GetQuestLogTitle(i)
+        local title, _, _, _, isHeader, _, isComplete, _, questID = GetQuestLogTitle(i)
         if not isHeader and questID and questID > 0 then
             visible = visible + 1
+            names[questID] = title
             local progress
             local readyToTurnIn = isComplete == 1 or isComplete == true
             if readyToTurnIn then
-                progress = "À rendre"
+                progress = JD.QuestStatusNames.ready
             elseif isComplete == -1 then
-                progress = "Échec"
+                progress = L["Failed"]
             else
                 local total = GetNumQuestLeaderBoards(i) or 0
                 local done = 0
@@ -318,7 +336,7 @@ local function scanQuests()
                     end
                 end
                 if total > 0 then
-                    progress = string.format("%d/%d objectifs", done, total)
+                    progress = L["%d/%d objectives"]:format(done, total)
                 end
             end
             snapshot[questID] = { progress = progress, ready = readyToTurnIn }
@@ -346,21 +364,28 @@ local function instanceNameKey(name)
     return name:lower():gsub("’", "'"):gsub("^%s+", ""):gsub("%s+$", "")
 end
 
-local function findInstanceByName(name)
-    return name and instancesByName[instanceNameKey(name)]
+local function findInstanceByName(name, kind)
+    local names = instancesByName[kind]
+    return names and name and names[instanceNameKey(name)]
 end
 
 local function indexDatabase()
     for _, instance in ipairs(JD.Instances) do
         instancesByMap[instance.mapID] = instance
-        instancesByName[instanceNameKey(instance.name)] = instance
+        local names = instancesByName[instance.kind]
+        names[instanceNameKey(instance.name)] = instance
         for _, name in pairs(instance.names or {}) do
-            instancesByName[instanceNameKey(name)] = instance
+            names[instanceNameKey(name)] = instance
+        end
+        local localizedName = JD:GetInstanceLocaleName(instance, JD:GetClientLocale())
+        if localizedName then
+            names[instanceNameKey(localizedName)] = instance
         end
         local byNPC, bySpell = {}, {}
         bossByNPC[instance] = byNPC
         bossByCreditSpell[instance] = bySpell
         for _, boss in ipairs(instance.bosses) do
+            JD.BossInstanceMapIDs[boss] = instance.mapID
             for _, npcID in ipairs(boss.npcIDs) do
                 byNPC[npcID] = boss
             end
@@ -384,7 +409,8 @@ local function getInstanceContext()
         return
     end
     local name, _, difficulty, _, _, playerDifficulty, isDynamic, mapID = GetInstanceInfo()
-    local instance = (mapID and instancesByMap[mapID]) or findInstanceByName(name)
+    local kind = category == "party" and "dungeon" or "raid"
+    local instance = (mapID and instancesByMap[mapID]) or findInstanceByName(name, kind)
     if not instance then
         return
     end
@@ -508,7 +534,7 @@ local function resetTrackedInstance(message)
     end
     local instanceName = message:match("^" .. INSTANCE_RESET_SUCCESS
         :gsub("([^%w%%])", "%%%1"):gsub("%%s", "(.+)") .. "$")
-    if findInstanceByName(instanceName) == run.instance then
+    if findInstanceByName(instanceName, run.instance.kind) == run.instance then
         run = nil
         updateInstance()
         JD:RefreshTracker()
@@ -532,6 +558,9 @@ local function loadSettings()
             options[name] = value
         end
     end
+    JD:InitializeLocale()
+    for key, label in pairs(difficultyLabels) do JD.DifficultyNames[key] = L[label] end
+    for key, label in pairs(statusLabels) do JD.QuestStatusNames[key] = L[label] end
 end
 
 local function slashHandler(message)
@@ -542,10 +571,10 @@ local function slashHandler(message)
         JD:ShowOptions()
     elseif command == "minimap" or command == "tracker" then
         JD:SetOption(command, not JD.DB.options[command])
-        local label = command == "minimap" and "Bouton de la minicarte" or "Suivi en instance"
-        JD:Print(label .. (JD.DB.options[command] and " activé." or " désactivé."))
+        local label = command == "minimap" and L["Minimap button"] or L["Instance tracker"]
+        JD:Print(L[JD.DB.options[command] and "%s enabled." or "%s disabled."]:format(label))
     else
-        JD:Print("Commandes disponibles — /jd, /jd options, /jd minimap, /jd tracker.")
+        JD:Print(L["Commands: /jd, /jd options, /jd minimap, /jd tracker."])
     end
 end
 

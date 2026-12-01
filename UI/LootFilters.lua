@@ -1,26 +1,27 @@
 local JD = JournalDeDonjon
+local L = JD.L
 local LootFilters = {}
 JD.LootFilters = LootFilters
 
 LootFilters.Qualities = {
-    { key = "all", text = "Toutes les qualités" },
-    { key = 0, text = "Médiocre" },
-    { key = 1, text = "Commun" },
-    { key = 2, text = "Inhabituel" },
+    { key = "all", text = "All qualities" },
+    { key = 0, text = "Poor" },
+    { key = 1, text = "Common" },
+    { key = 2, text = "Uncommon" },
     { key = 3, text = "Rare" },
-    { key = 4, text = "Épique" },
-    { key = 5, text = "Légendaire" },
-    { key = 6, text = "Artefact" },
-    { key = 7, text = "Héritage" },
+    { key = 4, text = "Epic" },
+    { key = 5, text = "Legendary" },
+    { key = 6, text = "Artifact" },
+    { key = 7, text = "Heirloom" },
 }
 
 LootFilters.ArmorTypes = {
-    { key = "all", text = "Tous les types" },
-    { key = "cloth", text = "Tissu" },
-    { key = "leather", text = "Cuir" },
-    { key = "mail", text = "Mailles" },
-    { key = "plate", text = "Plaques" },
-    { key = "shield", text = "Bouclier" },
+    { key = "all", text = "All types" },
+    { key = "cloth", text = "Cloth" },
+    { key = "leather", text = "Leather" },
+    { key = "mail", text = "Mail" },
+    { key = "plate", text = "Plate" },
+    { key = "shield", text = "Shield" },
 }
 
 LootFilters.NormalizeSearch = JD.NormalizeSearch
@@ -34,23 +35,23 @@ local inventorySlots = {
 }
 
 local categoryNames = {
-    [0] = "Consommable", [1] = "Conteneur", [2] = "Arme", [3] = "Gemme", [4] = "Armure",
-    [5] = "Composant", [6] = "Projectile", [7] = "Artisanat", [9] = "Recette",
-    [10] = "Monnaie", [11] = "Carquois", [12] = "Objet de quête", [13] = "Clé",
-    [15] = "Divers", [16] = "Glyphe",
+    [0] = "Consumable", [1] = "Container", [2] = "Weapon", [3] = "Gem", [4] = "Armor",
+    [5] = "Reagent", [6] = "Projectile", [7] = "Trade Goods", [9] = "Recipe",
+    [10] = "Currency", [11] = "Quiver", [12] = "Quest Item", [13] = "Key",
+    [15] = "Miscellaneous", [16] = "Glyph",
 }
 
 local weaponNames = {
-    [0] = "Hache à une main", [1] = "Hache à deux mains", [2] = "Arc", [3] = "Arme à feu",
-    [4] = "Masse à une main", [5] = "Masse à deux mains", [6] = "Arme d’hast", [7] = "Épée à une main",
-    [8] = "Épée à deux mains", [10] = "Bâton", [13] = "Arme de pugilat", [14] = "Outil",
-    [15] = "Dague", [16] = "Arme de jet", [18] = "Arbalète", [19] = "Baguette", [20] = "Canne à pêche",
+    [0] = "One-Handed Axe", [1] = "Two-Handed Axe", [2] = "Bow", [3] = "Gun",
+    [4] = "One-Handed Mace", [5] = "Two-Handed Mace", [6] = "Polearm", [7] = "One-Handed Sword",
+    [8] = "Two-Handed Sword", [10] = "Staff", [13] = "Fist Weapon", [14] = "Tool",
+    [15] = "Dagger", [16] = "Thrown Weapon", [18] = "Crossbow", [19] = "Wand", [20] = "Fishing Pole",
 }
 
 local armorSubtypes = { [1] = "cloth", [2] = "leather", [3] = "mail", [4] = "plate", [6] = "shield" }
 local armorNames = {
-    [1] = "Tissu", [2] = "Cuir", [3] = "Mailles", [4] = "Plaques", [6] = "Bouclier",
-    [7] = "Libram", [8] = "Idole", [9] = "Totem", [10] = "Cachet",
+    [1] = "Cloth", [2] = "Leather", [3] = "Mail", [4] = "Plate", [6] = "Shield",
+    [7] = "Libram", [8] = "Idol", [9] = "Totem", [10] = "Sigil",
 }
 local knownArmorLabels = {
     cloth = "cloth", tissu = "cloth",
@@ -119,18 +120,12 @@ end
 function LootFilters.Resolve(entry)
     local clientName, _, quality, level, _, category, subtype, _, slot, texture = GetItemInfo(entry.id)
     local profile, stockIcon = metadataFor(entry.id)
-    local name = clientName or entry.name
+    local name, nameKnown = JD:GetLocalizedItem(entry.id, entry.name)
     local itemClass, subclass, restriction
     if profile then
         itemClass, subclass, restriction = profile[2], profile[3], profile[5]
         quality = quality or profile[1]
         slot = slot or inventorySlots[profile[4]]
-        category = category or categoryNames[itemClass]
-        if not subtype and itemClass == 2 then
-            subtype = weaponNames[subclass]
-        elseif not subtype and itemClass == 4 then
-            subtype = armorNames[subclass]
-        end
     end
     slot = slot or entry.slot
     local equippable
@@ -146,15 +141,20 @@ function LootFilters.Resolve(entry)
     if not armor and itemClass == 4 then
         armor = armorSubtypes[subclass]
     end
+    if not JD:UsesClientLocale() then
+        category, subtype = nil, nil
+    end
+    local categoryKey = categoryNames[itemClass]
+    local subtypeKey = itemClass == 2 and weaponNames[subclass] or itemClass == 4 and armorNames[subclass] or nil
     return {
-        name = name or ("Objet %d"):format(entry.id),
-        nameKnown = name ~= nil,
+        name = name,
+        nameKnown = nameKnown,
         quality = quality,
         level = level or entry.itemLevel,
         slot = slot,
         texture = texture or stockIcon,
-        category = category,
-        subtype = subtype,
+        category = category or (categoryKey and L[categoryKey]),
+        subtype = subtype or (subtypeKey and L[subtypeKey]),
         armor = armor,
         armorKnown = armor ~= nil or profile ~= nil or (slot ~= nil and not armorSlots[slot]),
         equippable = equippable,

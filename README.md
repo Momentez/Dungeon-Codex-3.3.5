@@ -1,13 +1,15 @@
-# Journal de Donjon pour WoW 3.3.5a
+# Dungeon Journal for WoW 3.3.5a
 
-Un guide en jeu, en français, pour les donjons et raids de **Classic**, **Burning Crusade** et **Wrath of the Lich King** présents dans le client **3.3.5a**. Cette version cible l’interface **30300** et fonctionne sans bibliothèque d’addon externe.
+[Documentation française](README.fr.md)
+
+An in-game guide to **Classic**, **Burning Crusade**, and **Wrath of the Lich King** dungeons and raids available in World of Warcraft **3.3.5a**. The addon targets interface version **30300** and requires no external addon libraries.
 
 ## Installation
 
-1. Quittez complètement WoW. Ouvrez le dossier du client 3.3.5a que vous lancez et placez le dossier de l’addon dans son répertoire `Interface/AddOns/`.
-2. Vérifiez que le dossier se nomme exactement `Journal-de-donjon-3.3.5` et qu’il contient directement `Journal-de-donjon-3.3.5.toc`. Si vous avez utilisé **Code → Download ZIP** sur GitHub, renommez le dossier extrait pour retirer le suffixe `-main`. Si votre outil d’extraction crée un dossier supplémentaire, déplacez directement le dossier qui contient le fichier `.toc`.
-3. Relancez WoW. À la sélection du personnage, ouvrez **Add-ons** et cochez **Journal de Donjon (WotLK 3.3.5a)**.
-4. En jeu, saisissez `/jd` ou cliquez sur l’icône de la minicarte.
+1. Exit WoW and open the installation folder for the 3.3.5a client you play. Place the addon folder in `Interface/AddOns/`.
+2. Name the folder `Journal-de-donjon-3.3.5` and make sure it contains `Journal-de-donjon-3.3.5.toc` directly. If you used **Code → Download ZIP** on GitHub, remove the `-main` suffix from the extracted folder name. If your archive tool added another folder, move the one that contains the `.toc` file.
+3. Launch WoW, open **AddOns** on the character selection screen, and enable the Dungeon Journal.
+4. In game, enter `/jd` or click the minimap button.
 
 ```text
 Interface/AddOns/Journal-de-donjon-3.3.5/
@@ -16,41 +18,52 @@ Interface/AddOns/Journal-de-donjon-3.3.5/
 ├── Core.lua
 ├── Assets/
 ├── Database/
+├── Locales/
 └── UI/
 ```
 
-Si le journal est absent de la liste, vérifiez ce chemin depuis le dossier qui contient l’exécutable de WoW. Sous Windows, affichez les extensions de fichiers pour vérifier que le manifeste se termine bien par `.toc`. Si le journal est listé et activé mais que `/jd` reste sans effet, saisissez `/console scriptErrors 1` puis `/reload` pour afficher une éventuelle erreur Lua au chargement.
+If the journal is missing from the AddOns list, check the path from the folder that contains the WoW executable. On Windows, show file extensions and check that the manifest ends in `.toc`. If the addon is enabled but `/jd` does nothing, enter `/console scriptErrors 1` followed by `/reload` to display any Lua error that occurs during loading.
 
-## Navigation
+## Language
 
-- Choisissez l’extension, le type d’instance et la difficulté. **Classic** couvre 19 cartes de donjon en Normal à cinq joueurs, dont la partie inférieure du Pic Rochenoire. **Burning Crusade** couvre 16 donjons en Normal et en Héroïque. Les cartes indiquent le niveau de personnage conseillé et la moyenne des niveaux d’objet des pièces de butin répertoriées pour la difficulté choisie.
-- La recherche du catalogue trouve des instances et des quêtes dans les trois extensions. Sélectionnez une quête trouvée pour ouvrir directement sa fiche. Le filtre **À mon niveau** utilise la plage conseillée pour la difficulté et le niveau actuel du personnage.
-- Pour les **raids Classic**, choisissez 20 ou 40 joueurs selon l’instance. Les **raids Burning Crusade** se jouent à 10 ou 25 joueurs. Le catalogue suit les versions disponibles en 3.3.5a, où Onyxia et Naxxramas figurent dans **Wrath of the Lich King**.
-- Dans **Boss et compétences**, sélectionnez une rencontre pour voir son portrait ou son modèle lorsqu’il est disponible, ses phases et les sorts documentés. Survolez un sort pour afficher son infobulle et utilisez **Maj+clic** pour insérer son lien dans le chat.
-- Dans **Butin**, choisissez un boss ou l’ensemble de l’instance. Combinez la recherche par nom et les filtres par qualité, armure, emplacement et rôle. **Ma classe** utilise les restrictions de classe et les types d’équipement connus. **Objets équipables** limite la liste aux pièces d’équipement. Utilisez **Ctrl+clic** sur une pièce essayable pour ouvrir la cabine.
-- Dans **Quêtes et prérequis**, la liste à gauche indique l’état des quêtes de votre faction. Cliquez sur une quête pour consulter son état, son niveau requis, son point de départ, ses objectifs, ses récompenses et ses prérequis documentés. Le sélecteur d’état de la fiche enregistre une correction pour le personnage actuel. Choisissez **Automatique** dans ce menu pour reprendre l’état calculé à partir du journal de quêtes, de l’historique du serveur et des prérequis connus.
-- Dans la section **Prérequis**, cliquez sur une quête pour déplier son donneur, ses objectifs et son repère de carte lorsqu’ils sont renseignés. Ses propres prérequis peuvent être ouverts de la même façon. Cliquez à nouveau sur la quête pour replier sa fiche.
-- Le bouton **Voir sur la carte**, sur une vignette, dans l’onglet d’entrée ou sur une quête, place une épingle lorsque la position est renseignée. Dans **Entrée et carte**, chaque accès a sa propre fiche avec sa zone, ses coordonnées et un aperçu du repère. **Agrandir** ouvre une vue détaillée de cet aperçu dans le journal. Les conditions connues sont indiquées selon la difficulté et la faction. Les ailes qui partagent une carte figurent dans la même fiche d’instance. Quand l’emplacement précis d’un donneur intérieur ne peut pas être déterminé, l’épingle indique l’entrée de l’instance et le précise dans son infobulle.
+**Use game language** follows the client language when supported. To override it, open **Options → Language** or enter `/jd options`. The addon saves your selection for the account and reloads the interface automatically. Select **Use game language** to follow the client again.
 
-## Commandes et raccourcis
+The journal offers English, French, Spanish, German, Russian, Simplified Chinese, Traditional Chinese, Korean, and Brazilian Portuguese. Automatic selection also recognizes British English and Mexican Spanish clients. Where a label is unavailable in your selected language, the journal uses an English label when available.
 
-| Commande | Action |
+Native item and spell tooltips, game links, and the world map display text supplied by your WoW client. They may appear in a different language from the journal.
+
+## Browse the journal
+
+- **Catalogue.** Filter by expansion, instance type, and difficulty. Classic has 19 five-player dungeon maps, including Lower Blackrock Spire. Burning Crusade has 16 dungeons with Normal and Heroic modes. Classic raids use 20- or 40-player modes. Burning Crusade raids use 10- or 25-player modes. The 3.3.5a versions of Onyxia and Naxxramas appear under Wrath. Instance cards show the recommended character level and average item level of the listed gear for the selected mode.
+- **Search.** Find instances and quests across all three expansions. Open a quest result to go directly to its details. **At my level** checks your level against the recommended range for the selected difficulty.
+- **Bosses and abilities.** Select an encounter to see its portrait or model when available, documented phases, and abilities. Hover over a spell for the native tooltip and **Shift-click** to link it in chat.
+- **Loot.** Choose an encounter or view all instance loot. Combine name search with filters for quality, armor, slot, and role. **My class** uses known equipment types and class restrictions. **Equippable items** hides items such as materials and recipes. **Ctrl-click** eligible gear to preview it in the dressing room.
+- **Quests and prerequisites.** Select a quest for its status, level requirement, starting point, documented objectives and prerequisites, and rewards. The status menu saves an override on the current character. Select **Automatic** to return to the status derived from the quest log, server history, and known prerequisites. Click a prerequisite to expand its details and any earlier steps. Click it again to collapse it.
+- **Entrance and map.** **View on map** places a pin when a location is documented. Each entrance has its own area, coordinates, and map preview. **Enlarge** opens a larger preview inside the journal. Known access requirements appear by difficulty and faction. Wings sharing a map appear under the same instance. When an indoor quest giver’s precise location is unavailable, the pin may mark the instance entrance and identify it as such.
+
+## Commands and shortcuts
+
+| Command | Action |
 | --- | --- |
-| `/jd` ou `/journaldedonjon` | Ouvrir ou fermer le journal |
-| `/jd options` | Ouvrir les réglages, dont le mode Découverte et le raccourci |
-| `/jd minimap` | Afficher ou masquer le bouton de la minicarte |
-| `/jd tracker` | Activer ou désactiver le suivi en instance |
+| `/jd` or `/journaldedonjon` | Toggle the journal |
+| `/jd options` | Open language, discovery, shortcut, and other settings |
+| `/jd minimap` | Toggle the minimap button |
+| `/jd tracker` | Toggle the instance tracker |
 
-Déplacez le journal par sa barre supérieure et fermez-le avec **Échap**. Faites glisser le bouton autour de la minicarte. Le clic droit le masque, et `/jd minimap` le réaffiche. Le journal assigne **Maj+J** à la première initialisation du jeu de raccourcis si cette combinaison est libre et si le journal n’a pas déjà de touche. Vous pouvez modifier l’affectation depuis **Options** ou les raccourcis Blizzard.
+Drag the title bar to move the journal and press **Esc** to close it. Drag the minimap button around the minimap. Right-click it to hide it and use `/jd minimap` to restore it. The journal assigns **Shift+J** the first time bindings are initialized if that combination is free and the journal has no binding. Change it in **Options** or the game’s key binding settings.
 
-## Découverte et suivi
+## Discovery and tracking
 
-Le **mode Découverte**, désactivé par défaut, masque les rencontres, leurs compétences et leurs butins jusqu’à ce que le journal de combat signale une interaction avec le personnage, son groupe ou son raid. Les découvertes sont mémorisées pour le compte, y compris les rencontres observées pendant que le mode est désactivé.
+**Discovery mode** is off by default. When enabled, it hides encounters, their abilities, and their loot until the combat log records interaction with the encounter by you or your party or raid. Discoveries are saved for the account, including encounters observed with Discovery mode off.
 
-Le **suivi en instance** affiche les boss restants et les états de quêtes dans une instance reconnue. Il se fonde sur les combats observés pendant la session, à partir de noms d’instances français et anglais. Certains événements de victoire scriptés dépendent des signaux envoyés par le serveur. Le traqueur peut découvrir Skeram, dont les illusions partagent l’identifiant de créature, et laisse sa défaite à confirmer en jeu. Après une reconnexion, le suivi repart des combats observés dans la nouvelle session.
+The **instance tracker** shows remaining bosses and quest statuses in a recognized instance. It uses combat events observed during the current session, and scripted victories depend on the events sent by your server. It can discover Skeram, whose illusions share his creature ID. Confirm his defeat in game. After a reconnect, the tracker starts with combat events from the new session.
 
-## Données et compatibilité
+## Data and compatibility
 
-Le catalogue décrit les instances et les rencontres du client 3.3.5a. Les stratégies sont des résumés en français. Le butin répertorie les objets des rencontres et de leurs coffres, ainsi que certains objets de zone, selon la difficulté. Le classement par rôle reste indicatif pour les pièces polyvalentes. Les libellés de sorts et les infobulles viennent du client. L’état des quêtes dépend de la réponse du serveur et des entrées visibles du journal. Si l’état d’une quête reste inconnu, développez les catégories repliées du journal de quêtes.
+Loot lists include encounter and chest drops plus selected items found elsewhere in the instance, grouped by difficulty. Role tags are guidance for items useful to multiple roles. Quest status depends on the server’s response and the visible quest log. Expand any collapsed quest log categories if a quest status remains unknown.
 
-Les identifiants de créatures, de sorts, d’objets et de quêtes ainsi que les positions ont été recoupés avec les tables et scripts Wrath d’AzerothCore et les données de carte du client 3.3.5a. Les implémentations de serveurs peuvent varier. [Tables de référence](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/data/sql/base/db_world) · [Scripts d’instances](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/src/server/scripts) · [Données de carte 12340](https://github.com/wowgaming/client-data/releases/tag/v20.0)
+Encounter strategies and quest summaries were written in French. Other languages use preliminary machine translations for these texts. Structured objectives use reference labels where the ID, objective type, and quantity could be verified. Descriptions appear where documented.
+
+Creature, spell, item, and quest IDs and map positions were cross-checked against AzerothCore’s Wrath tables and scripts and 3.3.5a client map data. Behavior can vary between servers. [Reference tables](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/data/sql/base/db_world) · [Instance scripts](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894/src/server/scripts) · [Client 12340 map data](https://github.com/wowgaming/client-data/releases/tag/v20.0)
+
+[Translation coverage](Locales/COVERAGE.md) · [Contributing translations](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)

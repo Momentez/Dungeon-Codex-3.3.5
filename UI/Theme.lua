@@ -1,6 +1,7 @@
 local addonName = (...) or "Journal-de-donjon-3.3.5"
+local JD = JournalDeDonjon
 local Theme = {}
-JournalDeDonjon.Theme = Theme
+JD.Theme = Theme
 
 local function color(r, g, b, a)
     return { r / 255, g / 255, b / 255, a or 1 }
@@ -33,6 +34,51 @@ local colors = {
 Theme.colors = colors
 
 local ASSETS = "Interface\\AddOns\\" .. addonName .. "\\Assets\\"
+local FONT_ROOT = ASSETS .. "Fonts\\"
+local fallbackFaces = { ruRU = "JournalSans", zhCN = "JournalSans", zhTW = "JournalSansTC", koKR = "JournalSans" }
+local fontObjects = {}
+
+function Theme.FontObject(template, forceUnicode)
+    local native = _G[template]
+    local fallback = forceUnicode and "JournalSans" or (not JD:UsesClientLocale() and fallbackFaces[JD:GetLocale()])
+    if not fallback or not native or not native.GetFont or not CreateFont then return native end
+    local key = fallback .. template
+    if not fontObjects[key] then
+        local _, size, flags = native:GetFont()
+        local font = CreateFont("JournalDeDonjon" .. key)
+        font:SetFontObject(native)
+        fontObjects[key] = font:SetFont(FONT_ROOT .. fallback .. ".ttf", size or 12, flags) and font or native
+    end
+    return fontObjects[key]
+end
+
+function Theme.FontString(parent, layer, template)
+    local label = parent:CreateFontString(nil, layer, template)
+    local font = Theme.FontObject(template)
+    if font and font ~= _G[template] then label:SetFontObject(font) end
+    return label
+end
+
+function Theme.Tooltip()
+    if not fallbackFaces[JD:GetLocale()] or JD:UsesClientLocale() or not CreateFont then return GameTooltip end
+    if not Theme.localizedTooltip then
+        Theme.localizedTooltip = CreateFrame("GameTooltip", "JournalDeDonjonLocalizedTooltip", UIParent, "GameTooltipTemplate")
+    end
+    return Theme.localizedTooltip
+end
+
+function Theme.ShowTooltip(tooltip)
+    if tooltip == Theme.localizedTooltip then
+        local prefix = tooltip:GetName()
+        for index = 1, tooltip:NumLines() do
+            local label = _G[prefix .. "TextLeft" .. index]
+            local font = Theme.FontObject(index == 1 and "GameTooltipHeaderText" or "GameTooltipText")
+            if label and font then label:SetFont(font:GetFont()) end
+        end
+    end
+    tooltip:Show()
+end
+
 local WHITE = "Interface\\Buttons\\WHITE8X8"
 local surfaceBackdrop = { bgFile = ASSETS .. "Panneau.tga", edgeFile = WHITE, edgeSize = 1 }
 local bannerBackdrop = { bgFile = ASSETS .. "Banniere.tga", edgeFile = WHITE, edgeSize = 1 }
@@ -155,7 +201,7 @@ function Theme.Button(parent, label, width, height, style)
     button:SetHeight(height)
     Theme.ApplySurface(button, colors.raised, colors.border, "button")
 
-    local title = button:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+    local title = Theme.FontString(button, "ARTWORK", "GameFontHighlight")
     title:SetPoint("TOPLEFT", button, "TOPLEFT", 5, 0)
     title:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", -5, 0)
     title:SetJustifyH("CENTER")

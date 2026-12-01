@@ -1,4 +1,5 @@
 local JD = JournalDeDonjon
+local L = JD.L
 local Theme = JD.Theme
 local Colors = Theme.colors
 
@@ -9,17 +10,17 @@ local FILTER_GAP = 18
 local FILTER_WIDTH = (CONTENT_WIDTH - 2 * FILTER_GAP) / 3
 local SCROLLBAR_SPACE = 26
 local GRID_WIDTH = CONTENT_WIDTH - SCROLLBAR_SPACE
-local CARD_HEIGHT, CARD_GAP = 138, 12
+local CARD_HEIGHT, CARD_GAP, CARD_ROW_GAP = 145, 12, 8
 local CARD_WIDTH = (GRID_WIDTH - CARD_GAP) / 2
 
 local expansions = {
-    { value = "wotlk", label = "Wrath of the Lich King" },
-    { value = "tbc", label = "Burning Crusade" },
-    { value = "classic", label = "Classic" },
+    { value = "wotlk", labelKey = "Wrath of the Lich King" },
+    { value = "tbc", labelKey = "Burning Crusade" },
+    { value = "classic", labelKey = "Classic" },
 }
 local kinds = {
-    { value = "dungeon", label = "Donjons" },
-    { value = "raid", label = "Raids" },
+    { value = "dungeon", labelKey = "Dungeons" },
+    { value = "raid", labelKey = "Raids" },
 }
 
 local searchNames = {}
@@ -35,8 +36,8 @@ local function NameMatches(name, query)
     return searchNames[name]:find(query, 1, true) ~= nil
 end
 
-local function RecordMatches(record, query)
-    if NameMatches(record.name, query) then
+local function RecordMatches(record, localizedName, query)
+    if NameMatches(localizedName, query) or NameMatches(record.name, query) then
         return true
     end
     for _, name in pairs(record.names or {}) do
@@ -60,7 +61,8 @@ local function MatchesLevel(instance, difficulty, level)
 end
 
 local function SearchInstance(instance, query, preferredDifficulty, level)
-    local matchedName = RecordMatches(instance, query)
+    local matchedName = RecordMatches(instance, JD:GetInstanceName(instance), query)
+        or NameMatches(JD:GetInstanceLocaleName(instance, "enUS"), query)
     local function match(difficulty)
         if not MatchesLevel(instance, difficulty, level) then
             return
@@ -69,7 +71,7 @@ local function SearchInstance(instance, query, preferredDifficulty, level)
             return { difficulty = difficulty }
         end
         for _, quest in ipairs(JD:GetQuests(instance, difficulty)) do
-            if RecordMatches(quest, query) then
+            if RecordMatches(quest, JD:GetQuestName(quest), query) then
                 return { difficulty = difficulty, quest = quest }
             end
         end
@@ -103,7 +105,7 @@ local function DecorateButton(button, token)
 end
 
 local function Text(parent, font, point, relative, relativePoint, x, y, color)
-    local text = parent:CreateFontString(nil, "OVERLAY", font)
+    local text = Theme.FontString(parent, "OVERLAY", font)
     text:SetPoint(point, relative, relativePoint, x, y)
     text:SetJustifyH("LEFT")
     if color then
@@ -112,30 +114,27 @@ local function Text(parent, font, point, relative, relativePoint, x, y, color)
     return text
 end
 
+local function OptionLabel(option)
+    return option.labelKey and L[option.labelKey] or option.label
+end
+
 local function FindLabel(options, value)
     for _, option in ipairs(options) do
         if option.value == value then
-            return option.label
+            return OptionLabel(option)
         end
     end
 end
 
-local function Dropdown(parent, name, label, token, column, choices, current, select)
-    local x = (column - 1) * (FILTER_WIDTH + FILTER_GAP)
-    local icon = Theme.Icon(parent, token, 14)
-    icon:SetPoint("TOPLEFT", parent, "TOPLEFT", x + 1, 0)
-    local caption = Text(parent, "GameFontHighlightSmall", "LEFT", icon, "RIGHT", 6, 0, Colors.gold)
-    caption:SetText(label)
-
+local function CreateDropdown(parent, name, width, choices, current, select, forceUnicode)
     local menu = CreateFrame("Frame", name, parent, "UIDropDownMenuTemplate")
-    menu:SetPoint("TOPLEFT", parent, "TOPLEFT", x, -17)
-    UIDropDownMenu_SetWidth(menu, FILTER_WIDTH, 0)
+    UIDropDownMenu_SetWidth(menu, width, 0)
     UIDropDownMenu_SetAnchor(menu, -4, -1, "TOPLEFT", menu, "BOTTOMLEFT")
     local value = _G[name .. "Text"]
     value:ClearAllPoints()
     value:SetPoint("LEFT", menu, "LEFT", 12, 0)
-    value:SetSize(FILTER_WIDTH - 48, 20)
-    value:SetFontObject(GameFontHighlight)
+    value:SetSize(width - 48, 20)
+    value:SetFontObject(Theme.FontObject("GameFontHighlight", forceUnicode))
     value:SetJustifyH("LEFT")
     value:SetTextColor(unpack(Colors.text))
 
@@ -146,7 +145,8 @@ local function Dropdown(parent, name, label, token, column, choices, current, se
     UIDropDownMenu_Initialize(menu, function()
         for _, option in ipairs(choices()) do
             local info = UIDropDownMenu_CreateInfo()
-            info.text = option.label
+            info.text = OptionLabel(option)
+            info.fontObject = Theme.FontObject("GameFontHighlightSmallLeft", forceUnicode)
             info.value = option.value
             info.checked = option.value == current()
             info.func = function(button)
@@ -155,6 +155,17 @@ local function Dropdown(parent, name, label, token, column, choices, current, se
             UIDropDownMenu_AddButton(info)
         end
     end)
+    return menu
+end
+
+local function FilterDropdown(parent, name, label, token, column, choices, current, select)
+    local x = (column - 1) * (FILTER_WIDTH + FILTER_GAP)
+    local icon = Theme.Icon(parent, token, 14)
+    icon:SetPoint("TOPLEFT", parent, "TOPLEFT", x + 1, 0)
+    local caption = Text(parent, "GameFontHighlightSmall", "LEFT", icon, "RIGHT", 6, 0, Colors.gold)
+    caption:SetText(label)
+    local menu = CreateDropdown(parent, name, FILTER_WIDTH, choices, current, select)
+    menu:SetPoint("TOPLEFT", parent, "TOPLEFT", x, -17)
     return menu
 end
 
@@ -212,7 +223,7 @@ local function CreateCard(frame, index)
     local column = (index - 1) % 2
     local row = math.floor((index - 1) / 2)
     card:SetPoint("TOPLEFT", frame.gridContent, "TOPLEFT",
-        column * (CARD_WIDTH + CARD_GAP), -row * (CARD_HEIGHT + CARD_GAP))
+        column * (CARD_WIDTH + CARD_GAP), -row * (CARD_HEIGHT + CARD_ROW_GAP))
     Theme.ApplySurface(card, Colors.panel, Colors.border, "ornate")
 
     local portrait = CreateFrame("Frame", nil, card)
@@ -225,9 +236,9 @@ local function CreateCard(frame, index)
     card.icon:SetTexCoord(0.07, 0.93, 0.07, 0.93)
     card.title = Text(card, "GameFontNormalHuge", "TOPLEFT", portrait, "TOPRIGHT", 12, -2, Colors.gold)
     card.title:SetWidth(CARD_WIDTH - 106)
-    card.level = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.title, "BOTTOMLEFT", 0, -5, Colors.muted)
+    card.level = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.title, "BOTTOMLEFT", 0, -3, Colors.muted)
     card.level:SetWidth(CARD_WIDTH - 106)
-    card.resultLabel = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.level, "BOTTOMLEFT", 0, -2, Colors.gold)
+    card.resultLabel = Text(card, "GameFontHighlightSmall", "TOPLEFT", card.level, "BOTTOMLEFT", 0, -1, Colors.gold)
     card.resultLabel:SetSize(CARD_WIDTH - 106, 12)
     card.resultLabel:SetJustifyV("TOP")
     card.quests = Text(card, "GameFontHighlightSmall", "TOPLEFT", card, "TOPLEFT", 14, -84, Colors.muted)
@@ -258,16 +269,18 @@ local function CreateCard(frame, index)
         card:SetBackdropBorderColor(unpack(Colors.gold))
         local quest = card.searchResult and card.searchResult.quest
         if quest then
-            GameTooltip:SetOwner(self, "ANCHOR_TOP")
-            GameTooltip:SetText(quest.name, 1, 1, 1, 1, true)
-            GameTooltip:Show()
+            local tooltip = Theme.Tooltip()
+            tooltip:SetOwner(self, "ANCHOR_TOP")
+            tooltip:SetText(JD:GetQuestName(quest), 1, 1, 1, 1, true)
+            Theme.ShowTooltip(tooltip)
         end
     end
     local function resetCard(self)
         card:SetBackdropColor(unpack(Colors.panel))
         card:SetBackdropBorderColor(unpack(Colors.border))
-        if GameTooltip:IsOwned(self) then
-            GameTooltip:Hide()
+        local tooltip = Theme.Tooltip()
+        if tooltip:IsOwned(self) then
+            tooltip:Hide()
         end
     end
     body:SetScript("OnEnter", highlightCard)
@@ -275,12 +288,12 @@ local function CreateCard(frame, index)
     body:SetScript("OnHide", resetCard)
     body:SetScript("OnClick", openInstance)
 
-    card.open = Button(card, "Consulter", 136, openInstance, "primary")
+    card.open = Button(card, L["Open"], 136, openInstance, "primary")
     card.open:SetPoint("BOTTOMLEFT", card, "BOTTOMLEFT", 14, 5)
     card.open:SetFrameLevel(card:GetFrameLevel() + 3)
     DecorateButton(card.open, "book")
-    card.map = Button(card, "Voir sur la carte", 136, function()
-        local success, message = JD:ShowMapPin(card.instance.entrance, card.instance.name)
+    card.map = Button(card, L["View on map"], 144, function()
+        local success, message = JD:ShowMapPin(card.instance.entrance, JD:GetInstanceName(card.instance))
         if not success then
             JD:Print(message)
         end
@@ -293,9 +306,9 @@ end
 
 local function QuestCount(count, label, key)
     local color = Colors.status[key]
-    return string.format("|cff%02x%02x%02x%d %s|r",
+    return string.format("|cff%02x%02x%02x%s|r",
         math.floor(color[1] * 255 + 0.5), math.floor(color[2] * 255 + 0.5),
-        math.floor(color[3] * 255 + 0.5), count, label)
+        math.floor(color[3] * 255 + 0.5), label:format(count))
 end
 
 local function SetCard(card, instance, difficulty, searchResult)
@@ -310,7 +323,7 @@ local function SetCard(card, instance, difficulty, searchResult)
             or "Interface\\Icons\\INV_Misc_Key_10"
     end
     card.icon:SetTexture(icon)
-    card.title:SetText(instance.name)
+    card.title:SetText(JD:GetInstanceName(instance))
     local minLevel, maxLevel = unpack(LevelRange(instance, difficulty))
     local levels = tostring(minLevel)
     if maxLevel and maxLevel ~= minLevel then
@@ -320,10 +333,10 @@ local function SetCard(card, instance, difficulty, searchResult)
     if instance.itemLevels then
         itemLevel = instance.itemLevels[difficulty]
     end
-    card.level:SetText("Niv. " .. levels .. "   ·   Niv. moyen du butin " .. (itemLevel or "—"))
+    card.level:SetText(L["Level %s · Avg. loot ilvl %s"]:format(levels, itemLevel or "—"))
     if searchResult then
         if searchResult.quest then
-            card.resultLabel:SetText("Quête · " .. searchResult.quest.name)
+            card.resultLabel:SetText(L["Quest · %s"]:format(JD:GetQuestName(searchResult.quest)))
         else
             card.resultLabel:SetText(FindLabel(expansions, instance.expansion) .. "  ·  " .. JD.DifficultyNames[difficulty])
         end
@@ -334,13 +347,13 @@ local function SetCard(card, instance, difficulty, searchResult)
 
     local available, active, complete, unknown = JD:GetQuestCounts(instance, difficulty)
     if available + active + complete + unknown == 0 then
-        card.quests:SetText("Aucune quête répertoriée")
+        card.quests:SetText(L["No quests listed"])
     else
-        local status = "Quêtes  " .. QuestCount(available, "à prendre", "available")
-            .. "  ·  " .. QuestCount(active, "en cours", "active")
-            .. "  ·  " .. QuestCount(complete, "terminées", "complete")
+        local status = L["Quests"] .. "  " .. QuestCount(available, L["%d available"], "available")
+            .. "  ·  " .. QuestCount(active, L["%d in progress"], "active")
+            .. "  ·  " .. QuestCount(complete, L["%d completed"], "complete")
         if unknown > 0 then
-            status = status .. "  ·  " .. QuestCount(unknown, "à vérifier", "unknown")
+            status = status .. "  ·  " .. QuestCount(unknown, L["%d unknown"], "unknown")
         end
         card.quests:SetText(status)
     end
@@ -382,23 +395,23 @@ local function RenderGrid(frame)
     for index = count + 1, #frame.cards do
         frame.cards[index]:Hide()
     end
-    frame.gridContent:SetHeight(math.max(1, math.ceil(count / 2) * (CARD_HEIGHT + CARD_GAP) - CARD_GAP))
+    frame.gridContent:SetHeight(math.max(1, math.ceil(count / 2) * (CARD_HEIGHT + CARD_ROW_GAP) - CARD_ROW_GAP))
     frame.grid:UpdateScrollChildRect()
     if query then
-        frame.collectionTitle:SetText(count .. (count > 1 and " résultats" or " résultat"))
+        frame.collectionTitle:SetText(L["Results (%d)"]:format(count))
     elseif filters.kind == "raid" then
-        frame.collectionTitle:SetText(count .. (count > 1 and " raids" or " raid"))
+        frame.collectionTitle:SetText(L["Raids (%d)"]:format(count))
     else
-        frame.collectionTitle:SetText(count .. (count > 1 and " donjons" or " donjon"))
+        frame.collectionTitle:SetText(L["Dungeons (%d)"]:format(count))
     end
     if count == 0 then
-        local message = "Aucune instance pour cette difficulté."
+        local message = L["No instances for this difficulty."]
         if query then
-            message = level and "Aucun résultat à votre niveau." or "Aucune instance ni quête trouvée."
+            message = level and L["No result at your level."] or L["No instance or quest found."]
         elseif level then
-            message = "Aucune instance adaptée à votre niveau."
+            message = L["No instances suitable for your level."]
         elseif filters.kind == "raid" and #frame.difficultyChoices == 0 then
-            message = "Aucun raid répertorié pour cette extension."
+            message = L["No raids listed for this expansion."]
         end
         frame.empty:SetText(message)
         frame.empty:Show()
@@ -417,14 +430,14 @@ local function CreateSearchBar(frame)
     input:SetSize(610, 32)
     input:SetAutoFocus(false)
     input:EnableMouse(true)
-    input:SetFontObject(GameFontHighlight)
+    input:SetFontObject(Theme.FontObject("GameFontHighlight"))
     input:SetTextInsets(34, 36, 0, 0)
     input:SetTextColor(unpack(Colors.text))
     Theme.ApplySurface(input, Colors.inset, Colors.border)
     local icon = Theme.Icon(input, "search", 17)
     icon:SetPoint("LEFT", input, "LEFT", 10, 0)
     local hint = Text(input, "GameFontHighlight", "LEFT", input, "LEFT", 34, 0, Colors.muted)
-    hint:SetText("Rechercher une instance ou une quête")
+    hint:SetText(L["Search for an instance or quest"])
 
     local clear = Button(bar, "", 26, function()
         input:SetText("")
@@ -479,13 +492,14 @@ local function CreateSearchBar(frame)
     level:SetHeight(32)
     level:SetPoint("RIGHT", bar, "RIGHT")
     level:SetScript("OnEnter", function(self)
-        GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
-        GameTooltip:SetText("À mon niveau", unpack(Colors.gold))
-        GameTooltip:AddLine("Affiche les instances dont la plage de niveau comprend le niveau de votre personnage.", 1, 1, 1, true)
-        GameTooltip:Show()
+        local tooltip = Theme.Tooltip()
+        tooltip:SetOwner(self, "ANCHOR_BOTTOM")
+        tooltip:SetText(L["At my level"], unpack(Colors.gold))
+        tooltip:AddLine(L["Show instances whose level range includes your character level."], 1, 1, 1, true)
+        Theme.ShowTooltip(tooltip)
     end)
     level:SetScript("OnLeave", function()
-        GameTooltip:Hide()
+        Theme.Tooltip():Hide()
     end)
     frame.searchInput = input
     frame.levelButton = level
@@ -506,16 +520,16 @@ local function CreateOptions(frame)
     local icon = Theme.Icon(panel, "gear", 18)
     icon:SetPoint("TOPLEFT", panel, "TOPLEFT", 0, 0)
     local title = Text(panel, "GameFontNormalLarge", "LEFT", icon, "RIGHT", 7, 0, Colors.gold)
-    title:SetText("Options")
+    title:SetText(L["Options"])
     panel.checkboxes = {}
 
     local rows = {
-        { name = "discovery", label = "Mode Découverte",
-            description = "Masque les boss, leurs compétences et leur butin jusqu’à la rencontre." },
-        { name = "tracker", label = "Afficher le mini-traqueur en instance",
-            description = "Suit les boss restants et les quêtes de l’instance." },
-        { name = "minimap", label = "Afficher le bouton de la minicarte",
-            description = "Glisser pour déplacer le bouton. Clic droit pour le masquer." },
+        { name = "discovery", label = L["Discovery mode"],
+            description = L["Hide bosses, abilities, and loot until you encounter them."] },
+        { name = "tracker", label = L["Show the instance tracker"],
+            description = L["Tracks remaining bosses and instance quests."] },
+        { name = "minimap", label = L["Show the minimap button"],
+            description = L["Drag to move the button. Right-click to hide it."] },
     }
     for index, row in ipairs(rows) do
         local name = row.name
@@ -543,20 +557,20 @@ local function CreateOptions(frame)
     binding:SetHeight(130)
     Theme.ApplySurface(binding, Colors.panel, Colors.border)
     local bindingTitle = Text(binding, "GameFontNormal", "TOPLEFT", binding, "TOPLEFT", 16, -16, Colors.text)
-    bindingTitle:SetText("Raccourci du journal")
+    bindingTitle:SetText(L["Journal shortcut"])
     local capture = CreateFrame("Frame", nil, panel)
     capture:Hide()
     panel.capture = capture
     panel.bindingMessage = Text(binding, "GameFontHighlightSmall", "TOPLEFT", bindingTitle, "BOTTOMLEFT", 0, -48, Colors.gold)
     panel.bindingMessage:SetWidth(290)
     panel.bindingButton = Button(binding, "", 202, function()
-        panel.bindingMessage:SetText("Appuyez sur les touches du raccourci. Échap pour annuler.")
+        panel.bindingMessage:SetText(L["Press the shortcut keys. Escape to cancel."])
         capture:Show()
         capture:EnableKeyboard(true)
         JD:RefreshMainFrame()
     end)
     panel.bindingButton:SetPoint("TOPLEFT", bindingTitle, "BOTTOMLEFT", 0, -10)
-    local clear = Button(binding, "Effacer", 80, function()
+    local clear = Button(binding, L["Clear"], 80, function()
         capture:Hide()
         local success, message = JD:SetBindingKey(nil)
         panel.bindingMessage:SetText(success and "" or message)
@@ -589,6 +603,34 @@ local function CreateOptions(frame)
         panel.bindingMessage:SetText(success and "" or message)
         JD:RefreshMainFrame()
     end)
+
+    local language = CreateFrame("Frame", nil, panel)
+    language:SetPoint("TOPLEFT", binding, "BOTTOMLEFT", 0, -14)
+    language:SetPoint("TOPRIGHT", binding, "BOTTOMRIGHT", 0, -14)
+    language:SetHeight(130)
+    Theme.ApplySurface(language, Colors.panel, Colors.border)
+    local languageTitle = Text(language, "GameFontNormal", "TOPLEFT", language, "TOPLEFT", 16, -16, Colors.text)
+    languageTitle:SetText(L["Language"])
+    panel.languageChoices = { { value = "auto", labelKey = "Use game language" } }
+    for _, choice in ipairs(JD.LocaleChoices) do
+        panel.languageChoices[#panel.languageChoices + 1] = {
+            value = choice.id,
+            label = choice.label,
+        }
+    end
+    panel.languageMenu = CreateDropdown(language, "JournalDeDonjonLanguageMenu", 290,
+        function() return panel.languageChoices end,
+        function() return JD:GetLocaleSetting() end,
+        function(value)
+            if JD:SetLocaleSetting(value) and type(ReloadUI) == "function" then
+                ReloadUI()
+            end
+        end, true)
+    panel.languageMenu:SetPoint("TOPLEFT", languageTitle, "BOTTOMLEFT", 0, -10)
+    local languageNote = Text(language, "GameFontHighlightSmall", "TOPLEFT", panel.languageMenu, "BOTTOMLEFT", 0, -10, Colors.muted)
+    languageNote:SetWidth(290)
+    languageNote:SetText(L["Changing the language reloads the interface."])
+
     panel:SetScript("OnHide", function()
         capture:Hide()
         panel.bindingMessage:SetText("")
@@ -603,10 +645,12 @@ local function RenderOptions(panel)
     end
     local key = JD:GetBindingKey()
     if panel.capture:IsShown() then
-        panel.bindingButton:SetText("En attente d’un raccourci")
+        panel.bindingButton:SetText(L["Waiting for a shortcut"])
     else
-        panel.bindingButton:SetText(key and GetBindingText(key, "KEY_", 1) or "Assigner un raccourci")
+        panel.bindingButton:SetText(key and GetBindingText(key, "KEY_", 1) or L["Assign a shortcut"])
     end
+    local setting = JD:GetLocaleSetting()
+    RenderDropdown(panel.languageMenu, FindLabel(panel.languageChoices, setting) or setting, true)
 end
 
 local function FitFrame(frame)
@@ -662,7 +706,7 @@ function JD:CreateMainFrame()
     local title = Text(header, "GameFontNormalHuge", "LEFT", crest, "RIGHT", 12, 0, Colors.gold)
     local face, _, flags = title:GetFont()
     title:SetFont(face, 26, flags)
-    title:SetText("Journal de Donjon")
+    title:SetText(L["Dungeon Journal"])
 
     local headerRule = Theme.Rule(frame)
     headerRule:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -62)
@@ -674,7 +718,7 @@ function JD:CreateMainFrame()
     close:SetPoint("RIGHT", header, "RIGHT", -10, 0)
     local closeIcon = Theme.Icon(close, "close", 15)
     closeIcon:SetPoint("CENTER", close, "CENTER")
-    frame.optionsButton = Button(header, "Options", 108, function()
+    frame.optionsButton = Button(header, L["Options"], 124, function()
         frame.showOptions = not frame.showOptions
         self:RefreshMainFrame()
     end)
@@ -693,21 +737,21 @@ function JD:CreateMainFrame()
     frame.filterBar = CreateFrame("Frame", nil, frame)
     frame.filterBar:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -71)
     frame.filterBar:SetSize(CONTENT_WIDTH, 49)
-    frame.expansionMenu = Dropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", "Extension", "expansion", 1,
+    frame.expansionMenu = FilterDropdown(frame.filterBar, "JournalDeDonjonExpansionMenu", L["Expansion"], "expansion", 1,
         function() return expansions end, function() return filters.expansion end, function(value)
             filters.expansion = value
             CloseDetail(frame)
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.kindMenu = Dropdown(frame.filterBar, "JournalDeDonjonKindMenu", "Type", "type", 2,
+    frame.kindMenu = FilterDropdown(frame.filterBar, "JournalDeDonjonKindMenu", L["Type"], "type", 2,
         function() return kinds end, function() return filters.kind end, function(value)
             filters.kind = value
             CloseDetail(frame)
             ResetGridScroll(frame)
             self:RefreshMainFrame()
         end)
-    frame.difficultyMenu = Dropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", "Difficulté", "difficulty", 3,
+    frame.difficultyMenu = FilterDropdown(frame.filterBar, "JournalDeDonjonDifficultyMenu", L["Difficulty"], "difficulty", 3,
         function() return frame.difficultyChoices end,
         function() return frame.searchSelection and frame.searchSelection.difficulty or filters.difficulty end, function(value)
             if frame.searchSelection then
@@ -724,17 +768,17 @@ function JD:CreateMainFrame()
 
     frame.grid = CreateFrame("ScrollFrame", "JournalDeDonjonGridScroll", frame, "UIPanelScrollFrameTemplate")
     frame.grid:EnableMouseWheel(true)
-    frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -193)
+    frame.grid:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -184)
     frame.grid:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PADDING - SCROLLBAR_SPACE, PADDING)
     Theme.SkinScroll(frame.grid)
     frame.gridContent = CreateFrame("Frame", nil, frame.grid)
     frame.gridContent:SetSize(GRID_WIDTH, 1)
     frame.grid:SetScrollChild(frame.gridContent)
     frame.cards = {}
-    frame.collectionTitle = Text(frame, "GameFontNormalLarge", "TOPLEFT", frame, "TOPLEFT", PADDING, -169, Colors.gold)
+    frame.collectionTitle = Text(frame, "GameFontNormalLarge", "TOPLEFT", frame, "TOPLEFT", PADDING, -164, Colors.gold)
     frame.collectionRule = Theme.Rule(frame)
     frame.collectionRule:SetPoint("LEFT", frame.collectionTitle, "RIGHT", 13, 0)
-    frame.collectionRule:SetPoint("RIGHT", frame, "TOPRIGHT", -PADDING, -177)
+    frame.collectionRule:SetPoint("RIGHT", frame, "TOPRIGHT", -PADDING, -172)
     frame.empty = Text(frame, "GameFontHighlight", "TOPLEFT", frame.grid, "TOPLEFT", 0, -8, Colors.muted)
     frame.searchBar = CreateSearchBar(frame)
     frame:RegisterEvent("PLAYER_LEVEL_UP")
@@ -753,7 +797,7 @@ function JD:CreateMainFrame()
     frame.detail = CreateFrame("Frame", nil, frame)
     frame.detail:SetSize(CONTENT_WIDTH, 490)
     frame.detail:SetPoint("TOPLEFT", frame, "TOPLEFT", PADDING, -154)
-    frame.back = Button(frame, "‹ Instances", 104, function()
+    frame.back = Button(frame, "‹ " .. L["Instances"], 124, function()
         CloseDetail(frame)
         self:RefreshMainFrame()
     end)
@@ -771,7 +815,7 @@ function JD:RefreshMainFrame()
     if not frame or not frame:IsShown() then
         return
     end
-    frame.optionsButton:SetText(frame.showOptions and "Retour" or "Options")
+    frame.optionsButton:SetText(frame.showOptions and L["Back"] or L["Options"])
     Theme.SetButtonSelected(frame.optionsButton, frame.showOptions)
     if frame.showOptions then
         frame.filterBar:Hide()
@@ -798,9 +842,9 @@ function JD:RefreshMainFrame()
     local kind = selection and frame.instance.kind or filters.kind
     local difficulty = selection and selection.difficulty or filters.difficulty
     local scoped = not global and not selection
-    RenderDropdown(frame.expansionMenu, global and "Toutes" or FindLabel(expansions, expansion), scoped)
-    RenderDropdown(frame.kindMenu, global and "Tous" or FindLabel(kinds, kind), scoped)
-    RenderDropdown(frame.difficultyMenu, global and "Toutes" or self.DifficultyNames[difficulty] or "—",
+    RenderDropdown(frame.expansionMenu, global and L["All expansions"] or FindLabel(expansions, expansion), scoped)
+    RenderDropdown(frame.kindMenu, global and L["All types"] or FindLabel(kinds, kind), scoped)
+    RenderDropdown(frame.difficultyMenu, global and L["All difficulties"] or self.DifficultyNames[difficulty] or "—",
         not global and #frame.difficultyChoices > 0)
 
     if frame.instance then
@@ -810,8 +854,8 @@ function JD:RefreshMainFrame()
         frame.collectionRule:Hide()
         frame.empty:Hide()
         frame.back:Show()
-        frame.back:SetText(selection and "‹ Résultats" or "‹ " .. FindLabel(kinds, kind))
-        frame.instanceTitle:SetText(frame.instance.name)
+        frame.back:SetText("‹ " .. (selection and L["Results"] or FindLabel(kinds, kind)))
+        frame.instanceTitle:SetText(self:GetInstanceName(frame.instance))
         frame.instanceTitle:Show()
         frame.detail:Show()
         if not frame.tabs then
@@ -828,8 +872,8 @@ function JD:RefreshMainFrame()
         frame.instanceTitle:Hide()
         frame.searchBar:Show()
         local playerLevel = filters.atPlayerLevel and (frame.playerLevel or UnitLevel("player"))
-        frame.levelButton:SetText(playerLevel and playerLevel > 0 and ("À mon niveau · %d"):format(playerLevel)
-            or "À mon niveau")
+        frame.levelButton:SetText(playerLevel and playerLevel > 0 and L["At my level · %d"]:format(playerLevel)
+            or L["At my level"])
         Theme.SetButtonSelected(frame.levelButton, filters.atPlayerLevel)
         frame.collectionTitle:Show()
         frame.collectionRule:Show()
