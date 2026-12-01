@@ -6,7 +6,7 @@
 
 Dungeon Codex **1.2.0** est un guide en jeu multilingue pour les donjons et raids de **Classic**, **Burning Crusade** et **Wrath of the Lich King** présents dans le client **3.3.5a**. Cette version cible l’interface **30300** et fonctionne sans bibliothèque d’addon externe.
 
-La préversion **1.2.1-rc.2** est disponible pour qualification dans WoW. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.2.1-rc.2) · [Checklist de test](TESTING.md)
+La préversion **1.3.0-beta.1** est disponible pour qualification dans WoW. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.3.0-beta.1) · [Couverture du catalogue](DATA_COVERAGE.md) · [Checklist de test](TESTING.md)
 
 ## Installation
 

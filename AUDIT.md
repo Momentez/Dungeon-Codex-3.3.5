@@ -2,6 +2,20 @@
 
 L’audit initial porte sur le tag `v1.2.0`, commit `11d7cef89c4b69258928f30fbb71d61b6748f804`. L’archive publique a été téléchargée et comparée à une reconstruction du commit. Les essais de régression et de géométrie utilisent Lua 5.1 et des API WoW simulées. Les essais dans le client WoW 3.3.5a restent à faire. [Version auditée](https://github.com/Momentez/Journal-de-donjon-3.3.5/releases/tag/v1.2.0) · [Qualification en jeu](TESTING.md)
 
+## Suivi de la bêta 1.3.0-beta.1
+
+| Réf. | État | Périmètre et vérification restante |
+| --- | --- | --- |
+| D1 | Corrigé pour le Pic Rochenoire | Les deux ailes partagent la carte et les sauvegardes existantes. Les rencontres ajoutées ont leurs identifiants, leurs catégories et des descriptions sourcées. Le registre ne recense pas tous les événements, rares et invocations. Vérifier les séquences et crédits en jeu. |
+| D2 | Corrigé pour les variantes corroborées | Les liens et infobulles résolvent l’identifiant par carte et mode. Les combinaisons ambiguës restent au sort de référence. À comparer aux liens sur client 12340. [Analyse Wrath](docs/WrathSources.md) |
+| D3, D5, D6 | Restrictions et exemples corrigés | Restrictions par faction et par source, Sang des innocents à Scholomance, coffres confirmés et deux icônes de secours. Les tables conditionnelles et les modes événementiels restent partiels. [Provenance du butin](docs/LootSources.md) |
+| D4 | Repères et accès documentés | Portails secondaires de Gundrak et de Naxxramas. Approches et raccourcis du Cœur du Magma et du Repaire de l’Aile noire. Contrôler les étages, les portes et les quêtes conditionnant un accès sur le serveur de test. |
+| D7, D8 | Couverture enrichie | Relations de départ et de remise, chaînes documentées, montants de référence et repères qualifiés. Les conditions divergentes, quêtes saisonnières et récompenses à calcul dynamique restent à confronter au serveur. [Provenance des quêtes](docs/QuestSources.md) |
+| L1 à L7 | Couverture et repli suivis | Les nouvelles descriptions ont des textes d’origine et un repli anglais. Le rapport distingue la couverture, les labels sourcés et les textes demandant une relecture. [Couverture par langue](Locales/COVERAGE.md) |
+| A1 | Régressions du catalogue ajoutées | La CI valide la structure, les relations, les cycles, les modes et les cas corrigés, puis charge aussi le dossier extrait. Le workflow publie les tags bêta en préversion. |
+
+Les compteurs couvrent les 74 cartes et les neuf langues. La vérification en jeu, le profilage natif et la décision sur la licence générale du projet restent ouverts. [Comparaison détaillée](DATA_COVERAGE.md) · [Checklist client](TESTING.md)
+
 ## Suivi de la préversion 1.2.1-rc.1
 
 | Réf. | État | Vérification et limite |

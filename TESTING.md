@@ -1,10 +1,10 @@
-# Qualification de Dungeon Codex 1.2.1 dans WoW
+# Qualification de Dungeon Codex 1.3.0-beta.1 dans WoW
 
 Cette checklist vise le client **WoW 3.3.5a, build 12340**. Les tests Lua 5.1 de la préversion s’exécutent avec des API simulées. Les cases ci-dessous correspondent aux essais à réaliser dans le client et restent ouvertes. [Suivi de l’audit](AUDIT.md)
 
 ## Préparation
 
-- [ ] Télécharger `DungeonCodex.zip` depuis la préversion à qualifier et noter son tag. Extraire l’archive dans `Interface/AddOns/`. Vérifier `Interface/AddOns/DungeonCodex/DungeonCodex.toc` et l’entrée **Dungeon Codex** à la sélection du personnage. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.2.1-rc.2)
+- [ ] Télécharger `DungeonCodex.zip` depuis la préversion à qualifier et noter son tag. Extraire l’archive dans `Interface/AddOns/`. Vérifier `Interface/AddOns/DungeonCodex/DungeonCodex.toc` et l’entrée **Dungeon Codex** à la sélection du personnage. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.3.0-beta.1)
 - [ ] Noter le build du client, le serveur, la langue du client, la langue de l’addon, la résolution et l’échelle UI. Activer les erreurs Lua avec `/console scriptErrors 1`, puis faire `/reload`.
 - [ ] Tester sur une installation vierge et sur une copie de sauvegardes. Client fermé, conserver une copie des fichiers du compte et du personnage avant migration. [Instructions de migration](README.fr.md#mises-à-jour-et-migration)
 
@@ -31,6 +31,15 @@ Cette checklist vise le client **WoW 3.3.5a, build 12340**. Les tests Lua 5.1 de
 - [ ] Vérifier les seuils de réputation de `9637` et `6642` sous le minimum et au seuil requis. Vérifier une quête avec chaîne obligatoire, puis une chaîne à branches alternatives. Ouvrir les détails d’un prérequis et vérifier le donneur, les objectifs, le repère et les récompenses déjà décrits.
 - [ ] Accepter une quête, replier sa catégorie et accepter une autre quête visible. La quête repliée reste en cours tant que le journal permet de conserver cette observation. Tester ensuite l’abandon et la remise avec la catégorie ouverte et repliée.
 - [ ] Comparer les statuts sans réponse du serveur, après actualisation et avec un journal replié. « Inconnu », « À prendre », « Bloquée », « En cours », « À rendre » et « Terminée » correspondent aux signaux observés. Tester une correction manuelle, son retrait et `/reload` avec la même sauvegarde.
+
+## Données de la bêta
+
+- [ ] Ouvrir le Pic Rochenoire. Retrouver les deux ailes dans la même fiche et les découvertes de l’aile basse sauvées avant la mise à jour. Vaincre Rend et Gyth dans le scénario prévu. Relever lequel des acteurs produit le crédit de suivi. Tester une invocation de Valthalak et la présence des rares sur le serveur.
+- [ ] Vérifier les stratégies nouvellement renseignées et lire les infobulles pour Empaler (`28783` à 10, `56090` à 25), Infester (`70541` en 10 normal, `73781` en 25 héroïque), et les sorts des boss de l’Épreuve du champion en normal puis en héroïque. Comparer les liens copiés dans le chat. Consigner les variantes propres au serveur.
+- [ ] Comparer les sources de départ et de remise pour une quête PNJ, une quête lancée par un objet et une quête enchaînée. Ouvrir les prérequis jusqu’aux nouvelles fiches. Pour un point d’apparition de référence ou un repère approximatif, vérifier le libellé dans la fiche et dans l’infobulle sur la carte. Comparer argent, expérience, gains de réputation et récompenses à ceux du client en notant niveau, taux et bonus.
+- [ ] Vérifier le butin selon la faction dans les Salles Gelées, le Caveau d’Archavon et l’Épreuve du croisé. Tester le coffre final de l’Épreuve du champion, le coffre d’Algalon à 25 et les deux factions pour la bataille des canonnières à 10. Chercher le Sang des innocents sur les trois sources indiquées à Scholomance après la remise de `5384`. Observer aussi un personnage qui n’a pas rendu cette quête.
+- [ ] Ouvrir les deux repères de Gundrak et les quatre de Naxxramas. Vérifier les points d’approche pour le Cœur du Magma et le Repaire de l’Aile noire, et le comportement de la quête d’accès pour chaque raccourci. Contrôler le continent aux Ruines d’Ahn’Qiraj et l’étage du Fort Pourpre.
+- [ ] Relever le temps de chargement, la consommation mémoire à froid, puis l’évolution après les premières ouvertures d’Ulduar, des quêtes du Pic Rochenoire et de nombreuses fiches de quêtes. Répéter après un changement de langue et sur une session longue.
 
 ## Traductions, interface et commandes
 

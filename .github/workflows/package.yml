@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Existing version tag to release (for example v1.2.1-rc.1)
+        description: Existing version tag to release (for example v1.3.0-beta.1)
         required: true
         type: string
 
@@ -34,8 +34,8 @@ jobs:
           else
             exit 0
           fi
-          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?$ ]]; then
-            printf '%s\n' 'A release tag must have the form vX.Y.Z or vX.Y.Z-rc.N.' >&2
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-(beta|rc)\.[1-9][0-9]*)?$ ]]; then
+            printf '%s\n' 'A release tag must have the form vX.Y.Z, vX.Y.Z-beta.N or vX.Y.Z-rc.N.' >&2
             exit 1
           fi
           printf 'tag=%s\nref=refs/tags/%s\n' "$tag" "$tag" >> "$GITHUB_OUTPUT"
@@ -72,7 +72,13 @@ jobs:
         run: |
           lua5.1 tools/tests/instance_tracking.lua
           lua5.1 tools/tests/quest_status.lua
+          lua5.1 tools/tests/quest_reference.lua
           python3 tools/tests/translations.py
+          lua5.1 tools/tests/catalogue_data.lua
+          lua5.1 tools/tests/loot_data.lua
+          lua5.1 tools/tests/classic_catalogue.lua
+          lua5.1 tools/tests/tbc_encounters.lua
+          lua5.1 tools/tests/wotlk_catalogue.lua
 
       - name: Build the addon archive
         shell: bash
@@ -92,6 +98,7 @@ jobs:
           unzip -tq dist/DungeonCodex.zip
           unzip -q dist/DungeonCodex.zip -d "$install_dir"
           cd "$install_dir/DungeonCodex"
+          lua5.1 "$GITHUB_WORKSPACE/tools/tests/catalogue_data.lua"
           lua5.1 "$GITHUB_WORKSPACE/tools/locales/smoke_locale.lua"
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -123,7 +130,7 @@ jobs:
         run: |
           prerelease=false
           release_flags=()
-          if [[ "$RELEASE_TAG" == *-rc.* ]]; then
+          if [[ "$RELEASE_TAG" == *-beta.* || "$RELEASE_TAG" == *-rc.* ]]; then
             prerelease=true
             release_flags=(--prerelease --latest=false)
           fi

@@ -43,13 +43,18 @@ def rename(font, font_name):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--sources', type=Path, required=True, help='NotoSansSC.ttf, NotoSansTC.ttf, NotoSansKR.ttf')
+    parser.add_argument('--output', type=Path, default=ROOT / 'Assets' / 'Fonts')
     args = parser.parse_args()
-    output = ROOT / 'Assets' / 'Fonts'
+    output = args.output
     output.mkdir(parents=True, exist_ok=True)
     # Keep entered Latin, Cyrillic and Korean text as well as shipped game terms.
     glyphs = set(range(32, 0x530)) | set(range(0x1100, 0x1200)) | set(range(0x3130, 0x3190))
     glyphs.update(range(0xac00, 0xd7a4))
-    for path in (ROOT / 'Locales').rglob('*.lua'):
+    # Retain glyphs from the original release that later text changes no longer request.
+    glyphs.update(map(ord, '♥写寫拾'))
+    paths = [*(ROOT / 'Locales').rglob('*.lua'), *(ROOT / 'UI').glob('*.lua'),
+             ROOT / 'Database' / 'QuestReference.lua']
+    for path in paths:
         glyphs.update(map(ord, path.read_text(encoding='utf-8')))
     with tempfile.TemporaryDirectory() as work_path:
         work = Path(work_path)

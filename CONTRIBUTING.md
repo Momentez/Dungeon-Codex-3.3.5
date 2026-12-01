@@ -29,6 +29,8 @@ python3 tools/locales/generate_entity_locales.py --sources /path/to/azerothcore-
 
 The French text in `Database/` is the source for journal-authored tactics and quest summaries. To correct a translation, find the equivalent French key in the relevant language block of `Locales/Data/Narrative.lua`. Each row contains an exact French key, one tab, and the translated line. Keep the original meaning of mechanics, numbers, and quest steps, and check proper names against an ID-based source. These notes are community-written translations. [Coverage and translation provenance](Locales/COVERAGE.md)
 
+New catalogue tactics and reviewed translations can go in `Locales/Data/CatalogueText.lua`, keyed by the exact French source text. Keep English available for fallback. For game data changes, record the client or server source and what the source establishes, add a focused regression if needed, and refresh the generated inventory from the baseline named in the report. [Catalogue coverage](DATA_COVERAGE.md)
+
 ## Packaging and releases
 
 Run `python3 tools/package.py` with the Lua 5.1 compiler installed to validate the addon and build `dist/DungeonCodex.zip`. To publish a version, set the same version in `DungeonCodex.toc` and `Core.lua`, add its section to `CHANGELOG.md`, and push a matching `vX.Y.Z` tag. The workflow attaches the ZIP and extracts the notes for that version. Ordinary commits run validation. Maintainers can also run the workflow manually in **Actions** with an existing version tag. [Packaging workflow](.github/workflows/package.yml)
