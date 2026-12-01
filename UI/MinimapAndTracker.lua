@@ -293,7 +293,7 @@ function JD:RefreshTracker()
     rows[#rows + 1] = questHeading
     local completed = 0
     for _, quest in ipairs(quests) do
-        local state = self:GetQuestStatus(quest.id)
+        local state = self:GetQuestDisplayStatus(quest)
         local complete = state == "complete"
         if complete then
             completed = completed + 1

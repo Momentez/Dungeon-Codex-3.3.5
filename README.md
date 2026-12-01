@@ -4,6 +4,8 @@
 
 Dungeon Codex **1.2.0** is an in-game guide to **Classic**, **Burning Crusade**, and **Wrath of the Lich King** dungeons and raids available in World of Warcraft **3.3.5a**. The addon targets interface version **30300** and requires no external addon libraries.
 
+The **1.2.1-rc.1** prerelease is available for testing in WoW. [Prerelease](https://github.com/Momentez/Journal-de-donjon-3.3.5/releases/tag/v1.2.1-rc.1) · [Test checklist](TESTING.md)
+
 ## Installation
 
 1. Exit WoW completely and open the installation folder for the 3.3.5a client you play.

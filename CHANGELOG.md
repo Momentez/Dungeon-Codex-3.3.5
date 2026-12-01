@@ -1,5 +1,14 @@
 # Dungeon Codex · Journal des modifications
 
+## 1.2.1
+
+Préversion pour qualification dans WoW 3.3.5a. La release stable reste disponible via le lien de téléchargement habituel. [Checklist dans WoW](https://github.com/Momentez/Journal-de-donjon-3.3.5/blob/v1.2.1-rc.1/TESTING.md)
+
+- Suivi de progression par taille de raid et groupe de sauvegarde, avec prise en compte des modes dynamiques et des réinitialisations.
+- Statuts des quêtes répétables et restrictions connues mieux pris en compte. Les corrections manuelles par personnage sont conservées.
+- Corrections des descriptions de Nadox, Jaraxxus et d’autres passages signalés lors de la relecture des traductions.
+- Les tests Lua 5.1, de catalogue et de localisation bloquent la création de l’archive de publication en cas d’échec.
+
 ## 1.2.0
 
 - Le journal devient **Dungeon Codex**. L’archive `DungeonCodex.zip` contient le dossier `DungeonCodex/` et son manifeste `DungeonCodex.toc`. [Version publiée](https://github.com/Momentez/Journal-de-donjon-3.3.5/releases/latest/download/DungeonCodex.zip)

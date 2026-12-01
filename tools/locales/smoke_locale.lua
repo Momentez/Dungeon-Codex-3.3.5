@@ -89,6 +89,14 @@ function objects:GetFontString() return self.fontString end
 function objects:SetScale(scale) self.scale = scale end
 function objects:SetFrameLevel(level) self.frameLevel = level end
 function objects:GetFrameLevel() return self.frameLevel or 1 end
+function objects:SetScrollChild(child) self.scrollChild = child end
+function objects:GetVerticalScroll() return self.verticalScroll or 0 end
+function objects:GetVerticalScrollRange()
+    return self.scrollChild and math.max(0, self.scrollChild:GetHeight() - self:GetHeight()) or 0
+end
+function objects:SetVerticalScroll(offset)
+    self.verticalScroll = math.max(0, math.min(offset, self:GetVerticalScrollRange()))
+end
 function objects:SetScript(script, handler) self[script] = handler end
 function objects:GetScript(script) return self[script] end
 function objects:HookScript(script, handler)
@@ -114,11 +122,11 @@ function objects:UnregisterEvent(event) self.events[event] = nil end
 
 for method in ([[
     AddLine ClearFocus Disable Enable EnableKeyboard EnableMouse EnableMouseWheel
-    RegisterForClicks RegisterForDrag SetAutoFocus SetBackdrop SetBackdropBorderColor
+    RegisterForClicks RegisterForDrag SetAlpha SetAutoFocus SetBackdrop SetBackdropBorderColor
     SetBackdropColor SetChecked SetClampedToScreen SetFrameStrata SetHighlightTexture
     SetJustifyH SetJustifyV SetMovable SetNormalTexture SetPushedTexture SetDisabledTexture
-    SetScrollChild SetTexCoord SetTextColor SetTextInsets SetTexture SetThumbTexture
-    SetVertexColor SetVerticalScroll UpdateScrollChildRect
+    SetTexCoord SetTextColor SetTextInsets SetTexture SetThumbTexture
+    SetVertexColor UpdateScrollChildRect
 ]]):gmatch("%S+") do
     objects[method] = noop
 end
@@ -131,9 +139,13 @@ local function boot(clientLocale, account, character)
         COMBATLOG_OBJECT_AFFILIATION_MINE = 1, COMBATLOG_OBJECT_AFFILIATION_PARTY = 2,
         COMBATLOG_OBJECT_AFFILIATION_RAID = 4, bit = {bor = function() return 7 end},
         GetLocale = function() return clientLocale end,
+        GetTime = function() return 0 end,
         UnitFactionGroup = function() return "Alliance" end,
         UnitLevel = function() return 80 end,
         GetNumQuestLogEntries = function() return 0, 0 end,
+        GetItemInfo = noop,
+        GetSpellInfo = noop,
+        GetItemQualityColor = function() return 1, 1, 1 end,
         InCombatLockdown = function() return false end,
         IsInInstance = function() return false end,
         GetBindingKey = function(action)
@@ -231,7 +243,7 @@ local function boot(clientLocale, account, character)
         end
         error("Choix de langue absent : " .. value)
     end
-    return env, choose
+    return env, choose, fire
 end
 
 local function checkOptions(parent, locale)
@@ -301,9 +313,226 @@ local function runSlash(client, command, argument)
     error("Commande de journal absente " .. command)
 end
 
+local function positiveInteger(value)
+    return type(value) == "number" and value > 0 and value % 1 == 0
+end
+
+local function unique(set, value, context)
+    assert(value ~= nil and not set[value], ("%s · identifiant répété ou absent %s"):format(context, tostring(value)))
+    set[value] = true
+end
+
+local function checkPoint(point, context)
+    if not point then return end
+    assert(positiveInteger(point.areaID) or (positiveInteger(point.continent) and positiveInteger(point.zone)),
+        context .. " · référence de carte absente")
+    assert(type(point.x) == "number" and point.x >= 0 and point.x <= 1
+        and type(point.y) == "number" and point.y >= 0 and point.y <= 1, context .. " · coordonnées invalides")
+    assert(point.floor == nil or point.floor == 0 or positiveInteger(point.floor), context .. " · étage invalide")
+    checkPoint(point.fallback, context)
+end
+
+local function checkDifficulties(record, supported, context)
+    local seen = {}
+    for _, difficulty in ipairs(record.difficulties or {}) do
+        assert(supported[difficulty], context .. " · difficulté incompatible " .. difficulty)
+        unique(seen, difficulty, context)
+    end
+end
+
+local function checkLoot(loot, supported, context)
+    for _, item in ipairs(loot or {}) do
+        assert(positiveInteger(item.id) and type(item.name) == "string" and item.name ~= "", context .. " · objet incomplet")
+        assert(type(item.difficulties) == "table" and #item.difficulties > 0, context .. " · butin sans difficulté")
+        checkDifficulties(item, supported, context)
+        for _, role in ipairs(item.roles or {}) do
+            assert(role == "tank" or role == "heal" or role == "dps", context .. " · rôle invalide " .. role)
+        end
+    end
+end
+
+local function checkCatalogue(journal)
+    local ids, mapIDs, contexts = {}, {}, 0
+    for _, instance in ipairs(journal.Instances) do
+        local context = instance.id
+        unique(ids, context, "Catalogue")
+        assert(positiveInteger(instance.mapID), context .. " · ID de carte invalide")
+        unique(mapIDs, instance.mapID, context)
+        local allowed, supported = {}, {}
+        for _, difficulty in ipairs(journal.Difficulties[instance.kind]) do
+            allowed[difficulty] = true
+        end
+        checkDifficulties(instance, allowed, context)
+        assert(#instance.difficulties > 0 and #instance.bosses > 0, context .. " · catalogue incomplet")
+        for _, difficulty in ipairs(instance.difficulties) do
+            assert(journal.DifficultyNames[difficulty], context .. " · libellé de difficulté absent")
+            supported[difficulty] = true
+            contexts = contexts + 1
+        end
+        assert(instance.entrance, context .. " · entrée non renseignée")
+        checkPoint(instance.entrance, context)
+        for _, entrance in ipairs(instance.entrances or {}) do
+            checkPoint(entrance, context)
+        end
+        checkLoot(instance.loot, supported, context)
+
+        local bossIDs = {}
+        for _, boss in ipairs(instance.bosses) do
+            local bossContext = context .. " · " .. boss.name
+            assert(positiveInteger(boss.npcIDs[1]), bossContext .. " · ID de PNJ absent")
+            unique(bossIDs, boss.npcIDs[1], bossContext)
+            for _, npcID in ipairs(boss.npcIDs) do
+                assert(positiveInteger(npcID), bossContext .. " · ID de PNJ invalide")
+            end
+            checkDifficulties(boss, supported, bossContext)
+            for _, spell in ipairs(boss.spells or {}) do
+                assert(positiveInteger(spell.id), bossContext .. " · ID de sort invalide")
+                checkDifficulties(spell, supported, bossContext)
+            end
+            checkLoot(boss.loot, supported, bossContext)
+        end
+
+        local questIDs = {}
+        for _, quest in ipairs(instance.quests) do
+            assert(positiveInteger(quest.id), context .. " · ID de quête invalide")
+            unique(questIDs, quest.id, context)
+            checkPoint(quest.map, context)
+            checkDifficulties(quest, supported, context)
+        end
+    end
+    assert(#journal.Instances == 74 and contexts == 121, "Couverture du catalogue différente de 74 instances et 121 difficultés")
+end
+
+local function visibleRows(scroll, kind)
+    local count = 0
+    for _, row in ipairs(scroll.pool[kind] or {}) do
+        if row:IsShown() then
+            count = count + 1
+        end
+    end
+    return count
+end
+
+local function countDifficulty(journal, records, difficulty)
+    local count = 0
+    for _, record in ipairs(records or {}) do
+        if journal:MatchesDifficulty(record, difficulty) then
+            count = count + 1
+        end
+    end
+    return count
+end
+
+local function checkInstanceTabs(journal, view, instance, difficulty)
+    local context = ("%s · %s · %s"):format(journal:GetLocale(), instance.id, difficulty)
+    assert(view.instance == instance and view.difficulty == difficulty, context .. " · mauvaise instance ouverte")
+
+    view.tabButtons.boss:OnClick()
+    local boss = view.boss
+    assert(boss and journal:MatchesDifficulty(boss, difficulty), context .. " · boss sélectionné absent")
+    local overview = view.detail.pool.bossOverview[1]
+    assert(overview:IsShown() and overview.label:GetText() == journal:GetBossName(boss), context .. " · aperçu du boss")
+    assert(visibleRows(view.list, "list") == countDifficulty(journal, instance.bosses, difficulty),
+        context .. " · liste des boss")
+    assert(visibleRows(view.detail, "link") == countDifficulty(journal, boss.spells, difficulty),
+        context .. " · liste des sorts")
+
+    view.tabButtons.loot:OnClick()
+    assert(view.filterBar:IsShown(), context .. " · filtres de butin")
+    local wholeInstance, firstBoss = unpack(view.list.pool.list, 1, 2)
+    firstBoss:OnClick()
+    assert(view.lootBoss == firstBoss.value, context .. " · boss choisi pour le butin")
+    assert(visibleRows(view.detail, "link") == countDifficulty(journal, view.lootBoss.loot, difficulty),
+        context .. " · liste des objets")
+    wholeInstance:OnClick()
+    local allLoot = countDifficulty(journal, instance.loot, difficulty)
+    for _, encounter in ipairs(instance.bosses) do
+        if journal:MatchesDifficulty(encounter, difficulty) then
+            allLoot = allLoot + countDifficulty(journal, encounter.loot, difficulty)
+        end
+    end
+    assert(view.lootAll and visibleRows(view.detail, "link") == allLoot, context .. " · butin de toute l’instance")
+
+    view.tabButtons.quests:OnClick()
+    local quests = journal:GetQuests(instance, difficulty)
+    assert(visibleRows(view.list, "quest") == #quests, context .. " · liste des quêtes")
+    if quests[1] then
+        view.list.pool.quest[1]:OnClick()
+        local summary = view.detail.pool.questSummary[1]
+        assert(view.questID == quests[1].id and summary:IsShown(), context .. " · quête sélectionnée")
+        assert(summary.label:GetText() == journal:GetQuestName(quests[1]), context .. " · titre de la quête")
+    else
+        assert(view.detail.pool.text[1].label:GetText() == journal.L["No quests are listed for your faction and this difficulty."],
+            context .. " · liste des quêtes vide")
+    end
+
+    view.tabButtons.map:OnClick()
+    local entrances = instance.entrances and #instance.entrances > 1 and instance.entrances or {instance.entrance}
+    assert(visibleRows(view.detail, "entrance") == #entrances, context .. " · entrées")
+    for index, entrance in ipairs(entrances) do
+        local row = view.detail.pool.entrance[index]
+        assert(row.button.location == entrance and row.zoom.location == entrance, context .. " · cible de la carte")
+        assert(row.preview.mapCanvas:IsShown(), context .. " · aperçu de la carte")
+    end
+end
+
+local function checkAllInstances(journal, choose)
+    local frame = journal.mainFrame
+    frame.optionsButton:OnClick()
+    frame.searchInput:SetText("")
+    journal:SetOption("discovery", false)
+
+    local checked = 0
+    for _, instance in ipairs(journal.Instances) do
+        if frame.filters.expansion ~= instance.expansion then
+            choose(frame.expansionMenu, instance.expansion)
+        end
+        if frame.filters.kind ~= instance.kind then
+            choose(frame.kindMenu, instance.kind)
+        end
+        for _, difficulty in ipairs(instance.difficulties) do
+            if frame.filters.difficulty ~= difficulty then
+                choose(frame.difficultyMenu, difficulty)
+            end
+            local card = assert(findCard(frame, instance.id), ("%s · %s absent en %s"):format(
+                journal:GetLocale(), instance.id, difficulty))
+            assert(card.title:GetText() == journal:GetInstanceName(instance))
+            card.open:OnClick()
+            checkInstanceTabs(journal, frame.tabs, instance, difficulty)
+            frame.back:OnClick()
+            assert(frame.grid:IsShown() and not frame.detail:IsShown())
+            checked = checked + 1
+        end
+    end
+    return checked
+end
+
+local function checkSavedTrackerOverride()
+    local account = {options = {minimap = false, tracker = true}}
+    local character = {questStatusOverrides = {[373] = "locked"}}
+    local client, _, fire = boot("enUS", account, character)
+    local journal = client.DungeonCodex
+    client.IsInInstance = function() return true, "party" end
+    client.GetInstanceInfo = function() return "The Deadmines", "party", 1, "Normal", 5, 0, false, 36 end
+    fire("PLAYER_ENTERING_WORLD")
+
+    local tracker = client.DungeonCodexTracker
+    assert(tracker:IsShown(), "Traqueur absent dans les Mortemines")
+    local questName = journal:GetQuestName(373)
+    for _, row in ipairs(tracker.rows) do
+        if row:IsShown() and row.label:GetText() == questName then
+            assert(row.status:GetText() == "Locked", ("Traqueur · %s · état %s"):format(questName, row.status:GetText()))
+            return
+        end
+    end
+    error("Traqueur · quête 373 absente")
+end
+
+checkSavedTrackerOverride()
 local account, character = newSave()
 local client, choose = boot("frFR", account, character)
 local journal = client.DungeonCodex
+checkCatalogue(journal)
 assert(journal:GetLocale() == "frFR" and journal:GetLocaleSetting() == "auto")
 assert(journal:GetBindingKey() == "CTRL-K" and account.bindingInitialized)
 assert(client.bindingWrites == 0 and client.bindingSaves == 0)
@@ -350,9 +579,10 @@ local checks = {
     {"zhTW", "死亡礦坑", "死亡礦坑", "未寄出的信"},
     {"koKR", "죽음의　폐광", "죽음의 폐광"},
 }
+local contexts = 0
 for _, check in ipairs(checks) do
     local locale, query, title, quest = unpack(check)
-    client = boot(locale, newSave())
+    client, choose = boot(locale, newSave())
     journal = client.DungeonCodex
     assert(journal:GetLocale() == locale and journal:GetLocaleSetting() == "auto")
     runSlash(client, "/dc")
@@ -368,6 +598,11 @@ for _, check in ipairs(checks) do
     assert(frame:GetWidth() * frame.scale <= 800 and frame:GetHeight() * frame.scale <= 600)
     assert(#options.languageChoices == 10 and options.languageMenu:GetText() == journal.L["Use game language"])
     checkOptions(options, locale)
+    local checked = checkAllInstances(journal, choose)
+    assert(checked == 121, ("Couverture inattendue des difficultés en %s · %d"):format(locale, checked))
+    contexts = contexts + checked
 end
 
 print("9 langues : sélection, rechargement, sauvegardes, recherche et géométrie des options.")
+print(("Catalogue de 74 instances testé sur %d parcours instance/difficulté/langue et %d affichages d’onglets."):format(
+    contexts, contexts * 4))

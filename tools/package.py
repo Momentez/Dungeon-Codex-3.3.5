@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ADDON = "DungeonCodex"
 TOC = PurePosixPath(f"{ADDON}.toc")
 VERSION = r"[0-9]+\.[0-9]+\.[0-9]+"
+RELEASE_CANDIDATE = r"(?:-rc\.[1-9][0-9]*)?"
 ASSET_REFERENCE = re.compile(r'\bASSETS\s*\.\.\s*"((?:[^"\\]|\\.)+)"')
 DIRECT_ASSET = re.compile(r'Interface\\\\AddOns\\\\DungeonCodex\\\\(Assets\\\\(?:[^"\\]|\\.)+)')
 FONT_FILES = ("Assets/Fonts/JournalSans.ttf", "Assets/Fonts/JournalSansTC.ttf")
@@ -152,7 +153,7 @@ def main():
         if not (compiler.stdout + compiler.stderr).startswith("Lua 5.1"):
             raise ValueError("The addon must be validated with a Lua 5.1 compiler")
         version, files = manifest()
-        if args.tag and args.tag != f"v{version}":
+        if args.tag and not re.fullmatch(re.escape(f"v{version}") + RELEASE_CANDIDATE, args.tag):
             raise ValueError(f"Release tag {args.tag!r} does not match v{version} in {TOC}")
         notes = release_notes(version)
         check_local_links()

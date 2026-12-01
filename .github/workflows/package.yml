@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Existing version tag to release (for example v1.2.0)
+        description: Existing version tag to release (for example v1.2.1-rc.1)
         required: true
         type: string
 
@@ -34,8 +34,8 @@ jobs:
           else
             exit 0
           fi
-          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-            printf '%s\n' 'A release tag must have the form vX.Y.Z.' >&2
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?$ ]]; then
+            printf '%s\n' 'A release tag must have the form vX.Y.Z or vX.Y.Z-rc.N.' >&2
             exit 1
           fi
           printf 'tag=%s\nref=refs/tags/%s\n' "$tag" "$tag" >> "$GITHUB_OUTPUT"
@@ -68,6 +68,12 @@ jobs:
           python3 tools/locales/check.py
           lua5.1 tools/locales/smoke_locale.lua
 
+      - name: Run mandatory regressions
+        run: |
+          lua5.1 tools/tests/instance_tracking.lua
+          lua5.1 tools/tests/quest_status.lua
+          python3 tools/tests/translations.py
+
       - name: Build the addon archive
         shell: bash
         env:
@@ -78,6 +84,15 @@ jobs:
             args+=(--tag "$RELEASE_TAG" --release-notes dist/release-notes.md)
           fi
           python3 tools/package.py "${args[@]}"
+
+      - name: Verify the extracted install archive
+        shell: bash
+        run: |
+          install_dir="$(mktemp -d)"
+          unzip -tq dist/DungeonCodex.zip
+          unzip -q dist/DungeonCodex.zip -d "$install_dir"
+          cd "$install_dir/DungeonCodex"
+          lua5.1 "$GITHUB_WORKSPACE/tools/locales/smoke_locale.lua"
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
@@ -106,7 +121,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ needs.build.outputs.tag }}
         run: |
-          if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets > "$RUNNER_TEMP/release.json"; then
+          prerelease=false
+          release_flags=()
+          if [[ "$RELEASE_TAG" == *-rc.* ]]; then
+            prerelease=true
+            release_flags=(--prerelease --latest=false)
+          fi
+          if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets,isPrerelease > "$RUNNER_TEMP/release.json"; then
+            if ! jq -e --argjson expected "$prerelease" '.isPrerelease == $expected' "$RUNNER_TEMP/release.json" >/dev/null; then
+              printf '%s\n' "The existing release type does not match $RELEASE_TAG." >&2
+              exit 1
+            fi
             if jq -e '.assets | any(.name == "DungeonCodex.zip")' "$RUNNER_TEMP/release.json" > /dev/null; then
               existing="$RUNNER_TEMP/dungeoncodex-release"
               mkdir -p "$existing"
@@ -120,5 +145,5 @@ jobs:
             fi
           else
             gh release create "$RELEASE_TAG" dist/DungeonCodex.zip --repo "$GITHUB_REPOSITORY" \
-              --verify-tag --title "Dungeon Codex $RELEASE_TAG" --notes-file dist/release-notes.md
+              --verify-tag --title "Dungeon Codex $RELEASE_TAG" --notes-file dist/release-notes.md "${release_flags[@]}"
           fi

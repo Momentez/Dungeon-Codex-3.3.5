@@ -90,7 +90,7 @@ local strings = {
 90 pa · Réputation	90 silver · Reputation
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	Shoot orbs to create permanent gel. Place the searchers on them to prevent their burial.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	Kill 12 worshippers or berserkers trolls near the fountains of souls.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Take care of the target before the raid gets hit.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Absorbs a set amount of healing. Heal the target enough to clear the effect before the raid takes damage.
 Absorbe une partie des dégâts avec un bouclier.	Absorbs some of the damage with a shield.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	Accompany Brann to Peter's rooms and defend him during exploration. Then defeat Sjonnir.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	Accompany the treacherous defias to the shelter of the brotherhood.
@@ -313,7 +313,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	Increases the pace 
 Augmente la puissance d’attaque de ses alliés proches.	Increases the attack power of his close allies.
 Augmente les dégâts de feu subis.	Increases fire damage.
 Augmente les dégâts du veilleur avec le temps.	Increase the speed watch's damage over time.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Increase the magic damage of Jaraxxus.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Increases Jaraxxus's magic damage. Remove the effect from him.
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	Increase the magic damage received. Interrupt the line of sight behind a tomb.
 Augmente les dégâts physiques subis.	Increases physical damage.
 Augmente les dégâts subis par la cible.	Increases the damage to the target.
@@ -450,7 +450,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	This rare singer can appear in the streets. The tank can shelter shots to force him to get closer.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	This warlord is strengthening his troops, eliminating his guards to reduce pressure on the tank.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	This plague dog is trying to devour the zombies who invade the room.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	This colossus of stone throws the tank and creates small elemental elements.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	This stone colossus knocks the tank back and summons small elementals. Keep it away from the edges.
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	This colossus tests the flow of care on tanks.
 Ce commandant crée des copies qui demandent un tank dédié.	This commander creates copies that require a dedicated tank.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	This crociliscan hides in the waters of the lower Maraudon. Get involved from a stable location and keep the tank healthy.
@@ -485,9 +485,9 @@ Ce géant des champignons est accessible dans la version héroïque.	This giant 
 Ce géant des marais combine crachats d’acide et poison de groupe.	This marsh giant combines acid spitting and group poison.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	This giant makes rows of crystals pop up and sends back magic.
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	This giant keeps the throne room. Get away from the flame jets that cross the hall.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	This arrakoa spell caster calls for four elementarys from different schools.
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	This arakkoa caster summons four elementals from different schools of magic.
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	This spell caster is linked to a warrior quest. Protect the group from its lightning traits.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	This spell caster can turn a member of the group against his allies.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	This caster can turn a party member against their allies. Interrupt the Mind Control cast.
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	This bad presage inflicts shadow damage after a delay. Dissipate it before it is triggered.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	This forge master shapes new golems during the confrontation.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	This defias minor rarely appears in the passage between the first room and the sawmill.
@@ -868,7 +868,7 @@ Donjon d’Utgarde	Donjon d'Utgarde
 Donna Brascoe	Donna Brascoe
 Dorn Traqueur-des-plaines	Dorn Plain Trapper
 Dragon féerique déviant	Fairy dragon deviant
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Draine from the living points to treat Mar.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Drains health to heal Mar'li. Interrupt the channel.
 Draine des points de vie pour soigner Tenris.	Draining life points to treat Tenris.
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	Draine part of the current life points of the raid and cares for Anub'arak.
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	Drain Moam's mana to prevent its eruption. When it freezes, neutralize the mana demons and regain control before it wakes up.
@@ -989,7 +989,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	In heroic style, save Captain Boneshatter in the broken Halls before his execution.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	In heroics, pass on the plague before its damage becomes too high.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	In heroically, move away from anomalies during the plan change and reform the group after their explosion.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	In immersion, gather and control the Fire Sons.
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	While the boss is submerged, gather and control the Sons of Flame. Get back into position before the boss resurfaces.
 En lynx, Zul’jin charge puis frappe rapidement une cible.	In lynx, Zul的jin loads and then quickly hits a target.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	In bears, progressive paralysis stunned its target if it persists.
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	In the final phase, divide the players between the two kingdoms and adjust the damage to balance the corporateity.
@@ -1298,7 +1298,7 @@ Frappe et étourdit les personnages proches.	Hit and stun close characters.
 Frappe la cible avec un éclair.	Hit the target with a flash.
 Frappe la cible et les personnages proches.	Hit the target and close characters.
 Frappe la cible et ses alliés les plus proches.	Hit the target and his closest allies.
-Frappe la cible principale et réduit ses chances d’esquive.	Hits the main target and reduces its chances.
+Frappe la cible principale et réduit ses chances d’esquive.	Strikes the main target and reduces its chance to dodge.
 Frappe le tank et laisse un effet de Nature à dissiper.	Hit the tank and leave a Nature effect to dissipate.
 Frappe les personnages devant elle.	Hit the characters in front of her.
 Frappe les personnages pris dans sa série d’attaques.	Hit the characters caught in his series of attacks.
@@ -1434,7 +1434,7 @@ Grande veuve Faerlina	Big widow Faerlina
 Grande-mère Geyah	Grandma Geyah
 Grandpère Aldrimus	Grandpa Aldrimus
 Grark Lorkrub	Grark Lorkrub
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar and his dogs patrol near the jails.
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar and his dogs patrol near the jails. Fight away from any occupied cells.
 Gregan Gerbebière	Gregan Gerbebière
 Gretchen Pfutincelle	Gretchen Pfutincelle
 Gretta la Médiatrice	Gretta the Ombudsperson
@@ -1594,7 +1594,7 @@ Inflige des dégâts de feu dans une zone au sol.	Fire damage is done in a groun
 Inflige des dégâts d’ombre sur la durée.	Inflicted damage over time.
 Inflige des dégâts d’ombre.	Damages shadow.
 Inflige des dégâts et réduit au silence les personnages proches.	Infuses damage and silences close characters.
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Dissipation triggers immediate damage.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Deals periodic damage. Dispelling it triggers immediate damage.
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	Infuses increasing sacred damage to near targets achieved successively.
 Inflige instantanément des dégâts de Nature.	Instantly inflicts damage to Nature.
 Inflige un coup de mêlée puissant.	Puts a powerful mingle in it.
@@ -1622,13 +1622,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	Interrupt the flames and spread the marked player. The spell casters can enjoy areas left by Shadow projectiles.
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	Stop Julianne's care. Dissipate the effects that reinforce opponents when your group has the opportunity.
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	Interrupt eye care and separate counselors. Keep the murre fighters away from Maulgar's whirlwind.
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Stop care, direct controls to opponents you don't attack and eliminate the five enemies to win.
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Interrupt the targeted frost traits. At the end of the fight, tanks also take the nerubian guards.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Interrupt the healing spells, use crowd control on enemies you aren't attacking, and defeat all five to win.
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Interrupt the single-target Frostbolts. Late in the fight, tanks also pick up the nerubian guardians.
 Interrompez sa boule de feu.	Stop his fireball.
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	Interrupt his metamorphosis if possible. His time of incantation decreases as his life declines.
 Interrompez sa régénération.	Stop her regeneration.
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	Interrupt his direct care and dissipate his regeneration if you can. Stay within your carer's reach during the effects of corruption.
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	When his shield appears, remove the memory before you resume your attacks on Paletress.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Interrupt Paletress's heals. When her shield appears, defeat the Memory before attacking her again.
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	Interrupt his direct spells and get out of the blizzard. Get away from the center when Aran attracts the raid.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	Interrupt its spells and eliminate each elemental wave before triggering another.
 Interrompt les joueurs pris en train d'incanter.	Stop the players caught incanting.
@@ -1649,7 +1649,7 @@ Invoque un serpent parasite.	Summon a parasitic snake.
 Invoque un totem qui contrôle un membre du raid.	Invoke a totem that controls a member of the raid.
 Invoque un totem qui soigne Jin’do.	Summons a totem that cures Jinsdo.
 Invoque un élémentaire.	Summon an element.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Hit her before she touches the ground.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Summons a Kinetic Bomb. Hit it before it reaches the floor.
 Invoque une illusion cauchemardesque.	Summons a nightmare illusion.
 Invoque une sentinelle qui attaque le groupe.	Summons a sentry who attacks the group.
 Invoque une sphère éthérienne.	Summons an etheric sphere.
@@ -2014,7 +2014,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	The leader of the Crusade begins under his human appearance. When he reveals his demon form, watch for fears, sleep and control.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	The leader of the Legion appears from the Sun Well and invokes reflections of the players.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	The leader of the defias revolt is buried in the prison cells. Keep the healers out of reach of his grenades.
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	The leader of the troggs weakens the group and strengthens its allies.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	The trogg leader weakens the party and strengthens his allies. Spread out and destroy his totem.
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	The defias chief waits near the top of the ship. Watch for reinforcements he calls during the fight.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	The Naga leader fights with three guards whose powers he recovers when they die.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	The chief vrykul resumed the fight as a dead-living man after his first fall.
@@ -2058,7 +2058,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	The last d
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	The last released prisoner creates illusions and dominates the minds of his opponents.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	The director appears after the defeat of the six guards. If a gate isolate you, remove the skeletons from the room to return to the group.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	The doctor accumulates bleeding on his target and accelerates his attacks at the end of combat.
-Le doyen nérubien est protégé par des créatures de sa couvée.	The Negro dean is protected by creatures from his brood.
+Le doyen nérubien est protégé par des créatures de sa couvée.	Elder Nadox is protected by creatures from his brood.
 Le draconide projette sa cible.	The draconian is projecting his target.
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	The dragonkin at the twelfth rift stacks a wound that reduces healing received.
 Le dragon accélère le temps et frappe plusieurs cibles.	The dragon accelerates time and strikes several targets.
@@ -2160,8 +2160,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	The cloud deals damage 
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	The cloud regularly deals damage to Nature around Glouton.
 Le nuage suit le boss. Restez hors de sa portée.	The cloud follows the boss, stay out of his reach.
 Le nécromancien anime les morts du quartier de la Peste.	The necromancer animates the dead in the Peste district.
-Le nérubien ouvre le quartier des Arachnides.	The Negro opens the Arachnides district.
-Le nérubien relève un scarabée mort-vivant.	The nerubian picks up a dead-living beetle.
+Le nérubien ouvre le quartier des Arachnides.	Anub'Rekhan is the first boss of the Arachnid Quarter.
+Le nérubien relève un scarabée mort-vivant.	The nerubian raises an undead scarab.
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	The transformed character goes along the edges of the scene without cutting in front of the wolf. The others step away from the route and the tank stands ready to take over the boss.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	The phoenix flies from platform to platform, then reborn in the center of the room.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	The trap explodes under a player. Get away from the sand zone.
@@ -2325,7 +2325,7 @@ Les Salles brisées	The Broken Halls
 Les Sept	The Seven
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	The actions of the cursed target cost him additional resources.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	Fire rings explode if someone crosses the edge.
-Les anomalies explosent après un délai. Éloignez-vous.	Anomalies explode after a delay.
+Les anomalies explosent après un délai. Éloignez-vous.	The anomalies explode after a delay. Move away from them.
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	Attackers in Zuramat accumulate a vulnerability to shadow.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	Pimgib's fire attacks make their targets more vulnerable to fire.
 Les attaques provoquent des blessures perçantes.	Attacks cause piercing wounds.
@@ -2570,7 +2570,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	Hold the kinetic bombs in the air. Space before a reinforced vortex and reduce the power of the reinforced fire projectile by passing near its trajectory.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	Hold the skeletons near the tank and break the graves to free the captive players.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	Keep tanks at the top of the threat and high standard of living to take in hate strikes.
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Keep a second tank in contact, in the second position of threat.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Keep a second tank in melee range, second on threat. Move out of areas with falling rocks.
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	Malacrass borrows the powers of the target player class.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	Malacrass is accompanied by four auxiliaries and borrows the powers of the classes that confront him.
 Maleki draine la vie d’un joueur au profit de la sienne.	Maleki drains a player's life for the benefit of his own.
@@ -3216,8 +3216,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	Return "Zul'jin Blood" to Budd 
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	Put "Cenarian Crecerelle Sifflet" back to Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	Put "Arthorn's Crecerelle Sifflet" back to Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	Put back "Arthorn's Crecerelle Sifflet" to Crécerelle d'Arthorn.
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Reissue "Rememberment Linked" to Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	Put "Remember" to Magistrate Marduke.
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Deliver the Soulbound Keepsake to Leonid Barthalomew the Revered.
+Remettre « Souvenir lié » à Magistrat Marduke.	Deliver the Soulbound Keepsake to Magistrate Marduke.
 Remettre « Sphère verdoyante » à A’dal.	Put "Green Sphere" back in A的dal.
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	Remit "Ethereum Keyboard - Alpha".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	Put "Dark beer toneau" back in Ipfelkofer Baril-de-fer.
@@ -4075,7 +4075,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	Under ground: Fight reinforcements and exit areas where the spikes arise.
 Spectral Chalice	Spectral Chalice
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	Skeleton: Control the invoked gules and move away from those that will explode.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgis and his dog keep the safes.
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgiss and his dog guard the vaults. Keep casters out of range of his Frost Nova.
 Stilgiss immobilise les personnages proches.	Stilgiss immobilizes close characters.
 Stratholme	Stratholm
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	Follow the diablotin and clean the way between its stops. Once forced, it attacks you with other diablotins.
@@ -4169,7 +4169,7 @@ Tragi’rel appelle des marcheurs du Vide.	Tragi-rel is calling for walkers from
 Tragi’rel projette une volée de traits d’ombre.	Tragisrel throws a flight of shadow lines.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	Shadow's feature used when joining the fight.
 Trait de givre puissant à interrompre.	Powerful frost stroke to interrupt.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Treat the healers and elites according to the active shield. Control by metamorphosis ceases to work when there are four servants left.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Handle the healers and elites according to the active shield. Polymorph stops working when four minions remain.
 Tran'rek	Tran'rek
 Tranchefouet	Fault
 Tranchegriffe le Boucher	Tranchegriffe the Boucher
@@ -4363,7 +4363,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	A fung
 Un silence empêche d’incanter.	Silence prevents tinkering.
 Un slam projette les joueurs proches.	A slam projects close players.
 Un soin important à interrompre dès le début de l’incantation.	An important care to stop from the beginning of incantation.
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	A care bounces from one enemy to the other.
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	A healing spell jumps from one enemy to another. Interrupt it.
 Un sort de soins que le groupe peut interrompre.	A sort of care that the group can interrupt.
 Un souffle de feu désoriente les joueurs devant elle.	A blast of fire disorients the players in front of her.
 Un souffle de feu frappe devant Fras.	A blast of fire strikes before Fras.
@@ -4428,7 +4428,7 @@ Une berceuse met temporairement ses victimes hors de combat.	A lullaby temporari
 Une bombe de feu éclate près d’un joueur.	A firebomb bursts near a player.
 Une bombe fumigène perturbe les cibles proches.	A smoke bomb disrupts close targets.
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	A bomb leaves fire on the ground. Leave the area immediately after impact.
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	A bomb placed on a player then deals damage around it.
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	A bomb placed on a player later damages anyone nearby. Spread out.
 Une bombe étourdit les cibles touchées.	A bomb stunned the targets affected.
 Une bombe étourdit les personnages proches.	A bomb stunned close characters.
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	A fireball targets a player and ignites the ground at its point of impact.
@@ -4488,7 +4488,7 @@ Une maladie inflige des dégâts répétés à sa cible.	A disease inflicts repe
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	A communicable disease hurts its target and increases the damage it receives.
 Une malédiction affaiblit les attaques physiques.	A curse weakens physical attacks.
 Une malédiction affaiblit sa cible.	A curse weakens his target.
-Une malédiction diminue les chances de toucher. Dissipez-la.	A curse reduces the chance of touching.
+Une malédiction diminue les chances de toucher. Dissipez-la.	A curse reduces the chance to hit. Remove it.
 Une malédiction gêne les joueurs affectés.	A curse bothers affected players.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	A curse inflicts periodic shadow damage. Dispose of it.
 Une malédiction inflige des dégâts périodiques à sa cible.	A curse inflicts periodic damage on its target.
@@ -4863,7 +4863,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	Get away from players close to Grancrochet before his disease attack and prepare for the player immobilized by the chains.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	Step away from the crystal lines and suspend your offensive spells during removal.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	Get away from the wells. Treat players whose maximum health is lowered and anticipate damage from shared suffering dissipation.
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	If Drakos attracts the group, move over right away.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Stay away from the spheres. If Drakos pulls the group in, move back into position immediately.
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	Move away from the areas covered by court mechanisms until the decryption is complete.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	Step aside in normal time to limit static damage. When a player is raised in the centre of the storm, join shelter under him.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	Step aside from the eye so that its radius does not bounce. Turn around it during the black look. Facing the body, kill the outer tentacles and destroy the two tentacles of flesh in the stomach to expose C的Thun.
@@ -4884,7 +4884,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	Eliminate Grethok to reach the orb. During the destruction of eggs, tell the draconians and protect the player who holds the orb.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	Eliminate each spectrum before the next one arrives and intercept the walkers of the Empty in the last fight.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	First eliminate the ritualists. Orient acid away from the group and choose a position where fear will not attract reinforcements.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Eliminate the flamboyant skeletons and suppressors as a matter of priority.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Kill Blazing Skeletons and Suppressers first. Split the incoming enemies between the tanks.
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	Eliminate the Royal Guard whenever it can be controlled. Step away from the whirlwinds, then return targets to the tank after threat changes.
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	Eliminate the followers in front of him. In combat, leave the dark cracks as soon as they open.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	Eliminate the canalists and discontinue their care before Magtheridon's release.
@@ -5025,7 +5025,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 90 pa · Réputation	90 Silber · Ruf
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	Schießen Sie auf Kugeln, um dauerhaftes Gel zu erzeugen. Legen Sie die Suchenden darauf, um ihre Beerdigung zu verhindern.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	Töte 12 Gläubige oder Berserker-Trolle in der Nähe der Brunnen der Seelen.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Kümmere dich um das Ziel, bevor der Überfall getroffen wird.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Absorbiert eine bestimmte Menge Heilung. Heilt das Ziel, bis der Effekt verschwindet, bevor die Schlachtgruppe Schaden erleidet.
 Absorbe une partie des dégâts avec un bouclier.	Nimmt einen Teil des Schadens mit einem Schild auf.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	Begleite Brann in Peters Zimmer und verteidige ihn während der Erkundung.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	Begleitet die verräterischen Defias zum Schutz der Bruderschaft.
@@ -5248,7 +5248,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	Erhöht das Tempo u
 Augmente la puissance d’attaque de ses alliés proches.	Erhöht die Angriffskraft seiner engen Verbündeten.
 Augmente les dégâts de feu subis.	Erhöht Brandschäden.
 Augmente les dégâts du veilleur avec le temps.	Erhöhen Sie den Schaden der Speed Watch im Laufe der Zeit.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Erhöhen Sie den magischen Schaden von Jaraxxus.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Erhöht Jaraxxus' Magieschaden. Entfernt den Effekt von ihm.
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	Vergrößern Sie den erhaltenen magischen Schaden. Unterbrechen Sie die Sichtlinie hinter einem Grab.
 Augmente les dégâts physiques subis.	Erhöht den physischen Schaden.
 Augmente les dégâts subis par la cible.	Erhöht den Schaden für das Ziel.
@@ -5385,7 +5385,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	Dieser seltene Sänger kann auf der Straße erscheinen. Der Panzer kann Schüsse schützen, um ihn zu zwingen näher zu kommen.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	Dieser Warlord verstärkt seine Truppen und eliminiert seine Wachen, um den Druck auf den Panzer zu reduzieren.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	Dieser Pesthund versucht, die Zombies zu verschlingen, die in den Raum eindringen.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Dieser Koloss aus Stein wirft den Tank und schafft kleine elementare Elemente.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Dieser Steinkoloss stößt den Tank zurück und beschwört kleine Elementare. Haltet ihn vom Rand fern.
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	Dieser Koloss testet den Versorgungsfluss an Tanks.
 Ce commandant crée des copies qui demandent un tank dédié.	Dieser Kommandant erstellt Kopien, die einen dedizierten Panzer erfordern.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	Diese Krokoviskanerin versteckt sich in den Gewässern des unteren Maraudon. Beteiligen Sie sich von einem stabilen Ort aus und halten Sie den Tank gesund.
@@ -5420,9 +5420,9 @@ Ce géant des champignons est accessible dans la version héroïque.	Dieser Ries
 Ce géant des marais combine crachats d’acide et poison de groupe.	Dieser Sumpfriese kombiniert Säurespucken und Gruppengift.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	Dieser Riese lässt Kristallreihen auftauchen und sendet Magie zurück.
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	Dieser Riese hält den Thronsaal. Weg von den Flammenstrahlen, die den Saal durchqueren.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Dieser Arrakoa-Zauberwirker fordert vier Grundschulen aus verschiedenen Schulen.
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Dieser Arakkoa-Zauberwirker beschwört vier Elementare unterschiedlicher Magieschulen.
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	Dieser Zauberwirker ist mit einer Krieger-Quest verbunden. Schützen Sie die Gruppe vor ihren blitzartigen Eigenschaften.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Dieser Zauberkundige kann ein Mitglied der Gruppe gegen seine Verbündeten wenden.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Dieser Zauberwirker kann ein Gruppenmitglied gegen seine Verbündeten wenden. Unterbrecht seine Gedankenkontrolle.
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	Diese schlechte Voraussage verursacht nach einer Verzögerung einen Schattenschaden, der abgenutzt wird, bevor er ausgelöst wird.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	Dieser Schmiedemeister formt neue Golems während der Konfrontation.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	Diese kleinen Defias erscheinen selten in der Passage zwischen dem ersten Raum und dem Sägewerk.
@@ -5803,7 +5803,7 @@ Donjon d’Utgarde	Donjon d'Utgarde
 Donna Brascoe	Donna Brascoe
 Dorn Traqueur-des-plaines	Dorn Plain Trapper
 Dragon féerique déviant	Feendrachen abweichend
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Draine von den lebenden Punkten zu behandeln Mar.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Entzieht Lebenspunkte, um Mar'li zu heilen. Unterbrecht den kanalisierten Zauber.
 Draine des points de vie pour soigner Tenris.	Draining Leben Punkte Tenris zu behandeln.
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	Entwässern Sie einen Teil der aktuellen Lebenspunkte des Überfalls und kümmert sich um Anub'arak.
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	Wenn es gefriert, neutralisiere die Mana-Dämonen und gewinne wieder die Kontrolle, bevor es aufwacht.
@@ -5924,7 +5924,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	In heroischem Stil, retten Captain Boneshatter in den zerbrochenen Hallen vor seiner Hinrichtung.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	In Heldentaten, pass auf die Pest, bevor ihr Schaden zu hoch wird.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	In heroisch, weg von Anomalien während der Planänderung und reformieren Sie die Gruppe nach ihrer Explosion.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	Im Eintauchen, sammeln und kontrollieren die Feuersöhne.
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	Sammelt und kontrolliert die Söhne der Flamme, während der Boss abgetaucht ist. Geht wieder auf eure Positionen, bevor er auftaucht.
 En lynx, Zul’jin charge puis frappe rapidement une cible.	Im Luchs lädt Zuluousjin und trifft dann schnell ein Ziel.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	Bei Bären betäubte die fortschreitende Lähmung ihr Ziel, wenn sie anhält.
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	In der letzten Phase teilen Sie die Spieler zwischen den beiden Königreichen und passen Sie den Schaden an, um die Corporateity auszugleichen.
@@ -6233,7 +6233,7 @@ Frappe et étourdit les personnages proches.	Schlagen und betäuben sie charakte
 Frappe la cible avec un éclair.	Schlagen Sie das Ziel mit einem Blitz.
 Frappe la cible et les personnages proches.	Schlagen Sie das Ziel und schließen Sie die Charaktere.
 Frappe la cible et ses alliés les plus proches.	Schlagen Sie das Ziel und seine engsten Verbündeten.
-Frappe la cible principale et réduit ses chances d’esquive.	Erreicht das Hauptziel und reduziert seine Chancen.
+Frappe la cible principale et réduit ses chances d’esquive.	Trifft das Hauptziel und senkt dessen Ausweichchance.
 Frappe le tank et laisse un effet de Nature à dissiper.	Schlagen Sie den Tank und lassen Sie einen Nature-Effekt abfließen.
 Frappe les personnages devant elle.	Schlagen Sie die Charaktere vor ihr.
 Frappe les personnages pris dans sa série d’attaques.	Schlagen Sie die Charaktere in seiner Serie von Angriffen gefangen.
@@ -6369,7 +6369,7 @@ Grande veuve Faerlina	Große Witwe Faerlina
 Grande-mère Geyah	Oma Geyah
 Grandpère Aldrimus	Großvater Aldrimus
 Grark Lorkrub	Gräser Lorkrub
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar und seine Hunde patrouillieren in der Nähe der Gefängnisse.
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar und seine Hunde patrouillieren bei den Gefängniszellen. Kämpft abseits der noch belegten Zellen.
 Gregan Gerbebière	Gregan Gerbebière
 Gretchen Pfutincelle	Gretchen Pfutincelle
 Gretta la Médiatrice	Gretta die Ombudsperson
@@ -6529,7 +6529,7 @@ Inflige des dégâts de feu dans une zone au sol.	Brandschaden wird in einem Bod
 Inflige des dégâts d’ombre sur la durée.	Verursachter Schaden im Laufe der Zeit.
 Inflige des dégâts d’ombre.	Schäden Schatten.
 Inflige des dégâts et réduit au silence les personnages proches.	Verursacht Schaden und bringt enge Charaktere zum Schweigen.
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Dissipation löst sofortigen Schaden aus.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Verursacht regelmäßigen Schaden. Beim Bann erleidet das Ziel sofort Schaden.
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	Erhöht den heiligen Schaden für nahe Ziele, die sukzessive erreicht werden.
 Inflige instantanément des dégâts de Nature.	Er fügt der Natur sofort Schaden zu.
 Inflige un coup de mêlée puissant.	Es bringt eine mächtige Vermischung hinein.
@@ -6557,13 +6557,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	Unterbrechen Sie die Flammen und verbreiten Sie den markierten Spieler. Die Zauberwirker können Bereiche genießen, die von Schattenprojektilen hinterlassen wurden.
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	Stoppt Juliannes Fürsorge. Diszipiert die Effekte, die Gegner verstärken, wenn eure Gruppe die Gelegenheit dazu hat.
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	Unterbrechen Sie die Augenpflege und separate Berater. Halten Sie die Murrenkämpfer von Maulgars Wirbelwind fern.
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Stoppen Sie die Pflege, direkte Kontrollen an Gegner, die Sie nicht angreifen und beseitigen Sie die fünf Feinde zu gewinnen.
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Unterbrechen Sie die gezielten Frostmerkmale. Am Ende des Kampfes nehmen Panzer auch die nerubischen Wachen ein.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Unterbrecht die Heilzauber, haltet Gegner, die ihr gerade nicht angreift, unter Kontrolle und besiegt alle fünf.
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Unterbrecht die Frostblitze auf Einzelziele. Gegen Ende des Kampfes übernehmen die Tanks auch die Neruberwächter.
 Interrompez sa boule de feu.	Stoppen Sie Ihren Feuerball.
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	Unterbrechen Sie seine Metamorphose, wenn möglich. Seine Beschwörungszeit nimmt ab, während sein Leben abnimmt.
 Interrompez sa régénération.	Stoppen Sie Ihre Regeneration.
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	Unterbrechen Sie seine direkte Betreuung und zerstreuen Sie seine Regeneration, wenn Sie können. Bleiben Sie in der Reichweite Ihres Betreuers während der Auswirkungen von Korruption.
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Wenn sein Schild erscheint, entfernen Sie die Erinnerung, bevor Sie Ihre Angriffe auf Paletress wieder aufnehmen.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Unterbrecht Blondlockes Heilzauber. Wenn ihr Schild erscheint, besiegt die Erinnerung, bevor ihr sie wieder angreift.
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	Unterbrechen Sie seine direkten Zaubersprüche und steigen Sie aus dem Schneesturm heraus, verlassen Sie das Zentrum, als Aran den Überfall anzieht.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	Unterbrechen Sie ihre Zaubersprüche und beseitigen Sie jede Elementarwelle, bevor Sie eine andere auslösen.
 Interrompt les joueurs pris en train d'incanter.	Stoppen Sie die Spieler gefangen incanting.
@@ -6584,7 +6584,7 @@ Invoque un serpent parasite.	Beschwöre eine parasitäre Schlange.
 Invoque un totem qui contrôle un membre du raid.	Rufen Sie ein Totem auf, das ein Mitglied des Überfalls kontrolliert.
 Invoque un totem qui soigne Jin’do.	Beschwört ein Totem, das Jinsdo heilt.
 Invoque un élémentaire.	Beschwören Sie ein Element.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Schlag sie, bevor sie den Boden berührt.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Beschwört eine kinetische Bombe. Trefft sie, bevor sie den Boden erreicht.
 Invoque une illusion cauchemardesque.	Beschwört eine Albtraum-Illusion.
 Invoque une sentinelle qui attaque le groupe.	Beschwört einen Wachposten, der die Gruppe angreift.
 Invoque une sphère éthérienne.	Beschwört eine ätherische Sphäre.
@@ -6949,7 +6949,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	Der Anführer des Kreuzzugs beginnt unter seiner menschlichen Erscheinung. Wenn er seine Dämonenform offenbart, wacht vor Ängsten, Schlaf und Kontrolle.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	Der Anführer der Legion erscheint aus dem Sun Well und ruft Reflexionen der Spieler auf.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	Der Anführer der Defias-Revolte ist in den Gefängniszellen begraben. Halten Sie die Heiler außer Reichweite seiner Granaten.
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	Der Anführer der Troggs schwächt die Gruppe und stärkt ihre Verbündeten.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	Der Anführer der Troggs schwächt die Gruppe und stärkt seine Verbündeten. Verteilt euch und zerstört sein Totem.
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	Der Chef der Defias wartet in der Nähe der Spitze des Schiffes. Achten Sie auf Verstärkung, die er während des Kampfes anruft.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	Der Naga-Führer kämpft mit drei Wachen, deren Kräfte er wiedererlangt, wenn sie sterben.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	Der Häuptling Vrykul nahm den Kampf als toter Mann nach seinem ersten Sturz wieder auf.
@@ -6993,7 +6993,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	Der letzte
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	Der zuletzt freigelassene Gefangene schafft Illusionen und beherrscht die Gedanken seiner Gegner.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	Der Direktor erscheint nach der Niederlage der sechs Wachen. Wenn ein Tor dich isoliert, entferne die Skelette aus dem Raum, um zur Gruppe zurückzukehren.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	Der Arzt sammelt Blutungen auf seinem Ziel an und beschleunigt seine Angriffe am Ende des Kampfes.
-Le doyen nérubien est protégé par des créatures de sa couvée.	Der Negerdekan wird von Kreaturen vor seiner Brut geschützt.
+Le doyen nérubien est protégé par des créatures de sa couvée.	Kreaturen aus seiner Brut beschützen Urahne Nadox.
 Le draconide projette sa cible.	Der Drakonier projiziert sein Ziel.
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	Das Drachenkin am zwölften Riss stapelt eine Wunde, die die Heilung reduziert.
 Le dragon accélère le temps et frappe plusieurs cibles.	Der Drache beschleunigt die Zeit und trifft mehrere Ziele.
@@ -7095,8 +7095,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	Die Cloud fügt den ver
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	Die Wolke verursacht regelmäßig Schäden an der Natur rund um Glouton.
 Le nuage suit le boss. Restez hors de sa portée.	Die Wolke folgt dem Boss, bleibt außerhalb seiner Reichweite.
 Le nécromancien anime les morts du quartier de la Peste.	Der Nekromant belebt die Toten im Bezirk Peste.
-Le nérubien ouvre le quartier des Arachnides.	Der Neger eröffnet den Arachnides Bezirk.
-Le nérubien relève un scarabée mort-vivant.	Der Nerubian nimmt einen toten lebenden Käfer auf.
+Le nérubien ouvre le quartier des Arachnides.	Anub'Rekhan ist der erste Boss im Arachnidenviertel.
+Le nérubien relève un scarabée mort-vivant.	Der Neruber erweckt einen untoten Skarabäus.
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	Der transformierte Charakter geht an den Rändern der Szene entlang, ohne vor dem Wolf zu schneiden. Die anderen treten von der Route weg und der Panzer steht bereit, den Boss zu übernehmen.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	Der Phönix fliegt von Plattform zu Plattform und wird dann in der Mitte des Raumes wiedergeboren.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	Die Falle explodiert unter einem Spieler. Weg aus der Sandzone.
@@ -7260,7 +7260,7 @@ Les Salles brisées	Die zerbrochenen Hallen
 Les Sept	Die Sieben
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	Die Aktionen des verfluchten Ziels kosteten ihn zusätzliche Ressourcen.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	Feuerringe explodieren, wenn jemand den Rand überquert.
-Les anomalies explosent après un délai. Éloignez-vous.	Anomalien explodieren nach einer Verzögerung.
+Les anomalies explosent après un délai. Éloignez-vous.	Die Anomalien explodieren nach kurzer Zeit. Entfernt euch von ihnen.
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	Angreifer in Zuramat akkumulieren eine Anfälligkeit für Schatten.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	Pimgibs Feuerangriffe machen ihre Ziele anfälliger für Feuer.
 Les attaques provoquent des blessures perçantes.	Angriffe verursachen durchdringende Wunden.
@@ -7505,7 +7505,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	Halten Sie die kinetischen Bomben in der Luft, Raum vor einem verstärkten Wirbel und reduzieren Sie die Kraft des verstärkten Feuerprojektils durch Passieren in der Nähe seiner Flugbahn.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	Halten Sie die Skelette in der Nähe des Tanks und brechen Sie die Gräber, um die gefangenen Spieler zu befreien.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	Halten Sie die Panzer an der Spitze der Bedrohung und des hohen Lebensstandards, um Hassangriffe aufzunehmen.
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Halten Sie einen zweiten Panzer in Kontakt, in der zweiten Position der Bedrohung.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Ein zweiter Tank muss in Nahkampfreichweite und auf Platz zwei der Bedrohungsliste bleiben. Verlasst Bereiche mit herabfallenden Felsen.
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	Malacrass leiht sich die Kräfte der Zielspielerklasse.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	Malacrass wird von vier Hilfskräften begleitet und leiht sich die Kräfte der Klassen, denen er gegenübersteht.
 Maleki draine la vie d’un joueur au profit de la sienne.	Maleki entzieht einem Spieler das Leben zum Wohle seines eigenen.
@@ -8151,8 +8151,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	Bringen Sie "Zul'jin Blood" zu 
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	Setzen Sie "Cenarian Crecerelle Sifflet" zurück zu Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	Setzen Sie "Arthorn's Crecerelle Sifflet" zurück zu Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	Stellen Sie "Arthorn's Crecerelle Sifflet" zurück nach Crécerelle d'Arthorn.
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Reissue "Rememberment Linked" zu Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	Setzen Sie "Denken" an Magistrat Marduke.
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Bringt „Seelengebund. Andenken“ zu Leonidas Bartholomäus dem Geachteten.
+Remettre « Souvenir lié » à Magistrat Marduke.	Bringt „Seelengebund. Andenken“ zu Magistrat Marduk.
 Remettre « Sphère verdoyante » à A’dal.	Setzen Sie "Green Sphere" zurück in Auousdal.
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	Remit "Ethereum Keyboard - Alpha".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	Setzen Sie "Dark beer toneau" zurück in Ipfelkofer Baril-de-fer.
@@ -9010,7 +9010,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	Unterirdisch: Kämpfen Sie gegen Verstärkungen und Austrittsbereiche, in denen die Spikes entstehen.
 Spectral Chalice	Spektralkelch
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	Skelett: Kontrolliere die aufgerufenen Gules und bewege dich weg von denen, die explodieren werden.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgis und sein Hund halten die Safes.
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgiss und sein Hund bewachen die Tresore. Haltet Zauberwirker außerhalb der Reichweite seiner Frostnova.
 Stilgiss immobilise les personnages proches.	Stilgiss immobilisiert enge Charaktere.
 Stratholme	Stratholm
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	Folgen Sie dem Diablotin und reinigen Sie den Weg zwischen seinen Haltestellen. Einmal gezwungen, greift es Sie mit anderen Diablotinen an.
@@ -9104,7 +9104,7 @@ Tragi’rel appelle des marcheurs du Vide.	Tragi-rel fordert Wanderer aus der Le
 Tragi’rel projette une volée de traits d’ombre.	Tragisrel wirft einen Flug von Schattenlinien.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	Shadows Funktion wurde verwendet, wenn man sich dem Kampf anschloss.
 Trait de givre puissant à interrompre.	Mächtiger Frostschlag zum Unterbrechen.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Behandeln Sie die Heiler und Eliten nach dem aktiven Schild. Die Kontrolle durch Metamorphose hört auf zu funktionieren, wenn vier Diener übrig sind.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Passt den Umgang mit den Heilern und Elitegegnern an den aktiven Schild an. Bei vier verbleibenden Dienern funktioniert Verwandlung nicht mehr.
 Tran'rek	Tran'rek
 Tranchefouet	Fehler
 Tranchegriffe le Boucher	Tranchegriffe der Boucher
@@ -9298,7 +9298,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	Ein Pi
 Un silence empêche d’incanter.	Stille verhindert das Basteln.
 Un slam projette les joueurs proches.	Ein Slam projiziert enge Spieler.
 Un soin important à interrompre dès le début de l’incantation.	Eine wichtige Sorge, um vom Beginn der Beschwörung an zu stoppen.
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Eine Pflege springt von einem Feind zum anderen.
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Ein Heilzauber springt von Gegner zu Gegner. Unterbrecht ihn.
 Un sort de soins que le groupe peut interrompre.	Eine Art Pflege, die die Gruppe unterbrechen kann.
 Un souffle de feu désoriente les joueurs devant elle.	Eine Feuerexplosion desorientiert die Spieler vor ihr.
 Un souffle de feu frappe devant Fras.	Eine Explosion von Feuer schlägt vor Fras.
@@ -9363,7 +9363,7 @@ Une berceuse met temporairement ses victimes hors de combat.	Ein Schlaflied brin
 Une bombe de feu éclate près d’un joueur.	Eine Brandbombe platzt in der Nähe eines Spielers.
 Une bombe fumigène perturbe les cibles proches.	Eine Rauchbombe stört nahe Ziele.
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	Eine Bombe lässt Feuer auf dem Boden und verlässt das Gebiet unmittelbar nach dem Aufprall.
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Eine Bombe, die auf einen Spieler gelegt wird, verursacht dann Schaden um ihn herum.
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Eine Bombe auf einem Spieler verursacht nach kurzer Zeit Schaden in seiner Nähe. Verteilt euch.
 Une bombe étourdit les cibles touchées.	Eine Bombe betäubte die betroffenen Ziele.
 Une bombe étourdit les personnages proches.	Eine Bombe verblüffte enge Charaktere.
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	Ein Feuerball zielt auf einen Spieler und zündet den Boden an seinem Aufprallpunkt.
@@ -9423,7 +9423,7 @@ Une maladie inflige des dégâts répétés à sa cible.	Eine Krankheit fügt ih
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	Eine übertragbare Krankheit verletzt ihr Ziel und erhöht den Schaden, den sie erhält.
 Une malédiction affaiblit les attaques physiques.	Ein Fluch schwächt körperliche Angriffe.
 Une malédiction affaiblit sa cible.	Ein Fluch schwächt sein Ziel.
-Une malédiction diminue les chances de toucher. Dissipez-la.	Ein Fluch verringert die Wahrscheinlichkeit, sich zu berühren.
+Une malédiction diminue les chances de toucher. Dissipez-la.	Ein Fluch senkt die Trefferchance. Hebt ihn auf.
 Une malédiction gêne les joueurs affectés.	Ein Fluch stört betroffene Spieler.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	Ein Fluch verursacht periodischen Schattenschaden. Entsorgen Sie ihn.
 Une malédiction inflige des dégâts périodiques à sa cible.	Ein Fluch fügt seinem Ziel periodischen Schaden zu.
@@ -9798,7 +9798,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	Entfliehen Sie den Spielern in der Nähe von Grancrochet vor seinem Krankheitsangriff und bereiten Sie sich auf den Spieler vor, der durch die Ketten immobilisiert wird.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	Tritt weg von den Kristalllinien und sperre deine anstößigen Zaubersprüche während der Entfernung.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	Geh weg von den Brunnen. Behandle Spieler, deren maximale Gesundheit gesenkt wird und erwarte Schäden durch gemeinsame Leidensableitung.
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Wenn Drakos die Gruppe anzieht, bewegen Sie sich sofort.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Haltet Abstand zu den Sphären. Wenn Drakos die Gruppe heranzieht, nehmt sofort wieder eure Positionen ein.
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	Bewegen Sie sich weg von den Bereichen, die durch Gerichtsmechanismen abgedeckt sind, bis die Entschlüsselung abgeschlossen ist.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	Treten Sie in der normalen Zeit zur Seite, um statische Schäden zu begrenzen Wenn ein Spieler im Zentrum des Sturms aufgezogen wird, treten Sie unter ihm Schutz.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	Wenn man sich dem Körper gegenüberstellt, tötet man die äußeren Tentakeln und zerstört die beiden Tentakel des Fleisches im Magen, um Cuous Thun freizulegen.
@@ -9819,7 +9819,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	Während der Zerstörung von Eiern, sagen Sie es den Drakonern und schützen Sie den Spieler, der die Kugel hält.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	Beseitigen Sie jedes Spektrum, bevor das nächste ankommt und fangen Sie die Wanderer der Leere im letzten Kampf ab.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	Zuerst die Ritualisten beseitigen. Orientieren Säure weg von der Gruppe und wählen Sie eine Position, wo Angst nicht Verstärkungen anziehen wird.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Eliminieren Sie die extravaganten Skelette und Unterdrücker als eine Frage der Priorität.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Tötet zuerst die Lodernden Skelette und Unterdrücker. Teilt die ankommenden Gegner zwischen den Tanks auf.
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	Beseitigen Sie die königliche Garde, wann immer sie kontrolliert werden kann. Gehen Sie weg von den Wirbelwinden und bringen Sie dann Ziele in den Panzer zurück, nachdem sich die Bedrohung geändert hat.
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	Beseitigen Sie die Gefolgsleute vor ihm. Lassen Sie im Kampf die dunklen Risse, sobald sie sich öffnen.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	Eliminiere die Kanalisten und setze ihre Pflege vor Magtheridons Freilassung ein.
@@ -9960,7 +9960,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 90 pa · Réputation	90 plata · Reputación
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	Dispara orbs para crear gel permanente. Colocar los buscadores en ellos para prevenir su entierro.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	Matar a 12 adoradores o berserkers trolls cerca de las fuentes de almas.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Cuida del objetivo antes de que la redada sea golpeada.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Absorbe una cantidad determinada de sanación. Sana al objetivo hasta eliminar el efecto antes de que la banda sufra daño.
 Absorbe une partie des dégâts avec un bouclier.	Absorbe algunos de los daños con un escudo.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	Acompaña a Brann a las habitaciones de Peter y defenderlo durante la exploración.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	Acompañe a los desafios traidores al refugio de la hermandad.
@@ -10183,7 +10183,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	Aumenta el ritmo y 
 Augmente la puissance d’attaque de ses alliés proches.	Aumenta el poder de ataque de sus aliados cercanos.
 Augmente les dégâts de feu subis.	Aumenta el daño al fuego.
 Augmente les dégâts du veilleur avec le temps.	Aumente el daño del reloj de velocidad con el tiempo.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Aumente el daño mágico de Jaraxxus.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Aumenta el daño mágico de Jaraxxus. Elimina este efecto del jefe.
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	Incrementar el daño mágico recibido. Interrumpir la línea de visión detrás de una tumba.
 Augmente les dégâts physiques subis.	Aumenta el daño físico.
 Augmente les dégâts subis par la cible.	Aumenta el daño al objetivo.
@@ -10320,7 +10320,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	Este raro cantante puede aparecer en las calles, el tanque puede albergar disparos para obligarlo a acercarse.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	Este señor de guerra está fortaleciendo sus tropas, eliminando a sus guardias para reducir la presión sobre el tanque.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	Este perro de la peste está tratando de devorar a los zombies que invadieron la habitación.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Este coloso de piedra arroja el tanque y crea pequeños elementos elementales.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Este coloso de piedra repele al tanque e invoca elementales pequeños. Aléjalo de los bordes.
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	Este coloso prueba el flujo de cuidado en tanques.
 Ce commandant crée des copies qui demandent un tank dédié.	Este comandante crea copias que requieren un tanque dedicado.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	Este crociliscano se esconde en las aguas del Maraudon inferior. Involucre desde una ubicación estable y mantenga el tanque sano.
@@ -10355,9 +10355,9 @@ Ce géant des champignons est accessible dans la version héroïque.	Este gigant
 Ce géant des marais combine crachats d’acide et poison de groupe.	Este gigante pantano combina ácido escupiendo y veneno grupal.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	Este gigante hace que surjan filas de cristales y envía magia.
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	Este gigante guarda la sala del trono. Aléjate de los chorros de llamas que cruzan el pasillo.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Esta casta de hechizos arrakoa requiere cuatro elementales de diferentes escuelas.
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Este lanzador arakkoa invoca cuatro elementales de distintas escuelas de magia.
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	Este caster de hechizo está ligado a una búsqueda de guerrero. Protege al grupo de sus rasgos relámpagos.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Este castor de hechizo puede convertir a un miembro del grupo en contra de sus aliados.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Este lanzador puede volver a un miembro del grupo contra sus aliados. Interrumpe su Control mental.
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	Este mal presagio inflige daño a la sombra después de un retraso. Disiparlo antes de que sea disparado.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	Este maestro forja forma nuevos golems durante la confrontación.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	Este desfias menor rara vez aparece en el pasaje entre la primera habitación y el aserradero.
@@ -10738,7 +10738,7 @@ Donjon d’Utgarde	Donjon d'Utgarde
 Donna Brascoe	Donna Brascoe
 Dorn Traqueur-des-plaines	Dorn Plain Trapper
 Dragon féerique déviant	Hada dragón deviant
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Dibuja desde los puntos de vida para tratar a Mar.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Drena salud para sanar a Mar'li. Interrumpe el hechizo canalizado.
 Draine des points de vie pour soigner Tenris.	Dibujando puntos de vida para tratar a Tenris.
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	Dibuja parte de los puntos de vida actuales de la redada y se preocupa por Anub'arak.
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	Drain Moam's mana para prevenir su erupción. Cuando se congela, neutraliza los demonios de maná y recupera el control antes de que despierte.
@@ -10859,7 +10859,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	En estilo heroico, salvar al capitán Boneshatter en los salones rotos antes de su ejecución.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	En heroicos, pase la plaga antes de que su daño se vuelva demasiado alto.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	En heroico, alejarse de las anomalías durante el cambio del plan y reformar al grupo después de su explosión.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	En inmersión, reúne y controla a los Hijos del Fuego.
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	Mientras el jefe esté sumergido, reúne y controla a los Hijos de la Llama. Vuelve a tu posición antes de que reaparezca.
 En lynx, Zul’jin charge puis frappe rapidement une cible.	En Lynx, Zuljin carga y luego golpea rápidamente un objetivo.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	En los osos, la parálisis progresiva aturdió su objetivo si persiste.
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	En la fase final, dividir los jugadores entre los dos reinos y ajustar el daño para equilibrar la empresa.
@@ -11168,7 +11168,7 @@ Frappe et étourdit les personnages proches.	Golpear y aturdir caracteres cercan
 Frappe la cible avec un éclair.	Golpea al blanco con un flash.
 Frappe la cible et les personnages proches.	Golpea al blanco y cierra caracteres.
 Frappe la cible et ses alliés les plus proches.	Golpea al blanco y sus aliados más cercanos.
-Frappe la cible principale et réduit ses chances d’esquive.	Golpea el objetivo principal y reduce sus posibilidades.
+Frappe la cible principale et réduit ses chances d’esquive.	Golpea al objetivo principal y reduce su probabilidad de esquivar.
 Frappe le tank et laisse un effet de Nature à dissiper.	Golpear el tanque y dejar un efecto de la naturaleza para disipar.
 Frappe les personnages devant elle.	Golpea a los personajes delante de ella.
 Frappe les personnages pris dans sa série d’attaques.	Golpea a los personajes atrapados en su serie de ataques.
@@ -11304,7 +11304,7 @@ Grande veuve Faerlina	viuda grande Faerlina
 Grande-mère Geyah	Abuela Geyah
 Grandpère Aldrimus	Abuelo Aldrimus
 Grark Lorkrub	Lorkrub
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar y sus perros patrullan cerca de las cárceles.
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar y sus perros patrullan cerca de la cárcel. Lucha lejos de las celdas que aún estén ocupadas.
 Gregan Gerbebière	Gregan Gerbebière
 Gretchen Pfutincelle	Gretchen Pfutincelle
 Gretta la Médiatrice	Gretta el Ombudsman
@@ -11464,7 +11464,7 @@ Inflige des dégâts de feu dans une zone au sol.	El daño causado por incendios
 Inflige des dégâts d’ombre sur la durée.	Daño infligido con el tiempo.
 Inflige des dégâts d’ombre.	Daños sombra.
 Inflige des dégâts et réduit au silence les personnages proches.	Infunde daños y silencios cercanos personajes.
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	La disipación provoca daños inmediatos.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Inflige daño periódico. Disipar el efecto causa daño inmediato.
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	Infunde cada vez más daño sagrado a objetivos cercanos alcanzados sucesivamente.
 Inflige instantanément des dégâts de Nature.	Inflige instantáneamente daño a la Naturaleza.
 Inflige un coup de mêlée puissant.	Pone un potente mezcla en él.
@@ -11492,13 +11492,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	Interrumpir las llamas y difundir el marcador. Las ruedas de hechizo pueden disfrutar de áreas que quedan por los proyectiles Shadow.
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	Dejar de cuidar a Julianne. Disipar los efectos que refuerzan a los oponentes cuando tu grupo tiene la oportunidad.
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	Interrumpir el cuidado de los ojos y consejeros separados. Mantener a los luchadores murre lejos del torbellino de Maulgar.
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Deja de cuidar, controles directos a los oponentes que no atacas y eliminas a los cinco enemigos para ganar.
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Interrumpir los rasgos de heladas apuntadas. Al final de la lucha, los tanques también toman a los guardias nerubios.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Interrumpe las sanaciones, controla a los enemigos que no estés atacando y derrota a los cinco para ganar.
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Interrumpe las Descargas de Escarcha contra un solo objetivo. Al final del combate, los tanques también deben atraer a los guardianes nerubianos.
 Interrompez sa boule de feu.	Detenga su bola de fuego.
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	Interrumpe su metamorfosis si es posible. Su tiempo de encantamiento disminuye a medida que su vida disminuye.
 Interrompez sa régénération.	Detenga su regeneración.
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	Interrumpe su atención directa y disipa su regeneración si puede. Manténgase al alcance de su cuidador durante los efectos de la corrupción.
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Cuando aparezca su escudo, retire la memoria antes de reanudar sus ataques contra Paletress.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Interrumpe las sanaciones de Cabelloclaro. Cuando aparezca su escudo, derrota al Recuerdo antes de volver a atacarla.
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	Interrumpe sus hechizos directos y salga de la tormenta. Aléjate del centro cuando Aran atrae el ataque.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	Interrumpir sus hechizos y eliminar cada onda elemental antes de desencadenar otra.
 Interrompt les joueurs pris en train d'incanter.	Detengan a los jugadores atrapados incantando.
@@ -11519,7 +11519,7 @@ Invoque un serpent parasite.	Invoca una serpiente parasitaria.
 Invoque un totem qui contrôle un membre du raid.	Invoque un totem que controle a un miembro de la redada.
 Invoque un totem qui soigne Jin’do.	Invoca un totem que cura a Jinsdo.
 Invoque un élémentaire.	Invoca un elemento.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Golpéala antes de tocar el suelo.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Invoca una bomba cinética. Golpéala antes de que toque el suelo.
 Invoque une illusion cauchemardesque.	Invoca una ilusión de pesadilla.
 Invoque une sentinelle qui attaque le groupe.	Invoca a un centinela que ataca al grupo.
 Invoque une sphère éthérienne.	Invoca una esfera etérica.
@@ -11884,7 +11884,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	El líder de la Cruzada comienza bajo su apariencia humana. Cuando revela su forma demoníaca, cuida los miedos, el sueño y el control.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	El líder de la Legión aparece del Sun Well e invoca reflexiones de los jugadores.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	El líder de la revuelta de los defias está enterrado en las celdas de prisión. Mantener a los sanadores fuera del alcance de sus granadas.
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	El líder de los troggs debilita al grupo y fortalece a sus aliados.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	El jefe de los troggs debilita al grupo y fortalece a sus aliados. Dispersaos y destruid su tótem.
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	El jefe de los defias espera cerca de la parte superior del barco. Cuidado con los refuerzos que él llama durante la lucha.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	El líder de Naga lucha con tres guardias cuyos poderes se recupera cuando mueren.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	El jefe Vrykul reanudó la lucha como hombre muerto después de su primera caída.
@@ -11928,7 +11928,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	El último
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	El último prisionero liberado crea ilusiones y domina las mentes de sus oponentes.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	El director aparece después de la derrota de los seis guardias. Si una puerta te aísla, retire los esqueletos de la habitación para regresar al grupo.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	El médico acumula sangrado en su blanco y acelera sus ataques al final del combate.
-Le doyen nérubien est protégé par des créatures de sa couvée.	El decano negro está protegido por criaturas de su brodo.
+Le doyen nérubien est protégé par des créatures de sa couvée.	Las criaturas de su prole protegen al Ancestro Nadox.
 Le draconide projette sa cible.	El draconiano está proyectando su objetivo.
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	La Dragonkin en el duodécimo grifo apila una herida que reduce la curación recibida.
 Le dragon accélère le temps et frappe plusieurs cibles.	El dragón acelera el tiempo y golpea varios objetivos.
@@ -12030,8 +12030,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	La nube daña a los jug
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	La nube trata regularmente daño a la Naturaleza alrededor de Glouton.
 Le nuage suit le boss. Restez hors de sa portée.	La nube sigue al jefe, mantente fuera de su alcance.
 Le nécromancien anime les morts du quartier de la Peste.	El necromancer anima a los muertos en el distrito de Peste.
-Le nérubien ouvre le quartier des Arachnides.	El Negro abre el distrito de Arachnides.
-Le nérubien relève un scarabée mort-vivant.	El nerubio recoge un escarabajo mortal.
+Le nérubien ouvre le quartier des Arachnides.	Anub'Rekhan es el primer jefe del Arrabal Arácnido.
+Le nérubien relève un scarabée mort-vivant.	El nerubiano levanta un escarabajo no muerto.
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	El personaje transformado va por los bordes de la escena sin cortar delante del lobo. Los otros se alejan de la ruta y el tanque está listo para asumir al jefe.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	El fénix vuela de plataforma a plataforma, y luego renace en el centro de la habitación.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	La trampa explota bajo un jugador, aléjate de la zona de arena.
@@ -12195,7 +12195,7 @@ Les Salles brisées	Los salones rotos
 Les Sept	Los Siete
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	Las acciones del objetivo maldito le costaron recursos adicionales.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	Los anillos de fuego explotan si alguien cruza el borde.
-Les anomalies explosent après un délai. Éloignez-vous.	Las anomalías explotan después de un retraso.
+Les anomalies explosent après un délai. Éloignez-vous.	Las anomalías explotan tras un breve lapso. Aléjate de ellas.
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	Los atacantes en Zuramat acumulan una vulnerabilidad a la sombra.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	Los ataques contra incendios de Pimgib hacen que sus objetivos sean más vulnerables al fuego.
 Les attaques provoquent des blessures perçantes.	Los ataques causan heridas perforadoras.
@@ -12440,7 +12440,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	Sostenga las bombas cinéticas en el aire. Espacio antes de un vórtice reforzado y reduzca la potencia del proyectil de fuego reforzado por pasar cerca de su trayectoria.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	Sostenga los esqueletos cerca del tanque y rompa las tumbas para liberar a los jugadores cautivos.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	Mantener tanques en la parte superior de la amenaza y el alto nivel de vida para tomar en huelgas de odio.
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Mantenga un segundo tanque en contacto, en la segunda posición de amenaza.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Mantén a un segundo tanque a distancia de cuerpo a cuerpo y segundo en amenaza. Sal de las zonas donde caen rocas.
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	Malacrass presta los poderes de la clase jugadora objetivo.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	Malacrass está acompañada por cuatro auxiliares y presta los poderes de las clases que lo confrontan.
 Maleki draine la vie d’un joueur au profit de la sienne.	Maleki drena la vida de un jugador para el beneficio propio.
@@ -13086,8 +13086,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	Devuelve "Sangre de Zul'jin" a 
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	Ponga "Cenarian Crecerelle Sifflet" de vuelta a Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	Ponga "Crecerelle Sifflet de Arthorn" de vuelta a Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	Vuelve a "Crécerelle Sifflet" de Arthorn a Crécerelle d'Arthorn.
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Reissue "Rememberment Linked" a Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	Ponga "Recordar" al Magistrado Marduke.
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Entrega «Libro de Memorias del Alma» a Leonid Barthalomew el Venerado.
+Remettre « Souvenir lié » à Magistrat Marduke.	Entrega «Libro de Memorias del Alma» al Magistrado Marduke.
 Remettre « Sphère verdoyante » à A’dal.	Vuelve a poner "Green Sphere" en Adal.
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	Remitir "Ethereum Keyboard - Alpha".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	Ponga "Dark cerveza toneau" en Ipfelkofer Baril-de-fer.
@@ -13945,7 +13945,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	Bajo tierra: Combate refuerzos y zonas de salida donde surgen los picos.
 Spectral Chalice	Cáliz espectral
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	Esqueleto: Controle las encías invocadas y alejarse de aquellos que explotarán.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgis y su perro guardan las cajas fuertes.
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgiss y su perro custodian los arcones. Mantén a los lanzadores de hechizos fuera del alcance de su Nova de Escarcha.
 Stilgiss immobilise les personnages proches.	Stilgiss inmoviliza personajes cercanos.
 Stratholme	Stratholm
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	Sigue el diablo y limpia el camino entre sus paradas. Una vez forzado, te ataca con otros demonios.
@@ -14039,7 +14039,7 @@ Tragi’rel appelle des marcheurs du Vide.	Tragi-rel está llamando a los camina
 Tragi’rel projette une volée de traits d’ombre.	Tragisrel lanza un vuelo de líneas de sombra.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	La característica de la sombra se utiliza cuando se une a la lucha.
 Trait de givre puissant à interrompre.	Un poderoso golpe de helada para interrumpir.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Trate a los sanadores y las élites según el escudo activo. El control por metamorfosis deja de funcionar cuando quedan cuatro sirvientes.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Adapta el control de los sanadores y los élites al escudo activo. Polimorfia deja de funcionar cuando quedan cuatro esbirros.
 Tran'rek	Tran'rek
 Tranchefouet	Fault
 Tranchegriffe le Boucher	Tranchegriffe el Boucher
@@ -14233,7 +14233,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	Un se�
 Un silence empêche d’incanter.	El silencio evita el tintineo.
 Un slam projette les joueurs proches.	Un slam proyecta jugadores cercanos.
 Un soin important à interrompre dès le début de l’incantation.	Un importante cuidado para detenerse desde el comienzo del encantamiento.
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Un cuidado rebota de un enemigo al otro.
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Un hechizo de sanación salta de un enemigo a otro. Interrúmpelo.
 Un sort de soins que le groupe peut interrompre.	Un tipo de cuidado que el grupo puede interrumpir.
 Un souffle de feu désoriente les joueurs devant elle.	Una explosión de fuego desorienta a los jugadores delante de ella.
 Un souffle de feu frappe devant Fras.	Una explosión de incendios delante de Fras.
@@ -14298,7 +14298,7 @@ Une berceuse met temporairement ses victimes hors de combat.	Un lullaby pone tem
 Une bombe de feu éclate près d’un joueur.	Una bomba de fuego estalló cerca de un jugador.
 Une bombe fumigène perturbe les cibles proches.	Una bomba de humo interrumpe objetivos cercanos.
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	Una bomba deja fuego en el suelo. Deja la zona inmediatamente después del impacto.
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Una bomba colocada en un jugador y luego se daña alrededor.
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	La bomba colocada sobre un jugador daña al cabo de un tiempo a quienes estén cerca. Dispersaos.
 Une bombe étourdit les cibles touchées.	Una bomba aturdió los objetivos afectados.
 Une bombe étourdit les personnages proches.	Una bomba aturdido personajes cercanos.
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	Un balón de fuego apunta a un jugador y enciende el suelo en su punto de impacto.
@@ -14358,7 +14358,7 @@ Une maladie inflige des dégâts répétés à sa cible.	Una enfermedad inflige 
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	Una enfermedad transmisible daña su objetivo y aumenta el daño que recibe.
 Une malédiction affaiblit les attaques physiques.	Una maldición debilita los ataques físicos.
 Une malédiction affaiblit sa cible.	Una maldición debilita su objetivo.
-Une malédiction diminue les chances de toucher. Dissipez-la.	Una maldición reduce la posibilidad de tocar.
+Une malédiction diminue les chances de toucher. Dissipez-la.	Una maldición reduce la probabilidad de acertar. Disípala.
 Une malédiction gêne les joueurs affectés.	Una maldición molesta a los jugadores afectados.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	Una maldición inflige daño de sombras periódicos.
 Une malédiction inflige des dégâts périodiques à sa cible.	Una maldición inflige daños periódicos a su objetivo.
@@ -14733,7 +14733,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	Aléjate de los jugadores cercanos a Grancrochet antes de su ataque de enfermedad y prepárate para el jugador inmovilizado por las cadenas.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	Aléjate de las líneas de cristal y suspende tus hechizos ofensivos durante la remoción.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	Aléjese de los pozos. Trate a los jugadores cuya salud máxima se reduce y anticipa el daño de la disipación del sufrimiento compartido.
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Si Drakos atrae al grupo, muévete de inmediato.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Aléjate de las esferas. Si Drakos atrae al grupo, vuelve enseguida a tu posición.
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	Aléjese de las áreas cubiertas por los mecanismos judiciales hasta que se complete el desencripto.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	Apártese en el tiempo normal para limitar el daño estático. Cuando un jugador se levanta en el centro de la tormenta, únete a un refugio debajo de él.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	Aparta del ojo para que su radio no rebote. Date la vuelta durante el aspecto negro. Frente al cuerpo, mata los tentáculos externos y destruye los dos tentáculos de carne en el estómago para exponer C.Thun.
@@ -14754,7 +14754,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	Eliminar a Grethok para llegar al orbe. Durante la destrucción de los huevos, diga a los draconianos y proteja al jugador que sostiene el orb.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	Eliminar cada espectro antes de que el siguiente llegue e intercepte a los caminantes del Vacío en la última pelea.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	Primero eliminar los ritualistas. Ácido oriente lejos del grupo y elegir una posición donde el miedo no atraerá refuerzos.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Eliminar los esqueletos y supresores inflamantes como cuestión de prioridad.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Elimina primero a los Esqueletos llameantes y a los Supresores. Reparte los refuerzos enemigos entre los tanques.
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	Elimine la Guardia Real cuando pueda ser controlada. Apártese de los toboganes, luego vuelva a los blancos al tanque después de cambios de amenaza.
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	Elimina a los seguidores delante de él. En combate, deja las grietas oscuras tan pronto como se abren.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	Eliminar a los canalistas y dejar de cuidar antes de la liberación de Magtheridon.
@@ -14895,7 +14895,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 90 pa · Réputation	90 серебра · Репутация
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	Стреляйте в шары, чтобы создать постоянный гель. Поместите на них поисковиков, чтобы предотвратить их захоронение.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	Убивать 12 молящихся или берсеркеров троллей возле фонтанов душ.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Позаботьтесь о цели до того, как рейд будет поражен.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Поглощает определённый объём исцеления. Исцеляйте цель, пока эффект не спадёт, иначе рейд получит урон.
 Absorbe une partie des dégâts avec un bouclier.	Поглощает часть повреждений щитом.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	Сопровождайте Бранна в комнатах Питера и защищайте его во время исследования. Потом победить Сьоннира.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	Сопровождайте предательские дефии в убежище братства.
@@ -15118,7 +15118,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	Увеличива�
 Augmente la puissance d’attaque de ses alliés proches.	Увеличивает силу атаки его близких союзников.
 Augmente les dégâts de feu subis.	Увеличивает ущерб от пожара.
 Augmente les dégâts du veilleur avec le temps.	Увеличьте урон скоростных часов с течением времени.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Увеличьте магическое повреждение Яраксуса.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Повышает магический урон Джараксуса. Снимите с него этот эффект.
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	Увеличьте полученный волшебный ущерб. Прервать линию видимости за могилой.
 Augmente les dégâts physiques subis.	Увеличивает физические повреждения.
 Augmente les dégâts subis par la cible.	Увеличивает ущерб цели.
@@ -15255,7 +15255,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	Этот редкий певец может появиться на улицах. Танк может укрыть выстрелы, чтобы заставить его подойти ближе.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	Этот военачальник укрепляет свои войска, устраняя свою охрану, чтобы уменьшить давление на танк.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	Эта чумная собака пытается поглотить зомби, которые вторгаются в комнату.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Этот колосс камня бросает танк и создает небольшие элементарные элементы.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Каменный колосс отбрасывает танка и призывает малых элементалей. Держите его подальше от краёв.
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	Этот колосс проверяет поток заботы на танках.
 Ce commandant crée des copies qui demandent un tank dédié.	Этот командир создает копии, которые требуют выделенного танка.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	Этот кроцилиск прячется в водах нижнего Мародона. Присоединяйтесь к стабильному расположению и сохраняйте резервуар здоровым.
@@ -15290,9 +15290,9 @@ Ce géant des champignons est accessible dans la version héroïque.	Этот г
 Ce géant des marais combine crachats d’acide et poison de groupe.	Этот болотный гигант сочетает в себе кислотное плевок и групповой яд.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	Этот гигант заставляет ряды кристаллов всплывать и посылать назад магию.
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	Этот гигант хранит тронный зал. Убирайтесь от пламени, которые пересекают зал.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Этот заклинатель заклинаний arrakoa призывает к четырем начальным школам из разных школ.
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Араккоа призывает четырёх элементалей из разных школ магии.
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	Этот заклинатель связан с поиском воина. Защитите группу от ее молниеносных черт.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Этот заклинатель может настроить члена группы против своих союзников.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Этот заклинатель может обратить участника группы против союзников. Прерывайте заклинание контроля разума.
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	Это плохое предвещение наносит теневой ущерб после задержки. Рассейтесь до того, как он будет запущен.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	Этот мастер кузницы формирует новых големов во время противостояния.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	Этот дефиас незначительный редко появляется в проходе между первой комнатой и лесопилкой.
@@ -15673,7 +15673,7 @@ Donjon d’Utgarde	Донжон д'Утгарде
 Donna Brascoe	Донна Браскоу
 Dorn Traqueur-des-plaines	Дорн Плейн Траппер
 Dragon féerique déviant	Фея дракон девиант
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Дрейн из живых точек, чтобы лечить Мара.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Похищает здоровье, исцеляя Мар'ли. Прервите поддерживаемое заклинание.
 Draine des points de vie pour soigner Tenris.	Точки жизни указывают на лечение Тенриса.
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	Дрейн является частью текущих жизненных пунктов рейда и заботится об Ануб'араке.
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	Слейте ману Муама, чтобы предотвратить его извержение. Когда он замерзнет, нейтрализуйте демонов маны и восстановите контроль, прежде чем он проснется.
@@ -15794,7 +15794,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	В героическом стиле спасите капитана Бонешаттера в разбитых залах перед его казнью.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	В героизме передайте чуму, прежде чем ее урон станет слишком высоким.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	Героически отойти от аномалий во время изменения плана и реформировать группу после их взрыва.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	В погружение соберите и управляйте Сыновьями Огня.
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	Пока босс под лавой, соберите Сынов пламени вместе и держите их под контролем. Займите свои позиции перед возвращением босса.
 En lynx, Zul’jin charge puis frappe rapidement une cible.	В рысье Зульджин заряжается, а затем быстро попадает в цель.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	У медведей прогрессирующий паралич ошеломил его цель, если он сохраняется.
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	На заключительном этапе разделите игроков между двумя королевствами и скорректируйте ущерб, чтобы сбалансировать корпоративность.
@@ -16103,7 +16103,7 @@ Frappe et étourdit les personnages proches.	Ударные и ошеломля�
 Frappe la cible avec un éclair.	Поразить цель вспышкой.
 Frappe la cible et les personnages proches.	Поразить цель и закрыть персонажей.
 Frappe la cible et ses alliés les plus proches.	Ударить по цели и его ближайших союзников.
-Frappe la cible principale et réduit ses chances d’esquive.	Достигает главной цели и снижает ее шансы.
+Frappe la cible principale et réduit ses chances d’esquive.	Бьёт основную цель и снижает её вероятность уклонения.
 Frappe le tank et laisse un effet de Nature à dissiper.	Ударить по резервуару и оставить эффект природы, чтобы рассеяться.
 Frappe les personnages devant elle.	Ударьте персонажей перед ней.
 Frappe les personnages pris dans sa série d’attaques.	Ударьте персонажей, пойманных в его серии нападений.
@@ -16239,7 +16239,7 @@ Grande veuve Faerlina	Большая вдова Фарлина
 Grande-mère Geyah	Бабушка Гейя
 Grandpère Aldrimus	Дедушка Алдримус
 Grark Lorkrub	Ларкруб, Грарк
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Гребмар и его собаки патрулируют возле тюрем.
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Гребмар и его псы патрулируют у тюрьмы. Ведите бой подальше от занятых камер.
 Gregan Gerbebière	Греган Жербебер
 Gretchen Pfutincelle	Гретхен Пфутинцелле
 Gretta la Médiatrice	Гретта Омбудсмен
@@ -16399,7 +16399,7 @@ Inflige des dégâts de feu dans une zone au sol.	Пожарный ущерб н
 Inflige des dégâts d’ombre sur la durée.	Нанес ущерб с течением времени.
 Inflige des dégâts d’ombre.	Повреждения тени.
 Inflige des dégâts et réduit au silence les personnages proches.	Наполняет повреждения и заглушает близких персонажей.
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Диссипация вызывает немедленные повреждения.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Наносит периодический урон. Рассеивание эффекта сразу наносит урон.
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	Наполняется все больше священных повреждений вблизи целей, достигнутых последовательно.
 Inflige instantanément des dégâts de Nature.	Мгновенно наносит ущерб Природе.
 Inflige un coup de mêlée puissant.	Вставляет в него мощную миму.
@@ -16427,13 +16427,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	Прервать пламя и распространить отмеченный игрок. Заклинатели могут наслаждаться областями, оставленными снарядами Shadow.
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	Прекрати заботу Джулианны. Рассеьте эффекты, которые усиливают противников, когда у вашей группы есть возможность.
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	Прерывайте уход за глазами и отдельные консультанты. Держите бойцов от вихря Молгара.
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Прекратите заботу, направляйте контроль противникам, на которых вы не нападаете, и уничтожьте пять врагов, чтобы победить.
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Прервать целенаправленные морозные черты. В конце боя танки также берут нерубую охрану.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Прерывайте исцеляющие заклинания, контролируйте противников, которых сейчас не атакуете, и одолейте всех пятерых.
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Прерывайте «Ледяную стрелу» по одиночной цели. К концу боя танки также забирают нерубов-стражей.
 Interrompez sa boule de feu.	Остановите его огненный шар.
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	Прерывать его метаморфозу, если это возможно. Его время заклинаний уменьшается по мере того, как его жизнь сокращается.
 Interrompez sa régénération.	Остановите ее регенерацию.
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	Прервать его непосредственный уход и рассеять его регенерацию, если это возможно. Оставайтесь в пределах досягаемости вашего опекуна во время последствий коррупции.
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Когда появится его щит, уберите память, прежде чем возобновить свои нападки на Палетриса.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Прерывайте исцеляющие заклинания Пейлтресс. Когда она поднимет щит, уничтожьте Воспоминание и только потом снова атакуйте её.
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	Прерывайте его прямые заклинания и выходите из метели. Убирайтесь подальше от центра, когда Аран привлекает рейд.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	Прервите его заклинания и устраните каждую элементарную волну, прежде чем запускать другую.
 Interrompt les joueurs pris en train d'incanter.	Остановите игроков, пойманных на клинге.
@@ -16454,7 +16454,7 @@ Invoque un serpent parasite.	Вызовите паразитическую зм�
 Invoque un totem qui contrôle un membre du raid.	Призыв к тотему, который контролирует члена рейда.
 Invoque un totem qui soigne Jin’do.	Вызывает тотем, который излечивает Джинсдо.
 Invoque un élémentaire.	Вызовите элемент.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Ударь ее, прежде чем она коснется земли.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Призывает кинетическую бомбу. Ударьте её, пока она не коснулась пола.
 Invoque une illusion cauchemardesque.	Призывает кошмарную иллюзию.
 Invoque une sentinelle qui attaque le groupe.	Приглашает чиновника, который нападает на группу.
 Invoque une sphère éthérienne.	Призывает эфирную сферу.
@@ -16819,7 +16819,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	Лидер Крестового похода начинается под своей человеческой внешностью. Когда он раскрывает свою демоническую форму, следите за страхами, сном и контролем.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	Лидер Легиона появляется из «Солнечной скважины» и вызывает размышления игроков.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	Лидер восстания дефиаса похоронен в тюремных камерах. Держите целителей вне досягаемости его гранат.
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	Лидер троггов ослабляет группу и укрепляет ее союзников.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	Вожак троггов ослабляет группу и усиливает своих союзников. Рассредоточьтесь и уничтожьте его тотем.
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	Начальник дефиаса ждет возле верхней части корабля. Следите за подкреплением, которое он называет во время боя.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	Лидер Наги сражается с тремя охранниками, чьи полномочия он восстанавливает, когда они умирают.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	Вождь Врикуль возобновил борьбу как мертвоживущий человек после своего первого падения.
@@ -16863,7 +16863,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	После
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	Последний освобожденный заключенный создает иллюзии и доминирует в умах своих оппонентов.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	Режиссер появляется после поражения шестерых охранников. Если ворота вас изолируют, уберите скелеты из комнаты, чтобы вернуться в группу.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	Врач накапливает кровотечение на своей цели и ускоряет свои атаки в конце боя.
-Le doyen nérubien est protégé par des créatures de sa couvée.	Негритянский декан защищен существами от своего выводка.
+Le doyen nérubien est protégé par des créatures de sa couvée.	Старейшину Надокса защищают существа из его выводка.
 Le draconide projette sa cible.	Драконовец проецирует свою цель.
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	Драконкин на двенадцатом трибуте складывает рану, которая уменьшает заживление.
 Le dragon accélère le temps et frappe plusieurs cibles.	Дракон ускоряет время и наносит удары по нескольким целям.
@@ -16965,8 +16965,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	Облако нанос
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	Облако регулярно наносит ущерб Природе вокруг Глотона.
 Le nuage suit le boss. Restez hors de sa portée.	Облако следует за боссом, держитесь вне его досягаемости.
 Le nécromancien anime les morts du quartier de la Peste.	Некроман оживляет погибших в районе Песте.
-Le nérubien ouvre le quartier des Arachnides.	Негрития открывает район Арахнидес.
-Le nérubien relève un scarabée mort-vivant.	Нерубик подбирает мертвого жука.
+Le nérubien ouvre le quartier des Arachnides.	Ануб'Рекан — первый босс Паучьего квартала.
+Le nérubien relève un scarabée mort-vivant.	Неруб воскрешает скарабея-нежить.
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	Преобразованный персонаж идет по краям сцены, не режу перед волком. Остальные отходят от маршрута, и танк готов взять на себя босса.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	Феникс летает с платформы на платформу, а затем возрождается в центре комнаты.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	Ловушка взрывается под игроком. Убирайтесь из песчаной зоны.
@@ -17130,7 +17130,7 @@ Les Salles brisées	Сломанные залы
 Les Sept	Семерка
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	Действия проклятого целевого показателя стоили ему дополнительных ресурсов.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	Огненные кольца взрываются, если кто-то пересекает край.
-Les anomalies explosent après un délai. Éloignez-vous.	Аномалии взорвались после задержки.
+Les anomalies explosent après un délai. Éloignez-vous.	Аномалии взрываются с задержкой. Отойдите от них.
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	Злоумышленники в Зурамате накапливают уязвимость к тени.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	Огненные атаки Пимгиба делают их цели более уязвимыми для огня.
 Les attaques provoquent des blessures perçantes.	Нападения вызывают пирсинговые раны.
@@ -17375,7 +17375,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	Держите кинетические бомбы в воздухе. Пространство перед усиленным вихрем и уменьшение мощности усиленного огненного снаряда, проходя вблизи его траектории.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	Держите скелеты возле танка и разбейте могилы, чтобы освободить пленных игроков.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	Держите танки на вершине угрозы и высокого уровня жизни, чтобы принять удары ненависти.
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Держите второй танк в контакте, во второй позиции угрозы.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Второй танк должен оставаться в ближнем бою и занимать второе место по угрозе. Выходите из зон камнепада.
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	Малакрасс заимствует силы целевого класса игроков.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	Малакрасс сопровождается четырьмя вспомогательными и заимствует силы тех классов, которые ему противостоят.
 Maleki draine la vie d’un joueur au profit de la sienne.	Малеки истощает жизнь игрока на благо собственного.
@@ -18021,8 +18021,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	Вернитесь "Zul'jin Blo
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	Поместите «Cenarian Crecelle Sifflet» обратно в Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	Положите "Arthorn's Crecerelle Sifflet" обратно в Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	Верните «Arthorn's Crecerelle Sifflet» в Crécerelle d'Arthorn.
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Переиздание "Помнить связанное" с Леонидом Барталомью Преподобным.
-Remettre « Souvenir lié » à Magistrat Marduke.	Помни "помни" судье Мардуку.
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Отнесите «Книгу Души» Леониду Барталомею Чтимому.
+Remettre « Souvenir lié » à Magistrat Marduke.	Отнесите «Книгу Души» мировому судье Мардуку.
 Remettre « Sphère verdoyante » à A’dal.	Положите "Зеленую сферу" обратно в Афдал.
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	Комитета "Эфиреум Клавиатуры - Альфа".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	Положите "Темное пивное тоно" обратно в Ипфелькофер Бариль-де-фер.
@@ -18880,7 +18880,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	Под землей: борьба с подкреплениями и выездными участками, где возникают всплески.
 Spectral Chalice	Спектральная чаша
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	Скелет: Контролируйте вызванных очерков и отойдите от тех, которые взорвутся.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Стилгис и его собака сохраняют безопасность.
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Стилгисс и его пёс охраняют сундуки. Держите заклинателей вне радиуса его Кольца льда.
 Stilgiss immobilise les personnages proches.	Стильгисс обездвиживает близких персонажей.
 Stratholme	Стратхолм
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	Следуйте за диаблотином и очистите путь между его остановками. Когда-то вынужденный, он нападает на вас с другими диаблотинами.
@@ -18974,7 +18974,7 @@ Tragi’rel appelle des marcheurs du Vide.	Траги-рел призывает 
 Tragi’rel projette une volée de traits d’ombre.	Трагисрель бросает лейт теневых линий.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	Особенность Тени использовалась при присоединении к бою.
 Trait de givre puissant à interrompre.	Мощный морозный удар, чтобы прервать.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Относитесь к целителям и элитам в соответствии с активным щитом. Контроль с помощью метаморфозы перестает работать, когда осталось четыре слуги.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Выбирайте тактику против целителей и элитных противников с учётом действующего щита. Когда останутся четыре прислужника, «Превращение» перестанет действовать.
 Tran'rek	Тран'рек
 Tranchefouet	Вина
 Tranchegriffe le Boucher	Траншегрифф Буше
@@ -19168,7 +19168,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	Гри
 Un silence empêche d’incanter.	Молчание предотвращает возиться.
 Un slam projette les joueurs proches.	Проекты слэма закрывают игроков.
 Un soin important à interrompre dès le début de l’incantation.	Важная забота о том, чтобы остановиться от начала заклинаний.
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Уход отступает от одного врага к другому.
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Исцеляющее заклинание перескакивает с одного противника на другого. Прервите его.
 Un sort de soins que le groupe peut interrompre.	Это своего рода забота, которую группа может прервать.
 Un souffle de feu désoriente les joueurs devant elle.	Взрыв огня дезорирует игроков перед ней.
 Un souffle de feu frappe devant Fras.	Взрыв огня ударил до Фраса.
@@ -19233,7 +19233,7 @@ Une berceuse met temporairement ses victimes hors de combat.	Колыбельн�
 Une bombe de feu éclate près d’un joueur.	Возле игрока вспыхивает зажигательная бомба.
 Une bombe fumigène perturbe les cibles proches.	Дымовая шашка нарушает близкие цели.
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	Бомба оставляет огонь на земле. Покинуть участок сразу после удара.
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Бомба, установленная на игрока, затем наносит ущерб вокруг него.
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Бомба, наложенная на игрока, через некоторое время наносит урон вокруг него. Рассредоточьтесь.
 Une bombe étourdit les cibles touchées.	Бомба ошеломила пораженные цели.
 Une bombe étourdit les personnages proches.	Бомба ошеломила близких персонажей.
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	Огненный шар нацелен на игрока и зажигает землю в точке удара.
@@ -19293,7 +19293,7 @@ Une maladie inflige des dégâts répétés à sa cible.	Болезнь нано
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	Инфакционное заболевание вредит своей цели и увеличивает ущерб, который оно получает.
 Une malédiction affaiblit les attaques physiques.	Проклятие ослабляет физические атаки.
 Une malédiction affaiblit sa cible.	Проклятие ослабляет его цель.
-Une malédiction diminue les chances de toucher. Dissipez-la.	Проклятие уменьшает вероятность прикосновения.
+Une malédiction diminue les chances de toucher. Dissipez-la.	Проклятие снижает вероятность попадания. Снимите его.
 Une malédiction gêne les joueurs affectés.	Проклятие затронуло игроков.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	Проклятие наносит периодический теневой урон. Утилизируйте его.
 Une malédiction inflige des dégâts périodiques à sa cible.	Проклятие наносит его цели периодический ущерб.
@@ -19668,7 +19668,7 @@ Zuramat l’Oblitérateur	Зурамат l'Obliterator
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	Отойди от игроков, близких к Гранкрошету перед его приступом болезни, и подготовьтесь к игроку, обездвиженному цепями.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	Отойдите от кристаллических линий и приостановите наступательные заклинания во время удаления.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	Убирайся от скважин. Относитесь к игрокам, чье максимальное здоровье понижается, и ожидайте повреждения от совместного рассеивания страданий.
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Если Дракос привлекает группу, переезжайте сразу.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Держитесь подальше от сфер. Если Дракос притянет группу, сразу вернитесь на свои позиции.
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	Отойдите от областей, охватываемых судебными механизмами, до тех пор, пока расшифровка не будет завершена.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	Отойдите в обычное время, чтобы ограничить статическое повреждение. Когда игрок поднимается в центре шторма, присоединяйтесь к укрытию под ним.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	Отойдите от глаза, чтобы его радиус не отскочил. Повернитесь во время черного взгляда. Столкнувшись с телом, убейте внешние щупальца и уничтожьте два щупальца плоти в желудке, чтобы обнажить C的Thun.
@@ -19689,7 +19689,7 @@ Zuramat l’Oblitérateur	Зурамат l'Obliterator
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	Устраните Греток, чтобы достичь шара. Во время уничтожения яиц сообщите драконам и защитите игрока, который держит шар.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	Устраните каждый спектр до того, как прибудет следующий, и перехватите ходоков Пустоты в последнем бою.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	Сначала устраните ритуалистов. Восточная кислота вдали от группы и выбрать положение, при котором страх не привлечет подкрепление.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Устраните яркие скелеты и подавители в приоритетном порядке.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	В первую очередь убивайте исторгающих пламя скелетов и подавителей. Распределите прибывающих противников между танками.
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	Устраните Королевскую гвардию всякий раз, когда ее можно контролировать. Отойдите от вихрей, затем верните цели в танк после изменения угрозы.
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	Устранение последователей перед ним. В бою оставьте темные трещины, как только они откроются.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	Устраните каналистов и прекратите их уход до освобождения Магтеридона.
@@ -19830,7 +19830,7 @@ Zuramat l’Oblitérateur	Зурамат l'Obliterator
 90 pa · Réputation	90 银 · 声望
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	射击矿石来创造永久的凝胶,将搜索者放置在它们身上以防止他们的埋葬.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	在灵魂喷泉附近杀死12个崇拜者或暴徒巨怪.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	在突袭被击中前注意目标.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	吸收一定量的治疗。尽快治疗目标直至效果消失，以免全团受到伤害。
 Absorbe une partie des dégâts avec un bouclier.	用盾牌吸收部分损伤.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	随从布兰恩到彼得的房间,并在探索中为他辩护,然后击败斯琼尼尔.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	伴随奸诈的叛逆者逃到兄弟会的避难所。
@@ -20053,7 +20053,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	加快犀牛爆炸�
 Augmente la puissance d’attaque de ses alliés proches.	增加了他亲密盟友的攻击力.
 Augmente les dégâts de feu subis.	增火毁损.
 Augmente les dégâts du veilleur avec le temps.	随时间推移增加速度表的损坏.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	增加贾拉克斯斯的魔法损伤.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	提高加拉克苏斯造成的魔法伤害。移除他身上的这个效果。
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	增加接收到的魔法损伤,断断坟墓后面的视线.
 Augmente les dégâts physiques subis.	增加了物质损害.
 Augmente les dégâts subis par la cible.	使目标受到更大的破坏.
@@ -20190,7 +20190,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	这个罕见的歌手可以在街上露面,坦克可以避枪逼他靠近.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	这名军阀正在加强他的部队,取消了他的守卫以减少对坦克的压力.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	这只瘟疫狗正试图吞噬入侵房间的僵尸.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	这种石块的合体将罐体抛出,并产生小元素.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	石巨像会击退坦克并召唤小型元素生物。把它拉离边缘。
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	这个大奖赛测试了坦克上护理的流量.
 Ce commandant crée des copies qui demandent un tank dédié.	这名指挥官创建了需要专用坦克的拷贝.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	这个鳄鱼会躲在下马劳顿的水域里,从一个稳定的位置参与,保持坦克的健康.
@@ -20225,9 +20225,9 @@ Ce géant des champignons est accessible dans la version héroïque.	这个巨�
 Ce géant des marais combine crachats d’acide et poison de groupe.	这个沼泽巨头结合了酸吐和组毒.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	这个巨人制造一排水晶 弹出并发出回魔力
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	这个巨人保留着王位房间,远离横跨大厅的火焰喷射机.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	这只黑猩猩的咒语铸造师 需要来自不同学校的4个基础课
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	这名鸦人施法者召唤四个不同法术系的元素生物。
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	这个咒语铸造者与勇士的追求有关,保护群体免受其闪电特性的影响.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	这个咒语铸造者可以让一个团体的成员反对他的盟友.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	这名施法者会让一名队员攻击盟友。打断他的精神控制。
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	这种糟糕的预兆会在延迟后造成阴影损伤,在触发前将其清除.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	这种铸造的主人在对峙中塑造了新的护身符.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	这个小不点很少出现在第一个房间和锯木厂之间的通道中.
@@ -20608,7 +20608,7 @@ Donjon d’Utgarde	唐琼·德·乌特加德
 Donna Brascoe	唐娜·布拉斯科(英语:Donna Brascoe)
 Dorn Traqueur-des-plaines	多恩平原捕捉者
 Dragon féerique déviant	仙子龙怪
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	德赖因从生处治马.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	吸取生命值来治疗玛尔里。打断引导施法。
 Draine des points de vie pour soigner Tenris.	排水生命点 治疗泰尼斯。
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	查抄当前生命点的一部分 并关心Anub'arak。
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	排水莫姆的mana防止其喷发,当它冻死时,解除mana恶魔,在它醒过来前重新控制.
@@ -20729,7 +20729,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	以英雄风格,在被处死前将Boneshatter上尉救出在破损的大厅中.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	在英雄中,在瘟疫的破坏变得太高之前,传承它.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	在英勇的战斗中,在计划改变期间远离异常现象,并在他们爆炸后对群体进行改革.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	首领潜入熔岩时，聚拢并控制烈焰之子。为首领重新出现做好站位准备。
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	首领潜入熔岩时，聚拢并控制烈焰之子。首领再次出现前回到原位。
 En lynx, Zul’jin charge puis frappe rapidement une cible.	在Lynx,Zul phehjin装填,然后迅速击中目标.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	在熊体内,如果它持续下去,逐渐的瘫痪会震惊它的目标。
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	在最后阶段,将玩家分为两个王国,并调整损害,以平衡公司性.
@@ -21038,7 +21038,7 @@ Frappe et étourdit les personnages proches.	击打和震撼近身人物.
 Frappe la cible avec un éclair.	用闪光击中目标.
 Frappe la cible et les personnages proches.	击中目标与近身角色.
 Frappe la cible et ses alliés les plus proches.	击中目标和他的最亲密盟友.
-Frappe la cible principale et réduit ses chances d’esquive.	打击主要目标并减少机会.
+Frappe la cible principale et réduit ses chances d’esquive.	攻击主要目标并降低其躲闪几率。
 Frappe le tank et laisse un effet de Nature à dissiper.	击打坦克,留下自然效应消散.
 Frappe les personnages devant elle.	在她面前打那些角色。
 Frappe les personnages pris dans sa série d’attaques.	打击他系列攻击中被抓住的人物.
@@ -21174,7 +21174,7 @@ Grande veuve Faerlina	大寡妇Faerlina
 Grande-mère Geyah	盖亚奶奶
 Grandpère Aldrimus	阿德里穆斯爷爷
 Grark Lorkrub	格拉克·洛克鲁布(Grark Lorkrub)
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar和他的狗在监狱附近巡逻
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	格雷布玛尔和他的狗在监牢附近巡逻。把战斗引到远离仍有人关押的牢房的地方。
 Gregan Gerbebière	格雷甘·热尔贝比耶
 Gretchen Pfutincelle	格蕾琴·普福廷塞尔
 Gretta la Médiatrice	监察员格蕾塔
@@ -21334,7 +21334,7 @@ Inflige des dégâts de feu dans une zone au sol.	火灾的破坏发生在地面
 Inflige des dégâts d’ombre sur la durée.	随时损毁.
 Inflige des dégâts d’ombre.	破坏阴.
 Inflige des dégâts et réduit au silence les personnages proches.	内脏损伤和沉默 接近的角色。
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	消散引发即时损伤.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	造成周期性伤害。驱散效果会立即造成伤害。
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	对附近目标造成的神圣破坏不断增加,并相继实现。
 Inflige instantanément des dégâts de Nature.	即时破坏自然.
 Inflige un coup de mêlée puissant.	里面装了个很强的夹子
@@ -21362,13 +21362,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	中断火焰并传播标记的玩家。 咒语铸造者可以享受Shadow射弹留下的区域 。
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	停止朱利安的关心, 消除影响 强化对手 当你的团体有机会。
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	中断眼科护理和分开的辅导员 让那些小精灵战士远离毛尔加的旋风
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	停止照顾,直接控制对手 不攻击,并消灭 五敌人以获胜。
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	阻断定点霜的特质,战斗结束后,坦克还夺取了内核卫士.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	打断治疗法术，控制当前未被攻击的敌人，并击败全部五名敌人。
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	打断针对单个目标的寒冰箭。战斗后期，坦克还要拉住蛛魔卫士。
 Interrompez sa boule de feu.	停止他的火球。
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	如果可能的话,打断他的变形术 他的咒语时间会随着生命的减少而减少
 Interrompez sa régénération.	停止她的再生。
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	中断他的直接护理,并释放他的再生,如果可以的话。在腐败影响期间,保持在护理者的控制范围之内。
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	当他的盾牌出现时,在恢复对帕莱特斯的攻击之前,去掉记忆.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	打断帕尔崔丝的治疗法术。她获得护盾时，先击败回忆，再继续攻击她。
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	打断他的直接咒语,走出暴风雪,当阿兰吸引突袭时离开中心.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	中断它的咒语,并消除每一个元素波,然后触发另一个.
 Interrompt les joueurs pris en train d'incanter.	停止玩家捕捉到的迷幻剂。
@@ -21389,7 +21389,7 @@ Invoque un serpent parasite.	唤作寄生蛇.
 Invoque un totem qui contrôle un membre du raid.	启动一个控制突袭成员的图腾.
 Invoque un totem qui soigne Jin’do.	唤作一图腾能治晋斯道.
 Invoque un élémentaire.	唤出一个元素.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	在她触摸地面前打她一顿.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	召唤一枚动力炸弹。在它落地前攻击它。
 Invoque une illusion cauchemardesque.	唤作恶梦幻.
 Invoque une sentinelle qui attaque le groupe.	召集一个哨兵攻击这群人
 Invoque une sphère éthérienne.	唤起一个乙醚球体.
@@ -21754,7 +21754,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	十字军的领袖从他的人类外表开始,当他揭示他的恶魔形态时,注意恐惧,睡眠和控制.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	军团的领袖来自太阳井,并引用了玩家的反思.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	叛逆的领袖被埋在牢房里,不让治疗者接触到他的手榴弹。
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	特罗格族的首领削弱集团,强化其盟友.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	穴居人首领削弱队伍并强化自己的盟友。分散站位，摧毁他的图腾。
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	解职队长在舰顶附近等待,注意他在战斗中呼叫的增援.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	永嘉首领与三个卫兵作战,他们死后他恢复了他们的力量.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	酋长弗利库尔在第一次倒台后恢复了作为死尸的战斗.
@@ -21798,7 +21798,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	无限飞�
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	最后一个被释放的囚犯制造了幻觉,支配着对手的思想.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	导演在六卫败后出现,如果有门将你隔离,就把房间的骨架搬走,以回到小组.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	医生在目标上积血,并在战斗结束时加速进攻.
-Le doyen nérubien est protégé par des créatures de sa couvée.	黑人院长被生物保护 不受他的胸围。
+Le doyen nérubien est protégé par des créatures de sa couvée.	纳多克斯长老受到同巢生物的保护。
 Le draconide projette sa cible.	华丽的人正在投射他的目标。
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	十二号断裂处的龙皮堆积了伤口 减少了治疗效果
 Le dragon accélère le temps et frappe plusieurs cibles.	龙加速时间,并打击了几个目标.
@@ -21900,8 +21900,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	云处理剩余玩家�
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	云层经常在Glouton周围处理对自然的损害.
 Le nuage suit le boss. Restez hors de sa portée.	云随师长,莫离其境.
 Le nécromancien anime les morts du quartier de la Peste.	死神在佩斯特区动画化死者.
-Le nérubien ouvre le quartier des Arachnides.	黑人打开了阿拉奇尼得斯区。
-Le nérubien relève un scarabée mort-vivant.	涅盘者拾得一死生甲虫.
+Le nérubien ouvre le quartier des Arachnides.	阿努布雷坎是蜘蛛区的第一个首领。
+Le nérubien relève un scarabée mort-vivant.	蛛魔复活一只亡灵甲虫。
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	变身角色沿场景边缘走而不切入狼前,其他人则远离路线,坦克准备接管老板.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	凤凰从月台飞到月台,然后在室中央重生.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	陷阱在玩家下面爆炸,远离沙区.
@@ -22065,7 +22065,7 @@ Les Salles brisées	破损的大厅
 Les Sept	七号
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	被诅咒的目标的行动使他损失了额外的资源.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	如果有人越过边缘,火圈就会爆炸.
-Les anomalies explosent après un délai. Éloignez-vous.	异常点在延迟后爆炸.
+Les anomalies explosent après un délai. Éloignez-vous.	异常体会延迟爆炸。远离它们。
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	祖拉马特的进攻者积累了对影子的脆弱性.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	皮姆吉布的火力攻击使得他们的目标更容易受到火力攻击.
 Les attaques provoquent des blessures perçantes.	袭击造成伤口穿孔。
@@ -22310,7 +22310,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	将动能炸弹控制在空气中,在强化涡流之前的空间,通过靠近其轨迹来降低强化火弹的威力.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	将坦克附近的骨架固定起来,把坟墓打碎,释放被俘的玩家.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	将坦克置于威胁和高生活水平的顶端,以接受仇恨袭击。
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	保持第二辆坦克的联络,处于第二处威胁位置.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	让副坦克留在近战范围内，并保持第二仇恨。离开落石区域。
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	马六甲借用了目标玩家类的能力.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	马六甲则辅佐四位辅佐,借用他面对的阶级的力量.
 Maleki draine la vie d’un joueur au profit de la sienne.	马勒基为了自己的利益耗尽了玩家的生命.
@@ -22956,8 +22956,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	将"祖尔金血"还给巴德·
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	将"Cenarian Crecerelle Sifflet"放回Arthorn Chant -du -vent. (中文(中国大陆) ).
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	将"Arthorn's Crecerelle Sifflet"放回Arthorn Chant -du -vent. 中华网.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	将"Artsorn's Crecerelle Sifflet"放回"Artsoron"(阿瑟尔).
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	(原始内容存档于2018-09-21). Reporte "Rememberment Linked" to Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	给马杜克法官写"记住"
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	把「禁锢灵魂的遗物」交给莱尼德·巴萨罗梅。
+Remettre « Souvenir lié » à Magistrat Marduke.	把「禁锢灵魂的遗物」交给马杜克镇长。
 Remettre « Sphère verdoyante » à A’dal.	把"绿色球体"放回ACHDAL
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	发回"Ethereum键盘 - Alpha".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	把"黑暗的啤酒基调"放回Ipfelkofer Baril -de -fer.
@@ -23815,7 +23815,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	地面下:与增援战斗,出入口地区出现突起.
 Spectral Chalice	光谱切片
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	斯凯勒顿:控制被引用的沟槽,远离那些会爆炸的沟槽.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	斯提尔吉斯和他的狗保管保险箱
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	斯迪尔基斯和他的狗守着宝箱。让施法者远离他的冰霜新星范围。
 Stilgiss immobilise les personnages proches.	斯蒂尔吉斯不动 近身角色。
 Stratholme	斯特拉托姆语Name
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	跟着二亚伯罗庭,清理中间的路,一旦被逼,它就会用其他二亚伯罗庭攻击你。
@@ -23909,7 +23909,7 @@ Tragi’rel appelle des marcheurs du Vide.	特拉吉·雷尔在叫空手道的�
 Tragi’rel projette une volée de traits d’ombre.	特拉吉斯雷尔抛出一班影子线.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	Shadow加入战斗时使用的特性.
 Trait de givre puissant à interrompre.	强风霜中风打断.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	按照主动屏蔽来治疗医护人员和精英,当剩下4名仆人时,变形控制就停止工作.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	根据当前护盾应对治疗者和精英敌人。剩下四名仆从时，变形术将失效。
 Tran'rek	特兰克
 Tranchefouet	错误
 Tranchegriffe le Boucher	转动Boucher
@@ -24103,7 +24103,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	一个
 Un silence empêche d’incanter.	沉默可以防止修补。
 Un slam projette les joueurs proches.	超音速投影近距离玩家
 Un soin important à interrompre dès le début de l’incantation.	从咒语的开始就停止了 很重要的注意
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	心意从一个敌人反弹到另一个敌人。
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	治疗法术会在敌人之间跳跃。打断施法。
 Un sort de soins que le groupe peut interrompre.	某种关心,团体可以打断。
 Un souffle de feu désoriente les joueurs devant elle.	一场大火使玩家们在她面前失去理智。
 Un souffle de feu frappe devant Fras.	在弗雷斯之前,一阵火力猛烈袭击
@@ -24168,7 +24168,7 @@ Une berceuse met temporairement ses victimes hors de combat.	摇篮曲暂时使�
 Une bombe de feu éclate près d’un joueur.	炸弹在玩家附近爆炸
 Une bombe fumigène perturbe les cibles proches.	烟雾弹会干扰近距离目标
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	一枚炸弹在地面爆炸,撞击后立即离开该地区。
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	一枚炸弹放置在玩家身上,然后处理周围的损坏。
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	放在玩家身上的炸弹会在一段时间后伤及附近的人。分散站位。
 Une bombe étourdit les cibles touchées.	一枚炸弹震撼了受影响的目标。
 Une bombe étourdit les personnages proches.	一个炸弹震撼了近距离人物。
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	火球瞄准玩家,并在撞击点点点燃地面.
@@ -24228,7 +24228,7 @@ Une maladie inflige des dégâts répétés à sa cible.	一种疾病对其目�
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	传染性疾病伤害其目标,并增加其所受损害。
 Une malédiction affaiblit les attaques physiques.	诅咒削弱身体攻击。
 Une malédiction affaiblit sa cible.	诅咒会削弱目标
-Une malédiction diminue les chances de toucher. Dissipez-la.	诅咒会减少触摸的机会.
+Une malédiction diminue les chances de toucher. Dissipez-la.	诅咒会降低命中几率。驱散它。
 Une malédiction gêne les joueurs affectés.	一个诅咒困扰着受影响的玩家.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	诅咒会给阴影带来定期损伤 把它处理掉
 Une malédiction inflige des dégâts périodiques à sa cible.	诅咒会给目标造成周期性伤害。
@@ -24603,7 +24603,7 @@ Zuramat l’Oblitérateur	苏拉马特图书馆
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	远离接近格兰克罗切特的玩家,在他疾病袭击前为被锁链固定的玩家做准备.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	远离水晶线,在清除时暂停进攻咒语.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	远离水井。 治疗那些健康水平下降的玩家, 并预知共同痛苦的消散会造成损害。
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	如果德拉科斯吸引了剧组,马上搬过来.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	远离球体。如果达库斯把队伍拉到身边，立即回到原位。
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	远离法庭机制覆盖的区域,直到解密完成.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	平时靠边站以限制静态损伤,当玩家在风暴中心被提升时,加入他下面的避难所.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	离眼睛远点,以免半径弹跳。 在黑色外观时转过身来。 面对身体, 杀死外触角, 并摧毁胃里的两处触角, 以暴露 C CHDTHUN 。
@@ -24624,7 +24624,7 @@ Zuramat l’Oblitérateur	苏拉马特图书馆
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	消灭Grethok以到达 Orb. 在破坏鸡蛋的过程中,告诉华丽人并保护持有 Orb 的玩家.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	在下一场战斗中,在下一场战斗到来之前,消灭每个光谱,拦截空子的行者.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	首先消灭仪式主义者,东方酸远离群体,选择恐惧不会吸引增援的位置.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	优先消除闪闪发光的骨架和抑制器.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	优先击杀灼热骷髅和镇压者。让坦克分别拉住新出现的敌人。
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	随时消灭皇家卫队,远离旋风,然后在威胁改变后将目标归还坦克。
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	消灭在他面前的追随者,在战斗中,一旦打开黑暗的裂缝就离开.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	在马格西里顿被释放前 消灭运河学家并停止他们的治疗
@@ -24765,7 +24765,7 @@ Zuramat l’Oblitérateur	苏拉马特图书馆
 90 pa · Réputation	90 銀 · 聲望
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	射擊礦石來創造永久的凝膠,將搜索者放置在它們身上以防止他們的埋葬.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	在靈魂噴泉附近殺死12個崇拜者或暴徒巨怪.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	在突襲被擊中前注意目標.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	吸收一定量的治療。儘快治療目標直至效果消失，以免全團受到傷害。
 Absorbe une partie des dégâts avec un bouclier.	用盾牌吸收部分損傷.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	隨從布蘭恩到彼得的房間,並在探索中為他辯護,然後擊敗斯瓊尼爾.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	伴隨奸詐的叛逆者逃到兄弟會的避難所。
@@ -24988,7 +24988,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	加快犀牛爆炸�
 Augmente la puissance d’attaque de ses alliés proches.	增加了他親密盟友的攻擊力.
 Augmente les dégâts de feu subis.	增火毀損.
 Augmente les dégâts du veilleur avec le temps.	隨時間推移增加速度表的損壞.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	增加賈拉克斯斯的魔法損傷.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	提高賈拉克瑟斯造成的魔法傷害。移除他身上的這個效果。
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	增加接收到的魔法損傷,斷斷墳墓後面的視線.
 Augmente les dégâts physiques subis.	增加了物質損害.
 Augmente les dégâts subis par la cible.	使目標受到更大的破壞.
@@ -25125,7 +25125,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	這個罕見的歌手可以在街上露面,坦克可以避槍逼他靠近.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	這名軍閥正在加強他的部隊,取消了他的守衛以減少對坦克的壓力.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	這隻瘟疫狗正試圖吞噬入侵房間的殭屍.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	這種石塊的合體將罐體拋出,併產生小元素.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	石巨像會擊退坦克並召喚小型元素生物。把它拉離邊緣。
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	這個大獎賽測試了坦克上護理的流量.
 Ce commandant crée des copies qui demandent un tank dédié.	這名指揮官創建了需要專用坦克的拷貝.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	這個鱷魚會躲在下馬勞頓的水域裡,從一個穩定的位置參與,保持坦克的健康.
@@ -25160,9 +25160,9 @@ Ce géant des champignons est accessible dans la version héroïque.	這個巨�
 Ce géant des marais combine crachats d’acide et poison de groupe.	這個沼澤巨頭結合了酸吐和組毒.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	這個巨人制造一排水晶 彈出併發出回魔力
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	這個巨人保留著王位房間,遠離橫跨大廳的火焰噴射機.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	這隻黑猩猩的咒語鑄造師 需要來自不同學校的4個基礎課
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	這名鴉人施法者召喚四個不同法術系的元素生物。
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	這個咒語鑄造者與勇士的追求有關,保護群體免受其閃電特性的影響.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	這個咒語鑄造者可以讓一個團體的成員反對他的盟友.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	這名施法者會讓一名隊員攻擊盟友。打斷他的心靈控制。
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	這種糟糕的預兆會在延遲後造成陰影損傷,在觸發前將其清除.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	這種鑄造的主人在對峙中塑造了新的護身符.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	這個小不點很少出現在第一個房間和鋸木廠之間的通道中.
@@ -25543,7 +25543,7 @@ Donjon d’Utgarde	唐瓊·德·烏特加德
 Donna Brascoe	唐娜·布拉斯科(英語:Donna Brascoe)
 Dorn Traqueur-des-plaines	多恩平原捕捉者
 Dragon féerique déviant	仙子龍怪
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	德賴因從生處治馬.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	吸取生命值來治療瑪俐。打斷引導施法。
 Draine des points de vie pour soigner Tenris.	排水生命點 治療泰尼斯。
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	查抄當前生命點的一部分 並關心Anub'arak。
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	排水莫姆的mana防止其噴發,當它凍死時,解除mana惡魔,在它醒過來前重新控制.
@@ -25664,7 +25664,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	以英雄風格,在被處死前將Boneshatter上尉救出在破損的大廳中.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	在英雄中,在瘟疫的破壞變得太高之前,傳承它.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	在英勇的戰鬥中,在計劃改變期間遠離異常現象,並在他們爆炸後對群體進行改革.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	首領潛入熔岩時，聚攏並控制烈焰之子。為首領重新出現做好站位準備。
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	首領潛入熔岩時，聚攏並控制烈焰之子。首領再次出現前回到原位。
 En lynx, Zul’jin charge puis frappe rapidement une cible.	在Lynx,Zul phehjin裝填,然後迅速擊中目標.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	在熊體內,如果它持續下去,逐漸的癱瘓會震驚它的目標。
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	在最後階段,將玩家分為兩個王國,並調整損害,以平衡公司性.
@@ -25973,7 +25973,7 @@ Frappe et étourdit les personnages proches.	擊打和震撼近身人物.
 Frappe la cible avec un éclair.	用閃光擊中目標.
 Frappe la cible et les personnages proches.	擊中目標與近身角色.
 Frappe la cible et ses alliés les plus proches.	擊中目標和他的最親密盟友.
-Frappe la cible principale et réduit ses chances d’esquive.	打擊主要目標並減少機會.
+Frappe la cible principale et réduit ses chances d’esquive.	攻擊主要目標並降低其閃躲機率。
 Frappe le tank et laisse un effet de Nature à dissiper.	擊打坦克,留下自然效應消散.
 Frappe les personnages devant elle.	在她面前打那些角色。
 Frappe les personnages pris dans sa série d’attaques.	打擊他系列攻擊中被抓住的人物.
@@ -26109,7 +26109,7 @@ Grande veuve Faerlina	大寡婦Faerlina
 Grande-mère Geyah	蓋亞奶奶
 Grandpère Aldrimus	阿德里穆斯爺爺
 Grark Lorkrub	格拉克·洛克魯布(Grark Lorkrub)
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar和他的狗在監獄附近巡邏
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	格雷布瑪爾和他的狗在監牢附近巡邏。把戰鬥引到遠離仍有人關押的牢房的地方。
 Gregan Gerbebière	格雷甘·熱爾貝比耶
 Gretchen Pfutincelle	格蕾琴·普福廷塞爾
 Gretta la Médiatrice	監察員格蕾塔
@@ -26269,7 +26269,7 @@ Inflige des dégâts de feu dans une zone au sol.	火災的破壞發生在地面
 Inflige des dégâts d’ombre sur la durée.	隨時損毀.
 Inflige des dégâts d’ombre.	破壞陰.
 Inflige des dégâts et réduit au silence les personnages proches.	內臟損傷和沉默 接近的角色。
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	消散引發即時損傷.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	造成週期性傷害。驅散效果會立刻造成傷害。
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	對附近目標造成的神聖破壞不斷增加,並相繼實現。
 Inflige instantanément des dégâts de Nature.	即時破壞自然.
 Inflige un coup de mêlée puissant.	裡面裝了個很強的夾子
@@ -26297,13 +26297,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	中斷火焰並傳播標記的玩家。 咒語鑄造者可以享受Shadow射彈留下的區域 。
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	停止朱利安的關心, 消除影響 強化對手 當你的團體有機會。
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	中斷眼科護理和分開的輔導員 讓那些小精靈戰士遠離毛爾加的旋風
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	停止照顧,直接控制對手 不攻擊,並消滅 五敵人以獲勝。
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	阻斷定點霜的特質,戰鬥結束後,坦克還奪取了內核衛士.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	打斷治療法術，控制目前未被攻擊的敵人，並擊敗全部五名敵人。
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	打斷針對單一目標的寒冰箭。戰鬥後期，坦克還要拉住奈幽守衛。
 Interrompez sa boule de feu.	停止他的火球。
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	如果可能的話,打斷他的變形術 他的咒語時間會隨著生命的減少而減少
 Interrompez sa régénération.	停止她的再生。
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	中斷他的直接護理,並釋放他的再生,如果可以的話。在腐敗影響期間,保持在護理者的控制範圍之內。
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	當他的盾牌出現時,在恢復對帕萊特斯的攻擊之前,去掉記憶.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	打斷帕爾璀絲的治療法術。她獲得護盾時，先擊敗回憶，再繼續攻擊她。
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	打斷他的直接咒語,走出暴風雪,當阿蘭吸引突襲時離開中心.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	中斷它的咒語,並消除每一個元素波,然後觸發另一個.
 Interrompt les joueurs pris en train d'incanter.	停止玩家捕捉到的迷幻劑。
@@ -26324,7 +26324,7 @@ Invoque un serpent parasite.	喚作寄生蛇.
 Invoque un totem qui contrôle un membre du raid.	啟動一個控制突襲成員的圖騰.
 Invoque un totem qui soigne Jin’do.	喚作一圖騰能治晉斯道.
 Invoque un élémentaire.	喚出一個元素.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	在她觸摸地面前打她一頓.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	召喚一枚動能炸彈。在它落地前攻擊它。
 Invoque une illusion cauchemardesque.	喚作惡夢幻.
 Invoque une sentinelle qui attaque le groupe.	召集一個哨兵攻擊這群人
 Invoque une sphère éthérienne.	喚起一個乙醚球體.
@@ -26689,7 +26689,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	十字軍的領袖從他的人類外表開始,當他揭示他的惡魔形態時,注意恐懼,睡眠和控制.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	軍團的領袖來自太陽井,並引用了玩家的反思.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	叛逆的領袖被埋在牢房裡,不讓治療者接觸到他的手榴彈。
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	特羅格族的首領削弱集團,強化其盟友.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	穴居人首領削弱隊伍並強化自己的盟友。分散站位，摧毀他的圖騰。
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	解職隊長在艦頂附近等待,注意他在戰鬥中呼叫的增援.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	永嘉首領與三個衛兵作戰,他們死後他恢復了他們的力量.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	酋長弗利庫爾在第一次倒臺後恢復了作為死屍的戰鬥.
@@ -26733,7 +26733,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	無限飛�
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	最後一個被釋放的囚犯製造了幻覺,支配著對手的思想.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	導演在六衛敗後出現,如果有門將你隔離,就把房間的骨架搬走,以回到小組.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	醫生在目標上積血,並在戰鬥結束時加速進攻.
-Le doyen nérubien est protégé par des créatures de sa couvée.	黑人院長被生物保護 不受他的胸圍。
+Le doyen nérubien est protégé par des créatures de sa couvée.	老那杜斯受到同巢生物的保護。
 Le draconide projette sa cible.	華麗的人正在投射他的目標。
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	十二號斷裂處的龍皮堆積了傷口 減少了治療效果
 Le dragon accélère le temps et frappe plusieurs cibles.	龍加速時間,並打擊了幾個目標.
@@ -26835,8 +26835,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	雲處理剩餘玩家�
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	雲層經常在Glouton周圍處理對自然的損害.
 Le nuage suit le boss. Restez hors de sa portée.	雲隨師長,莫離其境.
 Le nécromancien anime les morts du quartier de la Peste.	死神在佩斯特區動畫化死者.
-Le nérubien ouvre le quartier des Arachnides.	黑人打開了阿拉奇尼得斯區。
-Le nérubien relève un scarabée mort-vivant.	涅盤者拾得一死生甲蟲.
+Le nérubien ouvre le quartier des Arachnides.	阿努比瑞克漢是蜘蛛區的第一個首領。
+Le nérubien relève un scarabée mort-vivant.	奈幽蟲族復活一隻不死甲蟲。
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	變身角色沿場景邊緣走而不切入狼前,其他人則遠離路線,坦克準備接管老闆.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	鳳凰從月臺飛到月臺,然後在室中央重生.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	陷阱在玩家下面爆炸,遠離沙區.
@@ -27000,7 +27000,7 @@ Les Salles brisées	破損的大廳
 Les Sept	七號
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	被詛咒的目標的行動使他損失了額外的資源.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	如果有人越過邊緣,火圈就會爆炸.
-Les anomalies explosent après un délai. Éloignez-vous.	異常點在延遲後爆炸.
+Les anomalies explosent après un délai. Éloignez-vous.	異常體會延遲爆炸。遠離它們。
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	祖拉馬特的進攻者積累了對影子的脆弱性.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	皮姆吉布的火力攻擊使得他們的目標更容易受到火力攻擊.
 Les attaques provoquent des blessures perçantes.	襲擊造成傷口穿孔。
@@ -27245,7 +27245,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	將動能炸彈控制在空氣中,在強化渦流之前的空間,通過靠近其軌跡來降低強化火彈的威力.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	將坦克附近的骨架固定起來,把墳墓打碎,釋放被俘的玩家.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	將坦克置於威脅和高生活水平的頂端,以接受仇恨襲擊。
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	保持第二輛坦克的聯絡,處於第二處威脅位置.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	讓副坦克留在近戰範圍內，並保持第二仇恨。離開落石區域。
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	馬六甲借用了目標玩家類的能力.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	馬六甲則輔佐四位輔佐,借用他面對的階級的力量.
 Maleki draine la vie d’un joueur au profit de la sienne.	馬勒基為了自己的利益耗盡了玩家的生命.
@@ -27891,8 +27891,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	將"祖爾金血"還給巴德·
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	將"Cenarian Crecerelle Sifflet"放回Arthorn Chant -du -vent. (中文(中國大陸) ).
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	將"Arthorn's Crecerelle Sifflet"放回Arthorn Chant -du -vent. 中華網.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	將"Artsorn's Crecerelle Sifflet"放回"Artsoron"(阿瑟爾).
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	(原始內容存檔於2018-09-21). Reporte "Rememberment Linked" to Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	給馬杜克法官寫"記住"
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	把「禁錮靈魂的遺物」交給可敬的萊尼德·巴薩羅梅。
+Remettre « Souvenir lié » à Magistrat Marduke.	把「禁錮靈魂的遺物」交給馬杜克鎮長。
 Remettre « Sphère verdoyante » à A’dal.	把"綠色球體"放回ACHDAL
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	發回"Ethereum鍵盤 - Alpha".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	把"黑暗的啤酒基調"放回Ipfelkofer Baril -de -fer.
@@ -28750,7 +28750,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	地面下:與增援戰鬥,出入口地區出現突起.
 Spectral Chalice	光譜切片
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	斯凱勒頓:控制被引用的溝槽,遠離那些會爆炸的溝槽.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	斯提爾吉斯和他的狗保管保險箱
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	斯迪爾基斯和他的狗守著寶箱。讓施法者遠離他的冰霜新星範圍。
 Stilgiss immobilise les personnages proches.	斯蒂爾吉斯不動 近身角色。
 Stratholme	斯特拉託姆語Name
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	跟著二亞伯羅庭,清理中間的路,一旦被逼,它就會用其他二亞伯羅庭攻擊你。
@@ -28844,7 +28844,7 @@ Tragi’rel appelle des marcheurs du Vide.	特拉吉·雷爾在叫空手道的�
 Tragi’rel projette une volée de traits d’ombre.	特拉吉斯雷爾拋出一班影子線.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	Shadow加入戰鬥時使用的特性.
 Trait de givre puissant à interrompre.	強風霜中風打斷.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	按照主動屏蔽來治療醫護人員和精英,當剩下4名僕人時,變形控制就停止工作.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	根據目前的護盾應對治療者和精英敵人。剩下四名僕從時，變形術將失效。
 Tran'rek	特蘭克
 Tranchefouet	錯誤
 Tranchegriffe le Boucher	轉動Boucher
@@ -29038,7 +29038,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	一個
 Un silence empêche d’incanter.	沉默可以防止修補。
 Un slam projette les joueurs proches.	超音速投影近距離玩家
 Un soin important à interrompre dès le début de l’incantation.	從咒語的開始就停止了 很重要的注意
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	心意從一個敵人反彈到另一個敵人。
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	治療法術會在敵人之間跳躍。打斷施法。
 Un sort de soins que le groupe peut interrompre.	某種關心,團體可以打斷。
 Un souffle de feu désoriente les joueurs devant elle.	一場大火使玩家們在她面前失去理智。
 Un souffle de feu frappe devant Fras.	在弗雷斯之前,一陣火力猛烈襲擊
@@ -29103,7 +29103,7 @@ Une berceuse met temporairement ses victimes hors de combat.	搖籃曲暫時使�
 Une bombe de feu éclate près d’un joueur.	炸彈在玩家附近爆炸
 Une bombe fumigène perturbe les cibles proches.	煙霧彈會干擾近距離目標
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	一枚炸彈在地面爆炸,撞擊後立即離開該地區。
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	一枚炸彈放置在玩家身上,然後處理周圍的損壞。
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	放在玩家身上的炸彈會在一段時間後傷及附近的人。分散站位。
 Une bombe étourdit les cibles touchées.	一枚炸彈震撼了受影響的目標。
 Une bombe étourdit les personnages proches.	一個炸彈震撼了近距離人物。
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	火球瞄準玩家,並在撞擊點點點燃地面.
@@ -29163,7 +29163,7 @@ Une maladie inflige des dégâts répétés à sa cible.	一種疾病對其目�
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	傳染性疾病傷害其目標,並增加其所受損害。
 Une malédiction affaiblit les attaques physiques.	詛咒削弱身體攻擊。
 Une malédiction affaiblit sa cible.	詛咒會削弱目標
-Une malédiction diminue les chances de toucher. Dissipez-la.	詛咒會減少觸摸的機會.
+Une malédiction diminue les chances de toucher. Dissipez-la.	詛咒會降低命中機率。驅散它。
 Une malédiction gêne les joueurs affectés.	一個詛咒困擾著受影響的玩家.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	詛咒會給陰影帶來定期損傷 把它處理掉
 Une malédiction inflige des dégâts périodiques à sa cible.	詛咒會給目標造成週期性傷害。
@@ -29538,7 +29538,7 @@ Zuramat l’Oblitérateur	蘇拉馬特圖書館
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	遠離接近格蘭克羅切特的玩家,在他疾病襲擊前為被鎖鏈固定的玩家做準備.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	遠離水晶線,在清除時暫停進攻咒語.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	遠離水井。 治療那些健康水平下降的玩家, 並預知共同痛苦的消散會造成損害。
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	如果德拉科斯吸引了劇組,馬上搬過來.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	遠離球體。如果德拉高斯把隊伍拉到身邊，立即回到原位。
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	遠離法庭機制覆蓋的區域,直到解密完成.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	平時靠邊站以限制靜態損傷,當玩家在風暴中心被提升時,加入他下面的避難所.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	離眼睛遠點,以免半徑彈跳。 在黑色外觀時轉過身來。 面對身體, 殺死外觸角, 並摧毀胃裡的兩處觸角, 以暴露 C CHDTHUN 。
@@ -29559,7 +29559,7 @@ Zuramat l’Oblitérateur	蘇拉馬特圖書館
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	消滅Grethok以到達 Orb. 在破壞雞蛋的過程中,告訴華麗人並保護持有 Orb 的玩家.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	在下一場戰鬥中,在下一場戰鬥到來之前,消滅每個光譜,攔截空子的行者.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	首先消滅儀式主義者,東方酸遠離群體,選擇恐懼不會吸引增援的位置.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	優先消除閃閃發光的骨架和抑制器.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	優先擊殺熾熱骷髏和鎮壓者。讓坦克分頭拉住新出現的敵人。
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	隨時消滅皇家衛隊,遠離旋風,然後在威脅改變後將目標歸還坦克。
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	消滅在他面前的追隨者,在戰鬥中,一旦打開黑暗的裂縫就離開.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	在馬格西里頓被釋放前 消滅運河學家並停止他們的治療
@@ -29700,7 +29700,7 @@ Zuramat l’Oblitérateur	蘇拉馬特圖書館
 90 pa · Réputation	90 실버 · 평판
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	영구적인 젤을 만들기 위해 orbs를 쏴. 그들의 burial을 방지하기 위해 검색기를 배치하십시오.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	12명의 숭배자 또는 berserkers는 영혼의 샘의 가까이에 굴뚝을 박습니다.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	raid가 히트되기 전에 대상을 돌봐.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	일정량의 치유를 흡수합니다. 공격대가 피해를 받기 전에 대상에게 충분한 치유를 넣어 효과를 해제하세요.
 Absorbe une partie des dégâts avec un bouclier.	방패로 손상의 일부를 흡수합니다.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	Accompany Brann 에 Peter의 방 과 수비 그를 동안 탐험. 그때 패배 Sjonnir.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	형제의 대피소에 떨어졌다.
@@ -29923,7 +29923,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	rhino 타격의 속
 Augmente la puissance d’attaque de ses alliés proches.	그의 가까운 동맹국의 공격력을 증가시킵니다.
 Augmente les dégâts de feu subis.	화재 손상 증가.
 Augmente les dégâts du veilleur avec le temps.	속도 시계의 손상을 시간이 지남에 따라 증가합니다.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Jaraxxus의 마법 손상을 증가시킵니다.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	자락서스의 마법 피해가 증가합니다. 자락서스에게서 이 효과를 제거하세요.
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	마법의 손상을 받았다. 무덤 뒤에 광경의 선을 중단한다.
 Augmente les dégâts physiques subis.	신체적 손상을 증가시킵니다.
 Augmente les dégâts subis par la cible.	대상에 손상을 증가시킵니다.
@@ -29989,7 +29989,7 @@ Betina Bigglezink	베tina bigglezink
 Bibliothèque	학회소개
 Bibliothécaire Mae Blêmepoussière	Librarian 마블로더
 Bibliothécaire Serrah	리아드라
-Bijou	ღ♥ღ
+Bijou	비쥬
 Bink	뚱 베어
 Blanchetête endort le groupe avant de relever Mograine.	Whitehead는 Mograine를 들기 전에 그룹을 잠급니다.
 Blanchetête lance un soin interruptible.	Blanchetête는 중단할 수 있는 처리를 발사합니다.
@@ -30060,7 +30060,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	이 드문 가수는 거리에서 나타날 수 있습니다. 탱크는 그를 더 가까이 얻기 위해 촬영을 강제 할 수 있습니다.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	이 warlord는 그의 군대를 강화하고, 탱크에 압력을 줄이기 위해 자신의 경비를 제거.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	이 plague 개는 방을 침략 한 좀비를 파괴하려고합니다.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	돌의 이 colossus는 탱크를 던지고 작은 원소 요소를 만듭니다.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	이 돌 거인은 방어 담당을 밀쳐내고 작은 정령을 소환합니다. 우두머리를 가장자리에서 멀리 떨어뜨리세요.
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	이 colossus는 탱크에 대한 관심의 흐름을 테스트합니다.
 Ce commandant crée des copies qui demandent un tank dédié.	이 커맨더는 전용 탱크를 필요로 하는 사본을 만듭니다.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	이 crociliscan는 낮은 Maraudon의 물에 숨깁니다. 안정되어 있는 위치에서 관여시키고 탱크를 건강한 지키십시오.
@@ -30095,9 +30095,9 @@ Ce géant des champignons est accessible dans la version héroïque.	이 거대�
 Ce géant des marais combine crachats d’acide et poison de groupe.	이 marsh 거인 결합 산 spitting 과 그룹 독.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	이 거인은 결정의 행을 팝업하고 다시 마술을 보냅니다.
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	이 거인은 왕좌실을 유지한다. 방을 건너는 불꽃 제트기에서 멀리.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	이 arrakoa spell 캐스터는 다른 학교에서 4 초를 호출합니다.
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	이 아라코아 시전자는 서로 다른 마법 계열의 정령 네 마리를 소환합니다.
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	이 스펠 캐스터는 전사 퀘스트에 연결됩니다. 번개 트랩에서 그룹을 보호합니다.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	이 스펠 캐스터는 자신의 동맹에 대한 그룹의 구성원을 돌릴 수 있습니다.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	이 주문 시전자는 파티원 한 명이 아군을 공격하게 할 수 있습니다. 정신 지배 시전을 차단하세요.
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	지연 후이 나쁜 선지자 인플루넷 그림자 손상. 방아쇠가되기 전에 그것을 낭비합니다.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	이 포지 마스터는 confrontation 동안 새로운 골렘을 형성합니다.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	이 편향은 약간 드물게 첫 번째 방과 톱밀 사이의 통행에 나타납니다.
@@ -30478,7 +30478,7 @@ Donjon d’Utgarde	돈존 d'Utgarde
 Donna Brascoe	돈나 브라스코
 Dorn Traqueur-des-plaines	Dorn 보통 그리퍼
 Dragon féerique déviant	동화의 꿈
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	3 월을 치료하는 생활 포인트에서 Draine.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	생명력을 흡수해 말리를 치유합니다. 정신 집중을 차단하세요.
 Draine des points de vie pour soigner Tenris.	Tenris를 치료하는 데 걸리는 생활 포인트.
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	Anub'arak에 대한 레이드와 관심의 현재 생활 지점의 Draine 부분.
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	Drain Moam의 mana는 eruption을 방지합니다. 동결하면, 깨지기 전에 mana demons 및 regain 통제를 중화시킵니다.
@@ -30599,7 +30599,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	영웅 스타일에서, 자신의 실행 전에 부서진 홀에서 Captain Boneshatter를 저장합니다.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	영웅에서, 그것의 손상이 너무 높기 전에 plague에 통과.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	영웅적으로, 계획 변경 중에 anomalies에서 멀리 이동하고 폭발 후 그룹을 재구성합니다.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	침수에서 수집하고 불 아들을 통제하십시오.
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	우두머리가 용암 속으로 들어가면 화염의 피조물을 한곳에 모아 제어하세요. 우두머리가 돌아오기 전에 제자리로 돌아가세요.
 En lynx, Zul’jin charge puis frappe rapidement une cible.	lynx에서, Zul的jin로드하고 신속하게 대상을 보였습니다.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	곰에서, 진보적인 기생충은 그것의 표적을 persists 인 경우에 기절했습니다.
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	마지막 단계에서 두 왕국 사이의 플레이어를 분할하고 법인을 균형으로 손상을 조정할 수 있습니다.
@@ -30844,7 +30844,7 @@ Examiner la larme cristalline dans le Silithus.	Silitus의 결정 눈물을 시�
 Examiner les reliques des ruines de Thaurissan pour relever leurs inscriptions.	Thaurissan의 유적을 시험하여 그들의 비문을 제기합니다.
 Examiner les trois cages des trolls Witherbark dans les Hinterlands.	Hinterlands의 Witherbark trolls의 세 개의 감금소를 시험하십시오.
 Exarque Larethor	Exarque Larethor, 그리스
-Exarque Maladaar	ღ♥ღ❤️Samdaar❤️ღ♥ღ
+Exarque Maladaar	총독 말라다르
 Executus se rend quand ses quatre soigneurs et ses quatre élites tombent. Attribuez les contrôles avant d’engager.	그의 4개의 헥사터와 그의 4개의 엘리먼트가 떨어지면 surrenders를 실행합니다. 납치하기 전에 검사를 분석하십시오.
 Executus téléporte sa cible dans les braises.	embers에서 자신의 표적을 텔레포트를 실행합니다.
 Exemple d’une vulnérabilité appliquée par le cristal. L’école varie à chaque activation.	결정에 의해 적용되는 취약점의 예. 학교는 각 활성화와 다릅니다.
@@ -30908,7 +30908,7 @@ Frappe et étourdit les personnages proches.	히트와 stun 닫기 문자.
 Frappe la cible avec un éclair.	플래시로 대상을 파악합니다.
 Frappe la cible et les personnages proches.	대상과 가까운 문자를 입력합니다.
 Frappe la cible et ses alliés les plus proches.	대상과 그의 가장 가까운 동맹을 히트.
-Frappe la cible principale et réduit ses chances d’esquive.	주요 표적을 파악하고 그 기회를 감소시킵니다.
+Frappe la cible principale et réduit ses chances d’esquive.	주 대상을 공격하고 그 대상의 회피 확률을 낮춥니다.
 Frappe le tank et laisse un effet de Nature à dissiper.	탱크를 누르고 흩어지기 위하여 성격 효력을 남겨두십시오.
 Frappe les personnages devant elle.	그녀의 앞에 문자를 누릅니다.
 Frappe les personnages pris dans sa série d’attaques.	공격의 시리즈에서 잡은 캐릭터를 히트.
@@ -31044,7 +31044,7 @@ Grande veuve Faerlina	큰 widow Faerlina
 Grande-mère Geyah	할머니 Geyah
 Grandpère Aldrimus	할아버지 Aldrimus
 Grark Lorkrub	그라크 Lorkrub
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar와 감옥 근처의 그의 개 순찰.
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	그렙마르와 그의 개들이 감옥 주변을 순찰합니다. 아직 죄수가 있는 감방에서 떨어져 싸우세요.
 Gregan Gerbebière	그라건 제비에르
 Gretchen Pfutincelle	그레첸 푸틴셀
 Gretta la Médiatrice	Gretta 의 cums
@@ -31204,7 +31204,7 @@ Inflige des dégâts de feu dans une zone au sol.	화재 손상은 지상에서 
 Inflige des dégâts d’ombre sur la durée.	시간이 지남에 손상을 입었습니다.
 Inflige des dégâts d’ombre.	손상 그림자.
 Inflige des dégâts et réduit au silence les personnages proches.	손상과 침묵은 문자를 닫습니다.
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	방진은 즉각적인 손상을 유발합니다.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	주기적으로 피해를 줍니다. 이 효과를 해제하면 즉시 피해가 발생합니다.
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	신성한 손상을 가까운 대상에 증가시키는 것은 연속적으로 달성.
 Inflige instantanément des dégâts de Nature.	즉시 자연에 손상.
 Inflige un coup de mêlée puissant.	강력한 mingle을 넣어.
@@ -31232,13 +31232,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	불꽃을 끊고 표시된 플레이어를 퍼뜨립니다. 매직 캐스터는 Shadow projectiles에 의해 왼쪽 지역을 즐길 수 있습니다.
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	Julianne의 관리 중지. 당신의 그룹이 기회를 가질 때 상대를 강화 하는 효과를 분산.
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	눈 관리 및 별도의 상담자. Maulgar의 울풍에서 멀어 전투기를 유지하십시오.
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	멈춰, 상대에게 직접 통제는 공격을 하지 않으며 승리에 5개의 적을 삭제하지 않습니다.
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	표적의 서리를 움직입니다. 싸움 끝에 탱크는 또한 nerubian 가드를 가지고 있습니다.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	치유 주문을 차단하고 지금 공격하지 않는 적은 군중 제어기로 묶으세요. 적 다섯 명을 모두 처치하면 승리합니다.
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	한 대상을 노리는 얼음 화살을 차단하세요. 전투 후반에는 방어 담당이 네루비안 수호자의 위협 수준도 확보하세요.
 Interrompez sa boule de feu.	불놀이를 멈추십시오.
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	가능한 경우 자신의 대사를 끊기. 그의 시간이 수화로 감소합니다.
 Interrompez sa régénération.	그녀의 재생을 중지합니다.
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	직접적인 배려를 끊고 당신이 할 수 있는 경우에 자신의 재생을 낭비하십시오. 손상의 효력 도중 당신의 carer's 도달 안에 체재하십시오.
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	자신의 방패가 나타나면 Paletress에서 공격을 재개하기 전에 메모리를 제거하십시오.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	페일트리스의 치유 주문을 차단하세요. 보호막이 생기면 기억을 처치한 뒤 다시 페일트리스를 공격하세요.
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	직접적인 맞춤법과 blizzard에서 벗어나십시오. Aran가 레이드를 끌어들일 때 중심에서 멀리 떨어진다.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	의 spells을 중단하고 다른 트리거하기 전에 각 원뿔 파를 삭제합니다.
 Interrompt les joueurs pris en train d'incanter.	플레이어가 incanting을 잡았다.
@@ -31259,7 +31259,7 @@ Invoque un serpent parasite.	패러시틱 뱀을 소환합니다.
 Invoque un totem qui contrôle un membre du raid.	raid의 구성원을 제어하는 토템을 호출합니다.
 Invoque un totem qui soigne Jin’do.	Jinsdo를 치료하는 토템을 요약합니다.
 Invoque un élémentaire.	스미몬 원소.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	그녀가 땅을 만지고 전에 그녀를 히트.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	충격 폭탄을 소환합니다. 바닥에 닿기 전에 공격하세요.
 Invoque une illusion cauchemardesque.	밤의 환상을 소환합니다.
 Invoque une sentinelle qui attaque le groupe.	그룹을 공격하는 보류를 요약합니다.
 Invoque une sphère éthérienne.	etheric sphere를 요약합니다.
@@ -31624,7 +31624,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	Crusade의 지도자는 그의 인간의 외관 아래 시작됩니다. 그는 자신의 악마 모양을 드러낼 때 두려움, 수면 및 통제를위한 시계.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	다리의 지도자는 Sun Well과 플레이어의 반사에서 나타납니다.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	의 지도자는 감옥 세포에 묻혀있다. 그의 grenades의 도달에서 치유를 유지하십시오.
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	troggs의 지도자는 그룹을 약화하고 그 동맹을 강화합니다.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	트로그 우두머리는 파티를 약화시키고 자신의 아군을 강화합니다. 서로 떨어져서 토템을 파괴하세요.
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	의향상은 선박의 정상 근처에 기다립니다. 싸움에서 그가 부르는 보강을위한 시계.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	나가 지도자는 그들이 죽을 때 그가 재기하는 3 개의 경비와 싸울.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	최고 vrykul은 첫 가을 후 죽은 왕으로 싸움을 재개했습니다.
@@ -31668,7 +31668,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	무한의 
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	마지막에 발표 된 감옥은 환상을 만들고 그의 상대의 마음을 지배합니다.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	감독은 6 개의 경비의 패배 후 나타납니다. 게이트가 당신을 격리하면, 그룹으로 돌아갈 수있는 방에서 골격을 제거합니다.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	의사는 표적에 출혈을 축적하고 전투의 끝에서 자신의 공격을 가속화합니다.
-Le doyen nérubien est protégé par des créatures de sa couvée.	Negro dean은 그의 brood에서 생물에 의해 보호됩니다.
+Le doyen nérubien est protégé par des créatures de sa couvée.	장로 나독스는 자신의 혈족에게 보호받습니다.
 Le draconide projette sa cible.	draconian은 그의 표적을 계획하고 있습니다.
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	류프의 드래곤킨은 치유를받은 상처를 쌓습니다.
 Le dragon accélère le temps et frappe plusieurs cibles.	드래곤은 시간을 가속화하고 여러 목표를 파업합니다.
@@ -31770,8 +31770,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	구름은 나머지 플
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	클라우드는 정기적으로 Glouton 주변의 자연에 손상을 줍니다.
 Le nuage suit le boss. Restez hors de sa portée.	구름은 보스를 따르고, 자신의 도달을 유지.
 Le nécromancien anime les morts du quartier de la Peste.	The necromancer는 Peste 지구에서 죽은 것으로 보인다.
-Le nérubien ouvre le quartier des Arachnides.	Negro는 Arachnides 지구를 엽니다.
-Le nérubien relève un scarabée mort-vivant.	nerubian는 죽은 울음 딱정벌레를 선택합니다.
+Le nérubien ouvre le quartier des Arachnides.	아눕레칸은 거미 지구의 첫 번째 우두머리입니다.
+Le nérubien relève un scarabée mort-vivant.	네루비안이 언데드 딱정벌레를 일으킵니다.
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	변형 된 문자는 늑대의 앞에 절단하지 않고 장면의 가장자리를 따라갑니다. 다른 사람들은 경로에서 멀리 떨어진 탱크는 보스를 넘을 준비가되어 있습니다.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	플랫폼에서 플랫폼으로 비행 한 피닉스는 방의 중앙에 재탄생했습니다.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	플레이어 밑에 함정 폭발. 모래 영역에서 멀리.
@@ -31935,7 +31935,7 @@ Les Salles brisées	브로큰 홀
 Les Sept	일곱째
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	커즈드 대상의 행동은 그를 추가 리소스를 요합니다.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	화재 고리는 누군가가 가장자리를 건너면 폭발합니다.
-Les anomalies explosent après un délai. Éloignez-vous.	지연 후 Anomalies 폭발.
+Les anomalies explosent après un délai. Éloignez-vous.	변형체는 잠시 후 폭발합니다. 떨어지세요.
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	Zuramat의 공격자는 그림자에 취약점을 축적합니다.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	Pimgib의 화재 공격은 그들의 표적을 불에 취약하게 만듭니다.
 Les attaques provoquent des blessures perçantes.	공격은 상처를 입습니다.
@@ -32180,7 +32180,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	공중에 있는 운동 폭탄을 붙들으십시오. 강화한 vortex의 앞에 공간은 그것의 trajectory의 가까이에 통과해서 강화된 불 투사성의 힘을 감소시킵니다.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	탱크 근처의 골격을 잡고 자갈을 깰 수 있습니다.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	위협의 상단에 탱크를 유지하고 소화 파업을하는 생활의 높은 표준.
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	접촉에 있는 두번째 탱크를, 위협의 두 번째 위치에서 지키십시오.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	보조 방어 담당은 근접 공격 범위에 머무르며 위협 수준 2위를 유지하세요. 낙석 지대에서는 벗어나세요.
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	Malacrass는 대상 플레이어 클래스의 힘을 빌려줍니다.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	Malacrass는 4 개의 보조를 동반하고 그를 직면 한 클래스의 힘을 빌려.
 Maleki draine la vie d’un joueur au profit de la sienne.	Maleki는 자신의 이익을 위해 플레이어의 삶을 배수합니다.
@@ -32826,8 +32826,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	"Zul'jin Blood"를 Budd Truduco
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	"Cenarian Crecerelle Sifflet"을 Arthorn Chant-du-vent로 다시 넣으십시오.
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	Arthorn Chant-du-vent로 돌아가는 "Arthorn's Crecerelle Sifflet"을 넣으십시오.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	Crécerelle d'Arthorn에 "Arthorn's Crecerelle Sifflet"을 넣으십시오.
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Reissue "Rememberment Linked"로 Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	Magistrate Marduke에 "Remember"를 넣어.
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	「영혼이 씐 유품」을 존경받는 리어니드 바돌로매에게 전달하세요.
+Remettre « Souvenir lié » à Magistrat Marduke.	「영혼이 씐 유품」을 집정관 마르듀크에게 전달하세요.
 Remettre « Sphère verdoyante » à A’dal.	"녹색 영역"을 A的dal에서 다시 넣어.
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	Remit "Ethereum Keyboard - 알파".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	Ipfelkofer Baril-de-fer에서 "Dark Beer Toneau"백을 넣으십시오.
@@ -32894,7 +32894,7 @@ Retrouver Rayge et Bite aux Enclos aux esclaves, puis Greenthumb et Claw à la B
 Retrouver Stewvul et reprendre les lunettes de divination de Narain.	줄기세포 기술의 선두주자 나라인의 대장 안경.
 Retrouver Thorim près du temple de la Sagesse puis annoncer l’issue du combat à Jokkum.	지혜의 사원 근처의 Thorim을 찾아 Jokkum에서 싸움의 결과를 발표하십시오.
 Revelosh	팟캐스트
-Rhahk’Zor	ღ♥ღ
+Rhahk’Zor	라크조르
 Rhapsody Croquejarret	Rhapsody Croquejaret, 그리스
 Rhinocéros : préparez-vous à sa charge et gardez le tank en vie pendant son enrage.	Rhinoceros : 그를 위해 준비하고 탱크를 살아 숨기면서 energizing입니다.
 Rhonin	Rhonin의 특징
@@ -33536,7 +33536,7 @@ Sandarr Ravadune	Sandarr Ravadune, 그리스
 Sanoru	담당자: Mr. Li
 Sans gardien	보호자 없이
 Sans l’affaiblissement d’un cristal, la force d’Ossirian amplifie ses attaques.	결정의 약화 없이 Ossirian의 힘은 그것의 공격을 증폭합니다.
-Saphiron	ღ♥ღ
+Saphiron	사피론
 Sarannis appelle des renforts dans la salle.	Sarannis는 방에 백업을 호출합니다.
 Sartharion	Sartharion, 그리스
 Sartura entre en frénésie quand sa vie baisse.	Sartura는 그녀의 삶의 방울 때 frenzy로 간다.
@@ -33685,7 +33685,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	지상의 밑에: 스파이크가 일출하는 Fight 보강 및 출구 지역.
 Spectral Chalice	스펙트럼 Chalice
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	Skeleton : 잘못된 gules를 제어하고 폭발 할 사람들로부터 멀리 이동합니다.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgis 과 그의 개 유지 the safes.
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	스틸기스와 그의 개가 금고를 지킵니다. 주문 시전자는 그의 얼음 회오리 범위 밖에 머무르세요.
 Stilgiss immobilise les personnages proches.	Stilgis는 가까운 문자를 immobilizes.
 Stratholme	스트레이트
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	diablotin를 따르고 그것의 정지 사이 방법을 청소하십시오. 일단 강제로, 그것은 다른 diablotins에 당신을 공격합니다.
@@ -33779,7 +33779,7 @@ Tragi’rel appelle des marcheurs du Vide.	Tragi-rel는 빈에서 워커를 호�
 Tragi’rel projette une volée de traits d’ombre.	Tragisrel는 그림자 선의 비행을 던졌습니다.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	섀도우의 전투에 참여할 때 사용하는 기능.
 Trait de givre puissant à interrompre.	중단에 강력한 서리 치기.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	활성 차폐에 따라 치유자와 엘리스를 대우하십시오. metamorphosis에 의해 통제는 4개의 종이 남아 있을 때 일하는 것을 중단합니다.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	현재 보호막에 맞춰 치유사와 정예 적에 대응하세요. 하수인이 넷 남으면 변이로 제어할 수 없습니다.
 Tran'rek	Tran'rek, 영국
 Tranchefouet	오류 수정
 Tranchegriffe le Boucher	Tranchegriffe 그만큼 Boucher
@@ -33973,7 +33973,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	전투
 Un silence empêche d’incanter.	Silence는 팅크를 방지합니다.
 Un slam projette les joueurs proches.	slam 프로젝트는 플레이어를 닫습니다.
 Un soin important à interrompre dès le début de l’incantation.	incantation의 시작부터 멈추는 중요한 관리.
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	한 명의 적으로부터 다른 사람에게 돌리십시오.
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	치유 주문이 한 적에서 다른 적으로 옮겨갑니다. 시전을 차단하세요.
 Un sort de soins que le groupe peut interrompre.	그룹이 중단 될 수 있다는 것을 관리의 종류.
 Un souffle de feu désoriente les joueurs devant elle.	불의 폭발은 그녀의 앞에 선수를 불문합니다.
 Un souffle de feu frappe devant Fras.	Fras의 앞에 불 파업의 폭발.
@@ -34038,7 +34038,7 @@ Une berceuse met temporairement ses victimes hors de combat.	lullaby 일시적�
 Une bombe de feu éclate près d’un joueur.	플레이어 근처에 불범 파열.
 Une bombe fumigène perturbe les cibles proches.	연기 폭탄은 가까운 표적을 방해합니다.
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	폭탄은 땅에 불을 나타낸다. 충격 후에 지역을 즉각 남겨두십시오.
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	플레이어에 배치 된 폭탄은 그 주위에 손상을줍니다.
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	플레이어에게 붙은 폭탄은 잠시 후 주변에 피해를 줍니다. 서로 떨어지세요.
 Une bombe étourdit les cibles touchées.	폭탄은 영향을받는 표적을 기절했습니다.
 Une bombe étourdit les personnages proches.	폭탄은 가까운 문자를 기절했습니다.
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	불구는 플레이어를 대상으로하고 충격의 점에서 배경을 ignites합니다.
@@ -34098,7 +34098,7 @@ Une maladie inflige des dégâts répétés à sa cible.	질병은 표적에 손
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	통용성 질환은 표적을 상처를 입고 손상을 증가시킵니다.
 Une malédiction affaiblit les attaques physiques.	비소 약한 신체적 공격.
 Une malédiction affaiblit sa cible.	저주는 그의 표적을 약화합니다.
-Une malédiction diminue les chances de toucher. Dissipez-la.	비소는 접촉의 기회를 감소시킵니다.
+Une malédiction diminue les chances de toucher. Dissipez-la.	저주가 적중 확률을 낮춥니다. 저주를 해제하세요.
 Une malédiction gêne les joueurs affectés.	저주자에 영향을 미치는 플레이어.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	비소 인플루언스 정기적인 그림자 손상. 그것의 처분.
 Une malédiction inflige des dégâts périodiques à sa cible.	귀중 한 발기증은 그 표적에 손상을 입는다.
@@ -34473,7 +34473,7 @@ Zuramat l’Oblitérateur	Zuramat의 l'Obliterator
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	자신의 질병 공격 전에 Grancrochet에 가까운 플레이어에서 벗어나 체인에 의해 immobilized 선수를 준비하십시오.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	수정같은 선에서 멀리 단계와 제거 도중 당신의 공격적인 spells를 중단하십시오.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	잘에서 벗어나십시오. 최대 건강이 낮아지고, 공유 된 고통 장애로부터 손상을 방지하는 선수를 치료하십시오.
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Drakos가 그룹을 유치하면 오른쪽으로 이동하십시오.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	구체에서 떨어지세요. 드라코스가 파티를 끌어당기면 즉시 제자리로 돌아가세요.
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	법정 메커니즘에 의해 덮여있는 영역에서 해독이 완료 될 때까지 이동합니다.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	정적 손상을 제한하기 위해 정상적인 시간에 단계. 플레이어가 폭풍의 중심에서 자랐을 때, 그를 따라 대피소에 가입하십시오.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	그 반경이 반송되지 않도록 눈에서 떨어져 단계. 검은 모습 동안 그것을 돌리십시오. 몸을 직면하고 외부 촉수를 죽이고 위장에 살의 두 개의 촉수를 파괴 C的Thun을 노출합니다.
@@ -34494,7 +34494,7 @@ Zuramat l’Oblitérateur	Zuramat의 l'Obliterator
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	Grethok를 삭제하여 나브에 도달합니다. 계란의 파괴 중, draconians에게 말하고 orb를 보유하는 선수를 보호합니다.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	다음 것 전에 각 스펙트럼을 상승하고 마지막 싸움에서 빈의 워커를 가로 질러.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	첫 번째 의식을 삭제합니다. Orient acid는 그룹에서 멀리 떨어져서 두려움이 강화를 끌지 않을 위치를 선택하십시오.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	우선순위로 flamboyant skeletons와 억제물을 제거하십시오.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	타오르는 해골과 억제자를 먼저 처치하세요. 새로 나타나는 적은 방어 담당들이 나눠 맡으세요.
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	제어할 수 있을 때마다 Royal Guard를 제거하십시오. whirlwinds에서 멀리 떨어진 다음 위협 변화 후 탱크에 대상을 반환합니다.
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	그 앞에 추종자를 삭제합니다. 전투에서 그들은 곧 어둠의 균열을 떠나십시오.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	수의사를 제거하고 Magtheridon의 출시 전에 그들의 관심을 중단합니다.
@@ -34635,7 +34635,7 @@ Zuramat l’Oblitérateur	Zuramat의 l'Obliterator
 90 pa · Réputation	90 prata · Reputação
 Abattez des orbes pour créer du gel permanent. Placez les fouisseurs dessus pour empêcher leur enfouissement.	Atire orbs para criar gel permanente. Coloque os pesquisadores sobre eles para evitar o seu enterro.
 Abattre 12 adorateurs ou berserkers trolls à proximité des fontaines d’âmes.	Mate 12 adoradores ou trolls berserkers perto das fontes das almas.
-Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Trata do alvo antes que o ataque seja atingido.
+Absorbe un volume de soins. Soignez la cible avant que le raid soit touché.	Absorve uma quantidade determinada de cura. Cure o alvo até remover o efeito antes que o grupo de raide sofra dano.
 Absorbe une partie des dégâts avec un bouclier.	Absorve alguns dos danos com um escudo.
 Accompagner Brann dans les salles de Pierre et le défendre pendant l’exploration. Vaincre ensuite Sjonnir.	Acompanhem o Brann aos quartos do Peter e defendam-no durante a exploração e depois derrotem o Sjonnir.
 Accompagner le traître défias jusqu’au repaire de la confrérie.	Acompanhai as defias traiçoeiras ao abrigo da fraternidade.
@@ -34858,7 +34858,7 @@ Augmente la cadence et la violence des coups du rhinocéros.	Aumenta o ritmo e a
 Augmente la puissance d’attaque de ses alliés proches.	Aumenta o poder de ataque dos seus aliados próximos.
 Augmente les dégâts de feu subis.	Aumenta os danos ao fogo.
 Augmente les dégâts du veilleur avec le temps.	Aumentar os danos do relógio de velocidade com o tempo.
-Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Aumente o dano mágico de Jaraxxus.
+Augmente les dégâts magiques de Jaraxxus. Retirez-lui cet effet.	Aumenta o dano mágico de Jaraxxus. Remova esse efeito dele.
 Augmente les dégâts magiques reçus. Interrompez la ligne de vue derrière un tombeau.	Aumentar o dano mágico recebido. Interromper a linha de visão atrás de um túmulo.
 Augmente les dégâts physiques subis.	Aumenta os danos físicos.
 Augmente les dégâts subis par la cible.	Aumenta os danos ao alvo.
@@ -34995,7 +34995,7 @@ Ce champion de l’arène mêle magie des arcanes et contrôle. Interrompez ses 
 Ce chanteur rare peut apparaître dans les rues. Le tank peut s’abriter des tirs pour l’obliger à se rapprocher.	Este cantor raro pode aparecer nas ruas. O tanque pode abrigar tiros para forçá-lo a chegar mais perto.
 Ce chef de guerre renforce ses troupes. Éliminez ses gardes pour réduire la pression sur le tank.	Este senhor da guerra está a fortalecer as suas tropas, eliminando os seus guardas para reduzir a pressão sobre o tanque.
 Ce chien de la peste tente de dévorer les zombies qui envahissent la salle.	Este cão praga está tentando devorar os zumbis que invadir o quarto.
-Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Este colosso de pedra lança o tanque e cria pequenos elementos elementares.
+Ce colosse de pierre projette le tank et fait surgir de petits élémentaires. Éloignez-le des bords.	Esse colosso de pedra repele o tanque e invoca pequenos elementais. Mantenha-o longe das bordas.
 Ce colosse met à l'épreuve le débit de soins sur les tanks.	Este colosso testa o fluxo de cuidados em tanques.
 Ce commandant crée des copies qui demandent un tank dédié.	Este comandante cria cópias que exigem um tanque dedicado.
 Ce crocilisque se cache dans les eaux de la partie inférieure de Maraudon. Engagez-le depuis un emplacement stable et gardez le tank en bonne santé.	Este crociliscan esconde-se nas águas do Maraudon inferior. Envolver-se de um local estável e manter o tanque saudável.
@@ -35030,9 +35030,9 @@ Ce géant des champignons est accessible dans la version héroïque.	Este gigant
 Ce géant des marais combine crachats d’acide et poison de groupe.	Este gigante do pântano combina cuspir ácido e veneno de grupo.
 Ce géant fait jaillir des rangées de cristaux et renvoie la magie.	Este gigante faz com que filas de cristais apareçam e enviem magia.
 Ce géant garde la salle du trône. Éloignez-vous des jets de flammes qui traversent la salle.	Este gigante mantém a sala do trono, afasta-te dos jatos de chamas que atravessam o corredor.
-Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Este lançador de feitiços arrakoa pede quatro escolas de ensino fundamental diferentes.
+Ce lanceur de sorts arrakoa appelle quatre élémentaires de différentes écoles.	Esse conjurador arakkoa invoca quatro elementais de escolas de magia diferentes.
 Ce lanceur de sorts est lié à une quête de guerrier. Protégez le groupe de ses traits de foudre.	Este lançador de feitiços está ligado a uma busca guerreira. Proteja o grupo de seus traços de relâmpago.
-Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Este lançador de feitiços pode virar um membro do grupo contra os seus aliados.
+Ce lanceur de sorts peut retourner un membre du groupe contre ses alliés. Interrompez son contrôle mental.	Esse conjurador pode voltar um integrante do grupo contra seus aliados. Interrompa o Controle Mental.
 Ce mauvais présage inflige des dégâts d’ombre après un délai. Dissipez-le avant son déclenchement.	Este mau presságio inflige danos sombra após um atraso. Dissipá-lo antes de ser acionado.
 Ce maître de forge façonne de nouveaux golems pendant l’affrontement.	Este mestre forja forma novos golems durante o confronto.
 Ce mineur défias apparaît rarement dans le passage entre la première salle et la scierie.	Este defias menor raramente aparece na passagem entre a primeira sala ea serraria.
@@ -35413,7 +35413,7 @@ Donjon d’Utgarde	Donjon d'Utgarde
 Donna Brascoe	Donna Brascoe
 Dorn Traqueur-des-plaines	Dorn Plain Trapper
 Dragon féerique déviant	Fada dragão desviante
-Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Esvaziem-se dos pontos de vida para tratar a Mar.
+Draine des points de vie pour soigner Mar’li. Interrompez la canalisation.	Drena pontos de vida para curar Mar'li. Interrompa a canalização.
 Draine des points de vie pour soigner Tenris.	Drenando pontos de vida para tratar Tenris.
 Draine une part des points de vie actuels du raid et soigne Anub'arak.	Esvaziar parte dos atuais pontos de vida do ataque e cuida de Anub'arak.
 Drainez le mana de Moam pour empêcher son éruption. Lorsqu’il se fige, neutralisez les démons de mana et reprenez le contrôle avant qu’il se réveille.	Quando congelar, neutralizar os demónios e recuperar o controlo antes de acordar.
@@ -35534,7 +35534,7 @@ En héroïque, sauver la capitaine Alina dans les Salles brisées avant son exé
 En héroïque, sauver le capitaine Boneshatter dans les Salles brisées avant son exécution.	Em estilo heróico, salve o Capitão Boneshatter nos corredores quebrados antes de sua execução.
 En héroïque, transmettez la peste avant que ses dégâts deviennent trop élevés.	Em heroísmo, passe a praga antes que seus danos se tornem muito altos.
 En héroïque, éloignez-vous des anomalies pendant le changement de plan et reformez le groupe après leur explosion.	Em heroicamente, afastar-se das anomalias durante o plano mudar e reformar o grupo após a sua explosão.
-En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	Em imersão, reunir e controlar os Filhos do Fogo.
+En immersion, rassemblez et contrôlez les Fils des flammes. Replacez-vous pour le retour du boss.	Enquanto o chefe estiver submerso, reúna e controle os Filhos da Chama. Volte à sua posição antes que o chefe reapareça.
 En lynx, Zul’jin charge puis frappe rapidement une cible.	Em lince, Zul jin carrega e atinge rapidamente um alvo.
 En ours, la paralysie progressive étourdit sa cible si elle persiste.	Nos ursos, a paralisia progressiva atordoou seu alvo se persistir.
 En phase finale, répartissez les joueurs entre les deux royaumes et ajustez les dégâts pour équilibrer la corporéalité.	Na fase final, dividir os jogadores entre os dois reinos e ajustar o dano para equilibrar a corporatividade.
@@ -35843,7 +35843,7 @@ Frappe et étourdit les personnages proches.	Bater e atordoar personagens próxi
 Frappe la cible avec un éclair.	Acerta no alvo com um flash.
 Frappe la cible et les personnages proches.	Acerte o alvo e feche os caracteres.
 Frappe la cible et ses alliés les plus proches.	Acertem no alvo e nos aliados mais próximos.
-Frappe la cible principale et réduit ses chances d’esquive.	Atinge o alvo principal e reduz as suas hipóteses.
+Frappe la cible principale et réduit ses chances d’esquive.	Atinge o alvo principal e reduz sua chance de esquiva.
 Frappe le tank et laisse un effet de Nature à dissiper.	Bata no tanque e deixe um efeito Natureza para dissipar.
 Frappe les personnages devant elle.	Acerte os personagens na frente dela.
 Frappe les personnages pris dans sa série d’attaques.	Bata nos personagens capturados em sua série de ataques.
@@ -35979,7 +35979,7 @@ Grande veuve Faerlina	Grande viúva Faerlina
 Grande-mère Geyah	Vovó Geyah
 Grandpère Aldrimus	Avô Aldrimus
 Grark Lorkrub	Lorkrub de graca
-Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	O Grebmar e os seus cães patrulham perto das prisões.
+Grebmar et ses chiens patrouillent près des geôles. Écartez le combat des cellules encore occupées.	Grebmar e seus cães patrulham perto das celas. Lute longe das celas que ainda estiverem ocupadas.
 Gregan Gerbebière	Gregan Gerbebière
 Gretchen Pfutincelle	Gretchen Pfutincelle
 Gretta la Médiatrice	Gretta a Provedora de Justiça
@@ -36139,7 +36139,7 @@ Inflige des dégâts de feu dans une zone au sol.	Os danos ao fogo são feitos n
 Inflige des dégâts d’ombre sur la durée.	Infligiu danos ao longo do tempo.
 Inflige des dégâts d’ombre.	Danos sombra.
 Inflige des dégâts et réduit au silence les personnages proches.	Infusa danos e silencia caracteres próximos.
-Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	A dissipação provoca danos imediatos.
+Inflige des dégâts périodiques. Une dissipation déclenche des dégâts immédiats.	Causa dano periódico. Dissipar o efeito causa dano imediato.
 Inflige des dégâts sacrés croissants aux cibles proches atteintes successivement.	Infusa o aumento dos danos sagrados para alvos próximos alcançados sucessivamente.
 Inflige instantanément des dégâts de Nature.	Inflige instantaneamente danos à natureza.
 Inflige un coup de mêlée puissant.	Coloca uma mistura poderosa nela.
@@ -36167,13 +36167,13 @@ Interrompez les boules de feu et dissipez ou volez sa puissance du Néant. Isole
 Interrompez les flammes et écartez le joueur marqué. Les lanceurs de sorts peuvent profiter des zones laissées par les projectiles d'Ombre.	Interromper as chamas e espalhar o jogador marcado. Os rodízios podem desfrutar de áreas deixadas por projéteis da Sombra.
 Interrompez les soins de Julianne. Dissipez les effets qui renforcent les adversaires lorsque votre groupe en a la possibilité.	Pare o cuidado de Julianne. Dissipe os efeitos que reforçam os oponentes quando seu grupo tem a oportunidade.
 Interrompez les soins d’Œillaveugle et séparez les conseillers. Éloignez les combattants de mêlée du tourbillon de Maulgar.	Interromper o cuidado dos olhos e de conselheiros separados, manter os combatentes longe do redemoinho de Maulgar.
-Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Pare o cuidado, controle direto para os adversários que você não atacar e eliminar os cinco inimigos para ganhar.
-Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Interromper os traços de geada visados. No final da luta, tanques também tomar os guardas nérubios.
+Interrompez les soins, dirigez les contrôles vers les adversaires que vous n’attaquez pas et éliminez les cinq ennemis pour gagner.	Interrompa as curas, use controle de grupo nos adversários que não estiver atacando e derrote os cinco para vencer.
+Interrompez les traits de givre ciblés. En fin de combat, les tanks prennent aussi les gardiens nérubiens.	Interrompa as Setas de Gelo lançadas contra um único alvo. No fim do combate, os tanques também assumem a ameaça dos guardiões nerubianos.
 Interrompez sa boule de feu.	Pára a bola de fogo dele.
 Interrompez sa métamorphose si possible. Son temps d’incantation diminue à mesure que sa vie baisse.	Interromper a metamorfose, se possível.
 Interrompez sa régénération.	Pare a regeneração dela.
 Interrompez ses soins directs et dissipez sa régénération si vous le pouvez. Restez à portée de votre soigneur pendant les effets de corruption.	Interromper seu cuidado direto e dissipar sua regeneração se você puder. Fique ao alcance de seu cuidador durante os efeitos da corrupção.
-Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Quando o escudo dele aparecer, remova a memória antes de retomar os ataques à Paletress.
+Interrompez ses soins. Quand son bouclier apparaît, éliminez le souvenir avant de reprendre vos attaques sur Paletress.	Interrompa as curas de Paletress. Quando o escudo aparecer, derrote a Memória antes de voltar a atacá-la.
 Interrompez ses sorts directs et sortez du blizzard. Éloignez-vous du centre lorsqu’Aran attire le raid.	Interrompe os feitiços e sai da nevasca, afasta-te do centro quando o Aran atrair o ataque.
 Interrompez ses sorts et éliminez chaque vague d’élémentaires avant d’en déclencher une nouvelle.	Interromper seus feitiços e eliminar cada onda elementar antes de acionar outro.
 Interrompt les joueurs pris en train d'incanter.	Parem os jogadores apanhados a encantar.
@@ -36194,7 +36194,7 @@ Invoque un serpent parasite.	Invoque uma cobra parasita.
 Invoque un totem qui contrôle un membre du raid.	Invoque um totem que controla um membro da rusga.
 Invoque un totem qui soigne Jin’do.	Invoca um totem que cura o Jinsdo.
 Invoque un élémentaire.	Convoque um elemento.
-Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Bate-lhe antes que toque no chão.
+Invoque une bombe cinétique. Frappez-la avant qu'elle touche le sol.	Invoca uma Bomba Cinética. Acerte-a antes que toque o chão.
 Invoque une illusion cauchemardesque.	Invoca uma ilusão de pesadelo.
 Invoque une sentinelle qui attaque le groupe.	Chama um sentinela que ataca o grupo.
 Invoque une sphère éthérienne.	Invoca uma esfera etérica.
@@ -36559,7 +36559,7 @@ Le chef amani absorbe successivement quatre esprits animaux. Anticipez chaque tr
 Le chef de la Croisade commence sous son apparence humaine. Lorsqu’il révèle sa forme de démon, surveillez les peurs, sommeils et prises de contrôle.	O líder da Cruzada começa sob sua aparência humana. Quando ele revela sua forma demoníaca, vigie por medos, sono e controle.
 Le chef de la Légion surgit du Puits de soleil et invoque des reflets des joueurs.	O líder da Legião aparece do Poço do Sol e invoca reflexões dos jogadores.
 Le chef de la révolte défias se terre dans les cellules de la prison. Gardez les soigneurs hors de portée de ses grenades.	O líder da revolta das defias está enterrado nas celas da prisão. Mantenha os curandeiros fora do alcance de suas granadas.
-Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	O líder dos troggs enfraquece o grupo e fortalece seus aliados.
+Le chef des troggs affaiblit le groupe et renforce ses alliés. Espacez-vous et détruisez son totem.	O líder dos troggs enfraquece o grupo e fortalece seus aliados. Espalhem-se e destruam o totem dele.
 Le chef défias attend près du sommet du navire. Surveillez les renforts qu’il appelle pendant le combat.	O chefe de desafia espera perto do topo da nave.
 Le chef naga combat avec trois gardes dont il récupère les pouvoirs à leur mort.	O líder Naga luta com três guardas cujos poderes recupera quando morrem.
 Le chef vrykul reprend le combat sous forme de mort-vivant après sa première chute.	O chefe Vrykul retomou a luta como um homem morto após sua primeira queda.
@@ -36603,7 +36603,7 @@ Le dernier dragon du Vol infini apparaît à la dix-huitième faille.	O último 
 Le dernier prisonnier libéré crée des illusions et domine l’esprit de ses adversaires.	O último prisioneiro libertado cria ilusões e domina a mente dos seus adversários.
 Le directeur apparaît après la défaite des six gardiens. Si un portail vous isole, éliminez les squelettes de la pièce pour revenir auprès du groupe.	O diretor aparece após a derrota dos seis guardas. Se um portão isolá-lo, retire os esqueletos da sala para voltar ao grupo.
 Le docteur accumule du saignement sur sa cible et accélère ses attaques en fin de combat.	O médico acumula sangue no alvo e acelera seus ataques no final do combate.
-Le doyen nérubien est protégé par des créatures de sa couvée.	O reitor negro é protegido por criaturas de sua ninhada.
+Le doyen nérubien est protégé par des créatures de sa couvée.	Criaturas de sua ninhada protegem o ancião Nadox.
 Le draconide projette sa cible.	O draconiano está a projectar o seu alvo.
 Le draconien de la douzième faille cumule des blessures qui affaiblissent les soins.	A pele de dragão na décima segunda fenda empilha uma ferida que reduz a cura recebida.
 Le dragon accélère le temps et frappe plusieurs cibles.	O dragão acelera o tempo e atinge vários alvos.
@@ -36705,8 +36705,8 @@ Le nuage inflige des dégâts aux joueurs qui y restent.	A nuvem causa danos aos
 Le nuage inflige régulièrement des dégâts de Nature autour de Glouton.	A nuvem provoca danos à natureza em torno de Glouton.
 Le nuage suit le boss. Restez hors de sa portée.	A nuvem segue o chefe, fique fora do seu alcance.
 Le nécromancien anime les morts du quartier de la Peste.	O necromante anima os mortos no distrito de Peste.
-Le nérubien ouvre le quartier des Arachnides.	Os negros abrem o distrito de Arachnides.
-Le nérubien relève un scarabée mort-vivant.	O nérubio apanha um besouro morto.
+Le nérubien ouvre le quartier des Arachnides.	Anub'Rekhan é o primeiro chefe da ala dos aracnídeos.
+Le nérubien relève un scarabée mort-vivant.	O nerubiano reanima um escaravelho morto-vivo.
 Le personnage transformé longe les bords de la scène sans couper devant le loup. Les autres s’écartent du trajet et le tank se tient prêt à reprendre le boss.	O personagem transformado vai ao longo das bordas da cena sem cortar na frente do lobo. Os outros se afastam da rota e o tanque fica pronto para assumir o chefe.
 Le phénix vole de plateforme en plateforme, puis renaît au centre de la salle.	A fênix voa de plataforma em plataforma, renascendo no centro da sala.
 Le piège explose sous un joueur. Éloignez-vous de la zone de sable.	A armadilha explode debaixo de um jogador.
@@ -36870,7 +36870,7 @@ Les Salles brisées	Os Salões Quebrados
 Les Sept	Os Sete
 Les actions de la cible maudite lui coûtent des ressources supplémentaires.	As ações do alvo amaldiçoado custaram-lhe recursos adicionais.
 Les anneaux de feu explosent si quelqu’un en traverse le bord.	Os anéis de fogo explodem se alguém atravessar a borda.
-Les anomalies explosent après un délai. Éloignez-vous.	As anomalias explodem depois de um atraso.
+Les anomalies explosent après un délai. Éloignez-vous.	As anomalias explodem após um intervalo. Afaste-se delas.
 Les attaquants touchant Zuramat accumulent une vulnérabilité à l’ombre.	Os atacantes em Zuramat acumulam uma vulnerabilidade à sombra.
 Les attaques de feu de Pimgib rendent leurs cibles plus vulnérables au feu.	Os ataques de fogo da Pimgib tornam os seus alvos mais vulneráveis ao fogo.
 Les attaques provoquent des blessures perçantes.	Ataques causam feridas penetrantes.
@@ -37115,7 +37115,7 @@ Maintenez les assemblages dans une zone brûlante, refroidissez-les dans l'eau, 
 Maintenez les bombes cinétiques en l'air. Espacez-vous avant un vortex renforcé et réduisez la puissance du projectile de feu renforcé en passant près de sa trajectoire.	Mantenha as bombas cinéticas no ar. Espaço antes de um vórtice reforçado e reduzir a potência do projétil de fogo reforçado passando perto da sua trajetória.
 Maintenez les squelettes près du tank et brisez les tombes pour libérer les joueurs prisonniers.	Segure os esqueletos perto do tanque e quebre as sepulturas para libertar os jogadores cativos.
 Maintenez les tanks en tête de la menace et à haut niveau de vie pour encaisser les frappes haineuses.	Mantenha tanques no topo da ameaça e alto padrão de vida para receber ataques de ódio.
-Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Mantenha um segundo tanque em contacto, na segunda posição de ameaça.
+Maintenez un second tank au contact, en deuxième position de menace. Sortez des zones d’éboulement.	Mantenha o segundo tanque ao alcance corpo a corpo e em segundo lugar na lista de ameaça. Saia das áreas onde caem pedras.
 Malacrass emprunte les pouvoirs de la classe du joueur ciblé.	Malacrass toma emprestado os poderes da classe de jogador alvo.
 Malacrass est accompagné de quatre auxiliaires et emprunte les pouvoirs des classes qui l’affrontent.	Malacrass é acompanhado por quatro auxiliares e toma emprestado os poderes das classes que o confrontam.
 Maleki draine la vie d’un joueur au profit de la sienne.	Maleki drena a vida de um jogador em benefício próprio.
@@ -37761,8 +37761,8 @@ Remettre « Sang de Zul'jin » à Budd Truducou.	Devolver "Zul'jin Blood" a Budd
 Remettre « Sifflet à crécerelle cénarienne » à Arthorn Chant-du-vent.	Ponha "Cenário Crecerelle Sifflet" de volta ao Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Arthorn Chant-du-vent.	Ponha "Arthorn's Crecerelle Sifflet" de volta ao Arthorn Chant-du-vent.
 Remettre « Sifflet à crécerelle d'Arthorn » à Crécerelle d'Arthorn.	Devolve "Arthorn's Crecerelle Sifflet" à Crécerelle d'Arthorn.
-Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Reedição "Lembrança Ligada" a Leonid Barthalomew Rev.
-Remettre « Souvenir lié » à Magistrat Marduke.	Ponha "Lembre-se" ao Magistrado Marduke.
+Remettre « Souvenir lié » à Leonid Barthalomew le Révéré.	Entregue «Soulbound Keepsake» a Leonid Barthalomew the Revered.
+Remettre « Souvenir lié » à Magistrat Marduke.	Entregue «Soulbound Keepsake» a Magistrate Marduke.
 Remettre « Sphère verdoyante » à A’dal.	Ponha "Esfera Verde" de volta em A'dal.
 Remettre « Tablette-clé de l'Ethereum - Alpha ».	Remit "Ethereum Keyboard - Alpha".
 Remettre « Tonneau de bière sombrefer » à Ipfelkofer Baril-de-fer.	Põe o "Toneau de Cerveja Escura" em Ipfelkofer Baril-de-fer.
@@ -38620,7 +38620,7 @@ Sous forme d’avatar, Gri’lek se déplace lentement et frappe beaucoup plus f
 Sous terre : combattez les renforts et sortez des zones où surgissent les pointes.	Sob o solo: Combater reforços e áreas de saída onde os picos surgem.
 Spectral Chalice	Cálice Espectral
 Squelette : contrôlez les goules invoquées et éloignez-vous de celles qui vont exploser.	Esqueleto: Controle os gules invocados e afaste-se daqueles que vão explodir.
-Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgis e o cão dele guardam os cofres.
+Stilgiss et son chien gardent les coffres. Écartez les lanceurs de sorts de sa nova de givre.	Stilgiss e seu cão guardam os cofres. Mantenha os conjuradores fora do alcance da Nova Congelante.
 Stilgiss immobilise les personnages proches.	Stilgiss imobiliza caracteres próximos.
 Stratholme	Stratholm
 Suivez le diablotin et nettoyez le chemin entre ses arrêts. Une fois acculé, il vous attaque avec d’autres diablotins.	Siga a diablotina e limpe o caminho entre suas paradas. Uma vez forçado, ele ataca você com outras diablotinas.
@@ -38714,7 +38714,7 @@ Tragi’rel appelle des marcheurs du Vide.	O Tragi-rel está a pedir andarilhos 
 Tragi’rel projette une volée de traits d’ombre.	Tragisrel lança um vôo de linhas de sombra.
 Trait d'Ombre utilisé lorsqu'il rejoint le combat.	A característica da Sombra usada quando se juntou à luta.
 Trait de givre puissant à interrompre.	Um golpe de gelo poderoso para interromper.
-Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Trate os curandeiros e as elites de acordo com o escudo ativo. O controle por metamorfose deixa de funcionar quando restam quatro servos.
+Traitez les soigneurs et les élites selon le bouclier actif. Le contrôle par métamorphose cesse de fonctionner quand il reste quatre serviteurs.	Adapte a forma de lidar com os curandeiros e os inimigos de elite ao escudo ativo. Polimorfia deixa de funcionar quando restam quatro lacaios.
 Tran'rek	Tran'rek
 Tranchefouet	Falha
 Tranchegriffe le Boucher	Tranchegriffe, o Boucher
@@ -38908,7 +38908,7 @@ Un seigneur fongique fait pousser des champignons sur l’aire de combat.	Um sen
 Un silence empêche d’incanter.	O silêncio impede o remexer.
 Un slam projette les joueurs proches.	Um slam projeta fechar jogadores.
 Un soin important à interrompre dès le début de l’incantation.	Um cuidado importante para parar desde o início do encantamento.
-Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Um cuidado salta de um inimigo para o outro.
+Un soin rebondit d’un ennemi à l’autre. Interrompez-le.	Um feitiço de cura salta de um inimigo para outro. Interrompa-o.
 Un sort de soins que le groupe peut interrompre.	Uma espécie de cuidado que o grupo pode interromper.
 Un souffle de feu désoriente les joueurs devant elle.	Uma explosão de fogo desorienta os jogadores à sua frente.
 Un souffle de feu frappe devant Fras.	Uma explosão de fogo ataca antes do Fras.
@@ -38973,7 +38973,7 @@ Une berceuse met temporairement ses victimes hors de combat.	Uma canção de emb
 Une bombe de feu éclate près d’un joueur.	Uma bomba dispara perto de um jogador.
 Une bombe fumigène perturbe les cibles proches.	Uma bomba de fumo interrompe alvos próximos.
 Une bombe laisse du feu au sol. Quittez la zone dès l’impact.	Uma bomba deixa fogo no chão e sai da área imediatamente após o impacto.
-Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Uma bomba colocada em um jogador então causa danos em torno dele.
+Une bombe posée sur un joueur inflige ensuite des dégâts alentour. Écartez-vous.	Uma bomba colocada em um jogador causa dano ao redor dele após um intervalo. Espalhem-se.
 Une bombe étourdit les cibles touchées.	Uma bomba atordoou os alvos afectados.
 Une bombe étourdit les personnages proches.	Uma bomba atordoou personagens próximos.
 Une boule de feu vise un joueur et enflamme le sol à son point d’impact.	Uma bola de fogo ataca um jogador e inflama o chão em seu ponto de impacto.
@@ -39033,7 +39033,7 @@ Une maladie inflige des dégâts répétés à sa cible.	Uma doença inflige dan
 Une maladie transmissible blesse sa cible et augmente les dégâts qu’elle reçoit.	Uma doença transmissível prejudica o seu alvo e aumenta os danos que recebe.
 Une malédiction affaiblit les attaques physiques.	Uma maldição enfraquece os ataques físicos.
 Une malédiction affaiblit sa cible.	Uma maldição enfraquece o seu alvo.
-Une malédiction diminue les chances de toucher. Dissipez-la.	Uma maldição reduz a possibilidade de tocar.
+Une malédiction diminue les chances de toucher. Dissipez-la.	Uma maldição reduz a chance de acerto. Dissipe-a.
 Une malédiction gêne les joueurs affectés.	Uma maldição incomoda os jogadores afetados.
 Une malédiction inflige des dégâts d’ombre périodiques. Dissipez-la.	Uma maldição inflige danos periódicos à sombra.
 Une malédiction inflige des dégâts périodiques à sa cible.	Uma maldição inflige danos periódicos ao seu alvo.
@@ -39408,7 +39408,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Écartez-vous des joueurs proches de Grancrochet avant son attaque de maladie et préparez des soins pour le joueur immobilisé par les chaînes.	Afaste-se dos jogadores perto de Grancrochet antes de sua doença atacar e prepare-se para o jogador imobilizado pelas correntes.
 Écartez-vous des lignes de cristaux et suspendez vos sorts offensifs pendant le renvoi.	Afaste-se das linhas de cristal e suspenda seus feitiços ofensivos durante a remoção.
 Écartez-vous des puits. Soignez les joueurs dont la santé maximale est abaissée et anticipez les dégâts d’une dissipation de souffrance partagée.	Afaste-se dos poços. Trate os jogadores cuja saúde máxima é reduzida e antecipe danos da dissipação de sofrimento compartilhado.
-Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Se Drakos atrair o grupo, mude-se imediatamente.
+Écartez-vous des sphères. Si Drakos attire le groupe, replacez-vous tout de suite.	Afaste-se das esferas. Se Drakos puxar o grupo, volte imediatamente à sua posição.
 Écartez-vous des zones visées par les mécanismes du tribunal jusqu’à la fin du déchiffrage.	Afaste-se das áreas cobertas por mecanismos judiciais até que a descriptografia esteja completa.
 Écartez-vous en temps normal pour limiter les dégâts statiques. Quand un joueur est soulevé au centre de l’orage, rejoignez l’abri sous lui.	Afaste-se no tempo normal para limitar danos estáticos. Quando um jogador é levantado no centro da tempestade, junte abrigo sob ele.
 Écartez-vous face à l’Œil pour que son rayon ne rebondisse pas. Tournez autour de lui pendant le regard noir. Face au corps, tuez les tentacules extérieurs et détruisez les deux tentacules de chair dans l’estomac pour exposer C’Thun.	Afaste-se do olho para que o seu raio não salte. Vire-o durante o olhar preto. Enfrentar o corpo, matar os tentáculos exteriores e destruir os dois tentáculos da carne no estômago para expor Chun.
@@ -39429,7 +39429,7 @@ Zuramat l’Oblitérateur	Zuramat l'Obliterator
 Éliminez Grethok pour atteindre l’orbe. Pendant la destruction des œufs, contenez les draconiens et protégez le joueur qui tient l’orbe.	Elimine Grethok para alcançar o orbe. Durante a destruição dos ovos, diga aos draconianos e proteja o jogador que detém o orbe.
 Éliminez chaque spectre avant l’arrivée du suivant et interceptez les marcheurs du Vide au dernier combat.	Eliminar cada espectro antes que o próximo chegue e interceptar os caminhantes do Vazio na última luta.
 Éliminez d’abord les ritualistes. Orientez l’acide loin du groupe et choisissez une position où la peur n’attirera pas de renforts.	Primeiro eliminar os ritualistas. Oriente ácido longe do grupo e escolher uma posição onde o medo não vai atrair reforços.
-Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Eliminar os esqueletos e supressores flamboyant como uma questão de prioridade.
+Éliminez en priorité les squelettes flamboyants et les suppresseurs. Répartissez les renforts entre les tanks.	Elimine primeiro os esqueletos flamejantes e os supressores. Divida os inimigos que chegam entre os tanques.
 Éliminez la garde royale chaque fois qu’elle peut être contrôlée. Écartez-vous des tourbillons, puis rendez les cibles au tank après les changements de menace.	Elimine a Guarda Real sempre que puder ser controlada. Afaste-se dos turbilhões, e depois devolva os alvos ao tanque após as mudanças de ameaça.
 Éliminez les adeptes devant lui. En combat, quittez les fissures sombres dès qu’elles s’ouvrent.	Elimine os seguidores na frente dele. Em combate, deixe as rachaduras escuras assim que abrirem.
 Éliminez les canalistes et interrompez leurs soins avant la libération de Magtheridon.	Elimine os canalistas e descontinuar seus cuidados antes da libertação de Magtheridon.
