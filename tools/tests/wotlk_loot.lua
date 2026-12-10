@@ -106,5 +106,9 @@ assert(find(649, 34564, "h10", 47242)[3].h10 == "Coffre de tribut")
 assert(not find(649, 34797, "n10", 47556) and find(649, 34797, "h25", 47556))
 assert(find(631, 36853, "n10", 51026) and not find(631, 36853, "n25", 51026))
 assert(find(631, 36853, "h25", 51027) and not find(631, 36853, "h10", 51027))
+for _, mode in ipairs({ "n25", "h25" }) do
+    assert(find(631, 36597, mode, 51315)[3] == "Deuillelombre équipée · Objet de quête")
+end
+assert(not find(631, 36597, "n10", 51315) and not find(631, 36597, "h10", 51315))
 
 print("Wrath dungeon and raid loot modes, hard modes, containers and ordinary sources passed.")
