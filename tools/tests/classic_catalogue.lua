@@ -8,9 +8,11 @@ for line in io.lines("DungeonCodex.toc") do
 end
 
 local counts, spire = { dungeon = 0, raid = 0 }, nil
+local classic = {}
 for _, instance in ipairs(DungeonCodex.Instances) do
     if instance.expansion == "classic" then
         counts[instance.kind] = counts[instance.kind] + 1
+        classic[instance.mapID] = instance
     end
     if instance.mapID == 229 then
         assert(not spire, "The Blackrock Spire wings share map 229")
@@ -77,4 +79,48 @@ assert(quests[7761].map and not quests[7761].map.approximate)
 assert(quests[8995].prerequisites[1].id == 8994 and quests[8996].prerequisites[1].id == 8995)
 assert(not quests[6502], "The Alliance legacy link has no active quest starter in the pinned source")
 
-print("Classic catalogue: 24 shared Blackrock Spire encounters, Normal, loot sources and verified quest relations.")
+local loot = {}
+local encounters = 0
+local function indexLoot(mapID, npcID, source, difficulty)
+    local byItem = {}
+    loot[mapID][npcID] = byItem
+    for _, entry in ipairs(source.loot) do
+        assert(not byItem[entry.id], "Duplicate Classic loot on the same source")
+        assert(#entry.difficulties == 1 and entry.difficulties[1] == difficulty,
+            "Classic loot must stay in the native difficulty")
+        byItem[entry.id] = entry
+    end
+end
+
+for mapID, instance in pairs(classic) do
+    local difficulty = instance.kind == "dungeon" and "n5"
+        or (mapID == 309 or mapID == 509) and "n20" or "n40"
+    assert(#instance.difficulties == 1 and instance.difficulties[1] == difficulty)
+    loot[mapID] = {}
+    indexLoot(mapID, 0, instance, difficulty)
+    for _, boss in ipairs(instance.bosses) do
+        indexLoot(mapID, boss.npcIDs[1], boss, difficulty)
+        encounters = encounters + 1
+    end
+end
+
+assert(encounters == 275)
+assert(loot[33][0][1318].sourceKind == "trash" and not loot[33][3872][1318])
+assert(loot[90][7800][7742] and loot[90][7800][9299].faction == "Horde")
+assert(loot[90][0][9153].sourceKind == "chest" and loot[90][0][9153].faction == "Horde")
+assert(loot[189][23682][54516].sourceKind == "event" and loot[189][23682][37012].sourceKind == "event")
+assert(loot[189][23682][49121] and not loot[189][23682][49121].sourceKind)
+assert(loot[230][16059][22047], "Theldren retains the corpse's quest item alongside the chest")
+assert(loot[230][0][22205].sourceKind == "chest")
+assert(loot[329][16101][22301].sourceKind == "chest" and loot[329][16101][21984])
+assert(loot[429][11501][18475].sourceKind == "chest" and not loot[429][14326][18475])
+assert(loot[429][14326][18450] and loot[429][14323][18450])
+assert(loot[409][11982][17012].sourceKind == "skinning" and loot[409][11502][21110])
+assert(not loot[409][11502][13000] and not loot[469][11583][13000])
+assert(loot[469][0][18562].sourceKind == "trash")
+assert(loot[509][0][20858].sourceKind == "trash" and not loot[509][15341][20858])
+assert(loot[509][15340][22203].note == "Gisement minable après la victoire")
+assert(loot[531][15263][21229] and loot[531][15263][21232] and not loot[531][15727][21232])
+assert(loot[531][15275][21237] and not loot[531][15727][20727])
+
+print(("Classic catalogue: %d encounters, native modes, loot sources and verified quest relations."):format(encounters))

@@ -1,0 +1,18 @@
+# Progression de la vérification du butin
+
+La base de comparaison est `v1.3.0-beta.1` (`dad6d1298e9db0d0d9ab670bfe425e0c49b8f471`). Le périmètre couvre les 74 cartes du catalogue WoW 3.3.5a. Les lots sont traités séparément et leurs commits permettent de reprendre le travail sans recalculer les résultats déjà confirmés.
+
+| Lot | Périmètre | Dernier point de reprise | État |
+| --- | --- | --- | --- |
+| 1 | Donjons Classic | Stratholme, Balnazzar (10813), normal 5. Toutes les lignes de donjon relues, Cavalier sans tête et caches saisonnières compris | Recoupement terminé, essais en jeu ouverts |
+| 2 | Raids Classic | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 3 | Donjons Burning Crusade | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 4 | Raids Burning Crusade | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 5 | Donjons Wrath | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 6 | Raids Wrath | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 7 | Onglet Butin | Contrôle du rendu et du cache sur le catalogue de départ | En cours |
+
+## Sources de reprise
+
+- AzerothCore WotLK révision `0cb60ead1d8458f9f00df67d9444e71f29038894` et TrinityCore 3.3.5 `TDB335.26091`. Les dumps SQL restent externes au dépôt. [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk/tree/0cb60ead1d8458f9f00df67d9444e71f29038894) · [TrinityCore](https://github.com/TrinityCore/TrinityCore/releases/tag/TDB335.26091)
+- Les requêtes directes vers Wowhead anglais et français, ainsi que vers une fiche PNJ et un guide de raid, sont refusées par le proxy avec un code 403 à la connexion. Les fiches sont listées comme références à consulter. La vérification continue avec les tables, les scripts 3.3.5 et les références d’époque utilisées dans le dépôt. [Provenance existante](docs/LootSources.md)

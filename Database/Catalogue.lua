@@ -14,7 +14,7 @@ local function hasFlag(mask, index)
     return math.floor(mask / 2 ^ (index - 1)) % 2 == 1
 end
 
-local function assembleLoot(rows, items, difficulties, equipmentByDifficulty)
+local function assembleLoot(rows, items, difficulties, equipmentByDifficulty, defaultSourceKind)
     local loot = {}
     for _, row in ipairs(rows or {}) do
         local id, mask, notes = row[1], row[2], row[3]
@@ -28,7 +28,7 @@ local function assembleLoot(rows, items, difficulties, equipmentByDifficulty)
         for index, difficulty in ipairs(difficulties) do
             if hasFlag(mask, index) then
                 available[#available + 1] = difficulty
-                if item[4] > 0 then
+                if item[4] > 0 and not row.temporary then
                     equipmentByDifficulty[difficulty][id] = item[4]
                 end
             end
@@ -44,6 +44,9 @@ local function assembleLoot(rows, items, difficulties, equipmentByDifficulty)
         if faction then entry.faction = faction end
         if row.rewardedQuestID then entry.rewardedQuestID = row.rewardedQuestID end
         if controlZoneID then entry.controlZoneID = controlZoneID end
+        local sourceKind = row.sourceKind or defaultSourceKind
+        if sourceKind then entry.sourceKind = sourceKind end
+        if row.temporary then entry.temporary = true end
         loot[#loot + 1] = entry
     end
     return loot
@@ -100,7 +103,8 @@ local function appendInstances(instances, reference, expansion)
             assert(bossReference, ("Missing encounter reference for map %d, NPC %d"):format(instance.mapID, boss.npcIDs[1]))
             boss.displayID = boss.displayID or bossReference.displayID
             addNpcAliases(boss, bossReference.aliases)
-            boss.loot = assembleLoot(bossReference.loot, reference.items, instance.difficulties, equipmentByDifficulty)
+            boss.loot = assembleLoot(bossReference.loot, reference.items, instance.difficulties,
+                equipmentByDifficulty, bossReference.sourceKind)
         end
 
         instance.itemLevels = {}
