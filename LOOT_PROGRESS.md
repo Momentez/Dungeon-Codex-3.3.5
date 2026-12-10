@@ -4,7 +4,7 @@ La base de comparaison est `v1.3.0-beta.1` (`dad6d1298e9db0d0d9ab670bfe425e0c49b
 
 | Lot | Périmètre | Dernier point de reprise | État |
 | --- | --- | --- | --- |
-| 1 | Donjons Classic | Stratholme, baron Vaillefendre (10440), normal 5. Toutes les lignes de donjon relues, Cavalier sans tête et caches saisonnières compris | Recoupement terminé, essais en jeu ouverts |
+| 1 | Donjons Classic | Stratholme, baron Vaillefendre (10440), normal 5. Toutes les lignes de donjon relues, Cavalier sans tête, Hel’nurath et récompenses saisonnières compris | Recoupement terminé, essais en jeu ouverts |
 | 2 | Raids Classic | Temple d’Ahn’Qiraj, C’Thun (15727), normal 40. Coffres, dépeçage et sources générales recoupés | Recoupement terminé, essais en jeu ouverts |
 | 3 | Donjons Burning Crusade | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
 | 4 | Raids Burning Crusade | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |

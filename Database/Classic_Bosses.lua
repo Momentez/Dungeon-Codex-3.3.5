@@ -556,6 +556,9 @@ bosses[429] = {
         {13736, "Le prince tourbillonne au corps à corps."},
         {20537, "Le contre-sort interrompt une incantation."},
     }, { wing = "Ouest" }),
+    encounter(14506, "Seigneur Hel'nurath", nil, {
+        {17146}, {23224}, {18670}, {20989},
+    }, { wing = "Ouest", optional = true, encounterType = "summoned" }),
     encounter(14326, "Garde Mol’dar", "Passez sans tuer le garde si vous visez le tribut. En combat, les cibles fragiles doivent anticiper sa charge.", {
         {15749, "Le garde charge une cible à distance."},
         {11972, "Un coup de bouclier interrompt les incantations."},

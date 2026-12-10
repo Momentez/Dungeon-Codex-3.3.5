@@ -1833,6 +1833,10 @@ ref.items = {
     [18744] = {"Gants en fourrure de chauve-souris pestiférée", "INVTYPE_HAND", 5, 58},
     [18745] = {"Jambières en tissu sacré", "INVTYPE_LEGS", 6, 57},
     [18749] = {"Âme déchue du destrier", "Autre", 0, 0},
+    [18754] = {"Brassards corrompus durcis", "INVTYPE_WRIST", 4, 62},
+    [18755] = {"Badine à feu xorothienne", "INVTYPE_RANGEDRIGHT", 4, 62},
+    [18756] = {"Protecteur de Gardeffroi", "INVTYPE_SHIELD", 1, 62},
+    [18757] = {"Mantelet diabolique", "INVTYPE_SHOULDER", 4, 62},
     [18758] = {"Lame de spectre", "INVTYPE_WEAPON", 4, 62},
     [18759] = {"Hache malveillante", "INVTYPE_2HWEAPON", 4, 62},
     [18760] = {"Bague nécromantique", "INVTYPE_FINGER", 0, 62},
@@ -6006,6 +6010,17 @@ ref.encounters = {
                 {18392, 1},
                 {18395, 1},
                 {18396, 1},
+            },
+        },
+        [14506] = {
+            displayID = 14556,
+            loot = {
+                {12662, 1},
+                {14047, 1},
+                {18754, 1},
+                {18755, 1},
+                {18756, 1},
+                {18757, 1},
             },
         },
         [14326] = {

@@ -104,7 +104,7 @@ for mapID, instance in pairs(classic) do
     end
 end
 
-assert(encounters == 275)
+assert(encounters == 276)
 assert(loot[33][0][1318].sourceKind == "trash" and not loot[33][3872][1318])
 assert(loot[90][7800][7742] and loot[90][7800][9299].faction == "Horde")
 assert(loot[90][0][9153].sourceKind == "chest" and loot[90][0][9153].faction == "Horde")
@@ -115,6 +115,7 @@ assert(loot[230][0][22205].sourceKind == "chest")
 assert(loot[329][16101][22301].sourceKind == "chest" and loot[329][16101][21984])
 assert(loot[429][11501][18475].sourceKind == "chest" and not loot[429][14326][18475])
 assert(loot[429][14326][18450] and loot[429][14323][18450])
+assert(loot[429][14506][18754] and loot[429][14506][18757] and not loot[429][0][18754])
 assert(loot[409][11982][17012].sourceKind == "skinning" and loot[409][11502][21110])
 assert(not loot[409][11502][13000] and not loot[469][11583][13000])
 assert(loot[469][0][18562].sourceKind == "trash")
