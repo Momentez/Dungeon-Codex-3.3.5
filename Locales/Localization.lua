@@ -162,8 +162,12 @@ function JD:GetLocalizedSpell(id, fallback, baseID)
         or self:LocalizedText(fallback) or self.L["Spell %d"]:format(id)
 end
 
-function JD:GetLocalizedItem(id, fallback)
-    local native = id and GetItemInfo and self:UsesClientLocale() and GetItemInfo(id)
+function JD:GetLocalizedItem(id, fallback, knownClientName)
+    local native
+    if self:UsesClientLocale() then
+        native = knownClientName
+        if native == nil and id and GetItemInfo then native = GetItemInfo(id) end
+    end
     local name = native or translated(self.PublishedItemLocales, activeLocale, id)
         or (activeLocale == "frFR" and fallback) or translated(self.PublishedItemLocales, "enUS", id)
         or self:LocalizedText(fallback)

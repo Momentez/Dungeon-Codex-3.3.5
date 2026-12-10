@@ -225,6 +225,7 @@ local function boot(clientLocale, account, character)
     env.ReloadUI = function() env.reloads = env.reloads + 1 end
     env.GetCursorPosition = function() return env.cursorX or 0, env.cursorY or 0 end
     env.IsShiftKeyDown = function() return env.shiftKey == true end
+    env.IsControlKeyDown = function() return false end
     env.GetSpellLink = function(id) return ("|Hspell:%d|h[%d]|h"):format(id, id) end
     env.ChatEdit_InsertLink = function(link) env.lastChatLink = link; return true end
     env.SetBinding = function()
@@ -276,6 +277,7 @@ local function boot(clientLocale, account, character)
     env.Minimap:SetSize(140, 140)
     env.GameTooltip = create("GameTooltip", "GameTooltip", env.UIParent)
     function env.GameTooltip:SetSpellByID(id) self.spellID = id end
+    function env.GameTooltip:SetHyperlink(link) self.itemLink = link end
     env.GameTooltip:Hide()
     env.UIDropDownMenu_Initialize = function(menu, populate) menu.populate = populate end
     env.UIDropDownMenu_SetWidth = objects.SetWidth
@@ -752,6 +754,106 @@ local function checkAllInstances(client, journal, choose)
     return checked
 end
 
+local function checkLootTransitions()
+    local client = boot("enUS", newSave())
+    local journal = client.DungeonCodex
+    journal:SetOption("discovery", false)
+    runSlash(client, "/dc")
+    search(journal.mainFrame, "The Deadmines").open:OnClick()
+    local view = journal.mainFrame.tabs
+    local deadmines = journal:GetInstanceByMapID(36)
+    local forge = journal:GetInstanceByMapID(632)
+    local cached, queries = false, 0
+    client.GetItemInfo = function(id)
+        if id ~= 5191 then return end
+        queries = queries + 1
+        if cached then
+            return "Cached Cruel Barb", "|Hitem:5191|h[Cruel Barb]|h", 3, 24, 19, "Weapon", "One-Handed Sword",
+                1, "INVTYPE_WEAPON", "NativeWeaponIcon"
+        end
+    end
+    client.UnitClass = function() return "Druid", "DRUID" end
+    client.EasyMenu = function(entries) client.lootMenu = entries end
+
+    local function filter(button, text)
+        button:OnClick()
+        for _, entry in ipairs(client.lootMenu) do
+            if entry.text == text then entry.func(); return end
+        end
+        error("Missing loot filter " .. text)
+    end
+    local function item(id)
+        for _, row in ipairs(view.detail.pool.link or {}) do
+            if row:IsShown() and row.id == id then return row end
+        end
+    end
+    local function boss(npcID)
+        for _, row in ipairs(view.list.pool.list) do
+            if row:IsShown() and row.value and row.value.npcIDs[1] == npcID then row:OnClick(); return end
+        end
+        error("Missing loot boss " .. npcID)
+    end
+
+    view:Render(deadmines, "n5")
+    view.tabButtons.loot:OnClick()
+    queries = 0
+    boss(639)
+    assert(view.pendingItems[5191] and queries == 1, "One native item lookup at cold cache")
+    local sword = assert(item(5191))
+    assert(sword.label:GetText() == "Cruel Barb" and sword.level:GetText() == "Item level 24")
+    assert(not item(5197), "Loot leaked from another encounter")
+    sword:OnEnter()
+    assert(client.GameTooltip.itemLink == "item:5191")
+    sword:OnLeave()
+
+    filter(view.roleButton, "DPS")
+    assert(item(5191))
+    filter(view.slotButton, "Melee weapon")
+    assert(item(5191))
+    filter(view.slotButton, "Head")
+    assert(not item(5191))
+    filter(view.slotButton, "All slots")
+    filter(view.qualityButton, "Rare")
+    assert(item(5191))
+    filter(view.qualityButton, "All qualities")
+    filter(view.armorButton, "Cloth")
+    assert(not item(5191))
+    filter(view.armorButton, "All types")
+    view.classButton:OnClick()
+    assert(not item(5191), "Druids cannot use swords")
+    client.UnitClass = function() return "Rogue", "ROGUE" end
+    view:Render(deadmines, "n5")
+    assert(item(5191))
+    view.classButton:OnClick()
+    filter(view.roleButton, "All roles")
+
+    view.lootSearch:SetText("cruel barb")
+    view:OnUpdate(0.13)
+    assert(item(5191) and not item(5197))
+    cached = true
+    view:OnUpdate(1)
+    sword = assert(item(5191))
+    assert(sword.label:GetText() == "Cached Cruel Barb" and sword.icon:GetTexture() == "NativeWeaponIcon")
+    assert(not view.pendingItems[5191])
+    client.shiftKey = true
+    sword:OnClick()
+    assert(client.lastChatLink == "|Hitem:5191|h[Cruel Barb]|h")
+    client.shiftKey = false
+    view.lootSearch:SetText("")
+    view.list.pool.list[1]:OnClick()
+    assert(view.lootAll and item(5191) and item(5197) and not view.searchDelay)
+
+    view:Render(forge, "h5")
+    assert(view.lootBoss and not item(5191) and not item(5197))
+    view.list.pool.list[1]:OnClick()
+    assert(item(50379) and not item(50380))
+    client.UnitFactionGroup = function() return "Horde" end
+    view:Render(forge, "h5")
+    assert(not item(50379) and item(50380))
+    view:Render(forge, "n5")
+    assert(view.lootAll and not item(50379) and not item(50380))
+end
+
 local function checkSavedTrackerOverride()
     local account = {options = {minimap = false, tracker = true}}
     local character = {questStatusOverrides = {[373] = "locked"}}
@@ -775,6 +877,7 @@ end
 
 checkBrandingFiles()
 checkSavedTrackerOverride()
+checkLootTransitions()
 local account, character = newSave()
 local client, choose = boot("frFR", account, character)
 local journal = client.DungeonCodex

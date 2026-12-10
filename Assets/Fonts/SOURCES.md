@@ -1,6 +1,6 @@
 # Journal Sans and Journal Sans TC
 
-Both fonts are static TrueType subsets derived from Google Fonts' Noto Sans SC, TC, and KR at weight 400. Journal Sans uses SC Han forms. Journal Sans TC uses TC Han forms. Both include the text shipped in the Lua dictionaries, UI and quest reference, along with base Latin, Cyrillic and Hangul ranges. The build retains four previously shipped glyphs that no longer appear in those files. [SIL Open Font License 1.1](OFL-Noto-CJK.txt)
+Both fonts are static TrueType subsets derived from Google Fonts' Noto Sans SC, TC, and KR at weight 400. Journal Sans uses SC Han forms. Journal Sans TC uses TC Han forms. Both include the text shipped in the Lua dictionaries, UI and quest reference, along with base Latin, Cyrillic and Hangul ranges. The build retains previously shipped glyphs even when the current text no longer uses them. [SIL Open Font License 1.1](OFL-Noto-CJK.txt)
 
 | Upstream source | SHA-256 |
 | --- | --- |
@@ -14,9 +14,11 @@ Regenerate the fonts from the repository root with Python and `fonttools`. Put t
 python3 tools/locales/build_fonts.py --sources /path/to/noto-fonts
 ```
 
-The beta subsets contain 15,705 mapped characters each. Every one of the previous 15,670 mappings retains its outline and horizontal metrics. The update adds 32 Han characters and the three UI marks `•`, `‹` and `›`.
+The first beta brought each subset to 15,705 mapped characters. The loot update adds 38 Han characters required by localized item names, for 15,743 mappings per font. All 15,705 existing glyphs retain their outlines and horizontal metrics, including `•`, `‹` and `›`.
+
+The shipped subsets were generated with fontTools 4.61.1. The generator uses the primary source font's creation and modification dates so repeat builds produce identical bytes.
 
 | Subset | Previous bytes | Current bytes | SHA-256 |
 | --- | ---: | ---: | --- |
-| Journal Sans | 3,593,968 | 3,603,940 | `10def8f8a6a07c2a836d68f159690eced19a455d6d07bf3d9fb17602672998ad` |
-| Journal Sans TC | 3,615,272 | 3,625,392 | `e88797d24b8ec067d1b0c43d50d67c5792d003b7c42248dd9852188b652c7d04` |
+| Journal Sans | 3,603,940 | 3,618,772 | `fb7701798b9ea04b02254a69291a4483f1bfffe12ec20514dc573ccbc9764495` |
+| Journal Sans TC | 3,625,392 | 3,640,300 | `16ced7d18ab7a61b06a185dda9308813b788e2ae9f38315c8fa67efd2c4b3a05` |

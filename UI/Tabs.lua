@@ -387,6 +387,13 @@ local function resolveItem(view, entry)
     return info
 end
 
+local lootSourceKeys = {
+    chest = "Reward chest",
+    event = "Event reward",
+    skinning = "Obtained by skinning",
+    trash = "Ordinary enemies",
+}
+
 local function showItem(view, scroll, entry, source, info)
     info = info or resolveItem(view, entry)
     local name, level, slot = info.name, info.level, info.slot
@@ -406,6 +413,11 @@ local function showItem(view, scroll, entry, source, info)
     end
     local note = entry.difficultyNotes and entry.difficultyNotes[view.difficulty] or entry.note
     note = note and JD:LocalizedText(note)
+    local sourceKindKey = entry.temporary and "Temporary item" or lootSourceKeys[entry.sourceKind]
+    if sourceKindKey then
+        local label = L[sourceKindKey]
+        note = note and (label .. "  ·  " .. note) or label
+    end
     if entry.rewardedQuestID then
         local requirement = L["Loot requires turning in %s."]:format(JD:GetQuestName(entry.rewardedQuestID))
         note = note and (note .. "  ·  " .. requirement) or requirement
@@ -625,13 +637,18 @@ local function renderLoot(view, scroll, bosses)
     local unknownMetadata = false
     local playerClass = view.classOnly and select(2, UnitClass("player"))
     local faction = UnitFactionGroup("player")
+    local itemInfo = {}
     view.normalizedSearch = LootFilters.NormalizeSearch(view.search)
     local function addItems(items, source)
         for _, entry in ipairs(items or {}) do
             if LootFilters.MatchesSource(entry, view.difficulty, faction) then
                 eligible = eligible + 1
                 if matchesRole(entry, view.role) then
-                    local info = resolveItem(view, entry)
+                    local info = itemInfo[entry.id]
+                    if not info then
+                        info = resolveItem(view, entry)
+                        itemInfo[entry.id] = info
+                    end
                     if view.slot == "all" or slotGroup(info.slot) == view.slot then
                         local matches, uncertain = LootFilters.Matches(info, view, playerClass)
                         if matches then
@@ -1594,6 +1611,7 @@ local function renderTabs(view, instance, difficulty, resetContent)
     if view.tab == "boss" then
         renderBoss(view, detail)
     elseif isLoot then
+        view.searchDelay = nil
         renderLoot(view, detail, bosses)
     elseif isQuestTab then
         renderQuest(view, detail, selectedQuest, #quests > 0)

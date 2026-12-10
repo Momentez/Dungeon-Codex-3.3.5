@@ -120,7 +120,7 @@ end
 function LootFilters.Resolve(entry)
     local clientName, _, quality, level, _, category, subtype, _, slot, texture = GetItemInfo(entry.id)
     local profile, stockIcon = metadataFor(entry.id)
-    local name, nameKnown = JD:GetLocalizedItem(entry.id, entry.name)
+    local name, nameKnown = JD:GetLocalizedItem(entry.id, entry.name, clientName or false)
     local itemClass, subclass, restriction
     if profile then
         itemClass, subclass, restriction = profile[2], profile[3], profile[5]

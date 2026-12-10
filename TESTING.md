@@ -1,10 +1,10 @@
-# Qualification de Dungeon Codex 1.3.0-beta.1 dans WoW
+# Qualification de Dungeon Codex 1.3.0-beta.2 dans WoW
 
 Cette checklist vise le client **WoW 3.3.5a, build 12340**. Les tests Lua 5.1 de la préversion s’exécutent avec des API simulées. Les cases ci-dessous correspondent aux essais à réaliser dans le client et restent ouvertes. [Suivi de l’audit](AUDIT.md)
 
 ## Préparation
 
-- [ ] Télécharger `DungeonCodex.zip` depuis la préversion à qualifier et noter son tag. Extraire l’archive dans `Interface/AddOns/`. Vérifier `Interface/AddOns/DungeonCodex/DungeonCodex.toc` et l’entrée **Dungeon Codex** à la sélection du personnage. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.3.0-beta.1)
+- [ ] Télécharger `DungeonCodex.zip` depuis la préversion à qualifier et noter son tag. Extraire l’archive dans `Interface/AddOns/`. Vérifier `Interface/AddOns/DungeonCodex/DungeonCodex.toc` et l’entrée **Dungeon Codex** à la sélection du personnage. [Préversion](https://github.com/Momentez/Dungeon-Codex-3.3.5/releases/tag/v1.3.0-beta.2)
 - [ ] Noter le build du client, le serveur, la langue du client, la langue de l’addon, la résolution et l’échelle UI. Activer les erreurs Lua avec `/console scriptErrors 1`, puis faire `/reload`.
 - [ ] Tester sur une installation vierge et sur une copie de sauvegardes. Client fermé, conserver une copie des fichiers du compte et du personnage avant migration. [Instructions de migration](README.fr.md#mises-à-jour-et-migration)
 
@@ -50,6 +50,13 @@ Cette checklist vise le client **WoW 3.3.5a, build 12340**. Les tests Lua 5.1 de
 - [ ] Vérifier que la fiche de Mar’li indique d’interrompre la canalisation, puis lire les autres passages retouchés indiqués dans le suivi d’audit. Passer par les langues manuelles puis revenir au réglage automatique. Vérifier le rechargement et la conservation des filtres, raccourcis et corrections de quête.
 - [ ] Faire un parcours des quatre onglets dans les neuf langues, à plusieurs échelles UI. Vérifier les titres longs, les listes, le défilement, la sélection d’un boss et l’ouverture d’une quête. Essayer `/dc`, `/dungeoncodex`, `/jd`, `/dc options`, le bouton de la minicarte et le raccourci existant.
 - [ ] Vérifier sur une installation à cache froid puis chaud l’affichage du butin, les filtres, les liens d’objet et de sort, la cabine, les modèles et les textures. Tester le repère et l’aperçu agrandi des entrées, ainsi que la carte mondiale en mode fenêtre et plein écran. Les défauts de l’audit encore ouverts se consignent séparément. [Constats de l’audit](AUDIT.md)
+
+## Butin de la bêta 2
+
+- [ ] Dans chaque mode du Méchanar, vérifier le coffre de la Cache de la Légion et le butin propre au gardien de porte Capacitus. Confirmer les objets accessibles par la cache, la combinaison des fragments de clé et le badge de justice en héroïque.
+- [ ] Vérifier les jetons d’Ulduar à 10 et 25, les conditions des sceaux et les objets des coffres de mode difficile. Relever le coffre, le nombre de gardiens ou de tours et l’objet reçu. Tester aussi la voie normale au même effectif.
+- [ ] Contrôler les créatures ordinaires, le dépeçage et les coffres de zone dans les cas indiqués par l’audit. Comparer les tables originales et les personnalisations de votre serveur. Tester en saison les récompenses de recherche de groupe et celles du combat.
+- [ ] À cache froid, ouvrir le butin d’un boss, appliquer les filtres d’emplacement, de classe et de rôle et chercher un objet. Survoler cet objet et vérifier le lien natif à cache chaud. Passer par « Toute l’instance », changer de boss, de difficulté et de carte pendant le chargement. Chaque ligne doit rester associée à la sélection active. [Audit du butin](LOOT_AUDIT.md)
 
 ## Relevé de test
 

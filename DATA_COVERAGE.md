@@ -1,5 +1,7 @@
 # Couverture et fiabilité du catalogue de Dungeon Codex
 
+Les tableaux suivants décrivent la bêta 1. Le comparatif du butin de la bêta 2 répertorie les nouveaux changements. [Audit du butin](LOOT_AUDIT.md)
+
 Ce rapport compare la bêta `1.3.0-beta.1` avec `1.2.1-rc.2` (`8a5c04d3510b3b5a548b3dd2ef6b39ccc80cb4e8`). Le test charge les données déclarées dans le TOC sous Lua 5.1. Les rapprochements ciblent le build 12340 et les bases WotLK référencées. La simulation ne mesure pas ce que le client ou un serveur précis fera en jeu. [Audit](AUDIT.md) · [Qualification dans WoW](TESTING.md)
 
 ## Lecture du rapport

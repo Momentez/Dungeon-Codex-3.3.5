@@ -51,7 +51,7 @@ def main():
     glyphs = set(range(32, 0x530)) | set(range(0x1100, 0x1200)) | set(range(0x3130, 0x3190))
     glyphs.update(range(0xac00, 0xd7a4))
     # Retain glyphs from the original release that later text changes no longer request.
-    glyphs.update(map(ord, '♥写寫拾'))
+    glyphs.update(map(ord, '♥写寫拾›'))
     paths = [*(ROOT / 'Locales').rglob('*.lua'), *(ROOT / 'UI').glob('*.lua'),
              ROOT / 'Database' / 'QuestReference.lua']
     for path in paths:
@@ -63,6 +63,8 @@ def main():
             covered, sources = set(), []
             for region in (primary, other, 'KR'):
                 original = static_font(args.sources / f'NotoSans{region}.ttf')
+                if region == primary:
+                    dates = original['head'].created, original['head'].modified
                 selected = (glyphs & original.getBestCmap().keys()) - covered
                 if selected:
                     path = work / f'{region}.ttf'
@@ -71,6 +73,8 @@ def main():
                     covered.update(selected)
             font = Merger().merge(sources)
             rename(font, font_name)
+            # Merger sets the current time; keep the primary face's upstream dates instead.
+            font['head'].created, font['head'].modified = dates
             font.recalcTimestamp = False
             font.save(output / f'{font_name}.ttf')
             absent = covered - font.getBestCmap().keys()

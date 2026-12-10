@@ -27,8 +27,8 @@ NOTICES = (
     "Locales/Data/Licenses/LibBabble-MIT.txt",
     "Locales/Data/WorldSources.md",
 )
-DOCS = ("README.md", "README.fr.md", "CHANGELOG.md", "CONTRIBUTING.md", "DATA_COVERAGE.md",
-        "TESTING.md", "AUDIT.md", "Locales/COVERAGE.md")
+DOCS = ("README.md", "README.fr.md", "CHANGELOG.md", "CONTRIBUTING.md", "DATA_COVERAGE.md", "LOOT_AUDIT.md",
+        "LOOT_PROGRESS.md", "TESTING.md", "AUDIT.md", "Locales/COVERAGE.md")
 LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^\s)]+)\)")
 
 

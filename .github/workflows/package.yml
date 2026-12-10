@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Existing version tag to release (for example v1.3.0-beta.1)
+        description: Existing version tag to release (for example v1.3.0-beta.2)
         required: true
         type: string
 
@@ -76,9 +76,12 @@ jobs:
           python3 tools/tests/translations.py
           lua5.1 tools/tests/catalogue_data.lua
           lua5.1 tools/tests/loot_data.lua
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/loot/test_reconcile.py
           lua5.1 tools/tests/classic_catalogue.lua
           lua5.1 tools/tests/tbc_encounters.lua
+          lua5.1 tools/tests/tbc_loot.lua
           lua5.1 tools/tests/wotlk_catalogue.lua
+          lua5.1 tools/tests/wotlk_loot.lua
 
       - name: Build the addon archive
         shell: bash

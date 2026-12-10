@@ -20,12 +20,15 @@ local journal = DungeonCodex
 local lootFilters = journal.LootFilters
 local instances = {}
 local total, restricted, conditional = 0, 0, 0
+local sourceKinds = {chest = true, event = true, skinning = true, trash = true}
 local function validate(source, supported)
     local modesByItem = {}
     for _, row in ipairs(source.loot) do
         total = total + 1
         assert(row.id > 0 and row.id == math.floor(row.id), "Invalid loot ID")
         assert(journal.ItemMetadata.items[row.id], "Missing metadata for loot item " .. row.id)
+        assert(not row.sourceKind or sourceKinds[row.sourceKind], "Unknown loot source type")
+        assert(not row.temporary or row.sourceKind == "event", "Temporary loot must be attached to a scripted source")
         assert(#row.difficulties > 0, "Loot row has no difficulty")
         local knownModes = modesByItem[row.id] or {}
         for _, difficulty in ipairs(row.difficulties) do

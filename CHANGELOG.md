@@ -2,6 +2,15 @@
 
 ## 1.3.0
 
+### Bêta 2 · Tables de butin
+
+- Nouveau rapprochement des sources de butin pour les 74 instances et leurs modes répertoriés. Les variantes de créature, coffres, groupes de référence et conditions de chaque moteur sont examinés séparément.
+- Corrections des attributions par boss, des tables générales et des récompenses conditionnelles. Les biens temporaires, coffres et autres sources confirmées sont indiqués dans la fiche avec les infobulles natives.
+- Contrôles de l’onglet Butin étendus aux filtres, à la faction, aux transitions de boss et de difficulté et au passage du cache froid aux données natives.
+- Les comparaisons par rencontre listent les modifications, les différences entre les sources et les vérifications restantes. [Audit du butin](https://github.com/Momentez/Dungeon-Codex-3.3.5/blob/v1.3.0-beta.2/LOOT_AUDIT.md) · [Checklist dans WoW](https://github.com/Momentez/Dungeon-Codex-3.3.5/blob/v1.3.0-beta.2/TESTING.md)
+
+### Bêta 1 · Catalogue
+
 La bêta 1.3.0-beta.1 est destinée à la qualification dans WoW 3.3.5a, build 12340.
 
 - Les deux ailes du Pic Rochenoire sont réunies dans l’instance existante. Les rencontres scriptées, rares et invoquées documentées portent un libellé distinct.

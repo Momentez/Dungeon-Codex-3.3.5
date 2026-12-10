@@ -10,20 +10,20 @@
 
 ## Couverture de la table
 
-Ces nombres comptent les entrées présentes pour chaque langue. Des noms propres gardent la même orthographe dans plusieurs langues. Les 1 577 identifiants de créatures incluent les variantes de difficulté et les donneurs de quête.
+Ces nombres comptent les entrées présentes pour chaque langue. Des noms propres gardent la même orthographe dans plusieurs langues. Les 1 580 identifiants de créatures incluent les variantes de difficulté et les donneurs de quête.
 
 | Langue | Instances | Zones | Rencontres | Créatures | Objets du monde | Sorts |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| enUS | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 1631 / 1631 |
-| frFR | 74 / 74 | 75 / 75 | 513 / 513 | 1473 / 1577 | 23 / 23 | 0 / 1631 |
-| deDE | 74 / 74 | 75 / 75 | 510 / 513 | 1459 / 1577 | 23 / 23 | 0 / 1631 |
-| esES | 74 / 74 | 75 / 75 | 507 / 513 | 1477 / 1577 | 23 / 23 | 0 / 1631 |
-| esMX | 73 / 74 | 75 / 75 | 506 / 513 | 1475 / 1577 | 23 / 23 | 0 / 1631 |
-| ruRU | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
-| zhCN | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
-| zhTW | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
-| koKR | 74 / 74 | 75 / 75 | 513 / 513 | 1577 / 1577 | 23 / 23 | 0 / 1631 |
-| ptBR | 0 / 74 | 0 / 75 | 0 / 513 | 0 / 1577 | 0 / 23 | 0 / 1631 |
+| enUS | 74 / 74 | 75 / 75 | 515 / 515 | 1580 / 1580 | 23 / 23 | 1638 / 1638 |
+| frFR | 74 / 74 | 75 / 75 | 515 / 515 | 1476 / 1580 | 23 / 23 | 0 / 1638 |
+| deDE | 74 / 74 | 75 / 75 | 512 / 515 | 1462 / 1580 | 23 / 23 | 0 / 1638 |
+| esES | 74 / 74 | 75 / 75 | 509 / 515 | 1480 / 1580 | 23 / 23 | 0 / 1638 |
+| esMX | 73 / 74 | 75 / 75 | 508 / 515 | 1478 / 1580 | 23 / 23 | 0 / 1638 |
+| ruRU | 74 / 74 | 75 / 75 | 515 / 515 | 1580 / 1580 | 23 / 23 | 0 / 1638 |
+| zhCN | 74 / 74 | 75 / 75 | 515 / 515 | 1580 / 1580 | 23 / 23 | 0 / 1638 |
+| zhTW | 74 / 74 | 75 / 75 | 515 / 515 | 1580 / 1580 | 23 / 23 | 0 / 1638 |
+| koKR | 74 / 74 | 75 / 75 | 515 / 515 | 1580 / 1580 | 23 / 23 | 0 / 1638 |
+| ptBR | 0 / 74 | 0 / 75 | 0 / 515 | 0 / 1580 | 0 / 23 | 0 / 1638 |
 
 L’archive des tables DBC utilisée fournit les noms des sorts en anglais. Le client fournit ses noms localisés quand sa langue correspond à celle du journal. Les noms des sources et les libellés d’interface ont des couvertures différentes. La table conserve la possibilité de repli pour les entrées esMX manquantes et pour les données du catalogue en portugais.
 

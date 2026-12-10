@@ -3,15 +3,24 @@
 -- Chargement à la demande du repli anglais et de la dernière autre langue demandée.
 local packed = {
     enUS = [===[
+414	Dalaran Sharp
+422	Dwarven Mild
 720	Brawler Gloves
+730	Murloc Eye
 754	Shortsword of Vengeance
+765	Silverleaf
 774	Malachite
 776	Vendetta
+785	Mageroyal
 791	Gnarled Ash Staff
+804	Large Blue Sack
 809	Bloodrazor
 810	Hammer of the Northern Wind
 812	Glowing Brightwood Staff
 818	Tigerseye
+856	Blue Leather Bag
+857	Large Red Sack
+858	Lesser Healing Potion
 862	Runed Ring
 867	Gloves of Holy Might
 868	Ardent Custodian
@@ -19,14 +28,22 @@ local packed = {
 872	Rockslicer
 888	Naga Battle Gloves
 918	Deviate Hide Pack
+929	Healing Potion
 940	Robes of Insight
 943	Warden Staff
 944	Elemental Mage Staff
+955	Scroll of Intellect
+1015	Lean Wolf Flank
 1155	Rod of the Sleepwalker
 1156	Lavishly Jeweled Ring
 1168	Skullflame Shield
 1169	Blackskull Shield
+1177	Oil of Olaf
+1179	Ice Cold Milk
+1180	Scroll of Stamina
+1181	Scroll of Spirit
 1203	Aegis of Stormwind
+1205	Melon Juice
 1206	Moss Agate
 1210	Shadowgem
 1263	Brain Hacker
@@ -38,6 +55,9 @@ local packed = {
 1443	Jeweled Amulet of Cainwyn
 1447	Ring of Saviors
 1454	Axe of the Enforcer
+1468	Murloc Fin
+1470	Murloc Skin Bag
+1478	Scroll of Protection II
 1481	Grimclaw
 1482	Shadowfang
 1483	Face Smasher
@@ -48,7 +68,12 @@ local packed = {
 1490	Guardian Talisman
 1491	Ring of Precision
 1529	Jade
+1645	Moonberry Juice
+1685	Troll-hide Bag
 1705	Lesser Moonstone
+1708	Sweet Nectar
+1711	Scroll of Stamina II
+1712	Scroll of Spirit II
 1713	Ankh of Life
 1714	Necklace of Calisea
 1715	Polished Jazeraint Armor
@@ -95,18 +120,33 @@ local packed = {
 2271	Staff of the Blessed Seer
 2278	Forest Tracker Epaulets
 2280	Kam's Walking Stick
+2287	Haunch of Meat
+2289	Scroll of Strength II
+2290	Scroll of Intellect II
 2291	Kang the Decapitator
 2292	Necrology Robes
 2299	Burning War Axe
+2304	Light Armor Kit
+2313	Medium Armor Kit
 2407	Pattern: White Leather Jerkin
 2408	Pattern: Fine Leather Gloves
 2409	Pattern: Dark Leather Tunic
+2447	Peacebloom
+2449	Earthroot
+2450	Briarthorn
+2452	Swiftthistle
+2453	Bruiseweed
+2455	Minor Mana Potion
+2459	Swiftness Potion
 2549	Staff of the Shade
 2555	Recipe: Swiftness Potion
 2564	Elven Spirit Claws
+2589	Linen Cloth
+2592	Wool Cloth
 2601	Pattern: Gray Woolen Robe
 2662	Ribbly's Quiver
 2663	Ribbly's Bandolier
+2677	Boar Ribs
 2721	Holy Shroud
 2800	Black Velvet Robes
 2801	Blade of Hanna
@@ -126,15 +166,21 @@ local packed = {
 2926	Head of Bazil Thredd
 2941	Prison Shank
 2942	Iron Knuckles
+3013	Scroll of Protection
 3020	Enduring Cap
 3075	Eye of Flame
 3078	Naga Heartpiercer
+3172	Boar Intestines
 3191	Arced War Axe
 3194	Black Malice
 3203	Dense Triangle Mace
 3228	Jimmied Handcuffs
 3230	Black Wolf Bracers
+3311	Ceremonial Leather Ankleguards
 3324	Ghostly Mantle
+3385	Lesser Mana Potion
+3393	Recipe: Minor Magic Resistance Potion
+3394	Recipe: Potion of Curing
 3395	Recipe: Limited Invulnerability Potion
 3396	Recipe: Elixir of Lesser Agility
 3400	Lucine Longsword
@@ -143,6 +189,7 @@ local packed = {
 3415	Staff of the Friar
 3416	Martyr's Chain
 3417	Onyx Claymore
+3456	Dog Whistle
 3475	Cloak of Flames
 3562	Belt of Vindication
 3608	Plans: Mighty Iron Hammer
@@ -151,22 +198,34 @@ local packed = {
 3630	Head of Targorr
 3637	Head of VanCleef
 3640	Head of Deepfury
+3712	Turtle Meat
 3748	Feline Mantle
+3770	Mutton Chop
+3771	Wild Hog Shank
+3830	Recipe: Elixir of Fortitude
+3857	Coal
 3864	Citrine
 3869	Plans: Shadow Crescent Axe
 3871	Plans: Golden Scale Shoulders
 3872	Plans: Golden Scale Leggings
 3874	Plans: Polished Steel Boots
 3875	Plans: Golden Scale Boots
+3914	Journeyman's Backpack
+3927	Fine Aged Cheddar
 3928	Superior Healing Potion
 4090	Mug O' Hurt
 4091	Widowmaker
 4197	Berylline Pads
+4265	Heavy Armor Kit
 4292	Pattern: Green Woolen Bag
 4293	Pattern: Hillman's Leather Vest
 4296	Pattern: Dark Leather Shoulders
 4297	Pattern: Barbaric Gloves
 4300	Pattern: Guardian Leather Bracers
+4301	Pattern: Barbaric Belt
+4306	Silk Cloth
+4337	Thick Spider's Silk
+4338	Mageweave Cloth
 4345	Pattern: Red Woolen Boots
 4346	Pattern: Heavy Woolen Cloak
 4347	Pattern: Reinforced Woolen Shoulders
@@ -174,6 +233,11 @@ local packed = {
 4349	Pattern: Phoenix Pants
 4350	Pattern: Spider Silk Slippers
 4352	Pattern: Boots of the Enchanter
+4359	Handful of Copper Bolts
+4363	Copper Modulator
+4364	Coarse Blasting Powder
+4377	Heavy Blasting Powder
+4382	Bronze Framework
 4409	Schematic: Small Seaforium Charge
 4410	Schematic: Shadow Goggles
 4411	Schematic: Flame Deflector
@@ -183,14 +247,33 @@ local packed = {
 4415	Schematic: Craftsman's Monocle
 4416	Schematic: Goblin Land Mine
 4417	Schematic: Large Seaforium Charge
+4419	Scroll of Intellect III
+4421	Scroll of Protection III
+4422	Scroll of Stamina III
+4424	Scroll of Spirit III
+4425	Scroll of Agility III
+4426	Scroll of Strength III
 4438	Pugilist Bracers
 4500	Traveler's Backpack
 4534	Steel-clasped Bracers
+4537	Tel'Abim Banana
+4538	Snapvine Watermelon
+4539	Goldenbark Apple
+4541	Freshly Baked Bread
+4542	Moist Cornbread
+4595	Junglevine Wine
+4599	Cured Ham Steak
+4601	Soft Banana Bread
+4603	Raw Spotted Yellowtail
+4605	Red-speckled Mushroom
+4606	Spongy Morel
+4607	Delicious Cave Mold
 4633	Heavy Bronze Lockbox
 4637	Steel Lockbox
 4638	Reinforced Steel Lockbox
 4643	Grimsteel Cape
 4696	Lapidis Tankard of Tidesippe
+4791	Enchanted Water
 4987	Dwarf Captain's Sword
 5187	Rhahk'Zor's Hammer
 5191	Cruel Barb
@@ -209,25 +292,46 @@ local packed = {
 5254	Rugged Spaulders
 5266	Eye of Adaegus
 5267	Scarlet Kris
+5339	Serpentbloom
 5342	Raptor Punch
 5343	Barkeeper's Cloak
+5359	Lorgalis Manuscript
 5404	Serpent's Shoulders
 5442	Head of Arugal
 5443	Gold-plated Buckler
 5444	Miner's Cape
+5470	Thunder Lizard Tail
 5498	Small Lustrous Pearl
 5500	Iridescent Pearl
+5523	Small Barnacled Clam
+5524	Thick-shelled Clam
+5535	Compendium of the Fallen
+5536	Mythology of the Titans
 5543	Plans: Iridescent Hammer
+5573	Green Leather Bag
+5574	White Leather Bag
+5575	Large Green Sack
+5576	Large Brown Sack
 5616	Gutwrencher
+5635	Sharp Claw
+5637	Large Fang
+5740	Red Fireworks Rocket
 5756	Sliverblade
 5758	Mithril Lockbox
 5759	Thorium Lockbox
 5774	Pattern: Green Silk Pack
+5784	Slimy Murloc Scale
+5786	Pattern: Murloc Scale Belt
+5787	Pattern: Murloc Scale Breastplate
 5792	Razorflank's Medallion
 5793	Razorflank's Heart
 5805	Heart of Zeal
 5819	Sunblaze Coif
+5824	Tablet of Will
 5825	Treshala's Pendant
+5833	Indurium Ore
+5861	Beginnings of the Undead Threat
+5876	Blueleaf Tuber
 5881	Head of Kelris
 5952	Corrupted Brain Stem
 5970	Serpent Gloves
@@ -238,10 +342,15 @@ local packed = {
 6094	Piercing Axe
 6149	Greater Mana Potion
 6181	Fetish of Hakkar
+6211	Recipe: Elixir of Ogre's Strength
 6212	Head of Jammal'an
 6220	Meteor Shard
 6226	Bloody Apron
 6271	Pattern: Red Linen Vest
+6283	The Book of Ur
+6289	Raw Longjaw Mud Snapper
+6299	Sickly Looking Fish
+6308	Raw Bristle Whisker Catfish
 6314	Wolfmaster Cape
 6318	Odo's Ley Staff
 6319	Girdle of the Blindwatcher
@@ -251,10 +360,12 @@ local packed = {
 6324	Robes of Arugal
 6335	Grizzled Boots
 6340	Fenrus' Hide
+6341	Eerie Stable Lantern
 6342	Formula: Enchant Chest - Minor Mana
 6344	Formula: Enchant Bracer - Minor Spirit
 6347	Formula: Enchant Bracer - Minor Strength
 6348	Formula: Enchant Weapon - Minor Beastslayer
+6361	Raw Rainbow Fin Albacore
 6375	Formula: Enchant Bracer - Lesser Spirit
 6390	Pattern: Stylish Blue Shirt
 6391	Pattern: Stylish Green Shirt
@@ -267,12 +378,15 @@ local packed = {
 6448	Tail Spike
 6449	Glowing Lizardscale Cloak
 6454	Manual: Strong Anti-Venom
+6458	Oil Covered Fish
 6459	Savage Trodders
 6460	Cobrahn's Grasp
 6461	Slime-encrusted Pads
 6463	Deep Fathom Ring
 6465	Robe of the Moccasin
 6469	Venomstrike
+6470	Deviate Scale
+6471	Perfect Deviate Scale
 6472	Stinging Viper
 6473	Armor of the Fang
 6476	Pattern: Deviate Scale Belt
@@ -280,6 +394,7 @@ local packed = {
 6481	Dagmire Gauntlets
 6504	Wingblade
 6505	Crescent Staff
+6530	Nightcrawlers
 6622	Sword of Zeal
 6627	Mutant Scale Breastplate
 6629	Sporid Cape
@@ -289,6 +404,7 @@ local packed = {
 6633	Butcher's Slicer
 6641	Haunting Blade
 6642	Phantom Armor
+6679	Armor Piercer
 6681	Thornspike
 6682	Death Speaker Robes
 6685	Death Speaker Mantle
@@ -321,6 +437,8 @@ local packed = {
 6830	Bonebiter
 6831	Black Menace
 6841	Vial of Phlogiston
+6893	Workshop Key
+6895	Jordan's Smithing Hammer
 6898	Orb of Soran'ruk
 6901	Glowing Thresher Cape
 6902	Bands of Serra'kis
@@ -340,21 +458,35 @@ local packed = {
 7002	Arctic Buckler
 7003	Beetle Clasps
 7004	Prelacy Cape
+7068	Elemental Fire
+7070	Elemental Water
+7072	Naga Scale
+7075	Core of Earth
+7076	Essence of Earth
+7077	Heart of Fire
+7078	Essence of Fire
+7079	Globe of Water
+7080	Essence of Water
 7085	Pattern: Azure Shoulders
 7086	Pattern: Earthen Silk Belt
 7090	Pattern: Green Silk Armor
 7091	Pattern: Truefaith Gloves
 7120	Ruga's Bulwark
 7230	Smite's Mighty Hammer
+7274	Rituals of Power
 7360	Pattern: Dark Leather Gloves
 7363	Pattern: Pilferer's Gloves
 7364	Pattern: Heavy Earthen Gloves
 7365	Gnoam Sprecklesprocket
 7449	Pattern: Dusky Leather Leggings
 7450	Pattern: Green Whelp Armor
+7452	Pattern: Dusky Boots
 7606	Polar Gauntlets
 7607	Sable Wand
+7666	Shattered Necklace
+7669	Shattered Necklace Ruby
 7670	Shattered Necklace Sapphire
+7671	Shattered Necklace Topaz
 7672	Shattered Necklace Power Source
 7682	Torturing Poker
 7683	Bloody Brass Knuckles
@@ -388,7 +520,9 @@ local packed = {
 7731	Ghostshard Talisman
 7734	Six Demon Bag
 7736	Fight Club
+7740	Gni'kiv Medallion
 7741	The Shaft of Tsol
+7742	Schematic: Gnomish Cloaking Device
 7746	Explorers' League Commendation
 7747	Vile Protector
 7749	Omega Orb
@@ -405,6 +539,9 @@ local packed = {
 7761	Steelclaw Reaver
 7909	Aquamarine
 7910	Star Ruby
+7912	Solid Stone
+7972	Ichor of Undeath
+7973	Big-mouth Clam
 7975	Plans: Heavy Mithril Pants
 7976	Plans: Mithril Shield Spike
 7989	Plans: Mithril Spurs
@@ -414,12 +551,18 @@ local packed = {
 7993	Plans: Dazzling Mithril Rapier
 8028	Plans: Runed Mithril Hammer
 8029	Plans: Wicked Mithril Blade
+8047	Magenta Fungus Cap
 8053	Obsidian Power Source
 8071	Sizzle Stick
+8150	Deeprock Salt
+8151	Flask of Mojo
+8152	Flask of Big Mojo
 8170	Rugged Leather
 8171	Rugged Hide
+8173	Thick Armor Kit
 8225	Tainted Pierce
 8384	Pattern: Comfortable Leather Hat
+8385	Pattern: Turtle Scale Gloves
 8386	Pattern: Big Voodoo Robe
 8387	Pattern: Big Voodoo Mask
 8389	Pattern: Big Voodoo Pants
@@ -428,14 +571,23 @@ local packed = {
 8548	Divino-matic Rod
 8623	OOX-17/TN Distress Beacon
 8707	Gahz'rilla's Electrified Scale
+8766	Morning Glory Dew
+8932	Alterac Swiss
+8948	Dried King Bolete
+8950	Homemade Cherry Pie
+8952	Roasted Quail
+9153	Rig Blueprints
 9224	Elixir of Demonslaying
 9234	Tiara of the Deep
 9243	Shriveled Heart
+9278	Essential Artificial
 9293	Recipe: Magic Resistance Potion
 9295	Recipe: Invisibility Potion
 9298	Recipe: Elixir of Giants
 9299	Thermaplugg's Safe Combination
+9308	Grime-Encrusted Object
 9309	Robo-mechanical Guts
+9326	Grime-Encrusted Ring
 9327	Security DELTA Data Access Card
 9359	Wirt's Third Leg
 9363	Sparklematic-Wrapped Box
@@ -486,6 +638,7 @@ local packed = {
 9448	Spidertank Oilrag
 9449	Manual Crowd Pummeler
 9450	Gnomebot Operating Boots
+9451	Bubbling Water
 9452	Hydrocane
 9453	Toxic Revenger
 9454	Acidic Walkers
@@ -515,6 +668,7 @@ local packed = {
 9486	Supercharger Battle Axe
 9487	Hi-tech Supergun
 9488	Oscillating Power Hammer
+9489	Gyromatic Icemaker
 9490	Gizmotron Megachopper
 9491	Hotshot Pilot's Gloves
 9492	Electromagnetic Gigaflux Reactivator
@@ -549,9 +703,19 @@ local packed = {
 9739	Gem of Anacondra
 9740	Gem of Pythas
 9741	Gem of Serpentis
+10285	Shadow Silk
+10286	Heart of the Wild
+10298	Gnomeregan Band
+10299	Gnomeregan Amulet
 10300	Pattern: Red Mageweave Vest
 10301	Pattern: White Bandit Mask
 10302	Pattern: Red Mageweave Pants
+10305	Scroll of Protection IV
+10306	Scroll of Spirit IV
+10307	Scroll of Stamina IV
+10308	Scroll of Intellect IV
+10309	Scroll of Agility IV
+10310	Scroll of Strength IV
 10312	Pattern: Red Mageweave Gloves
 10315	Pattern: Red Mageweave Shoulders
 10316	Pattern: Colorful Kilt
@@ -567,6 +731,7 @@ local packed = {
 10401	Blackened Defias Gloves
 10402	Blackened Defias Boots
 10403	Blackened Defias Belt
+10407	Raider's Shoulderpads
 10410	Leggings of the Fang
 10411	Footpads of the Fang
 10412	Belt of the Fang
@@ -671,6 +836,7 @@ local packed = {
 10999	Ironfel
 11000	Shadowforge Key
 11039	Formula: Enchant Cloak - Minor Agility
+11078	Relic Coffer Key
 11081	Formula: Enchant Shield - Lesser Protection
 11086	Jang'thraze the Protector
 11098	Formula: Enchant Cloak - Lesser Shadow Resistance
@@ -680,8 +846,10 @@ local packed = {
 11124	Helm of Exile
 11126	Tablet of Kurniya
 11129	Essence of the Elements
+11140	Prison Cell Key
 11164	Formula: Enchant Weapon - Lesser Beastslayer
 11165	Formula: Enchant Weapon - Lesser Elemental Slayer
+11168	Formula: Enchant Shield - Lesser Block
 11202	Formula: Enchant Shield - Stamina
 11204	Formula: Enchant Bracer - Greater Spirit
 11207	Formula: Enchant Weapon - Fiery Weapon
@@ -691,16 +859,24 @@ local packed = {
 11262	Orb of Lorica
 11268	Head of Argelmach
 11302	Uther's Strength
+11309	The Heart of the Mountain
 11310	Flameseer Mantle
 11311	Emberscale Cape
 11312	Lost Thunderbrew Recipe
 11313	Ribbly's Head
 11325	Dark Iron Ale Mug
+11370	Dark Iron Ore
+11382	Blood of the Mountain
+11404	Evil Bat Eye
+11446	A Crumpled Up Note
 11464	Marshal Windsor's Lost Information
 11465	Marshal Windsor's Lost Information
 11468	Dark Iron Fanny Pack
 11610	Plans: Dark Iron Pulverizer
+11611	Plans: Dark Iron Sunderer
 11612	Plans: Dark Iron Plate
+11614	Plans: Dark Iron Mail
+11615	Plans: Dark Iron Shoulders
 11623	Spritecaster Cape
 11624	Kentic Amice
 11625	Enthralled Sphere
@@ -745,6 +921,9 @@ local packed = {
 11748	Pyric Caduceus
 11749	Searingscale Leggings
 11750	Kindling Stave
+11751	Burning Essence
+11752	Black Blood of the Tormented
+11753	Eye of Kajal
 11754	Black Diamond
 11755	Verek's Collar
 11764	Cinderhide Armsplints
@@ -780,6 +959,7 @@ local packed = {
 11828	Schematic: Pet Bombling
 11832	Burst of Knowledge
 11839	Chief Architect's Monocle
+11840	Master Builder's Shirt
 11841	Senior Designer's Pantaloons
 11842	Lead Surveyor's Mantle
 11865	Rancor Boots
@@ -801,12 +981,14 @@ local packed = {
 11933	Imperial Jewel
 11934	Emperor's Seal
 11935	Magmus Stone
+11945	Dark Iron Ring
 11946	Fire Opal Necklace
 11962	Manacle Cuffs
 11963	Penance Spaulders
 11964	Swiftstrike Cudgel
 12000	Limb Cleaver
 12003	Dark Dwarven Lager
+12033	Thaurissan Family Jewels
 12038	Lagrave's Seal
 12049	Splintsteel Armor
 12059	Conqueror's Medallion
@@ -824,6 +1006,10 @@ local packed = {
 12114	Nightfall Gloves
 12115	Stalwart Clutch
 12144	Eggscilloscope
+12203	Red Wolf Meat
+12205	White Spider Meat
+12208	Tender Wolf Meat
+12219	Unadorned Seal of Ascension
 12243	Smoldering Claw
 12264	Worg Carrier
 12335	Gemstone of Smolderthorn
@@ -847,6 +1033,7 @@ local packed = {
 12530	Spire Spider Egg
 12531	Searing Needle
 12532	Spire of the Stoneshaper
+12534	Omokk's Head
 12535	Doomforged Straightedge
 12542	Funeral Pyre Vestment
 12543	Songstone of Ironforge
@@ -889,6 +1076,7 @@ local packed = {
 12651	Blackcrow
 12653	Riphook
 12654	Doomshot
+12662	Demonic Rune
 12682	Plans: Thorium Armor
 12683	Plans: Thorium Belt
 12684	Plans: Thorium Bracers
@@ -913,7 +1101,9 @@ local packed = {
 12727	Plans: Enchanted Thorium Breastplate
 12728	Plans: Invulnerable Mail
 12731	Pristine Hide of the Beast
+12734	Enchanted Scarlet Thread
 12735	Frayed Abomination Stitching
+12736	Frostwhisper's Embalming Fluid
 12740	Fifth Mosh'aru Tablet
 12741	Sixth Mosh'aru Tablet
 12752	Cap of the Scarlet Savant
@@ -923,18 +1113,24 @@ local packed = {
 12780	General Drakkisath's Command
 12791	Barman Shanker
 12793	Mixologist's Tunic
+12804	Powerful Mojo
 12806	Unforged Rune Covered Breastplate
+12811	Righteous Orb
 12812	Unfired Plate Gauntlets
 12821	Plans: Dawn's Edge
 12824	Plans: Enchanted Battlehammer
 12825	Plans: Blazing Rapier
+12827	Plans: Serenity
+12830	Plans: Corruption
 12833	Plans: Hammer of the Titans
 12834	Plans: Arcanite Champion
 12835	Plans: Annihilator
 12837	Plans: Masterwork Stormhammer
 12838	Plans: Arcanite Reaper
 12839	Plans: Heartseeker
+12841	Invader's Scourgestone
 12843	Corruptor's Scourgestone
+12845	Medallion of Faith
 12849	Demon Kissed Sack
 12871	Chromatic Carapace
 12895	Breastplate of the Chromatic Flight
@@ -1075,9 +1271,11 @@ local packed = {
 13172	Siabi's Premium Tobacco
 13174	Plagued Flesh Sample
 13175	Voone's Twitchbow
+13176	Scourge Data
 13177	Talisman of Evasion
 13178	Rosewine Circle
 13179	Brazecore Armguards
+13180	Stratholme Holy Water
 13181	Demonskin Gloves
 13182	Phase Blade
 13183	Venomspitter
@@ -1169,13 +1367,23 @@ local packed = {
 13405	Wailing Nightbane Pauldrons
 13408	Soul Breaker
 13409	Tearfall Bracers
+13443	Superior Mana Potion
+13444	Major Mana Potion
 13446	Major Healing Potion
+13448	The Deed to Caer Darrow
+13450	The Deed to Southshore
+13451	The Deed to Tarren Mill
+13471	The Deed to Brill
 13490	Recipe: Greater Stoneshield Potion
 13492	Recipe: Purification Potion
+13494	Recipe: Greater Fire Protection Potion
 13498	Handcrafted Mastersmith Leggings
 13501	Recipe: Major Mana Potion
 13502	Handcrafted Mastersmith Girdle
 13505	Runeblade of Baron Rivendare
+13508	Eye of Arachnida
+13509	Clutch of Foresight
+13514	Wail of the Banshee
 13515	Ramstein's Lightning Bolts
 13519	Recipe: Flask of the Titans
 13520	Recipe: Flask of Distilled Wisdom
@@ -1200,7 +1408,9 @@ local packed = {
 13544	Spectral Essence
 13626	Human Head of Ras Frostwhisper
 13725	Krastinov's Bag of Horrors
+13873	Viewing Room Key
 13874	Heavy Crate
+13920	Healthy Dragon Scale
 13937	Headmaster's Charge
 13938	Bonecreeper Stylus
 13944	Tombstone Breastplate
@@ -1230,12 +1440,14 @@ local packed = {
 13986	Crown of Caer Darrow
 14002	Darrowshire Strongguard
 14024	Frightalon
+14047	Runecloth
 14145	Cursed Felblade
 14147	Cavedweller Bracers
 14148	Crystalline Cuffs
 14149	Subterranean Cape
 14150	Robe of Evocation
 14151	Chanting Blade
+14227	Ironweb Spider Silk
 14340	Freezing Lich Robes
 14466	Pattern: Frostweave Tunic
 14467	Pattern: Frostweave Robe
@@ -1250,6 +1462,7 @@ local packed = {
 14491	Pattern: Runecloth Pants
 14492	Pattern: Felcloth Boots
 14494	Pattern: Brightcloth Pants
+14495	Pattern: Ghostweave Pants
 14496	Pattern: Felcloth Hood
 14498	Pattern: Runecloth Headband
 14499	Pattern: Mooncloth Bag
@@ -1263,6 +1476,7 @@ local packed = {
 14510	Pattern: Bottomless Bag
 14511	Pattern: Gloves of Spell Mastery
 14512	Pattern: Truefaith Vestments
+14513	Pattern: Robe of the Archmage
 14514	Pattern: Robe of the Void
 14522	Maelstrom Leggings
 14525	Boneclenched Gauntlets
@@ -1290,6 +1504,7 @@ local packed = {
 14614	Bloodmail Belt
 14615	Bloodmail Gauntlets
 14616	Bloodmail Boots
+14617	Sawbones Shirt
 14620	Deathbone Girdle
 14621	Deathbone Sabatons
 14622	Deathbone Gauntlets
@@ -1305,6 +1520,7 @@ local packed = {
 14638	Cadaverous Leggings
 14640	Cadaverous Gloves
 14641	Cadaverous Walkers
+14679	Of Love and Family
 15109	Staff of Soran'ruk
 15449	Ghastly Trousers
 15450	Dredgemire Leggings
@@ -1313,12 +1529,21 @@ local packed = {
 15453	Savannah Bracers
 15730	Pattern: Red Dragonscale Breastplate
 15731	Pattern: Runic Leather Gauntlets
+15733	Pattern: Green Dragonscale Leggings
 15737	Pattern: Chimeric Boots
 15743	Pattern: Heavy Scorpid Belt
 15745	Pattern: Runic Leather Belt
 15746	Pattern: Chimeric Leggings
+15749	Pattern: Volcanic Breastplate
 15757	Pattern: Wicked Leather Pants
 15765	Pattern: Runic Leather Pants
+15768	Pattern: Wicked Leather Belt
+15770	Pattern: Black Dragonscale Shoulders
+15773	Pattern: Wicked Leather Armor
+15775	Pattern: Volcanic Shoulders
+15776	Pattern: Runic Leather Armor
+15777	Pattern: Runic Leather Shoulders
+15781	Pattern: Black Dragonscale Leggings
 15805	Penelope's Rose
 15806	Mirah's Song
 15824	Astoria Robes
@@ -1336,12 +1561,24 @@ local packed = {
 15873	Ragged John's Neverending Cup
 15880	Head of Ramstein the Gorger
 16043	Schematic: Thorium Rifle
+16048	Schematic: Dark Iron Rifle
+16049	Schematic: Dark Iron Bomb
 16051	Schematic: Thorium Shells
+16052	Schematic: Voice Amplification Modulator
+16053	Schematic: Master Engineer's Goggles
 16215	Formula: Enchant Boots - Greater Stamina
+16216	Formula: Enchant Cloak - Greater Resistance
 16218	Formula: Enchant Bracer - Superior Spirit
 16220	Formula: Enchant Boots - Spirit
+16244	Formula: Enchant Gloves - Greater Strength
 16245	Formula: Enchant Boots - Greater Agility
+16247	Formula: Enchant 2H Weapon - Superior Impact
+16248	Formula: Enchant Weapon - Unholy
+16249	Formula: Enchant 2H Weapon - Major Intellect
+16250	Formula: Enchant Weapon - Superior Striking
 16251	Formula: Enchant Bracer - Superior Stamina
+16254	Formula: Enchant Weapon - Lifestealing
+16255	Formula: Enchant 2H Weapon - Major Spirit
 16309	Drakefire Amulet
 16663	Blood of the Black Dragon Champion
 16666	Vest of Elements
@@ -1403,6 +1640,7 @@ local packed = {
 16734	Boots of Valor
 16735	Bracers of Valor
 16737	Gauntlets of Valor
+16762	Fathom Core
 16782	Strange Water Globe
 16786	Black Dragonspawn Eye
 16795	Arcanist Crown
@@ -1553,6 +1791,9 @@ local packed = {
 16995	Duskwing Mantle
 17001	Elemental Circle
 17007	Stonerender Gauntlets
+17010	Fiery Core
+17011	Lava Core
+17012	Core Leather
 17039	Skullbreaker
 17042	Nail Spitter
 17043	Zealot's Robe
@@ -1623,6 +1864,7 @@ local packed = {
 17744	Heart of Noxxion
 17745	Noxious Shooter
 17746	Noxxion's Shackles
+17747	Razorlash Root
 17748	Vinerot Sandals
 17749	Phytoskin Spaulders
 17750	Chloromesh Girdle
@@ -1656,10 +1898,12 @@ local packed = {
 18103	Band of Rumination
 18104	Feralsurge Girdle
 18203	Eskhandar's Right Claw
+18240	Ogre Tannin
 18249	Crescent Key
 18250	Gordok Shackle Key
 18252	Pattern: Core Armor Kit
 18253	Major Rejuvenation Potion
+18255	Runn Tum Tuber
 18257	Recipe: Major Rejuvenation Potion
 18258	Gordok Ogre Suit
 18259	Formula: Enchant Weapon - Spellpower
@@ -1668,6 +1912,7 @@ local packed = {
 18264	Plans: Elemental Sharpening Stone
 18265	Pattern: Flarecore Wraps
 18267	Recipe: Runn Tum Tuber Surprise
+18268	Gordok Inner Door Key
 18269	Gordok Green Grog
 18284	Kreeg's Stout Beatdown
 18290	Schematic: Biznicks 247x128 Accurascope
@@ -1705,6 +1950,7 @@ local packed = {
 18333	Libram of Focus
 18334	Libram of Protection
 18335	Pristine Black Diamond
+18336	Gauntlet of Gordok Might
 18345	Murmuring Ring
 18346	Threadbare Trousers
 18347	Well Balanced Axe
@@ -1758,6 +2004,7 @@ local packed = {
 18401	Foror's Compendium of Dragon Slaying
 18410	Sprinter's Sword
 18411	Spry Boots
+18412	Core Fragment
 18414	Pattern: Belt of the Archmage
 18415	Pattern: Felcloth Gloves
 18416	Pattern: Inferno Gloves
@@ -1785,6 +2032,14 @@ local packed = {
 18471	Royal Seal of Eldre'Thalas
 18472	Royal Seal of Eldre'Thalas
 18473	Royal Seal of Eldre'Thalas
+18475	Oddly Magical Belt
+18476	Mud Stained Boots
+18477	Shaggy Leggings
+18478	Hyena Hide Jerkin
+18479	Carrion Scorpid Helm
+18480	Scarab Plate Helm
+18481	Skullcracking Mace
+18482	Ogre Toothpick Shooter
 18483	Mana Channeling Wand
 18484	Cho'Rush's Blade
 18485	Observer's Shield
@@ -1825,14 +2080,19 @@ local packed = {
 18534	Rod of the Ogre Magi
 18537	Counterattack Lodestone
 18538	Treant's Bane
+18562	Elementium Ore
 18563	Bindings of the Windseeker
 18564	Bindings of the Windseeker
 18592	Plans: Sulfuron Hammer
 18600	Tome of Arcane Brilliance
+18640	Happy Fun Rock
 18646	The Eye of Divinity
 18653	Schematic: Goblin Jumper Cables XL
+18654	Schematic: Gnomish Alarm-o-Bot
 18655	Schematic: Major Recombobulator
 18657	Schematic: Hyper-Radiant Flame Reflector
+18658	Schematic: Ultra-Flash Shadow Reflector
+18661	Schematic: World Enlarger
 18680	Ancient Bone Bow
 18681	Burial Shawl
 18682	Ghoul Skin Leggings
@@ -1875,6 +2135,10 @@ local packed = {
 18744	Plaguebat Fur Gloves
 18745	Sacred Cloth Leggings
 18749	Charger's Lost Soul
+18754	Fel Hardened Bracers
+18755	Xorothian Firestick
+18756	Dreadguard's Protector
+18757	Diabolic Mantle
 18758	Specter's Blade
 18759	Malicious Axe
 18760	Necromantic Band
@@ -1912,6 +2176,7 @@ local packed = {
 18878	Sorcerous Dagger
 18879	Heavy Dark Iron Ring
 18880	Darkreaver's Head
+18945	Dark Iron Residue
 19002	Head of Nefarian
 19003	Head of Nefarian
 19017	Essence of the Firelord
@@ -1958,11 +2223,14 @@ local packed = {
 19351	Maladath, Runed Blade of the Black Flight
 19352	Chromatically Tempered Sword
 19353	Drake Talon Cleaver
+19354	Draconic Avenger
 19355	Shadow Wing Focus Staff
 19356	Staff of the Shadow Flame
 19357	Herald of Woe
+19358	Draconic Maul
 19360	Lok'amir il Romathis
 19361	Ashjre'thul, Crossbow of Smiting
+19362	Doom's Edge
 19363	Crul'shorukh, Edge of Chaos
 19364	Ashkandi, Greatsword of the Brotherhood
 19365	Claw of the Black Drake
@@ -2008,6 +2276,12 @@ local packed = {
 19431	Styleen's Impeding Scarab
 19432	Circle of Applied Force
 19433	Emberweave Leggings
+19434	Band of Dark Dominion
+19435	Essence Gatherer
+19436	Cloak of Draconic Might
+19437	Boots of Pure Thought
+19438	Ringo's Blizzard Boots
+19439	Interlaced Shadow Jerkin
 19507	Inquisitor's Shawl
 19508	Branded Leather Bracers
 19509	Dusty Mail Boots
@@ -2047,6 +2321,24 @@ local packed = {
 19619	Maelstrom's Tendril
 19620	Maelstrom's Tendril
 19621	Maelstrom's Wrath
+19698	Zulian Coin
+19699	Razzashi Coin
+19700	Hakkari Coin
+19701	Gurubashi Coin
+19702	Vilebranch Coin
+19703	Witherbark Coin
+19704	Sandfury Coin
+19705	Skullsplitter Coin
+19706	Bloodscalp Coin
+19707	Red Hakkari Bijou
+19708	Blue Hakkari Bijou
+19709	Yellow Hakkari Bijou
+19710	Orange Hakkari Bijou
+19711	Green Hakkari Bijou
+19712	Purple Hakkari Bijou
+19713	Bronze Hakkari Bijou
+19714	Silver Hakkari Bijou
+19715	Gold Hakkari Bijou
 19716	Primal Hakkari Bindings
 19717	Primal Hakkari Armsplint
 19718	Primal Hakkari Stanchion
@@ -2056,6 +2348,9 @@ local packed = {
 19722	Primal Hakkari Tabard
 19723	Primal Hakkari Kossack
 19724	Primal Hakkari Aegis
+19727	Blood Scythe
+19767	Primal Bat Leather
+19768	Primal Tiger Leather
 19782	Presence of Might
 19783	Syncretist's Sigil
 19784	Death's Embrace
@@ -2171,6 +2466,7 @@ local packed = {
 19940	Renataki's Tooth
 19941	Wushoolay's Mane
 19942	Hazza'rah's Dream Thread
+19943	Massive Mojo
 19944	Nat Pagle's Fish Terminator
 19945	Foror's Eyepatch
 19946	Tigule's Harpoon
@@ -2185,6 +2481,7 @@ local packed = {
 19965	Wushoolay's Poker
 19967	Thoughtblighter
 19968	Fiery Retributer
+19975	Zulian Mudskunk
 19982	Duskbat Drape
 19984	Ebon Mask
 19990	Blessed Prayer Beads
@@ -2222,22 +2519,51 @@ local packed = {
 20257	Seafury Gauntlets
 20260	Seafury Leggings
 20262	Seafury Boots
+20263	Gurubashi Helm
 20264	Peacekeeper Gauntlets
 20265	Peacekeeper Boots
 20266	Peacekeeper Leggings
 20369	Azurite Fists
 20383	Head of the Broodlord Lashlayer
+20388	Lollipop
+20389	Candy Corn
+20390	Candy Bar
+20391	Flimsy Male Gnome Mask
+20392	Flimsy Female Gnome Mask
+20397	Hallowed Wand - Pirate
+20398	Hallowed Wand - Ninja
+20399	Hallowed Wand - Leper Gnome
 20403	Proxy of Nozdormu
+20409	Hallowed Wand - Ghost
+20410	Hallowed Wand - Bat
+20411	Hallowed Wand - Skeleton
+20413	Hallowed Wand - Random
+20414	Hallowed Wand - Wisp
 20503	Enamored Water Spirit
 20504	Lightforged Blade
 20505	Chivalrous Signet
 20512	Sanctified Orb
 20517	Razorsteel Shoulders
+20520	Dark Rune
 20521	Fury Visor
 20530	Robes of Servitude
 20534	Abyss Shard
 20536	Soul Harvester
 20556	Wildstaff
+20561	Flimsy Male Dwarf Mask
+20562	Flimsy Female Dwarf Mask
+20563	Flimsy Female Night Elf Mask
+20564	Flimsy Male Night Elf Mask
+20565	Flimsy Female Human Mask
+20566	Flimsy Male Human Mask
+20567	Flimsy Female Troll Mask
+20568	Flimsy Male Troll Mask
+20569	Flimsy Female Orc Mask
+20570	Flimsy Male Orc Mask
+20571	Flimsy Female Tauren Mask
+20572	Flimsy Male Tauren Mask
+20573	Flimsy Male Undead Mask
+20574	Flimsy Female Undead Mask
 20606	Amber Voodoo Feather
 20607	Blue Voodoo Feather
 20608	Green Voodoo Feather
@@ -2292,14 +2618,20 @@ local packed = {
 20951	Narain's Scrying Goggles
 20976	Design: Citrine Pendant of Golden Healing
 21100	Coin of Ancestry
+21108	Draconic for Dummies
+21110	Draconic for Dummies
 21126	Death's Sting
 21128	Staff of the Qiraji Prophets
 21134	Dark Edge of Insanity
 21138	Red Scepter Shard
 21142	From the Desk of Lord Victor Nefarius
+21156	Scarab Bag
 21214	Tome of Frostbolt XI
+21218	Blue Qiraji Resonating Crystal
 21220	Head of Ossirian the Unscarred
 21221	Eye of C'Thun
+21229	Qiraji Lord's Insignia
+21230	Ancient Qiraji Artifact
 21232	Imperial Qiraji Armaments
 21237	Imperial Qiraji Regalia
 21242	Blessed Qiraji War Axe
@@ -2333,6 +2665,9 @@ local packed = {
 21304	Guide: Multi-Shot V
 21306	Guide: Serpent Sting IX
 21307	Guide: Aspect of the Hawk VII
+21321	Red Qiraji Resonating Crystal
+21323	Green Qiraji Resonating Crystal
+21324	Yellow Qiraji Resonating Crystal
 21329	Conqueror's Crown
 21330	Conqueror's Spaulders
 21331	Conqueror's Breastplate
@@ -2461,6 +2796,8 @@ local packed = {
 21505	Choker of the Shifting Sands
 21506	Pendant of the Shifting Sands
 21507	Amulet of the Shifting Sands
+21524	Red Winter Hat
+21525	Green Winter Hat
 21529	Amulet of Shadow Shielding
 21530	Onyx Embedded Leggings
 21579	Vanquished Tentacle of C'Thun
@@ -2556,6 +2893,8 @@ local packed = {
 21710	Cloak of the Fallen God
 21712	Amulet of the Fallen God
 21715	Sand Polished Hammer
+21761	Scarab Coffer Key
+21762	Greater Scarab Coffer Key
 21800	Silithid Husked Launcher
 21801	Antenna of Invigoration
 21802	The Lost Kris of Zedd
@@ -2566,10 +2905,18 @@ local packed = {
 21809	Fury of the Forgotten Swarm
 21810	Treads of the Wandering Nomad
 21814	Breastplate of Annihilation
+21837	Anubisath Warhammer
+21838	Garb of Royal Ascension
 21839	Scepter of the False Prophet
+21856	Neretzek, The Blood Drinker
+21881	Netherweb Spider Silk
+21888	Gloves of the Immortal
+21889	Gloves of the Redeemed Prophecy
+21891	Shard of the Fallen Star
 21903	Pattern: Soulcloth Shoulders
 21904	Pattern: Soulcloth Vest
 21907	Pattern: Arcanoweave Robe
+21910	Pattern: Spellfire Robe
 21955	Design: Black Diamond Crab
 21956	Design: Dark Iron Scorpid
 21982	Ogre Warbeads
@@ -2639,8 +2986,11 @@ local packed = {
 22150	Beads of Ogre Might
 22192	Bloodkelp Elixir of Dodging
 22193	Bloodkelp Elixir of Resistance
+22202	Small Obsidian Shard
+22203	Large Obsidian Shard
 22204	Wristguards of Renown
 22205	Black Steel Bindings
+22206	Bouquet of Red Roses
 22207	Sash of the Grand Hunt
 22208	Lavastone Hammer
 22212	Golem Fitted Pauldrons
@@ -2672,6 +3022,7 @@ local packed = {
 22272	Forest's Embrace
 22274	Grizzled Pelt
 22275	Firemoss Boots
+22301	Ironweave Robe
 22302	Ironweave Cowl
 22303	Ironweave Pants
 22304	Ironweave Gloves
@@ -2690,10 +3041,14 @@ local packed = {
 22322	The Jaw Breaker
 22325	Belt of the Trickster
 22326	Amalgam's Band
+22327	Amulet of the Redeemed
+22328	Legplates of Vigilance
+22329	Scepter of Interminable Focus
 22330	Shroud of Arcane Mastery
 22331	Band of the Steadfast Hero
 22332	Blade of Necromancy
 22333	Hammer of Divine Might
+22334	Band of Mending
 22335	Lord Valthalak's Staff of Command
 22336	Draconian Aegis of the Legion
 22337	Shroud of Domination
@@ -2736,6 +3091,11 @@ local packed = {
 22444	Putrid Vine
 22458	Moonshadow Stave
 22472	Boots of Ferocity
+22525	Crypt Fiend Parts
+22526	Bone Fragments
+22527	Core of Elements
+22528	Dark Iron Scraps
+22529	Savage Frond
 22559	Formula: Enchant Weapon - Mongoose
 22560	Formula: Enchant Weapon - Sunfire
 22561	Formula: Enchant Weapon - Soulfrost
@@ -2805,6 +3165,7 @@ local packed = {
 24094	Heart Fire Warhammer
 24096	Heartblood Prayer Beads
 24101	Book of Ferocious Bite V
+24102	Manual of Eviscerate IX
 24139	Faint Arcane Essence
 24150	Mok'Nathal Wildercloak
 24151	Mok'Nathal Clan Ring
@@ -2812,6 +3173,8 @@ local packed = {
 24155	Ursol's Claw
 24160	Design: Khorium Inferno Band
 24173	Design: Circlet of Arcane Might
+24224	Crate of Bloodforged Ingots
+24246	Sanguine Hibiscus
 24248	Brain of the Black Stalker
 24308	Pattern: Whitemend Pants
 24309	Pattern: Spellstrike Pants
@@ -2870,7 +3233,10 @@ local packed = {
 24465	Shamblehide Chestguard
 24466	Skulldugger's Leggings
 24481	Robes of the Augurer
+24487	Second Key Fragment
+24488	Third Key Fragment
 24490	The Master's Key
+24514	First Key Fragment
 25461	Book of Forgotten Names
 25462	Tome of Dusk
 25540	Dark Cloak of the Marsh
@@ -3772,6 +4138,13 @@ local packed = {
 30306	Pattern: Boots of Utter Darkness
 30307	Pattern: Boots of the Crimson Hawk
 30308	Pattern: Hurricane Boots
+30311	Warp Slicer
+30312	Infinity Blade
+30313	Staff of Disintegration
+30314	Phaseshift Bulwark
+30316	Devastation
+30317	Cosmic Infuser
+30318	Netherstrand Longbow
 30321	Plans: Belt of the Guardian
 30322	Plans: Red Belt of Battle
 30323	Plans: Boots of the Protector
@@ -3780,6 +4153,8 @@ local packed = {
 30358	Oronok's Tuber of Agility
 30359	Oronok's Tuber of Strength
 30361	Oronok's Tuber of Spell Power
+30436	Jagged Blue Crystal
+30437	Jagged Red Crystal
 30446	Solarian's Sapphire
 30447	Tome of Fiery Redemption
 30448	Talon of Al'ar
@@ -3874,6 +4249,7 @@ local packed = {
 30710	Blood Guard's Necklace of Ferocity
 30720	Serpent-Coil Braid
 30808	Book of Fel Names
+30809	Mark of Sargeras
 30827	Lexicon Demonica
 30828	Vial of Underworld Loam
 30829	Tear of the Earthmother
@@ -3997,6 +4373,7 @@ local packed = {
 31562	Skystalker's Tunic
 31570	Mistshroud Tunic
 31578	Slatesteel Breastplate
+31716	Unused Axe of the Executioner
 31721	Kalithresh's Trident
 31722	Murmur's Essence
 31744	Botanist's Field Guide
@@ -4185,6 +4562,7 @@ local packed = {
 33055	Band of Vile Aggression
 33058	Band of the Vigilant
 33102	Blood of Zul'jin
+33154	Sinister Squashling
 33191	Jungle Stompers
 33203	Robes of Heavenly Purpose
 33206	Pauldrons of Primal Fury
@@ -4192,10 +4570,13 @@ local packed = {
 33214	Akil'zon's Talonblade
 33215	Bloodstained Elven Battlevest
 33216	Chestguard of Hidden Purpose
+33226	Tricky Treat
+33277	Tome of Thomas Thomson
 33281	Brooch of Nature's Mercy
 33283	Amani Punisher
 33285	Fury of the Ursine
 33286	Mojo-mender's Mask
+33292	Hallowed Helm
 33293	Signet of Ancient Magics
 33297	The Savage's Choker
 33298	Prowler's Strikeblade
@@ -4209,6 +4590,7 @@ local packed = {
 33327	Mask of Introspection
 33328	Arrow-fall Chestguard
 33329	Shadowtooth Trollskin Cuirass
+33330	Ingvar's Head
 33332	Enamelled Disc of Mojo
 33354	Wub's Cursed Hexblade
 33356	Helm of Natural Regeneration
@@ -4226,6 +4608,7 @@ local packed = {
 33467	Blade of Twisted Visions
 33468	Dark Blessing
 33469	Hauberk of the Empire's Champion
+33470	Frostweave Cloth
 33471	Two-toed Sandals
 33473	Chestguard of the Warlord
 33474	Ancient Amani Longbow
@@ -4248,6 +4631,7 @@ local packed = {
 33499	Signet of the Last Defender
 33500	Signet of Eternal Life
 33533	Avalanche Leggings
+33568	Borean Leather
 33590	Cloak of Fiends
 33591	Shadowcaster's Drape
 33592	Cloak of Ancient Rituals
@@ -4272,8 +4656,14 @@ local packed = {
 33860	Pathaleon's Projector
 33861	The Scroll of Skyriss
 33971	Elunite Imbued Leggings
+33977	Swift Brewfest Ram
+34000	Flimsy Female Blood Elf Mask
+34001	Flimsy Female Draenei Mask
+34002	Flimsy Male Blood Elf Mask
+34003	Flimsy Male Draenei Mask
 34029	Tiny Voodoo Mask
 34067	Tattered Hexcloth Sack
+34068	Weighted Jack-o'-Lantern
 34140	Dark Iron Tankard
 34157	Head of Kael'thas
 34160	The Signet Ring of Prince Kael'thas
@@ -4451,6 +4841,7 @@ local packed = {
 35218	Pattern: Carapace of Sun and Shadow
 35219	Pattern: Sun-Drenched Scale Chestguard
 35273	Study of Advanced Smelting
+35275	Orb of the Sin'dorei
 35279	Tabard of Summer Skies
 35280	Tabard of Summer Flames
 35282	Sin'dorei Band of Dominance
@@ -4459,7 +4850,11 @@ local packed = {
 35290	Sin'dorei Pendant of Conquest
 35291	Sin'dorei Pendant of Salvation
 35292	Sin'dorei Pendant of Triumph
+35294	Recipe: Elixir of Empowerment
+35295	Recipe: Haste Potion
+35296	Plans: Adamantite Weapon Chain
 35297	Formula: Enchant Boots - Boar's Speed
+35298	Formula: Enchant Boots - Vitality
 35299	Formula: Enchant Boots - Cat's Swiftness
 35300	Pattern: Windstrike Gloves
 35301	Pattern: Netherdrake Gloves
@@ -4561,6 +4956,7 @@ local packed = {
 35678	Ironshaper's Legplates
 35679	Static Cowl
 35680	Amulet of Wills
+35720	Lord of Frost's Private Label
 35723	Shards of Ahune
 35756	Formula: Enchant Cloak - Steelweave
 35807	Bramblethorn Greatstaff
@@ -4573,6 +4969,12 @@ local packed = {
 35815	Bone-Threaded Harness
 35817	Nerubian Inner Husk
 36739	Heart of the Ancients
+36918	Scarlet Ruby
+36921	Autumn's Glow
+36924	Sky Sapphire
+36927	Twilight Opal
+36930	Monarch Topaz
+36933	Forest Emerald
 36943	Timeless Beads of Eternos
 36944	Lifeblade of Belgaristrasz
 36945	Verdisa's Cuffs of Dreaming
@@ -4609,6 +5011,8 @@ local packed = {
 36994	Projectile Activator
 36995	Fists of Loken
 36996	Hood of the Furtive Assassin
+37011	Magic Broom
+37012	The Horseman's Reins
 37037	Ritualistic Athame
 37038	Brazier Igniter
 37040	Svala's Bloodied Shackles
@@ -4750,11 +5154,17 @@ local packed = {
 37456	Cauterizing Chain Leggings
 37562	Fury of the Crimson Drake
 37564	Scaled Flame Cloak
+37582	Pyroblast Cinnamon Ball
+37583	G.N.E.R.D.S.
+37584	Soothing Spearmint Candy
+37585	Chewy Fel Taffy
 37591	Nerubian Shield Ring
 37592	Brood Plague Helmet
 37593	Sprinting Shoulderpads
 37594	Elder Headpiece
 37595	Necklace of Taldaram
+37604	Tooth Pick
+37606	Penny Pouch
 37612	Bonegrinder Breastplate
 37613	Flame Sphere Bindings
 37614	Gauntlets of the Plundering Geist
@@ -4821,6 +5231,11 @@ local packed = {
 37694	Band of Guile
 37695	Legguards of Nature's Power
 37696	Plague-Infected Bracers
+37700	Crystallized Air
+37701	Crystallized Earth
+37702	Crystallized Fire
+37704	Crystallized Life
+37705	Crystallized Water
 37712	Terrace Defence Boots
 37714	Batrider's Cord
 37715	Cowl of the Dire Troll
@@ -4866,6 +5281,7 @@ local packed = {
 37820	Worgen's Ring of Revitalization
 37825	Traditionally Dyed Handguards
 37826	The General's Steel Girdle
+37828	Great Brewfest Kodo
 37835	Je'Tze's Bell
 37840	Shroud of Reverberation
 37841	Slag Footguards
@@ -4885,6 +5301,7 @@ local packed = {
 37855	Mail Girdle of the Audient Earth
 37861	Necklace of Arcane Spheres
 37862	Gauntlets of the Water Revenant
+37863	Direbrew's Remote
 37867	Footwraps of Teleportation
 37868	Girdle of the Ethereal
 37869	Globule Signet
@@ -4907,6 +5324,7 @@ local packed = {
 38276	Haliscan Brimmed Hat
 38280	Direbrew's Dire Brew
 38281	Direbrew's Dire Brew
+38558	Nerubian Chitin
 38611	Ringlet of Repose
 38613	Chain of Fiery Orbs
 38614	Embrace of Sorrow
@@ -4934,6 +5352,7 @@ local packed = {
 39141	Deflection Band
 39142	Mace of Helotry
 39146	Collar of Dissolution
+39152	Manual: Heavy Frostweave Bandage
 39188	Chivalric Chestguard
 39189	Boots of Persistence
 39190	Agonal Sash
@@ -5811,6 +6230,7 @@ local packed = {
 42080	Relentless Gladiator's Cloak of Deliverance
 42081	Relentless Gladiator's Cloak of Triumph
 42082	Relentless Gladiator's Cloak of Victory
+42107	Elemental Armor Scrap
 42114	Deadly Gladiator's Band of Ascendancy
 42115	Deadly Gladiator's Band of Victory
 42116	Furious Gladiator's Band of Dominance
@@ -5826,6 +6246,7 @@ local packed = {
 42766	Spiked Treads of Mutation
 42767	Invigorating Sabatons
 42768	Boots of the Unbowed Protector
+42780	Relic of Ulduar
 42792	Vestments of Dun Niffelem
 42793	Locket of Snowcrest
 42805	Njormeld's Pauldrons
@@ -5865,8 +6286,11 @@ local packed = {
 42890	Proto-scale Pants
 42891	Brunnhildar Snowkickers
 42893	Shoulders of Earthen Might
+43013	Chilled Meat
 43085	Royal Crest of Lordaeron
 43102	Frozen Orb
+43151	Loken's Tongue
+43158	Drakkari Colossus Fragment
 43164	Sly Mojo Sash
 43165	Strange Voodoo Belt
 43167	Ranger's Belt of the Fallen Empire
@@ -5935,11 +6359,13 @@ local packed = {
 43408	Solitaire of Reflecting Beams
 43409	Saliva Corroded Pike
 43410	Moragg's Chestguard
+43411	Anub'arak's Broken Husk
 43500	Bolstered Legplates
 43573	Tears of Bitter Anguish
 43876	A Guide to Northern Cloth Scavenging
 43951	Reins of the Bronze Drake
 43952	Reins of the Azure Drake
+43953	Reins of the Blue Drake
 43954	Reins of the Twilight Drake
 43959	Reins of the Grand Black War Mammoth
 43986	Reins of the Black Drake
@@ -6027,6 +6453,8 @@ local packed = {
 44577	Heroic Key to the Focusing Iris
 44581	Heroic Key to the Focusing Iris
 44582	Key to the Focusing Iris
+44650	Heart of Magic
+44651	Heart of Magic
 44657	Torque of the Red Dragonflight
 44658	Chain of the Ancient Wyrm
 44659	Pendant of the Dragonsworn
@@ -6035,6 +6463,7 @@ local packed = {
 44662	Life-Binder's Locket
 44664	Favor of the Dragon Queen
 44665	Nexus War Champion Beads
+44731	Bouquet of Ebon Roses
 44956	Goblin's Guide to Elementium
 44990	Champion's Seal
 45038	Fragment of Val'anyr
@@ -6268,6 +6697,7 @@ local packed = {
 45452	Frostplate Greaves
 45453	Winter's Icy Embrace
 45454	Frost-bound Chain Bracers
+45455	Belt of the Crystal Tree
 45456	Loop of the Agile
 45457	Staff of Endless Winter
 45458	Stormedge
@@ -6359,6 +6789,36 @@ local packed = {
 45618	Sunglimmer Cloak
 45619	Starwatcher's Binding
 45620	Starshard Edge
+45632	Breastplate of the Wayward Conqueror
+45633	Breastplate of the Wayward Protector
+45634	Breastplate of the Wayward Vanquisher
+45635	Chestguard of the Wayward Conqueror
+45636	Chestguard of the Wayward Protector
+45637	Chestguard of the Wayward Vanquisher
+45638	Crown of the Wayward Conqueror
+45639	Crown of the Wayward Protector
+45640	Crown of the Wayward Vanquisher
+45641	Gauntlets of the Wayward Conqueror
+45642	Gauntlets of the Wayward Protector
+45643	Gauntlets of the Wayward Vanquisher
+45644	Gloves of the Wayward Conqueror
+45645	Gloves of the Wayward Protector
+45646	Gloves of the Wayward Vanquisher
+45647	Helm of the Wayward Conqueror
+45648	Helm of the Wayward Protector
+45649	Helm of the Wayward Vanquisher
+45650	Leggings of the Wayward Conqueror
+45651	Leggings of the Wayward Protector
+45652	Leggings of the Wayward Vanquisher
+45653	Legplates of the Wayward Conqueror
+45654	Legplates of the Wayward Protector
+45655	Legplates of the Wayward Vanquisher
+45656	Mantle of the Wayward Conqueror
+45657	Mantle of the Wayward Protector
+45658	Mantle of the Wayward Vanquisher
+45659	Spaulders of the Wayward Conqueror
+45660	Spaulders of the Wayward Protector
+45661	Spaulders of the Wayward Vanquisher
 45663	Armbands of Bedlam
 45665	Pharos Gloves
 45675	Power Enhancing Loop
@@ -6388,8 +6848,16 @@ local packed = {
 45711	Ironaya's Discarded Mantle
 45712	Chestplate of Titanic Fury
 45713	Nurturing Touch
+45784	Thorim's Sigil
+45786	Hodir's Sigil
+45787	Mimiron's Sigil
+45788	Freya's Sigil
 45796	Celestial Planetarium Key
 45798	Heroic Celestial Planetarium Key
+45814	Freya's Sigil
+45815	Hodir's Sigil
+45816	Mimiron's Sigil
+45817	Thorim's Sigil
 45832	Mantle of the Preserver
 45857	Archivum Data Disc
 45864	Cover of the Keepers
@@ -6415,6 +6883,7 @@ local packed = {
 45894	Leggings of Unstable Discharge
 45895	Belt of the Blood Pit
 45897	Reforged Hammer of Ancient Kings
+45912	Book of Glyph Mastery
 45927	Handwraps of Resonance
 45928	Gauntlets of the Thunder God
 45929	Sif's Remembrance
@@ -6944,6 +7413,7 @@ local packed = {
 47552	Jaina's Radiance
 47553	Bolvar's Devotion
 47554	Lady Liadrin's Conviction
+47556	Crusader Orb
 47557	Regalia of the Grand Conqueror
 47558	Regalia of the Grand Protector
 47559	Regalia of the Grand Vanquisher
@@ -7401,6 +7871,7 @@ local packed = {
 48655	Liadrin's Legguards of Conquest
 48658	Liadrin's Handguards of Triumph
 48660	Liadrin's Legguards of Triumph
+48663	Tankard O' Terror
 48666	Drape of the Sunreavers
 48667	Shawl of the Devout Crusader
 48668	Cloak of Serrated Blades
@@ -7433,6 +7904,12 @@ local packed = {
 49080	Brawler's Souvenir
 49116	Bitter Balebrew Charm
 49118	Bubbling Brightbrew Charm
+49120	Direbrew's Bloody Shanker
+49121	Ring of Ghoulish Glee
+49123	The Horseman's Seal
+49124	Wicked Witch's Band
+49126	The Horseman's Horrific Helm
+49128	The Horseman's Baleful Blade
 49205	Small Scroll
 49231	Boots of the Grieving Soul
 49232	Sandals of the Grieving Soul
@@ -7522,6 +7999,8 @@ local packed = {
 49643	Head of Onyxia
 49644	Head of Onyxia
 49682	Black Knight's Rondel
+49715	Forever-Lovely Rose
+49723	The Forgemaster's Hammer
 49783	Lucky Old Sun
 49784	Minister's Number One Legplates
 49785	Bewildering Shoulderpads
@@ -7591,6 +8070,7 @@ local packed = {
 49888	Shadow's Edge
 49908	Primordial Saronite
 49919	Cryptmaker
+49927	Love Token
 49949	Band of the Bone Colossus
 49950	Frostbitten Fur Boots
 49951	Gendarme's Cuirass
@@ -7739,6 +8219,7 @@ local packed = {
 50235	Ick's Rotting Thumb
 50240	Dark Coven Gloves
 50242	Dark Coven Leggings
+50250	Big Love Rocket
 50259	Nevermelting Ice Crystal
 50260	Ephemeral Snowflake
 50262	Felglacier Bolter
@@ -7848,12 +8329,14 @@ local packed = {
 50428	Royal Scepter of Terenas II
 50429	Archus, Greatstaff of Antonidas
 50444	Rowan's Rifle of Silver Bullets
+50446	Toxic Wasteling
 50447	Harbinger's Bone Band
 50449	Stiffened Corpse Shoulderpads
 50450	Leggings of Dubious Charms
 50451	Belt of the Lonely Noble
 50452	Wodin's Lucky Necklace
 50453	Ring of Rotting Sinew
+50471	The Heartbreaker
 50472	Nightmare Ender
 50603	Cryptmaker
 50604	Band of the Bone Colossus
@@ -7985,6 +8468,7 @@ local packed = {
 50736	Heaven's Fall, Kryss of a Thousand Lies
 50737	Havoc's Call, Blade of Lordaeron Kings
 50738	Mithrios, Bronzebeard's Legacy
+50741	Vile Fumigator's Mask
 50759	Bone Warden's Splitter
 50760	Bonebreaker Scepter
 50761	Citadel Enforcer's Claymore
@@ -8091,6 +8575,8 @@ local packed = {
 51023	Taldaram's Soft Slippers
 51024	Thrice Fanged Signet
 51025	Battle-Maiden's Legguards
+51026	Crystalline Essence of Sindragosa
+51027	Crystalline Essence of Sindragosa
 51126	Sanctified Scourgelord Legplates
 51128	Sanctified Scourgelord Gauntlets
 51131	Sanctified Scourgelord Legguards
@@ -8420,6 +8906,7 @@ local packed = {
 52570	Ashen Band of Greater Might
 52571	Ashen Band of Unmatched Might
 52572	Ashen Band of Endless Might
+52676	Cache of the Ley-Guardian
 53103	Baltharus' Gift
 53110	Zarithrian's Offering
 53111	Scion's Treads
@@ -8444,6 +8931,11 @@ local packed = {
 53488	Split Shape Belt
 53489	Cloak of Burning Dusk
 53490	Ring of Phased Regeneration
+53641	Ice Chip
+54516	Loot-Filled Pumpkin
+54535	Keg-Shaped Treasure Chest
+54536	Satchel of Chilled Goods
+54537	Heart-Shaped Box
 54556	Abduction's Cover
 54557	Baltharus' Gift
 54558	Boots of Divided Being
@@ -8481,15 +8973,25 @@ local packed = {
 54803	The Frost Lord's Battle Shroud
 54804	Shroud of Winter's Chill
 54805	Cloak of the Frigid Winds
+54806	Frostscythe of Lord Ahune
 ]===],
     frFR = [===[
+414	Dalaran piquant
+422	Caprice des nains
 720	Gants de bagarreur
+730	Oeil de murloc
 754	Epée courte de vengeance
+765	Feuillargent
+785	Mage royal
 791	Bâton noueux en frêne
+804	Grand sac bleu
 809	Rasoir sanglant
 810	Marteau du vent nordique
 812	Bâton luminescent de Clairbois
 818	Oeil de tigre
+856	Sac bleu en cuir
+857	Grand sac rouge
+858	Potion de soins inférieure
 862	Anneau runique
 867	Gants de puissance sacrée
 868	Protectrice ardente
@@ -8497,14 +8999,22 @@ local packed = {
 872	Tranche-roc
 888	Gants de bataille nagas
 918	Sac en peau de déviant
+929	Potion de soins
 940	Robe de perspicacité
 943	Bâton de sylvegarde
 944	Bâton de mage élémentaire
+955	Parchemin d'Intelligence
+1015	Steak de loup
 1155	Perche du somnambule
 1156	Anneau somptueux
 1168	Bouclier flamboyant
 1169	Bouclier sombre
+1177	Huile d'Olaf
+1179	Lait glacé
+1180	Parchemin d'Endurance
+1181	Parchemin d'Esprit
 1203	Egide de Hurlevent
+1205	Jus de melon
 1206	Agate mousse
 1210	Oeil ténébreux
 1263	Trépaneuse
@@ -8516,6 +9026,9 @@ local packed = {
 1443	Amulette ornée de joyaux de Cainwyn
 1447	Anneau des sauveurs
 1454	Hache du massacreur
+1468	Aileron de murloc
+1470	Sac en peau de murloc
+1478	Parchemin de Protection II
 1481	Griffe-sinistre
 1482	Ombrecroc
 1483	Pilonneur
@@ -8525,7 +9038,12 @@ local packed = {
 1489	Armure du voile funèbre
 1490	Talisman du gardien
 1491	Anneau de précision
+1645	Jus de baie lunaire
+1685	Sac en peau de troll
 1705	Pierre de lune inférieure
+1708	Nectar sucré
+1711	Parchemin d'Endurance II
+1712	Parchemin d'Esprit II
 1713	Ankh de vie
 1714	Collier de Calisea
 1715	Armure jazeran polie
@@ -8572,18 +9090,33 @@ local packed = {
 2271	Bâton du voyant béni
 2278	Epaulettes de pisteur sylvestre
 2280	Canne de marche de Kam
+2287	Cuissot
+2289	Parchemin de Force II
+2290	Parchemin d'Intelligence II
 2291	Kang le Décapiteur
 2292	Robe de nécrologie
 2299	Hache de guerre ardente
+2304	Renfort d'armure léger
+2313	Renfort d'armure moyen
 2407	Patron : Pourpoint blanc en cuir
 2408	Patron : Gants raffinés en cuir
 2409	Patron : Tunique noire en cuir
+2447	Pacifique
+2449	Terrestrine
+2450	Eglantine
+2452	Chardonnier
+2453	Doulourante
+2455	Potion de mana mineure
+2459	Potion de rapidité
 2549	Bâton de l'ombre
 2555	Recette : Potion de Rapidité
 2564	Griffes de l'esprit elfique
+2589	Etoffe de lin
+2592	Etoffe de laine
 2601	Patron : Robe grise en laine
 2662	Carquois de Ribbly
 2663	Cartouchière de Ribbly
+2677	Côtes de sanglier
 2721	Voile sacré
 2800	Robe noire en velours
 2801	Lame d'Hanna
@@ -8603,15 +9136,21 @@ local packed = {
 2926	Tête de Bazil Thredd
 2941	Surin de prisonnier
 2942	Coup de poing en fer
+3013	Parchemin de Protection
 3020	Coiffe endurcie
 3075	Oeil de flamme
 3078	Perce-coeur naga
+3172	Tripes de sanglier
 3191	Hache de guerre cintrée
 3194	Malice noire
 3203	Masse triangulaire dense
 3228	Menottes forcées
 3230	Brassards du loup noir
+3311	Guêtres de cérémonie en cuir
 3324	Mantelet fantomatique
+3385	Potion de mana inférieure
+3393	Recette : Potion de résistance à la magie mineure
+3394	Recette : Potion de guérison
 3395	Recette : Potion d'invulnérabilité limitée
 3396	Recette : Elixir d'agilité inférieure
 3400	Epée longue lucine
@@ -8620,6 +9159,7 @@ local packed = {
 3415	Bâton du moine
 3416	Cotte d'anneaux du Martyr
 3417	Claymore d'onyx
+3456	Sifflet de chien
 3475	Cape des flammes
 3562	Ceinture de justification
 3608	Plans : Marteau puissant en fer
@@ -8628,21 +9168,33 @@ local packed = {
 3630	Tête de Targorr
 3637	Tête de VanCleef
 3640	Tête de Furie-du-fond
+3712	Viande de tortue
 3748	Mantelet félin
+3770	Côtelette de mouton
+3771	Jarret de cochon sauvage
+3830	Recette : Elixir de robustesse
+3857	Charbon
 3869	Plans : Hache-croissant des ombres
 3871	Plans : Epaulières en écailles dorées
 3872	Plans : Jambières en écailles dorées
 3874	Plans : Bottes en acier poli
 3875	Plans : Bottes en écailles dorées
+3914	Sac à dos de compagnon
+3927	Cheddar affiné
 3928	Potion de soins excellente
 4090	Gueule de bois
 4091	Mortifère
 4197	Ailettes de Berylline
+4265	Renfort d'armure lourd
 4292	Patron : Sac vert en laine
 4293	Patron : Gilet d'homme des collines en cuir
 4296	Patron : Epaulières noires en cuir
 4297	Patron : Gants barbares
 4300	Patron : Brassards de gardien en cuir
+4301	Patron : Ceinture barbare
+4306	Etoffe de soie
+4337	Soie d'araignée épaisse
+4338	Etoffe de tisse-mage
 4345	Patron : Bottes rouges en laine
 4346	Patron : Cape en laine épaisse
 4347	Patron : Epaulières renforcées en laine
@@ -8650,6 +9202,11 @@ local packed = {
 4349	Patron : Pantalon du phénix
 4350	Patron : Mules en soie d'araignée
 4352	Patron : Bottes de l'enchanteur
+4359	Poignée de boulons en cuivre
+4363	Modulateur en cuivre
+4364	Poudre d'explosion grossière
+4377	Poudre d'explosion majeure
+4382	Structure en bronze
 4409	Schéma : Petite charge d'hydroglycérine
 4410	Schéma : Lunettes des ombres
 4411	Schéma : Pare-flammes
@@ -8659,14 +9216,33 @@ local packed = {
 4415	Schéma : Monocle d'artisan
 4416	Schéma : Mine gobeline
 4417	Schéma : Grande charge d'hydroglycérine
+4419	Parchemin d'Intelligence III
+4421	Parchemin de Protection III
+4422	Parchemin d'Endurance III
+4424	Parchemin d'Esprit III
+4425	Parchemin d'Agilité III
+4426	Parchemin de Force III
 4438	Brassards du pugiliste
 4500	Sac à dos de voyageur
 4534	Brassards cerclés d'acier
+4537	Banane de Tel'Abim
+4538	Pastèque claquevigne
+4539	Pomme dorette
+4541	Pain sorti du four
+4542	Pain de maïs moelleux
+4595	Vin de Junglevigne
+4599	Jambonneau traité
+4601	Pain de banane doux
+4603	Jaune-queue tacheté cru
+4605	Champignon à pois rouges
+4606	Morilles spongieuses
+4607	Délicieux humus des grottes
 4633	Coffret lourd en bronze
 4637	Coffret d'acier
 4638	Coffret d'acier renforcé
 4643	Cape d'acier sinistre
 4696	Pinte Rinceflots de Lapidis
+4791	Eau enchantée
 4987	Epée de capitaine nain
 5187	Marteau de Rhahk'Zor
 5191	Barbelure cruelle
@@ -8685,25 +9261,46 @@ local packed = {
 5254	Spallières robustes
 5266	Oeil d'Adaegus
 5267	Kriss écarlate
+5339	Fleur de serpent
 5342	Punch du raptor
 5343	Cape d'aubergiste
+5359	Manuscrit de Lorgalis
 5404	Epaulières ophidiennes
 5442	Tête d'Arugal
 5443	Targe plaquée or
 5444	Cape de mineur
+5470	Queue de lézard-tonnerre
 5498	Petite perle satinée
 5500	Perle iridescente
+5523	Petite palourde spiralée
+5524	Palourde à coque épaisse
+5535	Compendium des Déchus
+5536	Mythologie des titans
 5543	Plans : Marteau iridescent
+5573	Sac vert en cuir
+5574	Sac blanc en cuir
+5575	Grand sac vert
+5576	Grand sac brun
 5616	Trucideur
+5635	Griffe aiguisée
+5637	Grand croc
+5740	Fusée de feu d'artifice rouge
 5756	Lame-esquille
 5758	Coffret en mithril
 5759	Coffret de thorium
 5774	Patron : Sac vert en soie
+5784	Ecailles de murloc visqueuses
+5786	Patron : Ceinture en écailles de murloc
+5787	Patron : Cuirasse en écailles de murloc
 5792	Médaillon de Trancheflanc
 5793	Coeur de Trancheflanc
 5805	Cœur zélé
 5819	Camail d'ensoleillement
+5824	Tablette de volonté
 5825	Pendentif de Treshala
+5833	Minerai d'indurium
+5861	Naissance de la menace des morts-vivants
+5876	Racines de Feuillebleue
 5881	Tête de Kelris
 5952	Tronc cérébral corrompu
 5970	Gants du serpent
@@ -8714,10 +9311,15 @@ local packed = {
 6094	Hache perforante
 6149	Potion de mana supérieure
 6181	Fétiche d'Hakkar
+6211	Recette : Elixir de force d'ogre
 6212	Tête de Jammal'an
 6220	Eclat de météore
 6226	Tablier sanglant
 6271	Patron : Gilet rouge en lin
+6283	Le Livre d'Ur
+6289	Lutjan à longue mâchoire cru
+6299	Poisson maladif
+6308	Poisson-chat moustachu cru
 6314	Cape de maître des loups
 6318	Bâton tellurique d'Odo
 6319	Ceinturon du guetteur aveugle
@@ -8727,10 +9329,12 @@ local packed = {
 6324	Robe d'Arugal
 6335	Bottes grisonnantes
 6340	Peau de Fenrus
+6341	Lanterne d'écurie sinistre
 6342	Formule : Enchantement de plastron (Mana mineur)
 6344	Formule : Enchantement de brassards (Esprit mineur)
 6347	Formule : Enchantement de brassards (Force mineure)
 6348	Formule : Enchantement d'arme (Tueur de bête mineur)
+6361	Thon arc-en-ciel cru
 6375	Formule : Enchantement de brassards (Esprit inférieur)
 6390	Patron : Chemise bleue d'apparat
 6391	Patron : Chemise verte d'apparat
@@ -8743,12 +9347,15 @@ local packed = {
 6448	Dard
 6449	Cape en écailles de lézard luminescentes
 6454	Manuel : Sérum anti-venin supérieur
+6458	Poisson huileux
 6459	Bottines sauvages
 6460	Torsade de Cobrahn
 6461	Ailettes visqueuses
 6463	Anneau des grandes profondeurs
 6465	Robe du mocassin d'eau
 6469	Frappe-venin
+6470	Ecaille de déviant
+6471	Ecaille de déviant parfaite
 6472	Vipère cinglante
 6473	Armure du Croc
 6476	Patron : Ceinture en écailles de déviant
@@ -8756,6 +9363,7 @@ local packed = {
 6481	Gantelets Fangebourbe
 6504	Lame ailée
 6505	Bâton au croissant
+6530	Asticots
 6622	Epée de zèle
 6627	Cuirasse d'écailles du mutant
 6629	Cape des spores
@@ -8765,6 +9373,7 @@ local packed = {
 6633	Tranchoir du boucher
 6641	Lame de hantise
 6642	Armure fantôme
+6679	Perce-armure
 6681	Fleur d'épines
 6682	Robe de nécrorateur
 6685	Mantelet de nécrorateur
@@ -8797,6 +9406,8 @@ local packed = {
 6830	Mordos
 6831	Menace noire
 6841	Fiole de Phlogiston
+6893	Clé d'atelier
+6895	Marteau de forge de Jordan
 6898	Orbe de Soran'ruk
 6901	Cape luminescente du batteur
 6902	Poignets de Serra'kis
@@ -8816,21 +9427,35 @@ local packed = {
 7002	Targe arctique
 7003	Pinces de hanneton
 7004	Cape de prélat
+7068	Feu élémentaire
+7070	Eau élémentaire
+7072	Ecaille de naga
+7075	Noyau de terre
+7076	Essence de terre
+7077	Cœur de feu
+7078	Essence de feu
+7079	Globe d'eau
+7080	Essence d'eau
 7085	Patron : Epaulières d'azur
 7086	Patron : Ceinture terrestre en soie
 7090	Patron : Armure verte en soie
 7091	Patron : Gants de vraie foi
 7120	Rempart de Ruga
 7230	Marteau de châtiment puissant
+7274	Rituels du Pouvoir
 7360	Patron : Gants noirs en cuir
 7363	Patron : Gants de chapardeur
 7364	Patron : Gants terrestres lourds
 7365	Indicateur Gnoam
 7449	Patron : Jambières en cuir mat
 7450	Patron : Armure de dragonnet vert
+7452	Patron : Bottes mates
 7606	Gantelets polaires
 7607	Baguette de la martre
+7666	Collier brisé
+7669	Rubis de collier brisé
 7670	Saphir de collier brisé
+7671	Topaze de collier brisé
 7672	Source d'énergie du collier brisé
 7682	Tisonnier de torture
 7683	Coup de poing sanglant en laiton
@@ -8864,7 +9489,9 @@ local packed = {
 7731	Talisman d'éclat fantôme
 7734	Sac des six démons
 7736	Massue de combat
+7740	Médaillon de Gni'kiv
 7741	La Hampe de Tsol
+7742	Schéma : Système d'occultation gnome
 7746	Recommandation de la Ligue des explorateurs
 7747	Vil Protecteur
 7749	Orbe Oméga
@@ -8881,6 +9508,9 @@ local packed = {
 7761	Déchireuse griffe-d'acier
 7909	Aigue-marine
 7910	Rubis étoilé
+7912	Pierre solide
+7972	Ichor de non-mort
+7973	Palourde à large bouche
 7975	Plans : Pantalon lourd en mithril
 7976	Plans : Pointe de bouclier en mithril
 7989	Plans : Eperons en mithril
@@ -8890,12 +9520,18 @@ local packed = {
 7993	Plans : Rapière éblouissante en mithril
 8028	Plans : Marteau runique en mithril
 8029	Plans : Lame pernicieuse en mithril
+8047	Champignon magenta
 8053	Source d'énergie en obsidienne
 8071	Badine grésillante
+8150	Sel de Fonderoc
+8151	Flacon de mojo
+8152	Flacon de grand mojo
 8170	Cuir robuste
 8171	Peau robuste
+8173	Renfort d'armure épais
 8225	Perceur souillé
 8384	Patron : Chapeau de cuir confortable
+8385	Patron : Gants en écailles de tortue
 8386	Patron : Robe du grand vaudou
 8387	Patron : Masque du grand vaudou
 8389	Patron : Pantalon du grand vaudou
@@ -8904,14 +9540,23 @@ local packed = {
 8548	Bâtonnet divino-matic
 8623	Balise de détresse OOX-17/TN
 8707	Ecaille électrifiée de Gahz'rilla
+8766	Soupe de rosée matinale
+8932	Emmental d'Alterac
+8948	Cèpe des rois séché
+8950	Tarte aux cerises maison
+8952	Poulet rôti
+9153	Plan de plateforme
 9224	Elixir de tueur de démon
 9234	Tiare des abysses
 9243	Cœur flétri
+9278	Cerveau mécanique
 9293	Recette : Potion de résistance à la magie
 9295	Recette : Potion d'invisibilité
 9298	Recette : Elixir des géants
 9299	Combinaison du coffre de Thermojoncteur
+9308	Objet sali
 9309	Entrailles mécaniques de robot
+9326	Anneau sali
 9327	Carte d'accès aux données niveau DELTA
 9359	Troisième jambe de Wirt
 9363	Paquet-cadeau du Brille-o-Matic
@@ -8962,6 +9607,7 @@ local packed = {
 9448	Chiffon graisseux de mécano-tank
 9449	Roueur manuel
 9450	Bottes d'opération gnomebot
+9451	Eau bouillonnante
 9452	Hydrocanne
 9453	Vengeresse toxique
 9454	Brodequins acides
@@ -8991,6 +9637,7 @@ local packed = {
 9486	Hache d'armes renforcée
 9487	Super-fusil high-tech
 9488	Marteau oscillant
+9489	Glacificateur gyromatique
 9490	Couperet bidulotronique
 9491	Gants de l'as des as
 9492	Réactivateur de gigaflux électromagnétique
@@ -9025,9 +9672,19 @@ local packed = {
 9739	Gemme d'Anacondra
 9740	Gemme de Pythas
 9741	Gemme de Serpentis
+10285	Soie des ténèbres
+10286	Cœur de fauve
+10298	Bague de Gnomeregan
+10299	Amulette de Gnomeregan
 10300	Patron : Gilet rouge en tisse-mage
 10301	Patron : Masque blanc de bandit
 10302	Patron : Pantalon rouge en tisse-mage
+10305	Parchemin de Protection IV
+10306	Parchemin d'Esprit IV
+10307	Parchemin d'Endurance IV
+10308	Parchemin d'Intelligence IV
+10309	Parchemin d'Agilité IV
+10310	Parchemin de Force IV
 10312	Patron : Gants rouges en tisse-mage
 10315	Patron : Epaulières rouges en tisse-mage
 10316	Patron : Kilt coloré
@@ -9043,6 +9700,7 @@ local packed = {
 10401	Gants défias noircis
 10402	Bottes défias noircies
 10403	Ceinture défias noircie
+10407	Protège-épaules d'écumeur
 10410	Jambières du Croc
 10411	Souliers du Croc
 10412	Ceinture du croc
@@ -9147,6 +9805,7 @@ local packed = {
 10999	Souillefer
 11000	Clé ombreforge
 11039	Formule : Enchantement de cape (Agilité mineure)
+11078	Clé du coffret à relique
 11081	Formule : Enchantement de bouclier (Protection inférieure)
 11086	Jang'thraze le Protecteur
 11098	Formule : Enchantement de cape (Résistance à l'Ombre inférieure)
@@ -9156,8 +9815,10 @@ local packed = {
 11124	Heaume d'exil
 11126	Tablette de Kurniya
 11129	Essence des éléments
+11140	Clé de la prison
 11164	Formule : Enchantement d'arme (Tueur de bête inférieur)
 11165	Formule : Enchantement d'arme (Tueur d'élémentaire inférieur)
+11168	Formule : Enchantement de bouclier (Blocage inférieur)
 11202	Formule : Enchantement de bouclier (Endurance)
 11204	Formule : Enchantement de brassards (Esprit supérieur)
 11207	Formule : Enchantement d'arme (Arme flamboyante)
@@ -9167,16 +9828,24 @@ local packed = {
 11262	Orbe de Lorica
 11268	Tête d'Argelmach
 11302	Force d'Uther
+11309	Le Coeur de la montagne
 11310	Mantelet de prophète des flammes
 11311	Cape en écailles de braise
 11312	Recette perdue de la Tonnebière
 11313	Tête de Ribbly
 11325	Chope de bière sombrefer
+11370	Minerai de sombrefer
+11382	Sang de la montagne
+11404	Œil de chauve-souris maléfique
+11446	Une note chiffonnée
 11464	Informations égarées du maréchal Windsor
 11465	Informations égarées du maréchal Windsor
 11468	Sacoche sombrefer
 11610	Plans : Pulvériseur en sombrefer
+11611	Plans : Fendeuse en sombrefer
 11612	Plans : Harnois en sombrefer
+11614	Plans : Cotte de mailles en sombrefer
+11615	Plans : Epaulières en sombrefer
 11623	Cape de l'esprit follet
 11624	Amict d'illumination
 11625	Sphère des Exaltés
@@ -9221,6 +9890,9 @@ local packed = {
 11748	Caducée pyrétique
 11749	Jambières ardentes
 11750	Bâton d'embrasement
+11751	Essence ardente
+11752	Sang noir du Tourmenté
+11753	Oeil de Kajal
 11754	Diamant noir
 11755	Torque de Verek
 11764	Brachiales en peau cendrée
@@ -9256,6 +9928,7 @@ local packed = {
 11828	Schéma : Bombinette
 11832	Bijou de connaissance
 11839	Monocle d'architecte en chef
+11840	Chemise de maître bâtisseur
 11841	Culotte du grand concepteur
 11842	Mantelet de géomètre en chef
 11865	Bottes de rancune
@@ -9277,12 +9950,14 @@ local packed = {
 11933	Joyau impérial
 11934	Sceau de l'empereur
 11935	Pierre de Magmus
+11945	Anneau en sombrefer
 11946	Collier d'opales de feu
 11962	Bracelets de prisonnier
 11963	Spallières de pénitence
 11964	Casse-tête de frappe rapide
 12000	Fendoir à membres
 12003	Bière brune naine
+12033	Bijoux de la famille Thaurissan
 12038	Sceau de Lagrave
 12049	Armure d'acier éclissé
 12059	Médaillon de conquérant
@@ -9300,6 +9975,10 @@ local packed = {
 12114	Gants crépusculaires
 12115	Etreinte infrangible
 12144	Oeufilloscope
+12203	Viande de loup rouge
+12205	Viande d'araignée blanche
+12208	Viande de loup tendre
+12219	Sceau d'ascension non décoré
 12243	Griffe fumante
 12264	Caisse de worg
 12335	Gemme de Brûleronce
@@ -9323,6 +10002,7 @@ local packed = {
 12530	Oeuf d'araignée du pic
 12531	Aiguille flamboyante
 12532	Cime du sculpte-pierre
+12534	Tête d'Omokk
 12535	Droit-fil de Forge-ruine
 12542	Habit du bûcher funéraire
 12543	Pierre chantante de Forgefer
@@ -9365,6 +10045,7 @@ local packed = {
 12651	Corbeau noir
 12653	Crochet éventreur
 12654	Tir maudit
+12662	Rune démoniaque
 12682	Plans : Armure en thorium
 12683	Plans : Ceinture en thorium
 12684	Plans : Brassards en thorium
@@ -9389,7 +10070,9 @@ local packed = {
 12727	Plans : Cuirasse en thorium enchanté
 12728	Plans : Cotte de mailles invulnérable
 12731	Peau de la Bête en parfait état
+12734	Fil écarlate enchanté
 12735	Couture d'Abomination effilochée
+12736	Liquide d'embaumement de Murmegivre
 12740	Cinquième tablette Mosh'aru
 12741	Sixième tablette Mosh'aru
 12752	Coiffe du savant écarlate
@@ -9399,18 +10082,24 @@ local packed = {
 12780	Ordres du général Drakkisath
 12791	Tesson de tavernier
 12793	Tunique de mixologue
+12804	Mojo puissant
 12806	Cuirasse couverte de runes inachevée
+12811	Orbe de piété
 12812	Gantelets en plaques inachevés
 12821	Plans : Tranchant de l'aube
 12824	Plans : Marteau d'armes enchanté
 12825	Plans : Rapière flamboyante
+12827	Plans : Sérénité
+12830	Plans : Corruption
 12833	Plans : Marteau des titans
 12834	Plans : Championne en arcanite
 12835	Plans : Annihilateur
 12837	Plans : Marteau-tempête ouvragé
 12838	Plans : Faucheuse en arcanite
 12839	Plans : Crève-coeur
+12841	Pierre du Fléau des envahisseurs
 12843	Pierre du Fléau des corrupteurs
+12845	Médaillon de foi
 12849	Sac embrassé par un démon
 12871	Carapace chromatique
 12895	Cuirasse du vol chromatique
@@ -9550,9 +10239,11 @@ local packed = {
 13172	Tabac de Grimm
 13174	Echantillon de chair pestiférée
 13175	Arc de Voone
+13176	Donnée du Fléau
 13177	Talisman d'évasion
 13178	Anneau de rosette
 13179	Garde-bras coeur-d'airain
+13180	Eau sacrée de Stratholme
 13181	Gants en peau de démon
 13182	Lame de phase
 13183	Crache-venin
@@ -9644,13 +10335,23 @@ local packed = {
 13405	Epaulières de hurleur Plaie-de-nuit
 13408	Brise-âme
 13409	Brassards des larmes
+13443	Potion de mana excellente
+13444	Potion de mana majeure
 13446	Potion de soins majeure
+13448	Titre de propriété de Caer Darrow
+13450	Titre de propriété d'Austrivage
+13451	Titre de propriété de Moulin-de-Tarren
+13471	Titre de propriété de Brill
 13490	Recette : Potion de bouclier de pierre supérieure
 13492	Recette : Potion de Purification
+13494	Recette : Potion de protection contre le Feu supérieure
 13498	Jambières de maître forgeron
 13501	Recette : Potion de mana majeure
 13502	Ceinturon de maître forgeron
 13505	Lame runique du baron Vaillefendre
+13508	Oeil d'Arachnida
+13509	Etreinte de prévoyance
+13514	Complainte de la Banshee
 13515	Eclairs de Ramstein
 13519	Recette : Flacon des titans
 13520	Recette : Flacon de sagesse distillée
@@ -9675,7 +10376,9 @@ local packed = {
 13544	Essence spectrale
 13626	Tête humaine de Ras Murmegivre
 13725	Sac des horreurs de Krastinov
+13873	Clé de la Chambre des visions
 13874	Caisse lourde
+13920	Ecaille de dragon luisante
 13937	Devoir du maître
 13938	Poinçon en os
 13944	Cuirasse de la pierre tombale
@@ -9705,12 +10408,14 @@ local packed = {
 13986	Couronne de Caer Darrow
 14002	Protecteur de Comté-de-Darrow
 14024	Serre d'effroi
+14047	Etoffe runique
 14145	Gangrelame maudite
 14147	Brassards cavernicoles
 14148	Crispins cristallins
 14149	Cape souterraine
 14150	Robe d'évocation
 14151	Lame chantante
+14227	Soie d'araignée toilacier
 14340	Robe de la liche glaciale
 14466	Patron : Tunique en tisse-givre
 14467	Patron : Robe en tisse-givre
@@ -9725,6 +10430,7 @@ local packed = {
 14491	Patron : Pantalon en étoffe runique
 14492	Patron : Bottes en gangrétoffe
 14494	Patron : Pantalon en étoffe lumineuse
+14495	Patron : Pantalon en tisse-fantôme
 14496	Patron : Chaperon en gangrétoffe
 14498	Patron : Bandeau en étoffe runique
 14499	Patron : Sac en étoffe lunaire
@@ -9738,6 +10444,7 @@ local packed = {
 14510	Patron : Sac sans fond
 14511	Patron : Gants de maîtrise magique
 14512	Patron : Habit de vraie foi
+14513	Patron : Robe de l'archimage
 14514	Patron : Robe du Vide
 14522	Jambières du maelström
 14525	Gantelets de l'étreinte osseuse
@@ -9765,6 +10472,7 @@ local packed = {
 14614	Ceinture en mailles sanglantes
 14615	Gantelets en mailles sanglantes
 14616	Bottes en mailles sanglantes
+14617	Chemise du scieur d'os
 14620	Ceinturon des ossements
 14621	Solerets des ossements
 14622	Gantelets des ossements
@@ -9780,6 +10488,7 @@ local packed = {
 14638	Jambières cadavériques
 14640	Gants cadavériques
 14641	Brodequins cadavériques
+14679	De l'amour et de la famille
 15109	Bâton de Soran'ruk
 15449	Chausses fantomatiques
 15450	Jambières des vasières
@@ -9788,12 +10497,21 @@ local packed = {
 15453	Brassards de la savane
 15730	Patron : Cuirasse en écailles de dragon rouge
 15731	Patron : Gantelets runiques en cuir
+15733	Patron : Jambières en écailles de dragon vert
 15737	Patron : Bottes chimériques
 15743	Patron : Ceinture en écailles de scorpide épaisses
 15745	Patron : Ceinture runique en cuir
 15746	Patron : Jambières chimériques
+15749	Patron : Cuirasse volcanique
 15757	Patron : Pantalon corrompu en cuir
 15765	Patron : Pantalon runique en cuir
+15768	Patron : Ceinture corrompue en cuir
+15770	Patron : Epaulières en écailles de dragon noir
+15773	Patron : Armure corrompue en cuir
+15775	Patron : Epaulières volcaniques
+15776	Patron : Armure runique en cuir
+15777	Patron : Epaulières runiques en cuir
+15781	Patron : Jambières en écailles de dragon noir
 15805	Rose de Pénélope
 15806	Chanson de Mirah
 15824	Robe d'Astoria
@@ -9811,12 +10529,24 @@ local packed = {
 15873	Chope sans fin de John le Loqueteux
 15880	Tête de Ramstein Grandgosier
 16043	Schéma : Carabine en thorium
+16048	Schéma : Carabine en sombrefer
+16049	Schéma : Bombe en sombrefer
 16051	Schéma : Obus en thorium
+16052	Schéma : Modulateur d'amplification vocale
+16053	Schéma : Lunettes de maître ingénieur
 16215	Formule : Enchantement de bottes (Endurance supérieure)
+16216	Formule : Enchantement de cape (Résistance supérieure)
 16218	Formule : Enchantement de brassards (Esprit excellent)
 16220	Formule : Enchantement de bottes (Esprit)
+16244	Formule : Enchantement de gants (Force supérieure)
 16245	Formule : Enchantement de bottes (Agilité supérieure)
+16247	Formule : Enchantement d'arme 2M (Impact excellent)
+16248	Formule : Enchantement d'arme (Impie)
+16249	Formule : Enchantement d'arme 2M (Intelligence majeure)
+16250	Formule : Enchantement d'arme (Frappe excellente)
 16251	Formule : Enchantement de brassards (Endurance excellente)
+16254	Formule : Enchantement d'arme (Vol de vie)
+16255	Formule : Enchantement d'arme 2M (Esprit majeur)
 16309	Amulette drakefeu
 16663	Sang du Champion des dragons noirs
 16666	Haubergeon des éléments
@@ -9878,6 +10608,7 @@ local packed = {
 16734	Bottes de vaillance
 16735	Brassards de vaillance
 16737	Gantelets de vaillance
+16762	Noyau de la Brasse
 16782	Globe d'eau étrange
 16786	Oeil de draconide noir
 16795	Couronne d'arcaniste
@@ -10028,6 +10759,9 @@ local packed = {
 16995	Mantelet de Crépuscaile
 17001	Cercle élémentaire
 17007	Gantelets arrache-pierre
+17010	Noyau de feu
+17011	Noyau de lave
+17012	Cuir du Magma
 17039	Brise-crâne
 17042	Crache-clous
 17043	Robe de zélote
@@ -10098,6 +10832,7 @@ local packed = {
 17744	Cœur de Noxcion
 17745	Tireur nocif
 17746	Menottes de Noxcion
+17747	Racine de tranchefouet
 17748	Sandales de Vinerot
 17749	Spallières de peau végétale
 17750	Ceinturon de chlororésille
@@ -10131,10 +10866,12 @@ local packed = {
 18103	Bague de rumination
 18104	Ceinturon de sauvagerie
 18203	Griffe droite d'Eskhandar
+18240	Tanin ogre
 18249	Clé en croissant
 18250	Clé des menottes gordok
 18252	Patron : Renfort d'armure du Magma
 18253	Potion de régénération majeure
+18255	Racine de Courante
 18257	Recette : Potion de régénération majeure
 18258	Tenue d'ogre gordok
 18259	Formule : Enchantement d'arme (Puissance des sorts)
@@ -10143,6 +10880,7 @@ local packed = {
 18264	Plans : Pierre à aiguiser élémentaire
 18265	Patron : Couvre-bras Coeur-de-braise
 18267	Recette : Courante-surprise
+18268	Clé de la porte intérieure des Gordok
 18269	Grog vert gordok
 18284	Bière-massue de Kreeg
 18290	Schéma : Hyperviseur Biznicks 247 x 128
@@ -10180,6 +10918,7 @@ local packed = {
 18333	Libram de focalisation
 18334	Libram de protection
 18335	Diamant noir parfait
+18336	Gantelet de puissance gordok
 18345	Anneau murmurant
 18346	Chausses élimées
 18347	Hache bien équilibrée
@@ -10233,6 +10972,7 @@ local packed = {
 18401	Le guide de Nostro du tueur de dragons
 18410	Epée de coureur
 18411	Bottes de vivacité
+18412	Fragment du Magma
 18414	Patron : Ceinture de l'archimage
 18415	Patron : Gants en gangrétoffe
 18416	Patron : Gants du feu d'enfer
@@ -10260,6 +11000,14 @@ local packed = {
 18471	Sceau royal d'Eldre'Thalas
 18472	Sceau royal d'Eldre'Thalas
 18473	Sceau royal d'Eldre'Thalas
+18475	Ceinture bizarrement magique
+18476	Bottes boueuses
+18477	Jambières velues
+18478	Pourpoint en peau de hyène
+18479	Casque du scorpide putride
+18480	Heaume du scarabée en plaques
+18481	Masse casse-crâne
+18482	Lanceur de cure-dents ogre
 18483	Baguette de canalisation de mana
 18484	Lame de Cho'Rush
 18485	Bouclier de l'observateur
@@ -10300,14 +11048,19 @@ local packed = {
 18534	Perche des ogres magi
 18537	Magnétite de contre-attaque
 18538	Plaie-du-tréant
+18562	Minerai d'élémentium
 18563	Liens du Cherchevent
 18564	Liens du Cherchevent
 18592	Plans : Marteau en sulfuron
 18600	Tome d'Illumination des arcanes
+18640	Caillou rigolo
 18646	L'Oeil de la divinité
 18653	Schéma : Défibrillateur gobelin XL
+18654	Schéma : Robot d'alarme gnome
 18655	Schéma : Recombobulateur majeur
 18657	Schéma : Réflectoflamme hyper-radiant
+18658	Schéma : Réflectombre ultra-flash
+18661	Schéma : Agrandisseur de monde
 18680	Arc ancien en os
 18681	Châle funéraire
 18682	Jambières en peau de goule
@@ -10350,6 +11103,10 @@ local packed = {
 18744	Gants en fourrure de chauve-souris pestiférée
 18745	Jambières en tissu sacré
 18749	Âme déchue du destrier
+18754	Brassards corrompus durcis
+18755	Badine à feu xorothienne
+18756	Protecteur de Gardeffroi
+18757	Mantelet diabolique
 18758	Lame de spectre
 18759	Hache malveillante
 18760	Bague nécromantique
@@ -10387,6 +11144,7 @@ local packed = {
 18878	Dague ensorceleuse
 18879	Anneau épais en sombrefer
 18880	Tête de Ravassombre
+18945	Résidu de sombrefer
 19002	Tête de Nefarian
 19003	Tête de Nefarian
 19017	Essence du Seigneur du feu
@@ -10433,11 +11191,14 @@ local packed = {
 19351	Maladath, lame runique du Vol noir
 19352	Epée trempée chromatiquement
 19353	Fendoir griffe-de-drake
+19354	Vengeresse draconique
 19355	Bâton focalisateur de l'Aile de l'ombre
 19356	Bâton de la flamme d'ombre
 19357	Prophète de malheur
+19358	Maillet draconique
 19360	Lok'amir il Romathis
 19361	Ashjre'thul, l'Arbalète de châtiment
+19362	Tranchant du destin
 19363	Crul'shorukh, le tranchant du chaos
 19364	Ashkandi, estramaçon de la Confrérie
 19365	Griffe du drake noir
@@ -10483,6 +11244,12 @@ local packed = {
 19431	Scarabée d'obstruction de Styleen
 19432	Cercle de la force appliquée
 19433	Jambières en tisse-braise
+19434	Bague de sombre domination
+19435	Récolteur d'essence
+19436	Cape de puissance draconique
+19437	Bottes de la pensée pure
+19438	Bottes de blizzard de Ringo
+19439	Pourpoint d'ombre entrelacé
 19507	Châle d'inquisiteur
 19508	Brassards en cuir marqué
 19509	Bottes poussiéreuses en mailles
@@ -10522,6 +11289,24 @@ local packed = {
 19619	Vrille du maelström
 19620	Vrille du maelström
 19621	Courroux du maelström
+19698	Pièce zulienne
+19699	Pièce Razzashi
+19700	Pièce hakkari
+19701	Pièce Gurubashi
+19702	Pièce Vilebranche
+19703	Pièce Fânécorce
+19704	Pièce Furie-des-sables
+19705	Pièce Casse-crâne
+19706	Pièce Scalp-rouge
+19707	Bijou hakkari rouge
+19708	Bijou hakkari bleu
+19709	Bijou hakkari jaune
+19710	Bijou hakkari orange
+19711	Bijou hakkari vert
+19712	Bijou hakkari violet
+19713	Bijou hakkari bronze
+19714	Bijou hakkari argenté
+19715	Bijou hakkari doré
 19716	Manchettes primordiales hakkari
 19717	Brachiales primordiales hakkari
 19718	Etançon primordial hakkari
@@ -10531,6 +11316,9 @@ local packed = {
 19722	Tabard primordial hakkari
 19723	Casaque primordiale hakkari
 19724	Egide primordiale hakkari
+19727	Faucille de sang
+19767	Cuir de chauve-souris primordiale
+19768	Cuir de tigre primordial
 19782	Présence de la puissance
 19783	Cachet du syncrétiste
 19784	Caresse de la mort
@@ -10646,6 +11434,7 @@ local packed = {
 19940	Dent de Renataki
 19941	Crinière de Wushoolay
 19942	Fragment de rêve d'Hazza'rah
+19943	Mojo écrasant
 19944	Exterminateur de poisson de Nat Pagle
 19945	Couvre-œil en écailles de lézard
 19946	Harpon d'Aguilor
@@ -10660,6 +11449,7 @@ local packed = {
 19965	Tisonnier de Wushoolay
 19967	Flétrisseur de pensée
 19968	Expiatrice embrasée
+19975	Puant de vase zulien
 19982	Drapé de chauve-souris du crépuscule
 19984	Masque d'ébène
 19990	Chapelet béni
@@ -10697,22 +11487,51 @@ local packed = {
 20257	Gantelets Furie-des-mers
 20260	Jambières Furie-des-mers
 20262	Bottes Furie-des-mers
+20263	Heaume Gurubashi
 20264	Gantelets de garde-paix
 20265	Bottes de garde-paix
 20266	Jambières de garde-paix
 20369	Poings d'azurite
 20383	Tête du seigneur des couvées Lanistaire
+20388	Sucette
+20389	Bonbons
+20390	Barre de chocolat
+20391	Masque de gnome fragile (H)
+20392	Masque de gnome fragile (F)
+20397	Pirate
+20398	Ninja
+20399	Gnome lépreux
 20403	Mandataire de Nozdormu
+20409	Fantôme
+20410	Chauve-souris
+20411	Squelette
+20413	Aléatoire
+20414	Feu follet
 20503	Esprit de l'eau amoureux
 20504	Lame de Sancteforge
 20505	Chevalière chevaleresque
 20512	Orbe sanctifié
 20517	Epaulières d'acier-rasoir
+20520	Rune ténébreuse
 20521	Visière de fureur
 20530	Robe de servitude
 20534	Eclat abyssal
 20536	Moissonneuse d'âme
 20556	Bâton sauvage
+20561	Masque de nain fragile
+20562	Masque de naine fragile
+20563	Masque d'elfe de la nuit fragile (F)
+20564	Masque d'elfe de la nuit fragile (H)
+20565	Masque d'humaine fragile
+20566	Masque d'humain fragile
+20567	Masque de trollesse fragile
+20568	Masque de troll fragile
+20569	Masque d'orque fragile
+20570	Masque d'orc fragile
+20571	Masque de taurène fragile
+20572	Masque de tauren fragile
+20573	Masque de mort-vivant fragile
+20574	Masque de morte-vivante fragile
 20606	Plume vaudou ambre
 20607	Plume vaudou bleue
 20608	Plume vaudou verte
@@ -10767,14 +11586,20 @@ local packed = {
 20951	Lunettes de divination de Narain
 20976	Dessin : Pendentif de citrine de soin doré
 21100	Pièce des ancêtres
+21108	Le draconique pour les nuls
+21110	Le draconique pour les nuls
 21126	Dard de la mort
 21128	Bâton des prophètes qiraji
 21134	Sombre tranchante de la démence
 21138	Fragment de sceptre rouge
 21142	Note trouvée sur le bureau du seigneur Victor Nefarius
+21156	Sac de scarabées
 21214	Tome d'Eclair de givre XI
+21218	Cristal de résonance qiraji bleu
 21220	Tête d'Ossirian l'Intouché
 21221	Oeil de C'Thun
+21229	Insigne de seigneur qiraji
+21230	Ancien artéfact qiraji
 21232	Armes impériales qiraji
 21237	Tenue de parade impériale qiraji
 21242	Hache de guerre qiraji bénie
@@ -10808,6 +11633,9 @@ local packed = {
 21304	Guide : Flèches multiples V
 21306	Guide : Morsure de serpent IX
 21307	Guide : Aspect du faucon VII
+21321	Cristal de résonance qiraji rouge
+21323	Cristal de résonance qiraji vert
+21324	Cristal de résonance qiraji jaune
 21329	Couronne de conquérant
 21330	Spallières de conquérant
 21331	Cuirasse de conquérant
@@ -10936,6 +11764,8 @@ local packed = {
 21505	Foulard des Sables changeants
 21506	Pendentif des sables changeants
 21507	Amulette des Sables changeants
+21524	Chapeau d'hiver rouge
+21525	Chapeau d'hiver vert
 21529	Amulette de bouclier contre l'ombre
 21530	Jambières enchâssées d'onyx
 21579	Tentacule de C'Thun vaincu
@@ -11031,6 +11861,8 @@ local packed = {
 21710	Cape du dieu déchu
 21712	Amulette du dieu déchu
 21715	Marteau poli au sable
+21761	Clé de coffre de scarabées
+21762	Clé de coffre de scarabées supérieur
 21800	Lanceur silithide à carapace
 21801	Antenne revigorante
 21802	Le kriss perdu de Zedd
@@ -11041,10 +11873,18 @@ local packed = {
 21809	Fureur de l'essaim oublié
 21810	Bottines du nomade errant
 21814	Cuirasse d'annihilation
+21837	Marteau de guerre d'anubisath
+21838	Atours d'ascension royale
 21839	Sceptre du faux prophète
+21856	Neretzek, le Buveur de sang
+21881	Soie d'araignée toile-néant
+21888	Gants de l'immortel
+21889	Gants de la prophétie rachetée
+21891	Fragment de l'étoile tombée
 21903	Patron : Epaulières d'âmétoffe
 21904	Patron : Gilet d'âmétoffe
 21907	Patron : Robe en tisse-arcane
+21910	Patron : Robe du feu-sorcier
 21955	Dessin : Crabe de diamant noir
 21956	Dessin : Scorpide en sombrefer
 21982	Perles de guerre ogre
@@ -11114,8 +11954,11 @@ local packed = {
 22150	Perles de puissance ogre
 22192	Elixir d'esquive de varech de sang
 22193	Elixir de résistance de varech de sang
+22202	Petit éclat d'obsidienne
+22203	Grand éclat d'obsidienne
 22204	Garde-poignets de renom
 22205	Liens d'acier noir
+22206	Bouquet de roses rouges
 22207	Echarpe de la Grande chasse
 22208	Marteau en pierre de lave
 22212	Espauliers de golem ajustés
@@ -11147,6 +11990,7 @@ local packed = {
 22272	Etreinte de la forêt
 22274	Fourrure grisonnante
 22275	Bottes Mousse-de-feu
+22301	Robe Tisse-fer
 22302	Capuche Tisse-fer
 22303	Pantalon Tisse-fer
 22304	Gants Tisse-fer
@@ -11165,10 +12009,14 @@ local packed = {
 22322	Le Bourre-pif
 22325	Ceinture de l'entourloupeur
 22326	Bague d'amalgame
+22327	Amulette du racheté
+22328	Cuissards de vigilance
+22329	Sceptre de focalisation interminable
 22330	Voile de maîtrise des arcanes
 22331	Bague du héros inébranlable
 22332	Lame de nécromancie
 22333	Marteau de puissance divine
+22334	Bague de guérison
 22335	Bâton de commandement du seigneur Valthalak
 22336	Egide draconien de la légion
 22337	Voile de domination
@@ -11211,6 +12059,11 @@ local packed = {
 22444	Liane putride
 22458	Bâton de Lunombre
 22472	Bottes de férocité
+22525	Morceaux de démon des cryptes
+22526	Fragments d'os
+22527	Noyau des éléments
+22528	Morceaux de sombrefer
+22529	Palme sauvage
 22559	Formule : Enchantement d'arme (Mangouste)
 22560	Formule : Enchantement d'arme (Feu solaire)
 22561	Formule : Enchantement d'arme (Âme de givre)
@@ -11279,6 +12132,7 @@ local packed = {
 24094	Marteau de guerre du cœur de feu
 24096	Chapelet du sang du cœur
 24101	Livre de Morsure féroce V
+24102	Manuel d'Eviscération IX
 24139	Essence arcanique voilée
 24150	Cape sauvage mok'nathal
 24151	Anneau du clan Mok'Nathal
@@ -11286,6 +12140,8 @@ local packed = {
 24155	Griffe d'Ursol
 24160	Dessin : Bague d'Inferno en khorium
 24173	Dessin : Diadème de puissance des arcanes
+24224	Caisse de lingots de forge-sang
+24246	Hibiscus sanguin
 24248	Cerveau de la Traqueuse noire
 24308	Patron : Pantalon de la blanche guérison
 24309	Patron : Pantalon frappe-sort
@@ -11344,7 +12200,10 @@ local packed = {
 24465	Corselet en peau de traînard
 24466	Jambières d'arnaqueur
 24481	Robe du preneur d'augure
+24487	Deuxième fragment de la clé
+24488	Troisième fragment de la clé
 24490	La clé du maître
+24514	Premier fragment de la clé
 25461	Livre des noms oubliés
 25462	Tome de la pénombre
 25540	Sombre cape du marais
@@ -12245,6 +13104,13 @@ local packed = {
 30306	Patron : Bottes de l'obscurité totale
 30307	Patron : Bottes du faucon écarlate
 30308	Patron : Bottes de l'ouragan
+30311	Tranchoir dimensionnel
+30312	Lame d'infini
+30313	Bâton de désintégration
+30314	Rempart de déphasage
+30316	Dévastation
+30317	Masse d'infusion cosmique
+30318	Arc long brins-de-Néant
 30321	Plans : Ceinture du gardien
 30322	Plans : Ceinture de bataille rouge
 30323	Plans : Bottes du protecteur
@@ -12253,6 +13119,8 @@ local packed = {
 30358	Tubercule d'agilité d'Oronok
 30359	Tubercule de force d'Oronok
 30361	Tubercule de puissance des sorts d'Oronok
+30436	Cristal dentelé bleu
+30437	Cristal dentelé rouge
 30446	Saphir solarian
 30447	Tome de la rédemption ardente
 30448	Serre d'Al'Ar
@@ -12347,6 +13215,7 @@ local packed = {
 30710	Collier de férocité de garde de sang
 30720	Tresse de l'anneau du serpent
 30808	Livre des noms gangrenés
+30809	Marque de Sargeras
 30828	Fiole de terre du monde souterrain
 30829	Larme de la Terre-mère
 30861	Menottes furieuses
@@ -12469,6 +13338,7 @@ local packed = {
 31562	Tunique de traqueur du ciel
 31570	Tunique de Voilebrume
 31578	Cuirasse en ardoises d'acier
+31716	Hache inutilisée du bourreau
 31721	Trident de Kalithresh
 31722	Essence de Marmon
 31744	Guide pratique du botaniste
@@ -12657,6 +13527,7 @@ local packed = {
 33055	Bague de vile aggressivité
 33058	Bague du vigilant
 33102	Sang de Zul'jin
+33154	Sprotchelin sinistre
 33191	Croquenots de la jungle
 33203	Robe de dessein céleste
 33206	Espauliers de fureur primitive
@@ -12664,10 +13535,13 @@ local packed = {
 33214	Lame-ergot d'Akil'zon
 33215	Broigne de bataille elfique taché de sang
 33216	Corselet de dessein caché
+33226	Bonbon farceur
+33277	Tome de Thomas Thomson
 33281	Broche de miséricorde de la Nature
 33283	Punisseur amani
 33285	Fureur de l'ursidé
 33286	Masque de soigne-mojo
+33292	Casque de la Sanssaint
 33293	Chevalière des magies antiques
 33297	Sautoir du sauvage
 33298	Frappelame du rôdeur
@@ -12681,6 +13555,7 @@ local packed = {
 33327	Masque d'introspection
 33328	Corselet tombe-flèches
 33329	Cuirasse en peau de troll crocs-d'ombre
+33330	Tête d'Ingvar
 33332	Disque de mojo en émail
 33354	Laméfice maudite de Wub
 33356	Heaume de régénération naturelle
@@ -12698,6 +13573,7 @@ local packed = {
 33467	Lame des visions tordues
 33468	Sombre bénédiction
 33469	Haubert du champion de l'empire
+33470	Etoffe de tisse-givre
 33471	Sandales à deux orteils
 33473	Corselet du seigneur de guerre
 33474	Arc long amani ancien
@@ -12719,6 +13595,7 @@ local packed = {
 33499	Chevalière du dernier défenseur
 33500	Chevalière de vie éternelle
 33533	Jambières d'avalanche
+33568	Cuir boréen
 33590	Cape des fielleux
 33591	Drapé de l'Exhalombre
 33592	Cape des rituels antiques
@@ -12743,8 +13620,14 @@ local packed = {
 33860	Projecteur de Pathaleon
 33861	Le parchemin de Cieuriss
 33971	Jambières imprégnées d'élunite
+33977	Bélier rapide de la fête des Brasseurs
+34000	Masque d'elfe de sang fragile (F)
+34001	Masque de draeneï fragile (F)
+34002	Masque d'elfe de sang fragile (M)
+34003	Masque de draeneï fragile (M)
 34029	Masque vaudou minuscule
 34067	Sac rapiécé en étoffe maléficiée
+34068	Citrouille de la Sanssaint lestée
 34140	Pinte sombrefer
 34157	Tête de Kael'thas
 34160	La chevalière du prince Kael'thas
@@ -12921,6 +13804,7 @@ local packed = {
 35218	Patron : Carapace du soleil et de l'ombre
 35219	Patron : Corselet d'écailles inondé de soleil
 35273	Etude des techniques de fonte avancées
+35275	Orbe des Sin'dorei
 35279	Tabard des cieux estivaux
 35280	Tabard des flammes estivales
 35282	Bague de domination sin'dorei
@@ -12929,7 +13813,11 @@ local packed = {
 35290	Pendentif de conquête sin'dorei
 35291	Pendentif de salut sin'dorei
 35292	Pendentif de triomphe sin'dorei
+35294	Recette : Elixir de renforcement
+35295	Recette : Potion de hâte
+35296	Plans : Dragonne en adamantite
 35297	Formule : Enchantement de bottes (Vitesse du sanglier)
+35298	Formule : Enchantement de bottes (Vitalité)
 35299	Formule : Enchantement de bottes (Rapidité du félin)
 35300	Patron : Gants du Frappevent
 35301	Patron : Gants de drake du Néant
@@ -13031,6 +13919,7 @@ local packed = {
 35678	Cuissards du Sculptefer
 35679	Capuche statique
 35680	Amulette des volontés
+35720	Cuvée spéciale du seigneur du Givre
 35723	Eclats d'Ahune
 35756	Formule : Enchantement de cape (Tisse-acier)
 35807	Grand bâton ronce-épine
@@ -13043,6 +13932,12 @@ local packed = {
 35815	Harnais broché d'os
 35817	Carapace interne nérubienne
 36739	Cœur des anciens
+36918	Rubis écarlate
+36921	Halo de l'automne
+36924	Saphir céleste
+36927	Opale du crépuscule
+36930	Topaze monarchique
+36933	Emeraude forestière
 36943	Perles d'Eternos intemporelles
 36944	Lamevie de Belgaristrasz
 36945	Crispins rêveurs de Verdisa
@@ -13079,6 +13974,8 @@ local packed = {
 36994	Activateur de projectile
 36995	Poings de Loken
 36996	Chaperon de l'assassin furtif
+37011	Balai magique
+37012	Les rênes du Cavalier
 37037	Athamé rituel
 37038	Boute-feu pour brasero
 37040	Menottes ensanglantées de Svala
@@ -13220,11 +14117,17 @@ local packed = {
 37456	Jambières de cautérisation en anneaux
 37562	Fureur du drake cramoisi
 37564	Cape des flammes en écailles
+37582	Bonbon à la cannelle pyrotechnique
+37583	B.I.G.B.A.N.G.
+37584	Bonbon à la menthe verte apaisant
+37585	Gangrecaramel mou
 37591	Anneau-bouclier nérubien
 37592	Casque de la peste des couvées
 37593	Protège-épaules de course
 37594	Chapel d'ancien
 37595	Collier de Taldaram
+37604	Cure-dents
+37606	Porte-monnaie
 37612	Cuirasse de broyeur d'os
 37613	Manchettes de la sphère de flammes
 37614	Gantelets du geist pilleur
@@ -13291,6 +14194,11 @@ local packed = {
 37694	Bague de fourberie
 37695	Garde-jambes de la puissance naturelle
 37696	Brassards contaminés
+37700	Air cristallisé
+37701	Terre cristallisée
+37702	Feu cristallisé
+37704	Vie cristallisée
+37705	Eau cristallisée
 37712	Bottes de défense de la terrasse
 37714	Corde de chevaucheur de chauve-souris
 37715	Capuche du troll redoutable
@@ -13336,6 +14244,7 @@ local packed = {
 37820	Anneau de revitalisation worgen
 37825	Garde-mains à teinture traditionnelle
 37826	Ceinturon du général en acier
+37828	Grand kodo de la fête des Brasseurs
 37835	Cloche d'Af'Romaj
 37840	Voile de réverbération
 37841	Protège-tibias des scories
@@ -13355,6 +14264,7 @@ local packed = {
 37855	Ceinturon de la terre attentive en mailles
 37861	Collier des sphères arcaniques
 37862	Gantelets du revenant d'eau
+37863	Télécommande navrebière
 37867	Bottillons de téléportation
 37868	Ceinturon de l'ethéré
 37869	Chevalière au globule
@@ -13377,6 +14287,7 @@ local packed = {
 38276	Grand chapeau d'Haliscan
 38280	Navre-bière de Navrebière
 38281	Navre-bière de Navrebière
+38558	Chitine nérubienne
 38611	Annelet du repos
 38613	Chaîne des orbes embrasés
 38614	Etreinte du chagrin
@@ -13404,6 +14315,7 @@ local packed = {
 39141	Bague de déviation
 39142	Masse d'hilotisme
 39146	Collerette de dissolution
+39152	Manuel : Bandage épais en tisse-givre
 39188	Corselet chevaleresque
 39189	Bottes d'obstination
 39190	Echarpe agonale
@@ -14279,6 +15191,7 @@ local packed = {
 42080	Cape de délivrance du gladiateur implacable
 42081	Cape de triomphe du gladiateur implacable
 42082	Cape de victoire du gladiateur implacable
+42107	Morceau d'armure des éléments
 42114	Bague d'ascendance du gladiateur fatal
 42115	Bague de victoire du gladiateur fatal
 42116	Bague de domination du gladiateur furieux
@@ -14294,6 +15207,7 @@ local packed = {
 42766	Bottines pointues de mutation
 42767	Solerets vivifiants
 42768	Bottes du protecteur dédaigné
+42780	Relique d'Ulduar
 42792	Habits de Dun Niffelem
 42793	Médaillon de la crête enneigée
 42805	Espauliers de Njormeld
@@ -14333,8 +15247,11 @@ local packed = {
 42890	Pantalon du proto-drake
 42891	Demi-bottes de neige de Brunnhildar
 42893	Epaulières de la puissance terrestre
+43013	Viande glacée
 43085	Ecu royal de Lordaeron
 43102	Orbe glacé
+43151	Langue de Loken
+43158	Fragment de colosse drakkari
 43164	Echarpe du mojo rusé
 43165	Etrange ceinture vaudou
 43167	Ceinture de forestier de l'empire déchu
@@ -14403,11 +15320,13 @@ local packed = {
 43408	Solitaire des rayons réfléchissants
 43409	Pique corrodée par la salive
 43410	Corselet de Moragg
+43411	Carcasse brisée d'Anub'arak
 43500	Cuissards renforcés
 43573	Larmes de l'angoisse amère
 43876	Guide de la récupération de tissu dans le Grand Nord
 43951	Rênes de drake bronze
 43952	Rênes de drake azur
+43953	Rênes de drake bleu
 43954	Rênes de drake du crépuscule
 43959	Rênes de grand mammouth de guerre noir
 43986	Rênes de drake noir
@@ -14495,6 +15414,8 @@ local packed = {
 44577	Clé héroïque de l'iris de focalisation
 44581	Clé héroïque de l'iris de focalisation
 44582	Clé de l'iris de focalisation
+44650	Cœur de la magie
+44651	Cœur de la magie
 44657	Torque du vol draconique rouge
 44658	Chaîne de l'ancien wyrm
 44659	Pendentif du ligedragon
@@ -14503,6 +15424,7 @@ local packed = {
 44662	Médaillon de lieur-de-vie
 44664	Faveur de la reine dragon
 44665	Perles de champion de la guerre du Nexus
+44731	Bouquet de roses ébène
 44956	Guide gobelin de l'élémentium
 44990	Sceau de champion
 45038	Fragment de Val'anyr
@@ -14736,6 +15658,7 @@ local packed = {
 45452	Grèves en plaques de givre
 45453	Etreinte glacée de l'hiver
 45454	Brassards cerclés de givre en anneaux
+45455	Ceinture de l'arbre de cristal
 45456	Jonc d'agilité
 45457	Bâton de l'hiver sans fin
 45458	Tranchante de la tempête
@@ -14825,6 +15748,36 @@ local packed = {
 45618	Cape du rougeoiement solaire
 45619	Lien de veilleur d'étoiles
 45620	Tranchant éclat-d'étoiles
+45632	Cuirasse du conquérant indiscipliné
+45633	Cuirasse du protecteur indiscipliné
+45634	Cuirasse du vainqueur indiscipliné
+45635	Corselet du conquérant indiscipliné
+45636	Corselet du protecteur indiscipliné
+45637	Corselet du vainqueur indiscipliné
+45638	Couronne du conquérant indiscipliné
+45639	Couronne du protecteur indiscipliné
+45640	Couronne du vainqueur indiscipliné
+45641	Gantelets du conquérant indiscipliné
+45642	Gantelets du protecteur indiscipliné
+45643	Gantelets du vainqueur indiscipliné
+45644	Gants du conquérant indiscipliné
+45645	Gants du protecteur indiscipliné
+45646	Gants du vainqueur indiscipliné
+45647	Heaume du conquérant indiscipliné
+45648	Heaume du protecteur indiscipliné
+45649	Heaume du vainqueur indiscipliné
+45650	Jambières du conquérant indiscipliné
+45651	Jambières du protecteur indiscipliné
+45652	Jambières du vainqueur indiscipliné
+45653	Cuissards du conquérant indiscipliné
+45654	Cuissards du protecteur indiscipliné
+45655	Cuissards du vainqueur indiscipliné
+45656	Mantelet du conquérant indiscipliné
+45657	Mantelet du protecteur indiscipliné
+45658	Mantelet du vainqueur indiscipliné
+45659	Spallières du conquérant indiscipliné
+45660	Spallières du protecteur indiscipliné
+45661	Spallières du vainqueur indiscipliné
 45663	Bracières de tumulte
 45665	Gants de Pharos
 45675	Jonc d'amélioration de puissance
@@ -14854,8 +15807,16 @@ local packed = {
 45711	Mantelet abandonné d'Ironaya
 45712	Pansière de la fureur titanesque
 45713	Toucher nourricier
+45784	Cachet de Thorim
+45786	Cachet de Hodir
+45787	Cachet de Mimiron
+45788	Cachet de Freya
 45796	Clé du planétarium céleste
 45798	Clé du planétarium céleste héroïque
+45814	Cachet de Freya
+45815	Cachet de Hodir
+45816	Cachet de Mimiron
+45817	Cachet de Thorim
 45832	Mantelet du protecteur
 45857	Disque de données de l'Archivum
 45864	Couvre-chef des guetteurs
@@ -14880,6 +15841,7 @@ local packed = {
 45894	Jambières de la décharge instable
 45895	Ceinture de la fosse sanglante
 45897	Marteau des anciens rois reforgé
+45912	Livre de la maîtrise des glyphes
 45927	Protège-mains de résonance
 45928	Gantelets du dieu du tonnerre
 45929	Souvenir de Sif
@@ -15406,6 +16368,7 @@ local packed = {
 47552	Radiance de Jaina
 47553	Dévotion de Bolvar
 47554	Conviction de dame Liadrin
+47556	Orbe de croisé
 47557	Tenue de parade du grand conquérant
 47558	Tenue de parade du grand protecteur
 47559	Tenue de parade du grand vainqueur
@@ -15861,6 +16824,7 @@ local packed = {
 48655	Garde-jambes de conquête de Liadrin
 48658	Garde-mains de triomphe de Liadrin
 48660	Garde-jambes de triomphe de Liadrin
+48663	Pinte de terreur
 48666	Drapé des Saccage-soleil
 48667	Châle du croisé dévot
 48668	Cape des lames dentelées
@@ -15893,6 +16857,12 @@ local packed = {
 49080	Souvenir du bagarreur
 49116	Charme torvebière amer
 49118	Charme brillebière pétillant
+49120	Tesson ensanglanté de Navrebière
+49121	Anneau de jubilation macabre
+49123	Le sceau du Cavalier
+49124	Anneau de la méchante sorcière
+49126	Le heaume horrible du Cavalier
+49128	La lame torve du Cavalier
 49205	Petit parchemin
 49231	Bottes de l'âme affligée
 49232	Sandales de l'âme affligée
@@ -15982,6 +16952,8 @@ local packed = {
 49643	Tête d'Onyxia
 49644	Tête d'Onyxia
 49682	Dague à rouelle du Chevalier noir
+49715	Rose à jamais ravissante
+49723	Le marteau du maître-forge
 49783	Vieux soleil porte-bonheur
 49784	Cuissards numéro un du pasteur
 49785	Protège-épaules stupéfiant
@@ -16051,6 +17023,7 @@ local packed = {
 49888	Tranchant de l'ombre
 49908	Saronite primordiale
 49919	Creuse-crypte
+49927	Gage d'amour
 49949	Bague du colosse d'os
 49950	Bottes en fourrure gelées
 49951	Cuirasse de gendarme
@@ -16196,6 +17169,7 @@ local packed = {
 50235	Pouce pourrissant d'Ick
 50240	Gants du convent noir
 50242	Jambières du convent noir
+50250	Grande fusée d'amour
 50259	Cristal de glace perpétuelle
 50260	Flocon de neige éphémère
 50262	Carreau gangreglacier
@@ -16305,12 +17279,14 @@ local packed = {
 50428	Sceptre royal de Terenas II
 50429	Archus, grand bâton d'Antonidas
 50444	Carabine aux balles d'argent de Rowan
+50446	Gaspi toxique
 50447	Bague en os de messager
 50449	Protège-épaules de cadavre raidi
 50450	Jambières des charmes douteux
 50451	Ceinture du noble solitaire
 50452	Collier porte-bonheur de Wodin
 50453	Anneau du tendon pourrissant
+50471	Le Bourreau des cœurs
 50472	Fin du cauchemar
 50603	Creuse-crypte
 50604	Bague du colosse d'os
@@ -16439,6 +17415,7 @@ local packed = {
 50736	Chute-des-cieux, kriss des mille mensonges
 50737	Appel-au-carnage, lame des rois de Lordaeron
 50738	Mithrios, héritage de Barbe-de-bronze
+50741	Masque de vil fumigateur
 50759	Hansart de gardien des ossements
 50760	Sceptre brise-os
 50761	Claymore de massacreur de la citadelle
@@ -16545,6 +17522,8 @@ local packed = {
 51023	Mules moelleuses de Taldaram
 51024	Chevalière aux trois crocs
 51025	Garde-jambes de la vierge combattante
+51026	Essence cristalline de Sindragosa
+51027	Essence cristalline de Sindragosa
 51126	Cuissards de seigneur du Fléau sanctifiés
 51128	Gantelets de seigneur du Fléau sanctifiés
 51131	Garde-jambes de seigneur du Fléau sanctifiés
@@ -16874,6 +17853,7 @@ local packed = {
 52570	Bague de puissance supérieure du Verdict des cendres
 52571	Bague de puissance sans pareille du Verdict des cendres
 52572	Bague de puissance sans fin du Verdict des cendres
+52676	Cache du Gardien-tellurique
 53103	Cadeau de Baltharus
 53110	Offrande de Zarithrian
 53111	Bottines de scion
@@ -16898,6 +17878,11 @@ local packed = {
 53488	Ceinture de la forme scindée
 53489	Cape de pénombre ardente
 53490	Anneau de régénération phasée
+53641	Glaçon
+54516	Citrouille remplie de butin
+54535	Coffre au trésor en forme de tonneau
+54536	Sacoche de marchandises glacées
+54537	Boîte en forme de cœur
 54556	Couverture d'enlèvement
 54557	Cadeau de Baltharus
 54558	Bottes de l'être divisé
@@ -16935,17 +17920,27 @@ local packed = {
 54803	Le voile de combat du seigneur du Givre
 54804	Voile du froid hivernal
 54805	Cape des vents algides
+54806	Faux de givre du seigneur Ahune
 ]===],
     deDE = [===[
+414	Pikanter Dalarankäse
+422	Zwergenmild
 720	Muskelprotzhandschuhe
+730	Murlocauge
 754	Kurzschwert der Rache
+765	Silberblatt
 774	Malachit
 776	Blutrache
+785	Maguskönigskraut
 791	Knorriger Eschenstab
+804	Großer blauer Sack
 809	Blutklinge
 810	Hammer des Nordwindes
 812	Glimmender Reinholzstab
 818	Tigerauge
+856	Blaue Ledertasche
+857	Großer roter Sack
+858	Geringer Heiltrank
 862	Runenverzierter Ring
 867	Handschuhe der Heiligen Macht
 868	Inbrünstiger Hüter
@@ -16953,14 +17948,21 @@ local packed = {
 872	Steinschneider
 888	Nagakampfhandschuhe
 918	Deviathautpack
+929	Heiltrank
 940	Roben der Einsicht
 943	Stab des Aufsehers
 944	Stab des Elementarmagiers
+955	Rolle der Intelligenz
+1015	Magere Wolfflanke
 1155	Rute des Schlafwandlers
 1156	Reich mit Juwelen besetzter Ring
 1168	Schädelflammenschild
 1169	Schwarzschädelschild
+1179	Eiskalte Milch
+1180	Rolle der Ausdauer
+1181	Rolle der Willenskraft
 1203	Aegis von Sturmwind
+1205	Melonensaft
 1206	Moosachat
 1210	Schattenedelstein
 1263	Hirnhacker
@@ -16972,6 +17974,9 @@ local packed = {
 1443	Juwelenbesetztes Amulett von Cainwyn
 1447	Ring der Retter
 1454	Axt des Vollstreckers
+1468	Murlocflosse
+1470	Tasche aus Murlochaut
+1478	Rolle des Schutzes II
 1481	Grimmklaue
 1482	Klinge von Schattenfang
 1483	Gesichtzerkracher
@@ -16981,7 +17986,12 @@ local packed = {
 1489	Düsternishüllenrüstung
 1490	Wächtertalisman
 1491	Ring der Präzision
+1645	Mondbeerensaft
+1685	Trollbalgtasche
 1705	Geringer Mondstein
+1708	Süßer Nektar
+1711	Rolle der Ausdauer II
+1712	Rolle der Willenskraft II
 1713	Ankh des Lebens
 1714	Caliseas Halskette
 1715	Polierte Jazeraintrüstung
@@ -17028,18 +18038,33 @@ local packed = {
 2271	Stab des gesegneten Sehers
 2278	Schulterklappen des Fährtenlesers
 2280	Kams Wanderstecken
+2287	Fleischschenkel
+2289	Rolle der Stärke II
+2290	Rolle der Intelligenz II
 2291	Kang der Köpfer
 2292	Nekrologieroben
 2299	Brennende Kriegsaxt
+2304	Leichtes Rüstungsset
+2313	Mittleres Rüstungsset
 2407	Muster: Weißes Lederwams
 2408	Muster: Feine Lederhandschuhe
 2409	Muster: Dunkle Ledertunika
+2447	Friedensblume
+2449	Erdwurzel
+2450	Wilddornrose
+2452	Flitzdistel
+2453	Beulengras
+2455	Schwacher Manatrank
+2459	Hurtigkeitstrank
 2549	Stab des Schemen
 2555	Rezept: Hurtigkeitstrank
 2564	Elfengeistklauen
+2589	Leinenstoff
+2592	Wollstoff
 2601	Muster: Graue Wollrobe
 2662	Ribblys Köcher
 2663	Ribblys Schultergürtel
+2677	Eberrippchen
 2721	Heiliges Tuch
 2800	Schwarze Samtroben
 2801	Klinge von Hanna
@@ -17059,15 +18084,21 @@ local packed = {
 2926	Kopf von Bazil Thredd
 2941	Knastschenkel
 2942	Eisenschlagring
+3013	Rolle des Schutzes
 3020	Ausdauernde Kappe
 3075	Flammenauge
 3078	Nagaherzbohrer
+3172	Ebergedärme
 3191	Gekrümmte Kriegsaxt
 3194	Schwarze Bosheit
 3203	Handfester Dreiecksstreitkolben
 3228	Aufgebrochene Handschellen
 3230	Schwarzwolfarmschienen
+3311	Zeremonieller Lederknöchelschutz
 3324	Geisterhafter Mantel
+3385	Geringer Manatrank
+3393	Rezept: Schwacher Magiewiderstandstrank
+3394	Rezept: Trank der Genesung
 3395	Rezept: Begrenzter Unverwundbarkeitstrank
 3396	Rezept: Elixier der geringen Beweglichkeit
 3400	Lucinenlangschwert
@@ -17076,6 +18107,7 @@ local packed = {
 3415	Stab des Fraters
 3416	Märtyrerkette
 3417	Onyxclaymore
+3456	Hundepfeife
 3475	Flammenumhang
 3562	Gürtel der Gegenwehr
 3608	Pläne: Mächtiger Eisenhammer
@@ -17084,22 +18116,34 @@ local packed = {
 3630	Targorrs Kopf
 3637	Van Cleefs Kopf
 3640	Tiefenzorns Kopf
+3712	Schildkrötenfleisch
 3748	Felinenmantel
+3770	Hammelkoteletts
+3771	Wildschweinschenkel
+3830	Rezept: Elixier der Seelenstärke
+3857	Kohle
 3864	Citrin
 3869	Pläne: Schattensichelaxt
 3871	Pläne: Goldene Schuppenschultern
 3872	Pläne: Goldene Schuppengamaschen
 3874	Pläne: Polierte Stahlstiefel
 3875	Pläne: Goldene Schuppenstiefel
+3914	Gesellenrucksack
+3927	Feiner alter Cheddar
 3928	Überragender Heiltrank
 4090	Becher des Schmerzes
 4091	Witwenmacher
 4197	Beryllpolster
+4265	Schweres Rüstungsset
 4292	Muster: Grüne Wolltasche
 4293	Muster: Lederweste des Hügelwächters
 4296	Muster: Dunkle Lederschultern
 4297	Muster: Barbarische Handschuhe
 4300	Muster: Wächterlederarmschienen
+4301	Muster: Barbarischer Gürtel
+4306	Seidenstoff
+4337	Dicke Spinnenseide
+4338	Magiestoff
 4345	Muster: Rote Wollstiefel
 4346	Muster: Schwerer Wollumhang
 4347	Muster: Verstärkte Wollschultern
@@ -17107,6 +18151,11 @@ local packed = {
 4349	Muster: Phönixhose
 4350	Muster: Spinnenseidenslipper
 4352	Muster: Stiefel des Verzauberers
+4359	Eine Hand voll Kupferbolzen
+4363	Kupfermodulator
+4364	Grobes Sprengpulver
+4377	Schweres Sprengpulver
+4382	Bronzegerüst
 4409	Bauplan: Kleine Zephyriumladung
 4410	Bauplan: Schattenschutzbrille
 4411	Bauplan: Flammendeflektor
@@ -17116,14 +18165,33 @@ local packed = {
 4415	Bauplan: Handwerkermonokel
 4416	Bauplan: Goblinlandmine
 4417	Bauplan: Große Zephyriumladung
+4419	Rolle der Intelligenz III
+4421	Rolle des Schutzes III
+4422	Rolle der Ausdauer III
+4424	Rolle der Willenskraft III
+4425	Rolle der Beweglichkeit III
+4426	Rolle der Stärke III
 4438	Faustkämpferarmschienen
 4500	Reiserucksack
 4534	Stahlschnallenarmschienen
+4537	Banane von Tel'Abim
+4538	Schnapprankenwassermelone
+4539	Goldrindenapfel
+4541	Frisch gebackenes Brot
+4542	Saftiges Maisbrot
+4595	Dschungelrankenwein
+4599	Räucherschinkensteak
+4601	Weiches Bananenbrot
+4603	Roher Tüpfelgelbschwanz
+4605	Rotgetupfter Pilz
+4606	Schwammerl
+4607	Köstlicher Höhlenschimmel
 4633	Schwere bronzene Schließkassette
 4637	Stahlschließkassette
 4638	Verstärkte Stahlschließkassette
 4643	Grimmstahlcape
 4696	Lapidis immervoller Humpen
+4791	Verzaubertes Wasser
 4987	Schwert des Zwergenkapitäns
 5187	Rhahk'Zors Hammer
 5191	Grausamer Widerhaken
@@ -17142,25 +18210,46 @@ local packed = {
 5254	Unverwüstliche Schiftung
 5266	Auge von Adaegus
 5267	Scharlachroter Kris
+5339	Schlangenflaum
 5342	Raptorpunsch
 5343	Umhang des Barkeepers
+5359	Manuskript von Lorgalis
 5404	Schlangenschultern
 5442	Arugals Kopf
 5443	Vergoldeter Rundschild
 5444	Minenarbeitercape
+5470	Donnerechsenschwanz
 5498	Kleine irisierende Perle
 5500	Schillernde Perle
+5523	Kleine rankenfüßige Muschel
+5524	Dickschalige Muschel
+5535	Kompendium der Gefallenen
+5536	Mythologie der Titanen
 5543	Pläne: Schillernder Hammer
+5573	Grüne Ledertasche
+5574	Weiße Ledertasche
+5575	Großer grüner Sack
+5576	Großer brauner Sack
 5616	Bauchbrecher
+5635	Scharfe Klaue
+5637	Großer Fangzahn
+5740	Rote Feuerwerksrakete
 5756	Splitterklinge
 5758	Mithrilschließkassette
 5759	Thoriumschließkassette
 5774	Muster: Grünes Seidenpack
+5784	Schleimige Murlocschuppe
+5786	Muster: Murlocschuppengürtel
+5787	Muster: Murlocschuppenbrustplatte
 5792	Klingenflankes Medaillon
 5793	Klingenflankes Herz
 5805	Herz des Eifers
 5819	Sonnenfeuerhelmkappe
+5824	Schrifttafel des Willens
 5825	Treshalas Anhänger
+5833	Induriumerz
+5861	Anfänge der Bedrohung durch die Untoten
+5876	Blaulaubknolle
 5881	Kelris Kopf
 5952	Verderbter Hirnstamm
 5970	Schlangenhandschuhe
@@ -17171,10 +18260,15 @@ local packed = {
 6094	Durchstechende Axt
 6149	Großer Manatrank
 6181	Fetisch von Hakkar
+6211	Rezept: Elixier der Ogerstärke
 6212	Jammal'ans Kopf
 6220	Meteorsplitter
 6226	Blutige Schürze
 6271	Muster: Rote Leinenweste
+6283	Das Buch von Ur
+6289	Roher langzahniger Matschschnapper
+6299	Krank aussehender Fisch
+6308	Roher Stoppelfühlerwels
 6314	Wolfmeister Cape
 6318	Odos Leystab
 6319	Gurt des Blindsehers
@@ -17184,10 +18278,12 @@ local packed = {
 6324	Robe von Arugal
 6335	Ergraute Stiefel
 6340	Fenrus' Balg
+6341	Unheimliche Stalllaterne
 6342	Formel: Brust - Schwaches Mana
 6344	Formel: Armschiene - Schwache Willenskraft
 6347	Formel: Armschiene - Schwache Stärke
 6348	Formel: Waffe - Schwacher Wildtiertöter
+6361	Roher Regenbogenflossenthunfisch
 6375	Formel: Armschiene - Geringe Willenskraft
 6390	Muster: Modisches blaues Hemd
 6391	Muster: Modisches grünes Hemd
@@ -17200,12 +18296,15 @@ local packed = {
 6448	Schwanzstachel
 6449	Leuchtender Echsenschuppenumhang
 6454	Handbuch: Starkes Gegengift
+6458	Ölbedeckter Fisch
 6459	Wilde Treter
 6460	Kobrahns Griff
 6461	Schleimüberzogene Polster
 6463	Tiefenmachtring
 6465	Robe der Mokassin
 6469	Giftschlag
+6470	Deviatschuppe
+6471	Perfekte Deviatschuppe
 6472	Stechviper
 6473	Rüstung des Giftzahns
 6476	Muster: Deviatschuppengürtel
@@ -17213,6 +18312,7 @@ local packed = {
 6481	Moorlandstulpen
 6504	Flügelklinge
 6505	Mondsichelstab
+6530	Nachtkriecher
 6622	Schwert des Eifers
 6627	Mutantenschuppenbrustplatte
 6629	Sporencape
@@ -17222,6 +18322,7 @@ local packed = {
 6633	Schlächterschnitzler
 6641	Spukklinge
 6642	Phantomrüstung
+6679	Rüstungsstecher
 6681	Dornenstachel
 6682	Todessprecherroben
 6685	Todessprechermantel
@@ -17254,6 +18355,8 @@ local packed = {
 6830	Knochenbeißer
 6831	Schwarze Bedrohung
 6841	Phiole mit Phlogiston
+6893	Werkstattschlüssel
+6895	Jordans Schmiedehammer
 6898	Kugel von Soran'ruk
 6901	Leuchtendes Dreschercape
 6902	Bänder von Serra'kis
@@ -17273,21 +18376,35 @@ local packed = {
 7002	Arktischer Rundschild
 7003	Käferschnallen
 7004	Prälaturencape
+7068	Elementarfeuer
+7070	Elementarwasser
+7072	Nagaschuppe
+7075	Erdenkern
+7076	Essenz der Erde
+7077	Herz des Feuers
+7078	Essenz des Feuers
+7079	Kugel des Wassers
+7080	Essenz des Wassers
 7085	Muster: Azurblaue Schultern
 7086	Muster: Irdener Seidengürtel
 7090	Muster: Grüne Seidenrüstung
 7091	Muster: Handschuhe des wahren Glaubens
 7120	Rugas Bollwerk
 7230	Peins mächtiger Hammer
+7274	Rituale der Macht
 7360	Muster: Dunkle Lederhandschuhe
 7363	Muster: Langfingerhandschuhe
 7364	Muster: Schwere irdene Handschuhe
 7365	Gnoamsprenkelspross
 7449	Muster: Schwärzliche Ledergamaschen
 7450	Muster: Grünwelpenrüstung
+7452	Muster: Schwärzliche Stiefel
 7606	Polarstulpen
 7607	Düsterer Zauberstab
+7666	Zerrissene Halskette
+7669	Rubin der zerrissenen Halskette
 7670	Saphir der zerrissenen Halskette
+7671	Topas der zerrissenen Halskette
 7672	Kraftquelle der zerrissenen Halskette
 7682	Folterschüreisen
 7683	Blutiger Messingschlagring
@@ -17321,7 +18438,9 @@ local packed = {
 7731	Geistsplittertalisman
 7734	Sechsdämonentasche
 7736	Gefechtskeule
+7740	Medaillon von Gni'kiv
 7741	Der Schaft von Tsol
+7742	Bauplan: Gnomische Tarnvorrichtung
 7746	Forscherligaempfehlung
 7747	Grässlicher Beschützer
 7749	Omegakugel
@@ -17338,6 +18457,9 @@ local packed = {
 7761	Stahlklauenhäscher
 7909	Aquamarin
 7910	Sternrubin
+7912	Robuster Stein
+7972	Sekret des Untodes
+7973	Großmaulmuschel
 7975	Pläne: Schwere Mithrilhose
 7976	Pläne: Mithrilschildstachel
 7989	Pläne: Mithrilsporen
@@ -17347,12 +18469,18 @@ local packed = {
 7993	Pläne: Funkelndes Mithrilrapier
 8028	Pläne: Runenverzierter Mithrilhammer
 8029	Pläne: Tückische Mithrilklinge
+8047	Magentafunguskappe
 8053	Obsidiankraftquelle
 8071	Schmorstecken
+8150	Tiefsteinsalz
+8151	Fläschchen Mojo
+8152	Fläschchen großes Mojo
 8170	Unverwüstliches Leder
 8171	Unverwüstlicher Balg
+8173	Dickes Rüstungsset
 8225	Besudelter Durchstecher
 8384	Muster: Bequemer Lederhut
+8385	Muster: Schildkrötenschuppenhandschuhe
 8386	Muster: Große Voodoorobe
 8387	Muster: Große Voodoomaske
 8389	Muster: Große Voodoohose
@@ -17361,14 +18489,23 @@ local packed = {
 8548	Wünschel-mato-Rute
 8623	OOX-17/TN-Notsignalgeber
 8707	Gahz'rillas elektrisierte Schuppe
+8766	Trichterwindentau
+8932	Alteraclochkäse
+8948	Getrockneter Königsboletus
+8950	Hausgemachter Kirschkuchen
+8952	Geröstete Wachtel
+9153	Maschinenblaupausen
 9224	Elixier des Dämonentötens
 9234	Tiara der Tiefen
 9243	Eingetrocknetes Herz
+9278	Grundlegendes Artifix
 9293	Rezept: Magiewiderstandstrank
 9295	Rezept: Unsichtbarkeitstrank
 9298	Rezept: Elixier der Riesen
 9299	Thermadrahts Safekombination
+9308	Schmutzverkrustetes Objekt
 9309	Robomechanische Innereien
+9326	Schmutzverkrusteter Ring
 9327	DELTA-Daten-Sicherheitszugangskarte
 9359	Wirts drittes Bein
 9363	Funkelmatverpackter Kasten
@@ -17419,6 +18556,7 @@ local packed = {
 9448	Spinnenpanzeröllappen
 9449	Handlicher Meuteverprügler
 9450	Gnombot-Betriebsstiefel
+9451	Blubberwasser
 9452	Hydrostock
 9453	Toxinvergelter
 9454	Säurengänger
@@ -17448,6 +18586,7 @@ local packed = {
 9486	Superaufgeladene Streitaxt
 9487	Hightech-Superschusswaffe
 9488	Oszillierender Servohammer
+9489	Gyromatischer Eismacher
 9490	Gizmotronisches Megahackbeil
 9491	Handschuhe des Draufgängerpiloten
 9492	Elektromagnetischer Gigaflux-Reaktivator
@@ -17482,9 +18621,19 @@ local packed = {
 9739	Edelstein von Anacondra
 9740	Edelstein von Pythas
 9741	Edelstein von Serpentis
+10285	Schattenseide
+10286	Herz der Wildnis
+10298	Gnomereganband
+10299	Gnomereganamulett
 10300	Muster: Rote Magiestoffweste
 10301	Muster: Weiße Banditenmaske
 10302	Muster: Rote Magiestoffhose
+10305	Rolle des Schutzes IV
+10306	Rolle der Willenskraft IV
+10307	Rolle der Ausdauer IV
+10308	Rolle der Intelligenz IV
+10309	Rolle der Beweglichkeit IV
+10310	Rolle der Stärke IV
 10312	Muster: Rote Magiestoffhandschuhe
 10315	Muster: Rote Magiestoffschultern
 10316	Muster: Bunter Kilt
@@ -17500,6 +18649,7 @@ local packed = {
 10401	Geschwärzte Handschuhe der Defias
 10402	Geschwärzte Stiefel der Defias
 10403	Geschwärzter Gürtel der Defias
+10407	Räuberschulterpolster
 10410	Gamaschen des Giftzahns
 10411	Fußpolster des Giftzahns
 10412	Gürtel des Giftzahns
@@ -17604,6 +18754,7 @@ local packed = {
 10999	Eisenhölle
 11000	Schlüssel zur Schattenschmiede
 11039	Formel: Umhang - Schwache Beweglichkeit
+11078	Reliktkastenschlüssel
 11081	Formel: Schild - Geringer Schutz
 11086	Jang'thraze der Beschützer
 11098	Formel: Umhang - Geringer Schattenwiderstand
@@ -17613,8 +18764,10 @@ local packed = {
 11124	Helm des Banns
 11126	Schrifttafel von Kurniya
 11129	Essenz der Elemente
+11140	Gefängniszellenschlüssel
 11164	Formel: Waffe - Geringer Wildtiertöter
 11165	Formel: Waffe - Geringer Elementartöter
+11168	Formel: Schild - Geringes Blocken
 11202	Formel: Schild - Ausdauer
 11204	Formel: Armschiene - Große Willenskraft
 11207	Formel: Waffe - Feurige Waffe
@@ -17624,16 +18777,24 @@ local packed = {
 11262	Kugel von Lorica
 11268	Argelmachs Kopf
 11302	Uthers Kraft
+11309	Das Herz des Berges
 11310	Flammensehermantel
 11311	Glutschuppencape
 11312	Verlorenes Donnerbräurezept
 11313	Ribblys Kopf
 11325	Dunkeleisenbierbecher
+11370	Dunkeleisenerz
+11382	Blut des Berges
+11404	Böses Fledermausauge
+11446	Eine zusammengeknüllte Notiz
 11464	Marschall Windsors verlorene Informationen
 11465	Marschall Windsors verlorene Informationen
 11468	Dunkeleisengürteltasche
 11610	Pläne: Dunkeleisenpulverisierer
+11611	Pläne: Dunkeleisenzerreißer
 11612	Pläne: Dunkeleisenplatte
+11614	Pläne: Dunkeleisenpanzer
+11615	Pläne: Dunkeleisenschultern
 11623	Cape des Geisterzaubers
 11624	Kentische Amicia
 11625	Umzauberte Sphäre
@@ -17678,6 +18839,9 @@ local packed = {
 11748	Pyrischer Merkurstab
 11749	Sengschuppengamaschen
 11750	Entzünderstock
+11751	Brennende Essenz
+11752	Schwarzes Blut der Gequälten
+11753	Auge von Kajal
 11754	Schwarzer Diamant
 11755	Vereks Halsband
 11764	Aschenarmsplinte
@@ -17713,6 +18877,7 @@ local packed = {
 11828	Bauplan: Winzige wandelnde Bombe
 11832	Explosion des Wissens
 11839	Chefarchitektenmonokel
+11840	Meistererbauerhemd
 11841	Pantalons des leitenden Designers
 11842	Mantel des leitenden Feldmessers
 11865	Grollstiefel
@@ -17734,12 +18899,14 @@ local packed = {
 11933	Imperiales Juwel
 11934	Imperatorsiegel
 11935	Magmusstein
+11945	Dunkeleisenring
 11946	Feueropalhalskette
 11962	Handfesselmanschetten
 11963	Bußwerkschiftung
 11964	Hurtigschlagknüppel
 12000	Gliedmaßenspaltbeil
 12003	Dunkles zwergisches Lagerbier
+12033	Kronjuwelen der Familie Thaurissan
 12038	Lagraves Siegel
 12049	Stahlschienenrüstung
 12059	Medaillon des Eroberers
@@ -17757,6 +18924,10 @@ local packed = {
 12114	Nachtlauerhandschuhe
 12115	Tapfere Umklammerung
 12144	Eiszilloskop
+12203	Rotes Wolfsfleisch
+12205	Weißes Spinnenfleisch
+12208	Zartes Wolfsfleisch
+12219	Unverziertes Siegel des Aufstiegs
 12243	Glimmende Klaue
 12264	Worgtransportkorb
 12335	Edelstein der Gluthauer
@@ -17780,6 +18951,7 @@ local packed = {
 12530	Spitzenspinnenei
 12531	Sengnadel
 12532	Spitze des Steinformers
+12534	Omokks Kopf
 12535	Schicksalsträchtige Gradklinge
 12542	Begräbnisfeuertracht
 12543	Liedstein von Eisenschmiede
@@ -17822,6 +18994,7 @@ local packed = {
 12651	Schwarzkrähe
 12653	Zerfetzhaken
 12654	Verdammnisgeschoss
+12662	Dämonische Rune
 12682	Pläne: Thoriumrüstung
 12683	Pläne: Thoriumgürtel
 12684	Pläne: Thoriumarmschienen
@@ -17846,7 +19019,9 @@ local packed = {
 12727	Pläne: Verzauberte Thoriumbrustplatte
 12728	Pläne: Unverwundbarer Panzer
 12731	Makelloser Balg der Bestie
+12734	Verzauberter scharlachroter Faden
 12735	Ausgefranste Monstrositätenstickerei
+12736	Frostraunens Balsamierungsflüssigkeit
 12740	Fünfte Schrifttafel von Mosh'aru
 12741	Sechste Schrifttafel von Mosh'aru
 12752	Kappe des Scharlachroten Wissenden
@@ -17856,18 +19031,24 @@ local packed = {
 12780	General Drakkisaths Befehl
 12791	Barkeepers Pulle
 12793	Mixologentunika
+12804	Mächtiges Mojo
 12806	Ungeschmiedete runenbedeckte Brustplatte
+12811	Rechtschaffene Kugel
 12812	Ungebrannte Plattenstulpen
 12821	Pläne: Dämmerungsschneide
 12824	Pläne: Verzauberter Kampfhammer
 12825	Pläne: Loderflammenrapier
+12827	Pläne: Beschaulichkeit
+12830	Pläne: Verderbnis
 12833	Pläne: Hammer der Titanen
 12834	Pläne: Arkanitchampion
 12835	Pläne: Vernichter
 12837	Pläne: Meisterlicher Sturmhammer
 12838	Pläne: Arkanitschnitter
 12839	Pläne: Herzsucher
+12841	Geißelstein des Eindringlings
 12843	Geißelstein des Verderbers
+12845	Medaillon des Glaubens
 12849	Dämonengeküsster Sack
 12871	Chromatischer Knochenpanzer
 12895	Brustplatte des chromatischen Drachenschwarms
@@ -18007,9 +19188,11 @@ local packed = {
 13172	Grimms Toller Tabak
 13174	Verseuchte Fleischprobe
 13175	Voones Zitterbogen
+13176	Geißeldaten
 13177	Talisman des Entrinnens
 13178	Rosenweinreif
 13179	Glutbandarmschützer
+13180	Weihwasser von Stratholme
 13181	Dämonenhauthandschuhe
 13182	Phasenklinge
 13183	Giftspucker
@@ -18101,13 +19284,23 @@ local packed = {
 13405	Schulterstücke der Nachtheuler
 13408	Seelenbrecher
 13409	Tränensteinarmschienen
+13443	Überragender Manatrank
+13444	Erheblicher Manatrank
 13446	Erheblicher Heiltrank
+13448	Die Besitzurkunde für Darrowehr
+13450	Die Besitzurkunde für Süderstade
+13451	Die Besitzurkunde für Tarrens Mühle
+13471	Die Besitzurkunde für Brill
 13490	Rezept: Großer Steinschildtrank
 13492	Rezept: Läuterungstrank
+13494	Rezept: Großer Feuerschutztrank
 13498	Handgefertigte Meisterschmiedgamaschen
 13501	Rezept: Erheblicher Manatrank
 13502	Handgefertigter Meisterschmiedgurt
 13505	Runenklinge von Baron Totenschwur
+13508	Auge von Arachnida
+13509	Klammer der Voraussicht
+13514	Wehklage der Banshee
 13515	Ramsteins Blitzbolzen
 13519	Rezept: Fläschchen der Titanen
 13520	Rezept: Fläschchen der destillierten Weisheit
@@ -18132,7 +19325,9 @@ local packed = {
 13544	Spektrale Essenz
 13626	Menschlicher Kopf von Ras Frostraunen
 13725	Krastinovs Tasche der Schrecken
+13873	Schlüssel zum Vorführraum
 13874	Schwere Kiste
+13920	Gesunde Großdrachenschuppe
 13937	Attacke des Direktors
 13938	Gräuelknochengriffel
 13944	Grabsteinbrustplatte
@@ -18162,12 +19357,14 @@ local packed = {
 13986	Krone von Darrowehr
 14002	Starkwache von Darroheim
 14024	Schreckenskralle
+14047	Runenstoff
 14145	Verfluchte Teufelsklinge
 14147	Armschienen des Höhlenbewohners
 14148	Kristallene Manschetten
 14149	Unterirdisches Cape
 14150	Robe der Hervorrufung
 14151	Singende Klinge
+14227	Eisenweberseide
 14340	Lichroben der Eiskälte
 14466	Muster: Froststofftunika
 14467	Muster: Froststoffrobe
@@ -18182,6 +19379,7 @@ local packed = {
 14491	Muster: Runenstoffhose
 14492	Muster: Teufelsstoffstiefel
 14494	Muster: Hellstoffhose
+14495	Muster: Geisterzwirnhose
 14496	Muster: Teufelsstoffkapuze
 14498	Muster: Runenstoffstirnband
 14499	Muster: Mondstofftasche
@@ -18195,6 +19393,7 @@ local packed = {
 14510	Muster: Bodenlose Tasche
 14511	Muster: Handschuhe der Zauberbeherrschung
 14512	Muster: Trachten des wahren Glaubens
+14513	Muster: Robe des Erzmagiers
 14514	Muster: Robe der Leere
 14522	Mahlstromgamaschen
 14525	Knochengriffstulpen
@@ -18222,6 +19421,7 @@ local packed = {
 14614	Blutpanzergürtel
 14615	Blutpanzerstulpen
 14616	Blutpanzerstiefel
+14617	Sägeknochens Hemd
 14620	Gurt des Totenwächters
 14621	Sabatons des Totenwächters
 14622	Stulpen des Totenwächters
@@ -18237,6 +19437,7 @@ local packed = {
 14638	Leichenhafte Gamaschen
 14640	Leichenhafte Handschuhe
 14641	Leichenhafte Gänger
+14679	Von Liebe und Familie
 15109	Stab von Soran'ruk
 15449	Garstige Beinkleider
 15450	Gamaschen des Sumpfgräbers
@@ -18245,12 +19446,21 @@ local packed = {
 15453	Savannenarmschienen
 15730	Muster: Rote Drachenschuppenbrustplatte
 15731	Muster: Runenverzierte Lederstulpen
+15733	Muster: Grüne Drachenschuppengamaschen
 15737	Muster: Schimärenstiefel
 15743	Muster: Schwerer Skorpidgürtel
 15745	Muster: Runenverzierter Ledergürtel
 15746	Muster: Schimärengamaschen
+15749	Muster: Vulkanische Brustplatte
 15757	Muster: Tückische Lederhose
 15765	Muster: Runenverzierte Lederhose
+15768	Muster: Tückischer Ledergürtel
+15770	Muster: Schwarze Drachenschuppenschultern
+15773	Muster: Tückische Lederrüstung
+15775	Muster: Vulkanische Schultern
+15776	Muster: Runenverzierte Lederrüstung
+15777	Muster: Runenverzierte Lederschultern
+15781	Muster: Schwarze Drachenschuppengamaschen
 15805	Penelopes Rose
 15806	Mirahs Lied
 15824	Astoriaroben
@@ -18268,12 +19478,24 @@ local packed = {
 15873	Der immervolle Becher des struppigen John
 15880	Kopf von Ramstein dem Verschlinger
 16043	Bauplan: Thoriumgewehr
+16048	Bauplan: Dunkeleisengewehr
+16049	Bauplan: Dunkeleisenbombe
 16051	Bauplan: Thoriumpatronen
+16052	Bauplan: Modularer Stimmenverstärker
+16053	Bauplan: Schutzbrille des Meisteringenieurs
 16215	Formel: Stiefel - Große Ausdauer
+16216	Formel: Umhang - Großer Widerstand
 16218	Formel: Armschiene - Überragende Willenskraft
 16220	Formel: Stiefel - Willenskraft
+16244	Formel: Handschuhe - Große Stärke
 16245	Formel: Stiefel - Große Beweglichkeit
+16247	Formel: Zweihandwaffe - Überragender Einschlag
+16248	Formel: Waffe - Unheilig
+16249	Formel: Zweihandwaffe - Erhebliche Intelligenz
+16250	Formel: Waffe - Überragendes Schlagen
 16251	Formel: Armschiene - Überragende Ausdauer
+16254	Formel: Waffe - Lebensdiebstahl
+16255	Formel: Zweihandwaffe - Erhebliche Willenskraft
 16309	Drachenfeueramulett
 16663	Blut des schwarzen Großdrachenhelden
 16666	Weste der Elemente
@@ -18335,6 +19557,7 @@ local packed = {
 16734	Stiefel der Ehre
 16735	Armschienen der Ehre
 16737	Stulpen der Ehre
+16762	Tiefenkern
 16782	Seltsame Wasserkugel
 16786	Schwarzes Drachenbrutauge
 16795	Krone des Arkanisten
@@ -18485,6 +19708,9 @@ local packed = {
 16995	Dämmerschwingenmantel
 17001	Elementarkreis
 17007	Steinreißerstulpen
+17010	Feuerkern
+17011	Lavakern
+17012	Kernleder
 17039	Schädelbrecher
 17042	Nagelspeier
 17043	Zelotenrobe
@@ -18555,6 +19781,7 @@ local packed = {
 17744	Herz von Noxxion
 17745	Giftiger Schütze
 17746	Noxxions Fesseln
+17747	Schlingwurzel
 17748	Weinrankensandalen
 17749	Phytohautschiftung
 17750	Chloromaschengurt
@@ -18588,10 +19815,12 @@ local packed = {
 18103	Band des Nachsinnens
 18104	Gurt der brennenden Wut
 18203	Eskhandars rechte Klaue
+18240	Ogergerbemittel
 18249	Mondsichelschlüssel
 18250	Gordokfesselschlüssel
 18252	Muster: Kernrüstungsset
 18253	Erheblicher Verjüngungstrank
+18255	Runn Tum Knolle
 18257	Rezept: Erheblicher Verjüngungstrank
 18258	Ogeranzug der Gordok
 18259	Formel: Waffe - Zaubermacht
@@ -18600,6 +19829,7 @@ local packed = {
 18264	Pläne: Elementarwetzstein
 18265	Muster: Flimmerkernwickeltücher
 18267	Rezept: Runn Tum Knolle Surprise
+18268	Schlüssel für die Gordokinnentür
 18269	Grüner Gordokgrog
 18284	Kreegs Hauwegstarkbier
 18290	Bauplan: Biznicks 247x128 treffsicheres Zielfernrohr
@@ -18637,6 +19867,7 @@ local packed = {
 18333	Buchband des Fokus
 18334	Buchband des Schutzes
 18335	Makelloser schwarzer Diamant
+18336	Stulpen der Gordokmacht
 18345	Murmelnder Ring
 18346	Fadenscheinige Hose
 18347	Gut ausbalancierte Axt
@@ -18690,6 +19921,7 @@ local packed = {
 18401	Nostros Kompendium des Drachentötens
 18410	Sprinterschwert
 18411	Flotte Stiefel
+18412	Kernfragment
 18414	Muster: Gürtel des Erzmagiers
 18415	Muster: Teufelsstoffhandschuhe
 18416	Muster: Infernohandschuhe
@@ -18717,6 +19949,14 @@ local packed = {
 18471	Königliches Siegel von Eldre'Thalas
 18472	Königliches Siegel von Eldre'Thalas
 18473	Königliches Siegel von Eldre'Thalas
+18475	Seltsam magischer Gürtel
+18476	Matschfleckige Stiefel
+18477	Zottige Beinlinge
+18478	Hyänenhautwams
+18479	Aasskorpidhelm
+18480	Skarabäusplattenhelm
+18481	Schädelknackerkolben
+18482	Ogerzahnstocherschießer
 18483	Zauberstab der Manakanalisierung
 18484	Cho'Rushs Klinge
 18485	Schild des Beobachters
@@ -18757,14 +19997,19 @@ local packed = {
 18534	Rute des Ogermagiers
 18537	Gegenangriffsleitstein
 18538	Verderben der Treants
+18562	Elementiumerz
 18563	Fesseln des Windsuchers
 18564	Fesseln des Windsuchers
 18592	Pläne: Sulfuronhammer
 18600	Foliant der arkanen Brillanz
+18640	Lustiger Spaßstein
 18646	Das Auge der Offenbarung
 18653	Bauplan: Goblinüberbrückungskabel XL
+18654	Bauplan: Gnomischer Alarm-o-Bot
 18655	Bauplan: Großer Rekombobulator
 18657	Bauplan: Hyperstrahlender Flammenreflektor
+18658	Bauplan: Ultrablendender Schattenreflektor
+18661	Bauplan: Weltvergrößerer
 18680	Uralter Knochenbogen
 18681	Begräbnisschal
 18682	Ghulhautbeinlinge
@@ -18807,6 +20052,10 @@ local packed = {
 18744	Handschuhe aus Seuchenfledermauspelz
 18745	Heilige Stoffhosen
 18749	Verlorene Seele des Streitrosses
+18754	Teufelsgehärtete Armschienen
+18755	Xorothianischer Feuerstab
+18756	Beschützer der Schreckenswache
+18757	Diabolischer Mantel
 18758	Geisterklinge
 18759	Bösartige Streitaxt
 18760	Nekromantisches Band
@@ -18844,6 +20093,7 @@ local packed = {
 18878	Zauberdolch
 18879	Schwerer Dunkeleisenring
 18880	Schattensichels Kopf
+18945	Dunkeleisenrückstände
 19002	Kopf von Nefarian
 19003	Kopf von Nefarian
 19017	Essenz des Feuerfürsten
@@ -18890,11 +20140,14 @@ local packed = {
 19351	Maladath, Runenverzierte Klinge des schwarzen Drachenschwarms
 19352	Chromatisch gehärtetes Schwert
 19353	Drachenkrallenbeil
+19354	Drachischer Rächer
 19355	Fokussierstab der Schattenschwingen
 19356	Stab der Schattenflamme
 19357	Herold des Leidens
+19358	Drachischer Schlägel
 19360	Lok'amir il Romathis
 19361	Ashjre'thul, Armbrust der Pein
+19362	Schneide der Verdammnis
 19363	Crul'shorukh, Schneide des Chaos
 19364	Ashkandi, Großschwert der Bruderschaft
 19365	Klaue des Schwarzdrachen
@@ -18940,6 +20193,12 @@ local packed = {
 19431	Styleens verhindernder Skarabäus
 19432	Kreis der angewandten Macht
 19433	Sandzwirngamaschen
+19434	Band der dunklen Herrschaft
+19435	Essenzsammler
+19436	Umhang der drachischen Macht
+19437	Stiefel des reinen Gedankens
+19438	Ringos Blizzardstiefel
+19439	Geflochtener Schattenwams
 19507	Schal des Hochinquisitors
 19508	Gebrandmarkte Lederarmschienen
 19509	Verstaubte Panzerstiefel
@@ -18979,6 +20238,24 @@ local packed = {
 19619	Mahlstroms Ranke
 19620	Mahlstroms Ranke
 19621	Mahlstroms Zorn
+19698	Zulianische Münze
+19699	Münze der Razzashi
+19700	Münze der Hakkari
+19701	Münze der Gurubashi
+19702	Münze der Blutfratzen
+19703	Münze der Bleichborken
+19704	Münze der Sandwüter
+19705	Münze der Schädelspalter
+19706	Münze der Blutskalpe
+19707	Rotes Schmuckstück der Hakkari
+19708	Blaues Schmuckstück der Hakkari
+19709	Gelbes Schmuckstück der Hakkari
+19710	Orangefarbenes Schmuckstück der Hakkari
+19711	Grünes Schmuckstück der Hakkari
+19712	Lila Schmuckstück der Hakkari
+19713	Bronzefarbenes Schmuckstück der Hakkari
+19714	Silbernes Schmuckstück der Hakkari
+19715	Goldenes Schmuckstück der Hakkari
 19716	Urzeitliche Hakkaribindungen
 19717	Urzeitliche Hakkariarmsplinte
 19718	Urzeitliche Hakkaristütze
@@ -18988,6 +20265,9 @@ local packed = {
 19722	Urzeitlicher Hakkariwappenrock
 19723	Urzeitlicher Hakkarikosak
 19724	Urzeitliche Aegis der Hakkari
+19727	Blutsense
+19767	Urzeitliches Fledermausleder
+19768	Urzeitliches Tigerleder
 19782	Präsenz der Macht
 19783	Siegelzeichen des Synkretisten
 19784	Umarmung des Todes
@@ -19103,6 +20383,7 @@ local packed = {
 19940	Renatakis Zahn
 19941	Wushoolays Mähne
 19942	Hazza'rahs Traumfaden
+19943	Gewaltig viel Mojo
 19944	Nat Pagles Fischterminator
 19945	Forors Augenklappe
 19946	Tigules Harpune
@@ -19117,6 +20398,7 @@ local packed = {
 19965	Wushoolays Schüreisen
 19967	Gedankenvernichter
 19968	Feuriger Heimzahler
+19975	Zulianischer Matschstinker
 19982	Nachtsaugertuch
 19984	Ebenholzmaske
 19990	Gesegnete Gebetsperlen
@@ -19154,22 +20436,51 @@ local packed = {
 20257	Meeresfurienstulpen
 20260	Meeresfuriengamaschen
 20262	Meeresfurienstiefel
+20263	Helm der Gurubashi
 20264	Stulpen des Friedensbewahrers
 20265	Stiefel des Friedensbewahrers
 20266	Gamaschen des Friedensbewahrers
 20369	Azuritfäuste
 20383	Kopf des Brutwächters Dreschbringer
+20388	Lutscher
+20389	Zuckerpops
+20390	Schokoriegel
+20391	Leichte männliche Gnomenmaske
+20392	Leichte weibliche Gnomenmaske
+20397	Stab der Verwandlung - Pirat
+20398	Stab der Verwandlung - Ninja
+20399	Stab der Verwandlung - Lepragnom
 20403	Vertreter Nozdormus
+20409	Stab der Verwandlung - Geist
+20410	Stab der Verwandlung - Fledermaus
+20411	Stab der Verwandlung - Skelett
+20413	Stab der Verwandlung - zufällig
+20414	Stab der Verwandlung - Irrwisch
 20503	Entzückter Wassergeist
 20504	Lichtgeschmiedete Klinge
 20505	Siegelring der Ritterlichkeit
 20512	Geweihte Kugel
 20517	Klingenstahlschultern
+20520	Dunkelrune
 20521	Visier des Zorns
 20530	Roben der Knechtschaft
 20534	Abysssplitter
 20536	Seelenernter
 20556	Wildstab
+20561	Leichte männliche Zwergenmaske
+20562	Leichte weibliche Zwergenmaske
+20563	Leichte weibliche Nachtelfenmaske
+20564	Leichte männliche Nachtelfenmaske
+20565	Leichte weibliche Menschenmaske
+20566	Leichte männliche Menschenmaske
+20567	Leichte weibliche Trollmaske
+20568	Leichte männliche Trollmaske
+20569	Leichte weibliche Orcmaske
+20570	Leichte männliche Orcmaske
+20571	Leichte weibliche Taurenmaske
+20572	Leichte männliche Taurenmaske
+20573	Leichte männliche Untotenmaske
+20574	Leichte weibliche Untotenmaske
 20606	Gelbe Voodoofeder
 20607	Blaue Voodoofeder
 20608	Grüne Voodoofeder
@@ -19224,14 +20535,20 @@ local packed = {
 20951	Narains Wahrsagebrille
 20976	Vorlage: Citrinanhänger der goldenen Heilung
 21100	Münze der Urahnen
+21108	Drachisch für Dummies
+21110	Drachisch für Dummies
 21126	Stich des Todes
 21128	Stab der Qirajipropheten
 21134	Dunkle Schneide des Irrsinns
 21138	Roter Szeptersplitter
 21142	Vom Schreibtisch des Lord Victor Nefarius
+21156	Skarabäustasche
 21214	Foliant des Frostblitzes XI
+21218	Blauer Qirajiresonanzkristall
 21220	Kopf von Ossirian dem Narbenlosen
 21221	Auge von C'Thun
+21229	Insigne des Qirajilords
+21230	Uraltes Qirajiartefakt
 21232	Imperiale Qirajiwaffe
 21237	Imperiales Qirajiinsigne
 21242	Gesegnete Qirajikriegsaxt
@@ -19265,6 +20582,9 @@ local packed = {
 21304	Lehrbuch: Mehrfachschuss V
 21306	Lehrbuch: Schlangenbiss IX
 21307	Lehrbuch: Aspekt des Falken VII
+21321	Roter Qirajiresonanzkristall
+21323	Grüner Qirajiresonanzkristall
+21324	Gelber Qirajiresonanzkristall
 21329	Krone des Eroberers
 21330	Schiftung des Eroberers
 21331	Brustplatte des Eroberers
@@ -19393,6 +20713,8 @@ local packed = {
 21505	Halsreif der Sandstürme
 21506	Anhänger der Sandstürme
 21507	Amulett der Sandstürme
+21524	Rote Wintermütze
+21525	Grüne Wintermütze
 21529	Amulett der Schattenabwehr
 21530	Gamaschen mit Onyxeinbettung
 21579	Bezwungene Tentakel von C'Thun
@@ -19488,6 +20810,8 @@ local packed = {
 21710	Umhang des gefallenen Gottes
 21712	Amulett des gefallenen Gottes
 21715	Sandpolierter Hammer
+21761	Schlüssel für einen Skarabäuskasten
+21762	Schlüssel für einen großen Skarabäuskasten
 21800	Silithidhülsenzünder
 21801	Fühler der Kräftigung
 21802	Der verlorene Kris von Zedd
@@ -19498,10 +20822,18 @@ local packed = {
 21809	Zorn des vergessenen Schwarms
 21810	Treter des wandernden Nomaden
 21814	Brustplatte der Vernichtung
+21837	Kriegshammer des Anubisath
+21838	Gewand des königlichen Aufstiegs
 21839	Szepter des falschen Propheten
+21856	Neretzek der Bluttrinker
+21881	Netherweberseide
+21888	Handschuhe des Unsterblichen
+21889	Handschuhe der widerrufenen Prophezeiung
+21891	Splitter des gefallenen Sterns
 21903	Muster: Seelenstoffschultern
 21904	Muster: Seelenstoffweste
 21907	Muster: Arkanostoffrobe
+21910	Muster: Zauberfeuerrobe
 21955	Vorlage: Schwarzer Diamantkrebs
 21956	Vorlage: Dunkeleisenskorpid
 21982	Ogerkriegsperlen
@@ -19571,8 +20903,11 @@ local packed = {
 22150	Perlen der Ogermacht
 22192	Bluttangelixier des Ausweichens
 22193	Bluttangelixier des Widerstands
+22202	Kleiner Obsidiansplitter
+22203	Großer Obsidiansplitter
 22204	Handgelenksschützer des Ruhms
 22205	Schwarzstahlbindungen
+22206	Roter Rosenstrauß
 22207	Schärpe der großen Jagd
 22208	Hammer aus Lavagestein
 22212	Schulterstücke der Golempanzerung
@@ -19604,6 +20939,7 @@ local packed = {
 22272	Umarmung des Waldes
 22274	Ergrauter Pelz
 22275	Feuermoosstiefel
+22301	Eisengewebte Robe
 22302	Eisengewebte Gugel
 22303	Eisengewebte Hose
 22304	Eisengewebte Handschuhe
@@ -19622,10 +20958,14 @@ local packed = {
 22322	Der Kieferknacker
 22325	Gürtel des Schwindlers
 22326	Amalgams Band
+22327	Amulett des Erlösten
+22328	Beinplatten der Wachsamkeit
+22329	Szepter der grenzenlosen Konzentration
 22330	Tuch der Arkanbeherrschung
 22331	Band des standhaften Helden
 22332	Klinge der Totenbeschwörung
 22333	Hammer der göttlichen Macht
+22334	Heilungsband
 22335	Lord Valthalaks Befehlsstab
 22336	Drakonische Aegis der Legion
 22337	Tuch der Herrschaft
@@ -19668,6 +21008,11 @@ local packed = {
 22444	Fäulnisranke
 22458	Mondschattenstock
 22472	Stiefel der Wildheit
+22525	Teile einer Gruftbestie
+22526	Knochenfragmente
+22527	Kern der Elemente
+22528	Dunkeleisenfragmente
+22529	Wildwedel
 22559	Formel: Waffe - Mungo
 22560	Formel: Waffe - Sonnenfeuer
 22561	Formel: Waffe - Seelenfrost
@@ -19736,6 +21081,7 @@ local packed = {
 24094	Kriegshammer des Herzfeuers
 24096	Gebetsperlen des Herzbluts
 24101	Buch des wilden Bisses V
+24102	Handbuch des Ausweidens IX
 24139	Schwache arkane Essenz
 24150	Wildumhang der Mok'Nathal
 24151	Klanring der Mok'Nathal
@@ -19743,6 +21089,8 @@ local packed = {
 24155	Ursols Klaue
 24160	Vorlage: Khoriuminfernoband
 24173	Vorlage: Reif der arkanen Macht
+24224	Kiste mit blutgeschmiedeten Blöcken
+24246	Bluthibiskus
 24248	Gehirn der Schattenmutter
 24308	Muster: Hose des weißen Heilers
 24309	Muster: Hose des Zauberschlags
@@ -19801,7 +21149,10 @@ local packed = {
 24465	Torkelbalgbrustschutz
 24466	Gamaschen des Schädelgräbers
 24481	Roben des Weissagers
+24487	Zweites Schlüsselfragment
+24488	Drittes Schlüsselfragment
 24490	Der Schlüssel des Meisters
+24514	Erstes Schlüsselfragment
 25461	Buch der vergessenen Namen
 25462	Dämmerfoliant
 25540	Dunkler Umhang der Marschen
@@ -20701,6 +22052,13 @@ local packed = {
 30306	Muster: Stiefel der totalen Finsternis
 30307	Muster: Stiefel des Purpurfalken
 30308	Muster: Stiefel des Wirbelsturms
+30311	Warpschnitter
+30312	Klinge der Unendlichkeit
+30313	Stab der Auflösung
+30314	Phasenverschobenes Bollwerk
+30316	Macht der Verwüstung
+30317	Kosmische Macht
+30318	Netherbespannter Langbogen
 30321	Pläne: Gürtel des Wächters
 30322	Pläne: Roter Gürtel der Schlacht
 30323	Pläne: Stiefel des Beschützers
@@ -20709,6 +22067,8 @@ local packed = {
 30358	Oronoks Knolle der Beweglichkeit
 30359	Oronoks Knolle der Stärke
 30361	Oronoks Knolle der Zaubermacht
+30436	Gezackter blauer Kristall
+30437	Gezackter roter Kristall
 30446	Solarians Saphir
 30447	Foliant der feurigen Erlösung
 30448	Al'ars Kralle
@@ -20803,6 +22163,7 @@ local packed = {
 30710	Blutwachenhalskette der Wildheit
 30720	Flechte der Schlangenschlinge
 30808	Buch der teuflischen Namen
+30809	Mal des Sargeras
 30827	Encyclopaedia Daemonica
 30828	Gefäß mit Unterweltlehm
 30829	Träne der Erdenmutter
@@ -20926,6 +22287,7 @@ local packed = {
 31562	Himmelspirschertunika
 31570	Nebelschleiertunika
 31578	Schieferstahlbrustplatte
+31716	Unbenutzte Axt des Henkers
 31721	Kalithreshs Dreizack
 31722	Murmurs Essenz
 31744	Naturführer des Botanikers
@@ -21114,6 +22476,7 @@ local packed = {
 33055	Band der ruchlosen Aggression
 33058	Band des Wachsamen
 33102	Zul'jins Blut
+33154	Gruselkürbis
 33191	Dschungelstampfer
 33203	Roben des himmlischen Willens
 33206	Schulterstücke des Urfurors
@@ -21121,10 +22484,13 @@ local packed = {
 33214	Akil'zons Krallenklinge
 33215	Blutbefleckte Elfenkampfweste
 33216	Brustschutz der verborgenen Bestimmung
+33226	Süßes Saures
+33277	Foliant von Thomas Thomson
 33281	Brosche der barmherzigen Natur
 33283	Bestrafer der Amani
 33285	Zorn des Bären
 33286	Maske des Mojoheilers
+33292	Gruselhelm
 33293	Siegel der uralten Magien
 33297	Halsreif des Wilden
 33298	Angriffsklinge des Streuners
@@ -21138,6 +22504,7 @@ local packed = {
 33327	Maske der Besinnung
 33328	Pfeilabwehrender Brustschutz
 33329	Trollhautkürass des Schattenzahns
+33330	Ingvars Kopf
 33332	Emaillierte Scheibe des Mojo
 33354	Wubs verfluchte Hexerklinge
 33356	Helm der natürlichen Regeneration
@@ -21155,6 +22522,7 @@ local packed = {
 33467	Klinge der verzerrten Visionen
 33468	Dunkler Segen
 33469	Heldenhalsberge des Imperiums
+33470	Froststoff
 33471	Zweizehensandalen
 33473	Kriegsfürstenbrustschutz
 33474	Uralter Langbogen der Amani
@@ -21177,6 +22545,7 @@ local packed = {
 33499	Siegel des letzten Verteidigers
 33500	Siegel des ewigen Lebens
 33533	Lawinengamaschen
+33568	Boreanisches Leder
 33590	Umhang des Unholds
 33591	Tuch des Schattenzauberers
 33592	Umhang der uralten Rituale
@@ -21201,8 +22570,14 @@ local packed = {
 33860	Pathaleons Projektionsgerät
 33861	Horizontiss' Schriftrolle
 33971	Eluniterfüllte Gamaschen
+33977	Schneller Braufestwidder
+34000	Leichte weibliche Blutelfenmaske
+34001	Leichte weibliche Draeneimaske
+34002	Leichte männliche Blutelfenmaske
+34003	Leichte männliche Draeneimaske
 34029	Winzige Voodoomaske
 34067	Zerlumpter Beutel aus Hexerstoff
+34068	Gewichtige Kürbislaterne
 34140	Krug der Dunkeleisenzwerge
 34157	Kopf von Kael'thas
 34160	Der Siegelring von Prinz Kael'thas
@@ -21379,6 +22754,7 @@ local packed = {
 35218	Muster: Panzerung von Sonne und Schatten
 35219	Muster: Sonnengetränkter Schuppenbrustschutz
 35273	Abhandlung über hochentwickelte Verhüttung
+35275	Kugel der Sin'dorei
 35279	Sommerlicher Himmelswappenrock
 35280	Sommerlicher Flammenwappenrock
 35282	Vorherrschaftsband der Sin'dorei
@@ -21387,7 +22763,11 @@ local packed = {
 35290	Erobereranhänger der Sin'dorei
 35291	Erretteranhänger der Sin'dorei
 35292	Triumphaler Anhänger der Sin'dorei
+35294	Rezept: Elixier der Schwächung
+35295	Rezept: Hasttrank
+35296	Pläne: Adamantitwaffenkette
 35297	Formel: Stiefel - Flinkheit des Ebers
+35298	Formel: Stiefel - Vitalität
 35299	Formel: Stiefel - Schnelligkeit der Katze
 35300	Muster: Windstoßhandschuhe
 35301	Muster: Netherdrachenhandschuhe
@@ -21489,6 +22869,7 @@ local packed = {
 35678	Eisenformers Beinplatten
 35679	Statikgugel
 35680	Amulett der Willenskräfte
+35720	Hausmarke des Frostfürsten
 35723	Splitter von Ahune
 35756	Formel: Umhang - Stahlgewebe
 35807	Brombeerstachelgroßstab
@@ -21501,6 +22882,12 @@ local packed = {
 35815	Knochenbewehrter Harnisch
 35817	Nerubischer Innenpanzer
 36739	Herz der Uralten
+36918	Scharlachrubin
+36921	Herbstglimmer
+36924	Himmelssaphir
+36927	Zwielichtopal
+36930	Monarchentopas
+36933	Waldsmaragd
 36943	Eternos' zeitlose Perlen
 36944	Belgaristrasz' Lebensklinge
 36945	Verdisas Manschetten des Traumes
@@ -21537,6 +22924,8 @@ local packed = {
 36994	Projektilaktivator
 36995	Fäuste von Loken
 36996	Kapuze des hinterhältigen Assassinen
+37011	Zauberbesen
+37012	Die Zügel des Reiters
 37037	Rituelle Athame
 37038	Anzünder für Kohlenpfannen
 37040	Svalas blutbefleckte Fesseln
@@ -21678,11 +23067,17 @@ local packed = {
 37456	Kauterisierende Kettengamaschen
 37562	Furor des scharlachroten Drachen
 37564	Schuppiger Flammenumhang
+37582	Pyrozimtbällchen
+37583	G.N.E.R.D.S.
+37584	Leichte grüne Minze
+37585	Weiches Teufelstoffee
 37591	Nerubischer Schildring
 37592	Brutseuchenhelm
 37593	Sprintschulterpolster
 37594	Ältestenkopfstück
 37595	Taldarams Halskette
+37604	Zahnstocher
+37606	Tasche für Pennys
 37612	Knochenschinderbrustplatte
 37613	Flammensphärenbindungen
 37614	Stulpen des plündernden Spuks
@@ -21749,6 +23144,11 @@ local packed = {
 37694	Band der Arglist
 37695	Beinschützer der Naturkraft
 37696	Verseuchte Armschienen
+37700	Kristallisierte Luft
+37701	Kristallisierte Erde
+37702	Kristallisiertes Feuer
+37704	Kristallisiertes Leben
+37705	Kristallisiertes Wasser
 37712	Stiefel der Terrassenverteidigung
 37714	Kordel des Fledermausreiters
 37715	Gugel des Terrortrolls
@@ -21794,6 +23194,7 @@ local packed = {
 37820	Wiederbelebungsring des Worgen
 37825	Traditionell gefärbte Handschützer
 37826	Der Stahlgurt des Generals
+37828	Großer Braufestkodo
 37835	Je'Tzes Glocke
 37840	Nachklingschleier
 37841	Fußschützer aus Schlacke
@@ -21813,6 +23214,7 @@ local packed = {
 37855	Panzergurt der Audienterde
 37861	Halskette der arkanen Sphären
 37862	Stulpen des Wasserklagegeists
+37863	Düsterbräus Fernbedienung
 37867	Fußlappen der Teleportation
 37868	Gurt des Astralen
 37869	Kugelförmiges Siegel
@@ -21835,6 +23237,7 @@ local packed = {
 38276	Breitkrempiger Haliskanhut
 38280	Düsterbräus Düsterbräu
 38281	Düsterbräus Düsterbräu
+38558	Nerubisches Chitin
 38611	Haarlocke der Erholung
 38613	Kette der feurigen Kugeln
 38614	Trauernde Umarmung
@@ -21862,6 +23265,7 @@ local packed = {
 39141	Band der Abwehr
 39142	Streitkolben des Heloten
 39146	Halsschmuck der Auflösung
+39152	Handbuch: Schwerer Froststoffverband
 39188	Ritterlicher Brustharnisch
 39189	Stiefel der Hartnäckigkeit
 39190	Todeskampfschärpe
@@ -22738,6 +24142,7 @@ local packed = {
 42080	Erlösungsumhang des unerbittlichen Gladiators
 42081	Triumphaler Umhang des unerbittlichen Gladiators
 42082	Siegesumhang des unerbittlichen Gladiators
+42107	Rest einer Elementarrüstung
 42114	Vormachtsband des tödlichen Gladiators
 42115	Siegesband des tödlichen Gladiators
 42116	Vorherrschaftsband des wütenden Gladiators
@@ -22753,6 +24158,7 @@ local packed = {
 42766	Stacheltreter der Mutation
 42767	Belebende Sabatons
 42768	Stiefel des unbeugsamen Beschützers
+42780	Relikt von Ulduar
 42792	Gewänder von Dun Niffelem
 42793	Medaillon von Schneekuppe
 42805	Njormelds Schulterstücke
@@ -22792,8 +24198,11 @@ local packed = {
 42890	Protoschuppenhose
 42891	Schneetreter von Brunnhildar
 42893	Schultern der Erdmacht
+43013	Kühles Fleisch
 43085	Königswappen von Lordaeron
 43102	Gefrorene Kugel
+43151	Lokens Zunge
+43158	Drakkarikolossfragment
 43164	Listige Mojoscherpe
 43165	Seltsamer Voodoogürtel
 43167	Waldläufergürtel des gefallenen Imperiums
@@ -22862,11 +24271,13 @@ local packed = {
 43408	Solitär der reflektierenden Strahlen
 43409	Speichelkorrodierte Lanze
 43410	Moraggs Brustharnisch
+43411	Anub'araks zerbrochener Panzer
 43500	Gepolsterte Beinplatten
 43573	Tränen der bitteren Pein
 43876	Eine Anleitung zum Plündern nordischer Stoffe
 43951	Zügel des Bronzedrachen
 43952	Zügel des Azurdrachen
+43953	Zügel des Blaudrachen
 43954	Zügel des Zwielichtdrachen
 43959	Zügel des großen schwarzen Kriegsmammuts
 43986	Zügel des schwarzen Drachen
@@ -22954,6 +24365,8 @@ local packed = {
 44577	Heroischer Schlüssel der fokussierenden Iris
 44581	Heroischer Schlüssel der fokussierenden Iris
 44582	Schlüssel der fokussierenden Iris
+44650	Herz der Magie
+44651	Herz der Magie
 44657	Halsreif des roten Drachenschwarms
 44658	Kette des uralten Wyrms
 44659	Anhänger des Drachenverschworenen
@@ -22962,6 +24375,7 @@ local packed = {
 44662	Medaillon der Lebensbinderin
 44664	Gunst der Drachenkönigin
 44665	Perlen des Nexuskriegchampions
+44731	Ebenholzfarbener Rosenstrauß
 44956	Elementium - Das Handbuch für den Goblin
 44990	Siegel des Champions
 45038	Fragment von Val'anyr
@@ -23195,6 +24609,7 @@ local packed = {
 45452	Frostplattenschienbeinschützer
 45453	Eisige Umarmung des Winters
 45454	Frostgebundene Kettenarmschienen
+45455	Gürtel des Kristallbaums
 45456	Ring des Beweglichen
 45457	Stab des endlosen Winters
 45458	Sturmschneide
@@ -23286,6 +24701,36 @@ local packed = {
 45618	Sonnenglimmerumhang
 45619	Bindungen des Sternenwächters
 45620	Sternensplitterschneide
+45632	Brustplatte des abtrünnigen Eroberers
+45633	Brustplatte des abtrünnigen Beschützers
+45634	Brustplatte des abtrünnigen Bezwingers
+45635	Brustschutz des abtrünnigen Eroberers
+45636	Brustschutz des abtrünnigen Beschützers
+45637	Brustschutz des abtrünnigen Bezwingers
+45638	Krone des abtrünnigen Eroberers
+45639	Krone des abtrünnigen Beschützers
+45640	Krone des abtrünnigen Bezwingers
+45641	Stulpen des abtrünnigen Eroberers
+45642	Stulpen des abtrünnigen Beschützers
+45643	Stulpen des abtrünnigen Bezwingers
+45644	Handschuhe des abtrünnigen Eroberers
+45645	Handschuhe des abtrünnigen Beschützers
+45646	Handschuhe des abtrünnigen Bezwingers
+45647	Helm des abtrünnigen Eroberers
+45648	Helm des abtrünnigen Beschützers
+45649	Helm des abtrünnigen Bezwingers
+45650	Gamaschen des abtrünnigen Eroberers
+45651	Gamaschen des abtrünnigen Beschützers
+45652	Gamaschen des abtrünnigen Bezwingers
+45653	Beinplatten des abtrünnigen Eroberers
+45654	Beinplatten des abtrünnigen Beschützers
+45655	Beinplatten des abtrünnigen Bezwingers
+45656	Mantelung des abtrünnigen Eroberers
+45657	Mantelung des abtrünnigen Beschützers
+45658	Mantelung des abtrünnigen Bezwingers
+45659	Schiftung des abtrünnigen Eroberers
+45660	Schiftung des abtrünnigen Beschützers
+45661	Schiftung des abtrünnigen Bezwingers
 45663	Armbänder des Tumults
 45665	Pharos Handschuhe
 45675	Machtverstärkender Ring
@@ -23315,8 +24760,16 @@ local packed = {
 45711	Ironayas abgelegte Mantelung
 45712	Brustplatte des titanischen Zorns
 45713	Pflegende Berührung
+45784	Thorims Siegel
+45786	Hodirs Siegel
+45787	Mimirons Siegel
+45788	Freyas Siegel
 45796	Schlüssel des Himmlischen Planetariums
 45798	Heroischer Schlüssel des Himmlischen Planetariums
+45814	Freyas Siegel
+45815	Hodirs Siegel
+45816	Mimirons Siegel
+45817	Thorims Siegel
 45832	Mantelung des Bewahrers
 45857	Datenscheibe des Archivums
 45864	Bedeckung der Behüter
@@ -23342,6 +24795,7 @@ local packed = {
 45894	Gamaschen der instabilen Entladung
 45895	Gürtel der Blutgrube
 45897	Neugeschmiedeter Hammer der Uralten Könige
+45912	Buch der Glyphenbeherrschung
 45927	Handwickel der Resonanz
 45928	Stulpen des Donnergottes
 45929	Sifs Erinnerung
@@ -23869,6 +25323,7 @@ local packed = {
 47552	Jainas Strahlen
 47553	Bolvars Hingabe
 47554	Lady Liadrins Schuldspruch
+47556	Kugel des Kreuzfahrers
 47557	Ornat des großen Eroberers
 47558	Ornat des großen Beschützers
 47559	Ornat des großen Bezwingers
@@ -24324,6 +25779,7 @@ local packed = {
 48655	Liadrins Beinschützer der Eroberung
 48658	Liadrins Handschützer des Triumphs
 48660	Liadrins Beinschützer des Triumphs
+48663	Horrorhumpen
 48666	Tuch der Sonnenhäscher
 48667	Schal des ergebenen Kreuzfahrers
 48668	Umhang der gezahnten Klingen
@@ -24356,6 +25812,12 @@ local packed = {
 49080	Raufboldsouvenir
 49116	Bitterer Plörrbräuglücksbringer
 49118	Perlender Hellbräuglücksbringer
+49120	Düsterbräus blutbefleckte Pulle
+49121	Ring der ghulischen Fröhlichkeit
+49123	Das Siegel des Reiters
+49124	Band der bösen Hexe
+49126	Der erschreckende Helm des Reiters
+49128	Die elende Klinge des Reiters
 49205	Kleine Schriftrolle
 49231	Stiefel der trauernden Seele
 49232	Sandalen der trauernden Seele
@@ -24445,6 +25907,8 @@ local packed = {
 49643	Kopf von Onyxia
 49644	Kopf von Onyxia
 49682	Rondel des Schwarzen Ritters
+49715	Ewig wunderschöne Rose
+49723	Hammer des Schmiedemeisters
 49783	Kleiner grüner Kolben
 49784	Beinplatten des Königs von Maj Orc'ah
 49785	Nur geklaute Schulterpolster
@@ -24514,6 +25978,7 @@ local packed = {
 49888	Schattenschneide
 49908	Urtümliches Saronit
 49919	Gruftmacher
+49927	Zeichen der Liebe
 49949	Band des Knochenkolosses
 49950	Gefrorene Pelzstiefel
 49951	Kürass des Gendarmen
@@ -24659,6 +26124,7 @@ local packed = {
 50235	Icks verrottender Daumen
 50240	Handschuhe des dunklen Zirkels
 50242	Gamaschen des dunklen Zirkels
+50250	Große Liebesrakete
 50259	Nimmerschmelzender Eiskristall
 50260	Vergängliche Schneeflocke
 50262	Teufelsgletscherbolzenwerfer
@@ -24768,12 +26234,14 @@ local packed = {
 50428	Königliches Szepter von Terenas II
 50429	Archus, Hohestab des Antonidas
 50444	Rowans Gewehr der Silberkugeln
+50446	Giftmüllschleimling
 50447	Knochenband des Herolds
 50449	Steife Leichenschulterpolster
 50450	Gamaschen der zweifelhaften Reize
 50451	Gürtel des einsamen Adligen
 50452	Wodins Glückshalskette
 50453	Ring aus faulenden Sehnen
+50471	Der Herzbrecher
 50472	Alptraumbeender
 50603	Gruftmacher
 50604	Band des Knochenkolosses
@@ -24902,6 +26370,7 @@ local packed = {
 50736	Himmelsfall, Kris der tausend Lügen
 50737	Chaosruf, Klinge der Könige von Lordaeron
 50738	Mithrios, Bronzebarts Vermächtnis
+50741	Maske des schändlichen Ausräucherers
 50759	Spalter des Knochenwächters
 50760	Knochenbrecherszepter
 50761	Claymore des Zitadellenvollstreckers
@@ -25008,6 +26477,8 @@ local packed = {
 51023	Taldarams weiche Pantoffeln
 51024	Dreigezahntes Signet
 51025	Beinschützer der Kriegsmaid
+51026	Kristalline Essenz von Sindragosa
+51027	Kristalline Essenz von Sindragosa
 51126	Geweihte Beinplatten des Geißelfürsten
 51128	Geweihte Stulpen des Geißelfürsten
 51131	Geweihte Beinschützer des Geißelfürsten
@@ -25337,6 +26808,7 @@ local packed = {
 52570	Äschernes Band der großen Macht
 52571	Äschernes Band der unvergleichlichen Macht
 52572	Äschernes Band der endlosen Macht
+52676	Behälter des Leywächters
 53103	Baltharus' Gabe
 53110	Zarithrians Opfergabe
 53111	Treter des Abkömmlings
@@ -25361,6 +26833,11 @@ local packed = {
 53488	Gürtel der gespaltenen Form
 53489	Umhang der brennenden Dämmerung
 53490	Ring der phasenweisen Regeneration
+53641	Eissplitter
+54516	Beutegefüllter Kürbis
+54535	Fassförmige Schatzkiste
+54536	Beutel mit gekühlten Waren
+54537	Herzförmige Schachtel
 54556	Bedeckung der Abduktion
 54557	Baltharus' Gabe
 54558	Stiefel des gespaltenen Daseins
@@ -25398,16 +26875,26 @@ local packed = {
 54803	Das Kriegstuch des Frostfürsten
 54804	Tuch der Winterkälte
 54805	Umhang der eisigen Winde
+54806	Fürst Ahunes Frostsicherl
 ]===],
     esES = [===[
+414	Pincho de Dalaran
+422	Queso enano
 720	Guantes de camorrista
+730	Ojo de múrloc
 754	Espada corta de Venganza
+765	Hojaplata
 774	Malaquita
+785	Marregal
 791	Bastón nudoso de fresno
+804	Costal azul grande
 809	Cuchilla de sangre
 810	Martillo del Viento del Norte
 812	Bastón Madera brillante resplandeciente
 818	Ojo de tigre
+856	Bolsa de cuero azul
+857	Costal rojo grande
+858	Poción de sanación inferior
 862	Anillo rúnico
 867	Guantes de Poderío Sagrado
 868	Custodiador candente
@@ -25415,14 +26902,22 @@ local packed = {
 872	Cercenarrocas
 888	Guantes de batalla naga
 918	Talega de pellejo descarriado
+929	Poción de sanación
 940	Togas de Perspicacia
 943	Bastón de celador
 944	Bastón de mago elemental
+955	Pergamino de intelecto
+1015	Costillar de lobo magro
 1155	Vara del Insomne
 1156	Anillo con una piedra magnífica
 1168	Escudo Llamacráneos
 1169	Escudo de cráneo negro
+1177	Aceite de Olaf
+1179	Leche fría como el hielo
+1180	Pergamino de Aguante
+1181	Pergamino de espíritu
 1203	Égida de Ventormenta
+1205	Zumo de melón
 1206	Ágata musgosa
 1210	Gema de las Sombras
 1263	Rebanasesos
@@ -25434,6 +26929,9 @@ local packed = {
 1443	Amuleto de Cainwyn enjoyado
 1447	Anillo de salvadores
 1454	Hacha del Déspota
+1468	Aleta de múrloc
+1470	Bolsa de piel de múrloc
+1478	Pergamino de protección II
 1481	Zarpadura
 1482	Colmillo oscuro
 1483	Machacacaras
@@ -25443,7 +26941,12 @@ local packed = {
 1489	Armadura de embozo luminiscente
 1490	Dije guardián
 1491	Anillo de Precisión
+1645	Zumo de baya lunar
+1685	Bolsa de pellejo de trol
 1705	Piedra lunar inferior
+1708	Néctar dulce
+1711	Pergamino de Aguante II
+1712	Pergamino de espíritu II
 1713	Ankh de vida
 1714	Collar de Calisea
 1715	Armadura de brigandina pulida
@@ -25490,18 +26993,33 @@ local packed = {
 2271	Bastón del vidente bendito
 2278	Cubrehombros de rastreador de bosque
 2280	Cachava de Kam
+2287	Anca de carne
+2289	Pergamino de fuerza II
+2290	Pergamino de intelecto II
 2291	Kang el Decapitador
 2292	Togas de necrología
 2299	Hacha de guerra ardiente
+2304	Refuerzo para armadura ligero
+2313	Refuerzo para armadura medio
 2407	Patrón: chaleco de cuero blanco
 2408	Patrón: guantes de cuero refinado
 2409	Patrón: guerrera de cuero oscuro
+2447	Flor de paz
+2449	Raíz de tierra
+2450	Brezospina
+2452	Cardopresto
+2453	Hierba cardenal
+2455	Poción de maná menor
+2459	Poción de presteza
 2549	Bastón de la Sombra
 2555	Receta: poción de presteza
 2564	Garras de espíritu élficas
+2589	Paño de lino
+2592	Paño de lana
 2601	Patrón: toga de lana gris
 2662	Carcaj de Ribbly
 2663	Bandolera de Ribbly
+2677	Costillas de jabalí
 2721	Embozo Sagrado
 2800	Togas de terciopelo negro
 2801	Hoja de Hanna
@@ -25521,15 +27039,21 @@ local packed = {
 2926	Cabeza de Bazil Thredd
 2941	Corvo de prisión
 2942	Nudillos de hierro
+3013	Pergamino de protección
 3020	Almete duradero
 3075	Ojo de Llama
 3078	Troceacorazones naga
+3172	Intestinos de jabalí
 3191	Hacha de guerra arqueada
 3194	Malicia negra
 3203	Maza triangular densa
 3228	Esposas forzadas
 3230	Brazales de lobo negro
+3311	Tobilleras de cuero ceremonial
 3324	Manto fantasmal
+3385	Poción de maná inferior
+3393	Receta: poción de resistencia a la magia menor
+3394	Receta: poción de curación
 3395	Receta: poción de invulnerabilidad limitada
 3396	Receta: elixir de agilidad inferior
 3400	Tizona Lucine
@@ -25538,6 +27062,7 @@ local packed = {
 3415	Bastón del Fraile
 3416	Cota de malla de mártir
 3417	Mandoble de ónice
+3456	Silbato para perros
 3475	Capa de Llamas
 3562	Cinturón de Vindicación
 3608	Diseño: martillo de hierro poderoso
@@ -25546,22 +27071,34 @@ local packed = {
 3630	Cabeza de Targorr
 3637	Cabeza de VanCleef
 3640	Cabeza de Furiahonda
+3712	Carne de tortuga
 3748	Manto felino
+3770	Pata de cordero
+3771	Pata de marrano salvaje
+3830	Receta: elixir de entereza
+3857	Carbón
 3864	Citrino
 3869	Diseño: hacha curva de las Sombras
 3871	Diseño: sobrehombros de escamas doradas
 3872	Diseño: leotardos de escamas doradas
 3874	Diseño: botas de acero pulido
 3875	Diseño: botas de escamas doradas
+3914	Mochila de oficial
+3927	Queso cheddar curado bueno
 3928	Poción de sanación excelente
 4090	Jarra O' Daño
 4091	Creaviudas
 4197	Protectores de Berilo
+4265	Refuerzo para armadura pesado
 4292	Patrón: bolsa de lana verde
 4293	Patrón: jubón de cuero de montañero
 4296	Patrón: sobrehombros de cuero oscuro
 4297	Patrón: guantes barbáricos
 4300	Patrón: brazales de cuero de guardián
+4301	Patrón: cinturón barbárico
+4306	Paño de seda
+4337	Seda de araña espesa
+4338	Paño de tejido mágico
 4345	Patrón: botas de lana roja
 4346	Patrón: capa de lana gruesa
 4347	Patrón: sobrehombros de lana reforzada
@@ -25569,6 +27106,11 @@ local packed = {
 4349	Patrón: pantalones Fénix
 4350	Patrón: zapatillas de seda de araña
 4352	Patrón: botas del encantador
+4359	Puñado de tornillos de cobre
+4363	Modulador de cobre
+4364	Pólvora burda
+4377	Pólvora potente
+4382	Marco de bronce
 4409	Esquema: carga de seforio pequeña
 4410	Esquema: gafas de las Sombras
 4411	Esquema: deflector de llamas
@@ -25578,14 +27120,33 @@ local packed = {
 4415	Esquema: monóculo de artesano
 4416	Esquema: mina terrestre goblin
 4417	Esquema: carga de seforio grande
+4419	Pergamino de intelecto III
+4421	Pergamino de protección III
+4422	Pergamino de Aguante III
+4424	Pergamino de espíritu III
+4425	Pergamino de agilidad III
+4426	Pergamino de fuerza III
 4438	Brazales de pugilista
 4500	Mochila de viajero
 4534	Brazales con cierre de acero
+4537	Banana Tel'Abim
+4538	Sandía Viñarrota
+4539	Manzana de Corteza de oro
+4541	Pan recién horneado
+4542	Pan de maíz húmedo
+4595	Vino de vid de jungla
+4599	Filete de jamón curado
+4601	Pan de plátano tierno
+4603	Serviola moteada cruda
+4605	Champiñón con motas rojas
+4606	Colmenilla esponjosa
+4607	Moho de cueva delicado
 4633	Arcón de bronce pesado
 4637	Arcón de acero
 4638	Arcón de acero reforzado
 4643	Manteo de acero rictus
 4696	Pichel de la lápida de Tidesippe
+4791	Agua encantada
 4987	Espada de capitán enano
 5187	Martillo de Rhahk'Zor
 5191	Púa cruel
@@ -25604,25 +27165,46 @@ local packed = {
 5254	Bufas bastas
 5266	Ojo de Adaegus
 5267	Kris Escarlata
+5339	Reptilia
 5342	Ponche de raptor
 5343	Capa de posadero
+5359	Manuscrito de Lorgalis
 5404	Sobrehombros de serpiente
 5442	Cabeza de Arugal
 5443	Rodela con placas de oro
 5444	Manteo de minero
+5470	Cola de truenagarto
 5498	Perla lustrosa pequeña
 5500	Perla iridiscente
+5523	Percebe pequeño
+5524	Almeja de concha espesa
+5535	Compendio de los Caídos
+5536	Mitología de los titanes
 5543	Diseño: martillo iridiscente
+5573	Bolsa de cuero verde
+5574	Bolsa de cuero blanco
+5575	Costal verde grande
+5576	Costal marrón grande
 5616	Desgarrantrañas
+5635	Garra afilada
+5637	Colmillo grande
+5740	Cohete de fuegos de artificio rojo
 5756	Hoja tajante
 5758	Arcón de mitril
 5759	Arcón de torio
 5774	Patrón: talega de seda verde
+5784	Escama de múrloc babosa
+5786	Patrón: cinturón de escamas de múrloc
+5787	Patrón: coraza de escamas de múrloc
 5792	Medallón de Filonavaja
 5793	Corazón de Filonavaja
 5805	Corazón de fervor
 5819	Almófar Llamarada sol
+5824	Tablilla de Voluntad
 5825	Colgante de Treshala
+5833	Mena de indurio
+5861	Comienzos de la amenaza de los no-muertos
+5876	Tubérculo hojazul
 5881	Cabeza de Kelris
 5952	Bulbo raquídeo corrupto
 5970	Guantes de serpiente
@@ -25633,10 +27215,15 @@ local packed = {
 6094	Hacha penetrante
 6149	Poción de maná superior
 6181	Fetiche de Hakkar
+6211	Receta: elixir de fuerza de ogro
 6212	Cabeza de Jammal'an
 6220	Fragmento de meteorito
 6226	Mandil sangriento
 6271	Patrón: jubón de lino rojo
+6283	El libro de Ur
+6289	Pargo de lodo boquilargo crudo
+6299	Pescado con mala pinta
+6308	Siluro mostacherizo crudo
 6314	Manteo de maestro de lobos
 6318	Bastón de Ley de Odo
 6319	Faja del Cegato
@@ -25646,10 +27233,12 @@ local packed = {
 6324	Togas de Arugal
 6335	Botas grisáceas
 6340	Pellejo de Fenrus
+6341	Lámpara de establo siniestra
 6342	Fórmula: encantar pechera: maná menor
 6344	Fórmula: encantar brazales: espíritu menor
 6347	Fórmula: encantar brazales: fuerza menor
 6348	Fórmula: encantar arma: Destripadora de bestias menor
+6361	Atún blanco arco iris crudo
 6375	Fórmula: encantar brazales: espíritu inferior
 6390	Patrón: camisa azul con estilo
 6391	Patrón: camisa verde con estilo
@@ -25662,12 +27251,15 @@ local packed = {
 6448	Punta de cola
 6449	Capa de escamas de lagarto resplandeciente
 6454	Manual: contraveneno fuerte
+6458	Pescado cubierto de aceite
 6459	Botines indómitos
 6460	Garra de Cobrahn
 6461	Hombreras con babosas taraceadas
 6463	Anillo de fantasma profundo
 6465	Toga del Mocasín
 6469	Golpe venenoso
+6470	Escama descarriada
+6471	Escama descarriada perfecta
 6472	Víbora hiriente
 6473	Armadura del Colmillo
 6476	Patrón: cinturón de escamas descarriadas
@@ -25675,6 +27267,7 @@ local packed = {
 6481	Guanteletes de Damire
 6504	Espada de ala
 6505	Bastón creciente
+6530	Reptadores nocturnos
 6622	Espada de fanatismo
 6627	Coraza de escama mutante
 6629	Manteo esporidio
@@ -25684,6 +27277,7 @@ local packed = {
 6633	Cercenadora de carnicero
 6641	Hoja inquietante
 6642	Armadura fantasma
+6679	Perforador de armaduras
 6681	Pincho de espinas
 6682	Togas del portavoz de la muerte
 6685	Manto del portavoz de la muerte
@@ -25716,6 +27310,8 @@ local packed = {
 6830	Masticahuesos
 6831	Amenaza negra
 6841	Vial de flogisto
+6893	Llave de taller
+6895	Martillo de herrería de Jordan
 6898	Orbe de Soran'ruk
 6901	Manteo de trillador resplandeciente
 6902	Braciles de Serra'kis
@@ -25735,21 +27331,35 @@ local packed = {
 7002	Rodela ártica
 7003	Broches de alfazaques
 7004	Manteo de prelación
+7068	Fuego elemental
+7070	Agua elemental
+7072	Escama naga
+7075	Núcleo de tierra
+7076	Esencia de tierra
+7077	Corazón de fuego
+7078	Esencia de Fuego
+7079	Globo de agua
+7080	Esencia de agua
 7085	Patrón: sobrehombros azur
 7086	Patrón: cinturón de seda terránea
 7090	Patrón: armadura de seda verde
 7091	Patrón: guantes de fe verdadera
 7120	Bastión de Ruga
 7230	Martillo poderoso de acometida
+7274	Rituales de Poder
 7360	Patrón: guantes de cuero oscuro
 7363	Patrón: guantes de ratero
 7364	Patrón: guantes terráneos gruesos
 7365	Dentrituradora goblin
 7449	Patrón: leotardos de cuero oscurecido
 7450	Patrón: armadura de cría verde
+7452	Patrón: botas oscurecidas
 7606	Guanteletes polares
 7607	Varita de dientes de sable
+7666	Collar destrozado
+7669	Rubí del collar destrozado
 7670	Zafiro del collar destrozado
+7671	Topacio del collar destrozado
 7672	Fuente de alimentación del collar destrozado
 7682	Atizador de tortura
 7683	Nudillos de latón sangrientos
@@ -25783,7 +27393,9 @@ local packed = {
 7731	Dije de fragmento fantasmal
 7734	Bolsa de seis demonios
 7736	Garrote de lucha
+7740	Medallón de Gni'kiv
 7741	El bastón de Tsol
+7742	Esquema: aparato de invisibilidad gnómico
 7746	Mención de honor de la Liga de Expedicionarios
 7747	Protector vil
 7749	Orbe omega
@@ -25800,6 +27412,9 @@ local packed = {
 7761	Espetadora Garra de acero
 7909	Aguamarina
 7910	Rubí estrella
+7912	Piedra sólida
+7972	Icor de no-muerto
+7973	Almeja de boca grande
 7975	Diseño: pantalones de mitril pesado
 7976	Diseño: punta de escudo de mitril
 7989	Diseño: espuelas de mitril
@@ -25809,12 +27424,18 @@ local packed = {
 7993	Diseño: estoque de mitril deslumbrante
 8028	Diseño: martillo rúnico de mitril
 8029	Diseño: hoja de mitril maligna
+8047	Seta magenta
 8053	Fuente de poder obsidiano
 8071	Palo de fritura
+8150	Sal de roca
+8151	Frasco de mojo
+8152	Frasco de gran mojo
 8170	Cuero basto
 8171	Pellejo basto
+8173	Refuerzo para armadura grueso
 8225	Perforadora corrupta
 8384	Patrón: sombrero de cuero cómodo
+8385	Patrón: guantes de escamas de tortuga
 8386	Patrón: toga de gran vudú
 8387	Patrón: máscara de gran vudú
 8389	Patrón: pantalones de gran vudú
@@ -25823,14 +27444,23 @@ local packed = {
 8548	Vara divinomática
 8623	Localizador de emergencia OOX-17/TN
 8707	Escama electrificada de Gahz'rilla
+8766	Rocío de gloria matinal
+8932	Queso curado de Alterac
+8948	Boletus edulis seco
+8950	Tarta de cerezas casera
+8952	Codorniz asada
+9153	Planos de la plataforma
 9224	Elixir de matanza de demonios
 9234	Tiara de las profundidades
 9243	Corazón marchito
+9278	Esencia artificial
 9293	Receta: poción de resistencia a la magia
 9295	Receta: poción de invisibilidad
 9298	Receta: elixir de gigantes
 9299	Combinación de la caja fuerte de Termochufe
+9308	Objeto con mugre incrustada
 9309	Entrañas robomecánicas
+9326	Anillo sucio
 9327	Tarjeta de acceso de nivel de seguridad DELTA
 9359	La tercera pierna de Wirt
 9363	Caja envuelta del Destellamatic
@@ -25881,6 +27511,7 @@ local packed = {
 9448	Trapo grasiento de tanque araña
 9449	Moledora manual de muchedumbre
 9450	Botas de gnomobot
+9451	Agua burbujeante
 9452	Hidrocaña
 9453	Desfacedor tóxico
 9454	Botos ácidos
@@ -25910,6 +27541,7 @@ local packed = {
 9486	Hacha de batalla de carga superior
 9487	Superpistola de alta tecnología
 9488	Martillo de poder oscilador
+9489	Hielera giromática
 9490	Megacortadora Gizmotrón
 9491	Guantes de piloto célebre
 9492	Reactivador de gigaflujo electromagnético
@@ -25944,9 +27576,19 @@ local packed = {
 9739	Gema de Anacondra
 9740	Gema de Pythas
 9741	Gema de Serpentis
+10285	Seda de las Sombras
+10286	Corazón de fiera
+10298	Sortija de Gnomeregan
+10299	Amuleto de Gnomeregan
 10300	Patrón: jubón de tejido mágico rojo
 10301	Patrón: máscara de bandido blanca
 10302	Patrón: pantalones de tejido mágico rojos
+10305	Pergamino de protección IV
+10306	Pergamino de espíritu IV
+10307	Pergamino de Aguante IV
+10308	Pergamino de intelecto IV
+10309	Pergamino de agilidad IV
+10310	Pergamino de fuerza IV
 10312	Patrón: guantes de tejido mágico rojos
 10315	Patrón: sobrehombros de tejido mágico rojos
 10316	Patrón: falda de colores
@@ -25962,6 +27604,7 @@ local packed = {
 10401	Guantes ennegrecidos Defias
 10402	Botas ennegrecidas Defias
 10403	Cinturón ennegrecido Defias
+10407	Hombreras de asaltante
 10410	Leotardos del Colmillo
 10411	Escarpines del Colmillo
 10412	Cinturón del Colmillo
@@ -26066,6 +27709,7 @@ local packed = {
 10999	Ferrovil
 11000	Llave Forjatiniebla
 11039	Fórmula: encantar capa: agilidad menor
+11078	Llave del arca de reliquias
 11081	Fórmula: encantar escudo: protección inferior
 11086	Jang'thraze la Protectora
 11098	Fórmula: encantar capa: Resistencia a las Sombras inferior
@@ -26075,8 +27719,10 @@ local packed = {
 11124	Yelmo de Exilio
 11126	Tablilla de Kurniya
 11129	Esencia de los elementos
+11140	Llave de celda de prisión
 11164	Fórmula: encantar arma: Destripadora de bestias inferior
 11165	Fórmula: encantar arma: mataelementales inferior
+11168	Fórmula: encantar escudo: bloqueo inferior
 11202	Fórmula: encantar escudo: aguante
 11204	Fórmula: encantar brazales: espíritu superior
 11207	Fórmula: encantar arma: arma ígnea
@@ -26086,16 +27732,24 @@ local packed = {
 11262	Orbe de Lorica
 11268	Cabeza de Argelmach
 11302	Fuerza de Uther
+11309	El corazón de la montaña
 11310	Manto de vidente de llamas
 11311	Manteo de escamas de ascuas
 11312	Receta de Cebatruenos perdida
 11313	Cabeza de Ribbly
 11325	Jarra de cerveza Hierro Negro
+11370	Mena de hierro negro
+11382	Sangre de la montaña
+11404	Ojo de murciélago maligno
+11446	Una nota arrugada
 11464	Información perdida del mariscal Windsor
 11465	Información perdida del mariscal Windsor
 11468	Riñonera Hierro Negro
 11610	Diseño: pulverizador Hierro Negro
+11611	Diseño: Taladora Hierro Negro
 11612	Diseño: placa Hierro Negro
+11614	Diseño: malla Hierro Negro
+11615	Diseño: sobrehombros Hierro Negro
 11623	Manteo de lanzaduendes
 11624	Amito duro
 11625	Esfera embrujada
@@ -26140,6 +27794,9 @@ local packed = {
 11748	Caduceo pírico
 11749	Leotardos de escamas abrasadoras
 11750	Badil
+11751	Esencia ardiente
+11752	Sangre negra de los Atormentados
+11753	Ojo de Kajal
 11754	Diamante negro
 11755	Collera de Verek
 11764	Braquiales de pellejo de ceniza
@@ -26175,6 +27832,7 @@ local packed = {
 11828	Esquema: Bombita
 11832	Ráfaga de conocimiento
 11839	Monóculo de arquitecto jefe
+11840	Camisa de maestro constructor
 11841	Bombachos de diseñador sénior
 11842	Manto de perito jefe
 11865	Botas de rencor
@@ -26196,12 +27854,14 @@ local packed = {
 11933	Joya imperial
 11934	Sello de emperador
 11935	Piedra Magmus
+11945	Anillo Hierro Negro
 11946	Collar de ópalo de fuego
 11962	Esposas
 11963	Bufas de penitencia
 11964	Cayada Golpepresto
 12000	Cuchilla de extremidad
 12003	Cerveza negra enana
+12033	Joyas de familia Thaurissan
 12038	Sello de Lagrave
 12049	Armadura de acero seccionador
 12059	Medallón de conquistador
@@ -26219,6 +27879,10 @@ local packed = {
 12114	Guantes Ocaso
 12115	Garra de adepto
 12144	Ovosciloscopio
+12203	Carne de lobo rojo
+12205	Carne de araña blanca
+12208	Carne de lobo tierna
+12219	Sello de ascensión sin adornar
 12243	Garra humeante
 12264	Transportador de huargos
 12335	Gema de Espina Ahumada
@@ -26242,6 +27906,7 @@ local packed = {
 12530	Huevo de araña de la cumbre
 12531	Aguja abrasadora
 12532	Aguja del Tallapiedras
+12534	Cabeza de Omokk
 12535	Regla de Forja Maldita
 12542	Vestimentas de pira funeraria
 12543	Piedracanto de Forjaz
@@ -26284,6 +27949,7 @@ local packed = {
 12651	Cuervo negro
 12653	Gancho
 12654	Tiro maldito
+12662	Runa demoníaca
 12682	Diseño: armadura de torio
 12683	Diseño: cinturón de torio
 12684	Diseño: brazales de torio
@@ -26308,7 +27974,9 @@ local packed = {
 12727	Diseño: coraza de torio encantado
 12728	Diseño: malla invulnerable
 12731	Pellejo de la Bestia prístino
+12734	Hilo escarlata encantado
 12735	Costuras desgarradas de abominación
+12736	Líquido de embalsamar de Murmuhielo
 12740	Quinta tablilla Mosh'aru
 12741	Sexta tablilla Mosh'aru
 12752	Almete del Sabio Escarlata
@@ -26318,18 +27986,24 @@ local packed = {
 12780	Orden del general Drakkisath
 12791	Casco de camarero
 12793	Guerrera de mixólogo
+12804	Mojo potente
 12806	Coraza cubierta de runas sin forjar
+12811	Orbe recto
 12812	Guanteletes de placas sin templar
 12821	Diseño: Filo del Alba
 12824	Diseño: martillo de batalla encantado
 12825	Diseño: Estoque llameante
+12827	Diseño: serenidad
+12830	Diseño: Corrupción
 12833	Diseño: martillo de los titanes
 12834	Diseño: Campeona de arcanita
 12835	Diseño: Aniquiladora
 12837	Diseño: martillo de tormenta magistral
 12838	Diseño: Segadora de arcanita
 12839	Diseño: Buscacorazones
+12841	Piedra de la Plaga del invasor
 12843	Piedra de la Plaga del corruptor
+12845	Medallón de fe
 12849	Saco besado por demonio
 12871	Caparazón cromático
 12895	Coraza del Vuelo Cromático
@@ -26469,9 +28143,11 @@ local packed = {
 13172	Tabaco de calidad de Grimm
 13174	Muestra de carne apestada
 13175	Arco tirante de Voone
+13176	Información sobre la Plaga
 13177	Dije de evasión
 13178	Círculo rosado
 13179	Guardabrazos cuorobronce
+13180	Agua bendita de Stratholme
 13181	Guantes de piel de demonio
 13182	Hoja fase
 13183	Escupeveneno
@@ -26563,13 +28239,23 @@ local packed = {
 13405	Espaldares de Nocturno dolido
 13408	Quebrador de almas
 13409	Brazales lágrima
+13443	Poción de maná excelente
+13444	Poción de maná sublime
 13446	Poción de sanación sublime
+13448	Las escrituras de Castel Darrow
+13450	Las escrituras de Costasur
+13451	Las escrituras de Molino Tarren
+13471	Las escrituras de Rémol
 13490	Receta: poción de escudo de piedra superior
 13492	Receta: poción de purificación
+13494	Receta: poción de Protección contra el Fuego superior
 13498	Leotardos artesanales de maestro herrero
 13501	Receta: poción de maná sublime
 13502	Faja artesanal de maestro herrero
 13505	Hojarruna del Barón Osahendido
+13508	Ojo de Arachnida
+13509	Garra de previsión
+13514	Lamento de alma en pena
 13515	Descargas de relámpagos de Ramstein
 13519	Receta: frasco de los titanes
 13520	Receta: frasco de sabiduría destilada
@@ -26594,7 +28280,9 @@ local packed = {
 13544	Esencia espectral
 13626	Cabeza humana de Ras Murmuhielo
 13725	Bolsa de los horrores de Krastinov
+13873	Llave de la Sala de visión
 13874	Cajón pesado
+13920	Escama de dragón sana
 13937	Carga de rector
 13938	Pluma amarrahuesos
 13944	Coraza de lápida
@@ -26624,12 +28312,14 @@ local packed = {
 13986	Corona de Castel Darrow
 14002	Guarda fuerte de Villa Darrow
 14024	Garfa de miedo
+14047	Paño rúnico
 14145	Hoja mácula maldita
 14147	Brazales de morador de cuevas
 14148	Puños cristalinos
 14149	Manteo subterráneo
 14150	Toga de Evocación
 14151	Hoja de canto
+14227	Seda de araña Tejehierro
 14340	Togas de exánime heladas
 14466	Patrón: guerrera de tejido de Escarcha
 14467	Patrón: toga de tejido de Escarcha
@@ -26644,6 +28334,7 @@ local packed = {
 14491	Patrón: pantalones de paño rúnico
 14492	Patrón: botas de tela vil
 14494	Patrón: pantalones de paño brillante
+14495	Patrón: pantalones de tejido fantasmal
 14496	Patrón: caperuza de tela vil
 14498	Patrón: cinta de paño rúnico
 14499	Patrón: bolsa de tela lunar
@@ -26657,6 +28348,7 @@ local packed = {
 14510	Patrón: bolsa sin fondo
 14511	Patrón: guantes de maestría en hechizos
 14512	Patrón: vestimentas de fe verdadera
+14513	Patrón: toga del archimago
 14514	Patrón: toga del Vacío
 14522	Leotardos de La Vorágine
 14525	Guanteletes de huesos apretados
@@ -26684,6 +28376,7 @@ local packed = {
 14614	Cinturón Mallasangre
 14615	Guanteletes Mallasangre
 14616	Botas Mallasangre
+14617	Camisa de matasanos
 14620	Faja de hueso de muerto
 14621	Escarpes de hueso de muerto
 14622	Guanteletes de hueso de muerto
@@ -26699,6 +28392,7 @@ local packed = {
 14638	Leotardos de cadáver
 14640	Guantes de cadáver
 14641	Botos de cadáver
+14679	Del amor y la familia
 15109	Bastón de Soran'ruk
 15449	Calzas espantosas
 15450	Leotardos de cenagal
@@ -26707,12 +28401,21 @@ local packed = {
 15453	Brazales de sabana
 15730	Patrón: coraza de escamas de dragón rojo
 15731	Patrón: guanteletes de cuero rúnico
+15733	Patrón: leotardos de escamas de dragón verde
 15737	Patrón: botas quiméricas
 15743	Patrón: cinturón de escórpido grueso
 15745	Patrón: cinturón de cuero rúnico
 15746	Patrón: leotardos quiméricos
+15749	Patrón: coraza volcánica
 15757	Patrón: pantalones de cuero maligno
 15765	Patrón: pantalones de cuero rúnico
+15768	Patrón: cinturón de cuero maligno
+15770	Patrón: sobrehombros de escamas de dragón negro
+15773	Patrón: armadura de cuero maligno
+15775	Patrón: sobrehombros volcánicos
+15776	Patrón: armadura de cuero rúnico
+15777	Patrón: sobrehombros de cuero rúnico
+15781	Patrón: leotardos de escamas de dragón negro
 15805	Rosa de Penelope
 15806	Canción de Mirah
 15824	Togas de Astoria
@@ -26730,12 +28433,24 @@ local packed = {
 15873	Copa interminable de John Andrajoso
 15880	Cabeza de Ramstein el Empachador
 16043	Esquema: rifle de torio
+16048	Esquema: rifle Hierro Negro
+16049	Esquema: bomba Hierro Negro
 16051	Esquema: proyectiles de torio
+16052	Esquema: modulador de amplificación de voz
+16053	Esquema: gafas de maestro ingeniero
 16215	Fórmula: encantar botas: aguante superior
+16216	Fórmula: encantar capa: resistencia superior
 16218	Fórmula: encantar brazales: espíritu excelente
 16220	Fórmula: encantar botas: espíritu
+16244	Fórmula: encantar guantes: fuerza superior
 16245	Fórmula: encantar botas: agilidad superior
+16247	Fórmula: encantar arma de 2M: impacto excelente
+16248	Fórmula: encantar arma: profano
+16249	Fórmula: encantar arma de 2M: intelecto sublime
+16250	Fórmula: encantar arma: golpes excelentes
 16251	Fórmula: encantar brazales: aguante excelente
+16254	Fórmula: encantar arma: robo de vida
+16255	Fórmula: encantar arma de 2M: espíritu sublime
 16309	Amuleto Pirodraco
 16663	Sangre de dragón negro Campeón
 16666	Jubón de elementos
@@ -26797,6 +28512,7 @@ local packed = {
 16734	Botas de valor
 16735	Brazales de valor
 16737	Guanteletes de valor
+16762	Núcleo de las profundidades
 16782	Globo de agua extraño
 16786	Ojo de dragauro negro
 16795	Corona arcanista
@@ -26947,6 +28663,9 @@ local packed = {
 16995	Manto Alatardecer
 17001	Círculo elemental
 17007	Guanteletes de creapiedras
+17010	Núcleo ígneo
+17011	Núcleo de lava
+17012	Cuero del Núcleo
 17039	Partecalaveras
 17042	Escupeuñas
 17043	Toga de zelote
@@ -27017,6 +28736,7 @@ local packed = {
 17744	Corazón de Noxxion
 17745	Lanzaponzoña
 17746	Grilletes de Noxxion
+17747	Raíz de latisable
 17748	Botas de viña pútrida
 17749	Bufas de fitopiel
 17750	Faja de clororrejilla
@@ -27050,10 +28770,12 @@ local packed = {
 18103	Sortija de Reflexión
 18104	Faja Ola feral
 18203	Garra derecha de Eskhandar
+18240	Tanino de ogro
 18249	Llave creciente
 18250	Llave de los grilletes de Gordok
 18252	Patrón: refuerzo para armadura del Núcleo
 18253	Poción de rejuvenecimiento sublime
+18255	Tubérculo runtún
 18257	Receta: poción de rejuvenecimiento sublime
 18258	Disfraz de ogro Gordok
 18259	Fórmula: encantar arma: poder con hechizos
@@ -27062,6 +28784,7 @@ local packed = {
 18264	Diseño: piedra de afilar elemental
 18265	Patrón: brazaletes Bengala del Núcleo
 18267	Receta: sorpresa de tubérculo runtún
+18268	Llave de puerta interior de Gordok
 18269	Grog verde de Gordok
 18284	Cerveza negra de Kreeg
 18290	Esquema: Acurascopio 247x128 de Biznicks
@@ -27099,6 +28822,7 @@ local packed = {
 18333	Tratado sobre enfoque
 18334	Tratado sobre protección
 18335	Diamante negro prístino
+18336	Guante del Poderío de Gordok
 18345	Anillo murmurante
 18346	Calzas sin hilos
 18347	Hacha bien equilibrada
@@ -27152,6 +28876,7 @@ local packed = {
 18401	Compendio de matar dragones de Nostro
 18410	Espada de esprínter
 18411	Botas de soltura
+18412	Trozo del Núcleo
 18414	Patrón: cinturón del archimago
 18415	Patrón: guantes de tela vil
 18416	Patrón: guantes inferno
@@ -27179,6 +28904,14 @@ local packed = {
 18471	Sello real de Eldre'Thalas
 18472	Sello real de Eldre'Thalas
 18473	Sello real de Eldre'Thalas
+18475	Cinturón mágico curioso
+18476	Botas manchadas de barro
+18477	Leotardos peludos
+18478	Chaleco de pellejo de hiena
+18479	Yelmo de escórpido carroñero
+18480	Yelmo de placas escarabajo
+18481	Maza Aplastacalaveras
+18482	Lanzamondadientes de ogro
 18483	Varita de mediación de maná
 18484	Hoja de Cho'Rush
 18485	Escudo de observador
@@ -27219,14 +28952,19 @@ local packed = {
 18534	Vara de los magi ogros
 18537	Magnetita de contraataque
 18538	Aterrantárboles
+18562	Mena de elementium
 18563	Ataduras del Hijo del Viento
 18564	Ataduras del Hijo del Viento
 18592	Diseño: martillo de Sulfuron
 18600	Escrito sobre Luminosidad Arcana
+18640	Roca de diversión
 18646	El Ojo de divinidad
 18653	Esquema: desfibriladores goblin XL
+18654	Esquema: roboalarma gnómico
 18655	Esquema: recombobulador sublime
 18657	Esquema: reflector de llamas hiperradiante
+18658	Esquema: reflector de las Sombras ultradeslumbrante
+18661	Esquema: amplificador de mundo
 18680	Arco de hueso antiguo
 18681	Chal de entierro
 18682	Leotardos de piel de necrófago
@@ -27269,6 +29007,10 @@ local packed = {
 18744	Guantes de pelaje de murcipeste
 18745	Leotardos de paño sacro
 18749	Alma perdida de cargador
+18754	Brazales viles endurecidos
+18755	Palo de fuego xorothiano
+18756	Protector del Guardia del Terror
+18757	Manto diabólico
 18758	Espada de espectro
 18759	Hacha maliciosa
 18760	Sortija nigromántica
@@ -27306,6 +29048,7 @@ local packed = {
 18878	Daga de hechicero
 18879	Anillo pesado de Hierro Negro
 18880	Cabeza de Atracoscuro
+18945	Residuo de hierro negro
 19002	Cabeza de Nefarian
 19003	Cabeza de Nefarian
 19017	Esencia del Señor del Fuego
@@ -27352,11 +29095,14 @@ local packed = {
 19351	Maladath, Hoja rúnica del Vuelo Negro
 19352	Espada templada cromáticamente
 19353	Cuchilla de garfa de draco
+19354	Vengador dracónico
 19355	Bastón de enfoque del ala de las Sombras
 19356	Bastón de la Sombra en llamas
 19357	Heraldo de tragedia
+19358	Gran maza dracónica
 19360	Lok'amir il Romathis
 19361	Ashjre'thul, Ballesta de paliza
+19362	Filo de la Fatalidad
 19363	Crul'shorukh, Filo del Caos
 19364	Ashkandi, Espada magna de la Hermandad
 19365	Garra del draco negro
@@ -27402,6 +29148,12 @@ local packed = {
 19431	Escarabajo trabador de Styleen
 19432	Círculo de fuerza aplicada
 19433	Leotardos de tejido de ascuas
+19434	Sortija del Dominio oscuro
+19435	Recolector de esencia
+19436	Capa de Poderío dracónico
+19437	Botas de pensamiento puro
+19438	Botas de Ventisca de Ringo
+19439	Chaleco de las Sombras entrelazado
 19507	Chal de inquisidor
 19508	Brazales de cuero marcado
 19509	Botas de malla polvorientas
@@ -27441,6 +29193,24 @@ local packed = {
 19619	Zarcillo de La Vorágine
 19620	Zarcillo de La Vorágine
 19621	Cólera de La Vorágine
+19698	Moneda Zulian
+19699	Moneda Razzashi
+19700	Moneda Hakkari
+19701	Moneda Gurubashi
+19702	Moneda Vilrama
+19703	Moneda Secacorteza
+19704	Moneda Furiarena
+19705	Moneda Machacacráneos
+19706	Moneda Sangrapellejo
+19707	Presea Hakkari roja
+19708	Presea Hakkari azul
+19709	Presea Hakkari amarilla
+19710	Presea Hakkari naranja
+19711	Presea Hakkari verde
+19712	Presea Hakkari morada
+19713	Presea Hakkari de bronce
+19714	Presea Hakkari de plata
+19715	Presea Hakkari de oro
 19716	Ataduras Hakkari primigenias
 19717	Cabestrillo Hakkari primigenio
 19718	Puntal Hakkari primigenio
@@ -27450,6 +29220,9 @@ local packed = {
 19722	Tabardo Hakkari primigenio
 19723	Casaca Hakkari primigenia
 19724	Égida Hakkari primigenia
+19727	Guadaña de sangre
+19767	Cuero de murciélago primigenio
+19768	Cuero de tigre primigenio
 19782	Presencia de poderío
 19783	Sigilo de Sincretista
 19784	Abrazo de la Muerte
@@ -27565,6 +29338,7 @@ local packed = {
 19940	Diente de Renataki
 19941	Melena de Wushoolay
 19942	Hilo de sueño de Hazza'rah
+19943	Mojo macizo
 19944	Ejecutor de pescado de Nat Pagle
 19945	Parche de escamas de lagarto
 19946	Arpón de Tigule
@@ -27579,6 +29353,7 @@ local packed = {
 19965	Atizador de Wushoolay
 19967	Entorpecedor
 19968	Castigador ígneo
+19975	Fangoapestoso Zulian
 19982	Mantón de Murciumbrío
 19984	Máscara de ébano
 19990	Cuentas de rezo benditas
@@ -27616,22 +29391,51 @@ local packed = {
 20257	Guanteletes de furia marina
 20260	Leotardos de furia marina
 20262	Botas de furia marina
+20263	Yelmo Gurubashi
 20264	Guanteletes de pacificador
 20265	Botas de pacificador
 20266	Leotardos de pacificador
 20369	Puños azurita
 20383	Cabeza del Señor de linaje Capazote
+20388	Chupachús
+20389	Trigo de caramelo
+20390	Chocolatina
+20391	Máscara de gnomo endeble
+20392	Máscara de gnoma endeble
+20397	Varita sacralizada: Pirata
+20398	Varita sacralizada: Ninja
+20399	Varita sacralizada: Gnomo paria
 20403	Poder de Nozdormu
+20409	Varita sacralizada: Fantasma
+20410	Varita sacralizada: Murciélago
+20411	Varita sacralizada: Esqueleto
+20413	Varita sacralizada: Aleatorio
+20414	Varita sacralizada: Fuego fatuo
 20503	Espíritu de agua enamorado
 20504	Hoja forjada con luz
 20505	Sello caballeresco
 20512	Orbe santificado
 20517	Sobrehombros Acero afilado
+20520	Runa oscura
 20521	Visor de furia
 20530	Togas de Servidumbre
 20534	Fragmento Abisal
 20536	Cosechador de almas
 20556	Bastón salvaje
+20561	Máscara de enano endeble
+20562	Máscara de enana endeble
+20563	Máscara de elfa de la noche endeble
+20564	Máscara de elfo de la noche endeble
+20565	Máscara de mujer endeble
+20566	Máscara de hombre endeble
+20567	Máscara de trol hembra endeble
+20568	Máscara de trol endeble
+20569	Máscara de orco hembra endeble
+20570	Máscara de orco endeble
+20571	Máscara de tauren hembra endeble
+20572	Máscara de tauren endeble
+20573	Máscara de no-muerto endeble
+20574	Máscara de no-muerta endeble
 20606	Pluma vudú ámbar
 20607	Pluma vudú azul
 20608	Pluma vudú verde
@@ -27686,14 +29490,20 @@ local packed = {
 20951	Gafas de visión de Narain
 20976	Boceto: colgante de citrino de sanación dorada
 21100	Moneda de linaje
+21108	Dracónico para torpes
+21110	Dracónico para torpes
 21126	Aguijón de la Muerte
 21128	Bastón de los Profetas qiraji
 21134	Filo oscuro de la locura
 21138	Fragmento de cetro rojo
 21142	De la mesa de Lord Victor Nefarius
+21156	Bolsa escarabajo
 21214	Escrito sobre Descarga de Escarcha XI
+21218	Cristal resonador qiraji azul
 21220	Cabeza de Osirio el Sinmarcas
 21221	Ojo de C'Thun
+21229	Insignia de Señor qiraji
+21230	Artefacto qiraji antiguo
 21232	Armamentos imperiales qiraji
 21237	Atavío imperial qiraji
 21242	Hacha de guerra qiraji bendita
@@ -27727,6 +29537,9 @@ local packed = {
 21304	Guía: Multidisparo V
 21306	Guía: Picadura de serpiente IX
 21307	Guía: Aspecto del halcón VII
+21321	Cristal resonador qiraji rojo
+21323	Cristal resonador qiraji verde
+21324	Cristal resonador qiraji amarillo
 21329	Corona de conquistador
 21330	Bufas de conquistador
 21331	Coraza de conquistador
@@ -27855,6 +29668,8 @@ local packed = {
 21505	Gargantilla del Mar de Dunas
 21506	Colgante del Mar de Dunas
 21507	Amuleto del Mar de Dunas
+21524	Sombrero de invierno rojo
+21525	Sombrero de invierno verde
 21529	Amuleto de Escudo de las Sombras
 21530	Leotardos incrustados de ónice
 21579	Tentáculo derrotado de C'Thun
@@ -27950,6 +29765,8 @@ local packed = {
 21710	Capa del Dios caído
 21712	Amuleto del Dios caído
 21715	Martillo pulido con arena
+21761	Llave del arca del Escarabajo
+21762	Llave del arca del Escarabajo superior
 21800	Lanzacoraza de silítido
 21801	Antena de tonificación
 21802	El kris perdido de Zedd
@@ -27960,10 +29777,18 @@ local packed = {
 21809	Furia del Enjambre olvidado
 21810	Botines de nómada errante
 21814	Coraza de Aniquilación
+21837	Martillo de guerra Anubisath
+21838	Atuendo de Ascensión Real
 21839	Cetro del falso profeta
+21856	Neretzek, el Sediento de Sangre
+21881	Seda de araña Tejeabismo
+21888	Guantes del Inmortal
+21889	Guantes de la Profecía redimida
+21891	Fragmento de la estrella caída
 21903	Patrón: sobrehombros de paño de alma
 21904	Patrón: jubón de paño de alma
 21907	Patrón: toga de tejido Arcano
+21910	Patrón: toga de fuego de hechizo
 21955	Boceto: cangrejo de diamante negro
 21956	Boceto: escórpido de hierro negro
 21982	Abalorios de guerra de ogro
@@ -28033,8 +29858,11 @@ local packed = {
 22150	Cuentas de Poderío de ogro
 22192	Elixir de esquivez de alga de sangre
 22193	Elixir de resistencia de alga de sangre
+22202	Trozo de obsidiana pequeño
+22203	Trozo de obsidiana grande
 22204	Guardamuñecas de Renombre
 22205	Ataduras de acero negro
+22206	Ramo de rosas rojas
 22207	Fajín del Gran cazador
 22208	Martillo de piedra de lava
 22212	Espaldares a medida gólem
@@ -28066,6 +29894,7 @@ local packed = {
 22272	Abrazo del bosque
 22274	Pelambre grisácea
 22275	Botas Musgo de Fuego
+22301	Toga de tejido de hierro
 22302	Capucha de tejido de hierro
 22303	Pantalones de tejido de hierro
 22304	Guantes de tejido de hierro
@@ -28084,10 +29913,14 @@ local packed = {
 22322	El rompe mandíbulas
 22325	Cinturón del Timador
 22326	Sortija de amalgama
+22327	Amuleto de los redimidos
+22328	Quijotes de Vigilancia
+22329	Cetro de Enfoque interminable
 22330	Embozo de Maestría Arcana
 22331	Sortija del Héroe férreo
 22332	Hoja de Nigromancia
 22333	Martillo de Poderío divino
+22334	Sortija de alivio
 22335	Bastón de mando de Lord Valthalak
 22336	Égida draconiana de la Legión
 22337	Embozo de Dominación
@@ -28130,6 +29963,11 @@ local packed = {
 22444	Vid pútrida
 22458	Báculo Sombra Lunar
 22472	Botas de ferocidad
+22525	Trozos de maligno de cripta
+22526	Trozos de huesos
+22527	Núcleo de elementos
+22528	Fragmentos de hierro negro
+22529	Hojas salvajes
 22559	Fórmula: encantar arma: mangosta
 22560	Fórmula: encantar arma: Fuego Solar
 22561	Fórmula: encantar arma: escarcha de alma
@@ -28198,6 +30036,7 @@ local packed = {
 24094	Martillo de guerra de corazón de fuego
 24096	Abalorios de oración de corazón de sangre
 24101	Libro de Mordisco feroz V
+24102	Manual de Eviscerar IX
 24139	Esencia arcana intangible
 24150	Capa salvaje Mok'Nathal
 24151	Anillo de clan Mok'Nathal
@@ -28205,6 +30044,8 @@ local packed = {
 24155	Garra de Ursol
 24160	Boceto: sortija de korio del inferno
 24173	Boceto: aro de poderío Arcano
+24224	Cajón de lingotes forjados con sangre
+24246	Hibisco sanguino
 24248	Cerebro de la Acechadora Negra
 24308	Patrón: pantalones con remiendos blancos
 24309	Patrón: pantalones de golpe de hechizo
@@ -28263,7 +30104,10 @@ local packed = {
 24465	Coselete de pellejo de arrastrado
 24466	Leotardos del fullero
 24481	Togas de augurador
+24487	Segundo trozo de la llave
+24488	Tercer trozo de la llave
 24490	La llave del maestro
+24514	Primer trozo de la llave
 25461	Libro de los Nombres Olvidados
 25462	Escrito del Ocaso
 25540	Capa oscura de la marisma
@@ -29163,6 +31007,13 @@ local packed = {
 30306	Patrón: botas de oscuridad absoluta
 30307	Patrón: botas de halcón carmesí
 30308	Patrón: botas de huracán
+30311	Cercenador de distorsión
+30312	Hoja de infinidad
+30313	Bastón de desintegración
+30314	Baluarte de cambio de fase
+30316	Devastación
+30317	Inyector cósmico
+30318	Arco largo de fibra abisal
 30321	Diseño: cinturón del guardián
 30322	Diseño: cinturón de batalla rojo
 30323	Diseño: botas del protector
@@ -29171,6 +31022,8 @@ local packed = {
 30358	Tubérculo de agilidad de Oronok
 30359	Tubérculo de fuerza de Oronok
 30361	Tubérculo de poder con hechizos de Oronok
+30436	Cristal azul irregular
+30437	Cristal rojo irregular
 30446	Zafiro solar
 30447	Escrito sobre Redención ígnea
 30448	Garfa de Al'ar
@@ -29265,6 +31118,7 @@ local packed = {
 30710	Collar de ferocidad de Guardia de sangre
 30720	Trenza espiral de serpiente
 30808	Libro de Nombres Viles
+30809	Marca de Sargeras
 30827	Lexicón demoníaco
 30828	Vial de marga de submundo
 30829	Lágrima de la Madre Tierra
@@ -29388,6 +31242,7 @@ local packed = {
 31562	Guerrera de acechador celeste
 31570	Guerrera sayobruma
 31578	Coraza de aceropizarra
+31716	Hacha del verdugo sin usar
 31721	Tridente de Kalithresh
 31722	Esencia de Murmullo
 31744	Guía de Campo para Botánicos
@@ -29576,6 +31431,7 @@ local packed = {
 33055	Sortija de agresión vil
 33058	Sortija del Vigilante
 33102	Sangre de Zul'jin
+33154	Calabacino siniestro
 33191	Apisonadoras de la selva
 33203	Togas de propósito celestial
 33206	Espaldares de furia primigenia
@@ -29583,10 +31439,13 @@ local packed = {
 33214	Hoja de garra de Akil'zon
 33215	Jubón de batalla élfico manchado de sangre
 33216	Coselete de propósito oculto
+33226	Dulce de Halloween
+33277	Escrito de Thomas Thomson
 33281	Broche de misericordia de la Naturaleza
 33283	Castigador Amani
 33285	Furia de los úrsidos
 33286	Máscara de artesano del mojo
+33292	Yelmo sacralizado
 33293	Sello de magias antiguas
 33297	Gargantilla del salvaje
 33298	Hoja de golpe de merodeador
@@ -29600,6 +31459,7 @@ local packed = {
 33327	Máscara de introspección
 33328	Coselete antiflechas
 33329	Loriga de piel de trol diente oscuro
+33330	Cabeza de Ingvar
 33332	Disco de mojo esmaltado
 33354	Hoja maleficio maldita de Wub
 33356	Yelmo de regeneración natural
@@ -29617,6 +31477,7 @@ local packed = {
 33467	Hoja de visiones retorcidas
 33468	Bendición oscura
 33469	Camisote del Campeón del imperio
+33470	Tela de tejido de Escarcha
 33471	Sandalias para dos dedos
 33473	Coselete del Señor de la Guerra
 33474	Arco largo Amani antiguo
@@ -29639,6 +31500,7 @@ local packed = {
 33499	Sello del último defensor
 33500	Sello de vida eterna
 33533	Falda de avalancha
+33568	Cuero boreal
 33590	Capa de malignos
 33591	Mantón de taumaturgo umbrío
 33592	Sudario de antiguos rituales
@@ -29663,8 +31525,14 @@ local packed = {
 33860	Proyector de Pathaleon
 33861	El pergamino de Cieloriss
 33971	Leotardos imbuidos con elunita
+33977	Carnero de la Fiesta de la cerveza presto
+34000	Máscara de elfa de sangre endeble
+34001	Máscara de draenei hembra endeble
+34002	Máscara de elfo de sangre endeble
+34003	Máscara de draenei macho endeble
 34029	Máscara de vudú diminuta
 34067	Saco de tela de maleficio andrajoso
+34068	Calabaza iluminada pesada
 34140	Pichel Hierro Negro
 34157	Cabeza de Kael'thas
 34160	El sello del príncipe Kael'thas
@@ -29841,6 +31709,7 @@ local packed = {
 35218	Patrón: caparazón de sol y sombra
 35219	Patrón: coselete de escamas caladas de sol
 35273	Estudio de Fundición Avanzado
+35275	Orbe de los sin'dorei
 35279	Tabardo de cielos estivales
 35280	Tabardo de llamas estivales
 35282	Sortija de dominación de los sin'dorei
@@ -29849,7 +31718,11 @@ local packed = {
 35290	Colgante de conquista de los sin'dorei
 35291	Colgante de salvación de los sin'dorei
 35292	Colgante de triunfo de los sin'dorei
+35294	Receta: elixir de potenciación
+35295	Receta: poción de celeridad
+35296	Diseño: cadena de adamantita
 35297	Fórmula: encantar botas: velocidad de jabalí
+35298	Fórmula: encantar botas: vitalidad
 35299	Fórmula: encantar botas: presteza felina
 35300	Patrón: guantes de golpe de viento
 35301	Patrón: guantes de draco abisal
@@ -29951,6 +31824,7 @@ local packed = {
 35678	Quijotes de afilador
 35679	Capucha estática
 35680	Amuleto de voluntades
+35720	Etiqueta privada del Señor de la Escarcha
 35723	Fragmentos de Ahune
 35756	Fórmula: encantar capa: tejido de acero
 35807	Gran bastón de zarza
@@ -29963,6 +31837,12 @@ local packed = {
 35815	Arnés tejido con huesos
 35817	Caparazón interior nerubiano
 36739	Corazón de los ancestros
+36918	Rubí escarlata
+36921	Brillo del otoño
+36924	Zafiro celestial
+36927	Ópalo Crepuscular
+36930	Topacio monarca
+36933	Esmeralda del bosque
 36943	Cuentas intemporales de Eternos
 36944	Hoja de vida de Belgaristrasz
 36945	Puños de ensueño de Verdisa
@@ -29999,6 +31879,8 @@ local packed = {
 36994	Activador de proyectil
 36995	Puños de Loken
 36996	Caperuza del asesino furtivo
+37011	Escoba mágica
+37012	Riendas de Jinete decapitado
 37037	Athame ritualista
 37038	Encendedor de blandón
 37040	Grilletes ensangrentados de Svala
@@ -30140,11 +32022,17 @@ local packed = {
 37456	Leotardos de anillas cauterizadores
 37562	Furia del draco carmesí
 37564	Capa de escamas de llama
+37582	Bola de canela de piroexplosión
+37583	C.H.U.C.H.E.G.
+37584	Caramelo de menta refrescante
+37585	Caramelo masticable vil
 37591	Anillo de escudo nerubiano
 37592	Yelmo de peste de linaje
 37593	Hombreras de precipitación
 37594	Celada vieja
 37595	Collar de Taldaram
+37604	Mondadientes
+37606	Bolsita
 37612	Coraza muelehuesos
 37613	Ataduras de esfera de llamas
 37614	Guanteletes de geist desvalijador
@@ -30211,6 +32099,11 @@ local packed = {
 37694	Sortija de astucia
 37695	Musleras de poder de la naturaleza
 37696	Brazales infectados por la peste
+37700	Aire cristalizado
+37701	Tierra cristalizada
+37702	Fuego cristalizado
+37704	Vida cristalizada
+37705	Agua cristalizada
 37712	Botas de defensa del bancal
 37714	Cordón de jinete de murciélagos
 37715	Capucha de trol temible
@@ -30256,6 +32149,7 @@ local packed = {
 37820	Anillo de Revitalización de huargen
 37825	Manoplas teñidas de forma tradicional
 37826	Faja de acero del General
+37828	Gran kodo de la Fiesta de la cerveza
 37835	Campana de Je'Tze
 37840	Embozo de la reverberación
 37841	Guardapiés de escoria
@@ -30275,6 +32169,7 @@ local packed = {
 37855	Faja de malla de tierra escucha
 37861	Collar de esferas Arcanas
 37862	Guanteletes de aparecido de agua
+37863	Control remoto de Cerveza Temible
 37867	Borceguíes de teletransporte
 37868	Faja de lo etéreo
 37869	Sello de glóbulo
@@ -30297,6 +32192,7 @@ local packed = {
 38276	Sombrero con ala de haliscan
 38280	Cerveza temible de Cerveza Temible
 38281	Cerveza temible de Cerveza Temible
+38558	Quitina nerubiana
 38611	Rizo de reposo
 38613	Cadena de orbes ígneas
 38614	Abrazo de pena
@@ -30324,6 +32220,7 @@ local packed = {
 39141	Sortija de Desvío
 39142	Maza de servidumbre
 39146	Collar de disolución
+39152	Manual: venda de tejido de Escarcha gruesa
 39188	Coselete caballeresco
 39189	Botas de Persistencia
 39190	Fajín agónico
@@ -31201,6 +33098,7 @@ local packed = {
 42080	Capa de liberación de Gladiador incansable
 42081	Capa de triunfo de Gladiador incansable
 42082	Capa de victoria de Gladiador incansable
+42107	Fragmento de armadura elemental
 42114	Sortija de ascendencia de Gladiador mortal
 42115	Sortija de victoria de Gladiador mortal
 42116	Sortija de dominancia de Gladiador furioso
@@ -31216,6 +33114,7 @@ local packed = {
 42766	Botines con pinchos de mutación
 42767	Escarpes vigorizadores
 42768	Botas del protector erguido
+42780	Reliquia de Ulduar
 42792	Vestimentas de Dun Niffelem
 42793	Guardapelo de cresta de nieve
 42805	Espaldares de Njormeld
@@ -31255,8 +33154,11 @@ local packed = {
 42890	Pantalones de protoescama
 42891	Chanclos de nieve de Brunnhildar
 42893	Sobrehombros de poder terráneo
+43013	Carne fría
 43085	Blasón real de Lordaeron
 43102	Orbe congelado
+43151	Lengua de Loken
+43158	Fragmento del coloso Drakkari
 43164	Fajín de mojo sigiloso
 43165	Cinturón vudú extraño
 43167	Cinturón del imperio caído de forestal
@@ -31325,11 +33227,13 @@ local packed = {
 43408	Solitario de rayos reflectantes
 43409	Pico corroído de saliva
 43410	Coselete de Moragg
+43411	Caparazón de Anub'arak roto
 43500	Quijotes acolchados
 43573	Lágrimas de angustia amarga
 43876	Una guía para rebuscar tela del norte
 43951	Riendas del draco bronce
 43952	Riendas del draco azur
+43953	Riendas del draco azul
 43954	Riendas del draco Crepuscular
 43959	Riendas del gran mamut de guerra negro
 43986	Riendas del draco negro
@@ -31417,6 +33321,8 @@ local packed = {
 44577	Llave heroica del Iris de enfoque
 44581	Llave heroica del Iris de enfoque
 44582	Llave del Iris de enfoque
+44650	Corazón de magia
+44651	Corazón de magia
 44657	Torque del Vuelo Rojo
 44658	Cadena de la antigua vermis
 44659	Colgante del juradragones
@@ -31425,6 +33331,7 @@ local packed = {
 44662	Guardapelo de la Protectora
 44664	Favor de la reina de dragones
 44665	Abalorios de campeón de guerra nexos
+44731	Ramo de rosas de ébano
 44956	Guía goblin sobre el elementium
 44990	Sello de Campeón
 45038	Fragmento de Val'anyr
@@ -31658,6 +33565,7 @@ local packed = {
 45452	Grebas de placas de escarcha
 45453	Abrazo helado del invierno
 45454	Brazales de anillas vinculados a la escarcha
+45455	Cinturón del árbol de cristal
 45456	Anillo del ágil
 45457	Bastón de Invierno interminable
 45458	Filo de tempestad
@@ -31747,6 +33655,36 @@ local packed = {
 45618	Capa de rayo tenue de sol
 45619	Atadura de vigía de estrellas
 45620	Filo de fragmento estelar
+45632	Coraza del conquistador díscolo
+45633	Coraza del protector díscolo
+45634	Coraza del vencedor díscolo
+45635	Coselete del conquistador díscolo
+45636	Coselete del protector díscolo
+45637	Coselete del vencedor díscolo
+45638	Corona del conquistador díscolo
+45639	Corona del protector díscolo
+45640	Corona del vencedor díscolo
+45641	Guanteletes del conquistador díscolo
+45642	Guanteletes del protector díscolo
+45643	Guanteletes del vencedor díscolo
+45644	Guantes del conquistador díscolo
+45645	Guantes del protector díscolo
+45646	Guantes del vencedor díscolo
+45647	Yelmo del conquistador díscolo
+45648	Yelmo del protector díscolo
+45649	Yelmo del vencedor díscolo
+45650	Leotardos del conquistador díscolo
+45651	Leotardos del protector díscolo
+45652	Leotardos del vencedor díscolo
+45653	Quijotes del conquistador díscolo
+45654	Quijotes del protector díscolo
+45655	Quijotes del vencedor díscolo
+45656	Manto del conquistador díscolo
+45657	Manto del protector díscolo
+45658	Manto del vencedor díscolo
+45659	Bufas del conquistador díscolo
+45660	Bufas del protector díscolo
+45661	Bufas del vencedor díscolo
 45663	Bandas de algarabía
 45665	Guantes de faro
 45675	Anillo de mejora de poder
@@ -31776,8 +33714,16 @@ local packed = {
 45711	Manto de Hierraya desechado
 45712	Peto de furia titánica
 45713	Toque de nutrición
+45784	Sigilo de Thorim
+45786	Sigilo de Hodir
+45787	Sigilo de Mimiron
+45788	Sigilo de Freya
 45796	Llave de El Planetario Celestial
 45798	Llave de El Planetario Celestial heroico
+45814	Sigilo de Freya
+45815	Sigilo de Hodir
+45816	Sigilo de Mimiron
+45817	Sigilo de Thorim
 45832	Manto del valedor
 45857	Disco de datos de El Archivum
 45864	Casquete de los Guardianes
@@ -31803,6 +33749,7 @@ local packed = {
 45894	Leotardos de descarga inestable
 45895	Cinturón del foso de sangre
 45897	Martillo reforjado de los antiguos reyes
+45912	Libro sobre maestría en glifos
 45927	Manijas de resonancia
 45928	Guanteletes del Dios del Trueno
 45929	Recuerdo de Sif
@@ -32331,6 +34278,7 @@ local packed = {
 47552	Resplandor de Jaina
 47553	Devoción de Bolvar
 47554	Convicción de Lady Liadrin
+47556	Orbe de cruzado
 47557	Atavío del Gran conquistador
 47558	Atavío del Gran protector
 47559	Atavío del Gran vencedor
@@ -32788,6 +34736,7 @@ local packed = {
 48655	Musleras de conquista de Liadrin
 48658	Manoplas de triunfo de Liadrin
 48660	Musleras de triunfo de Liadrin
+48663	Pichel del terror
 48666	Mantón de los Atracasol
 48667	Chal del cruzado devoto
 48668	Capa de hojas dentadas
@@ -32820,6 +34769,12 @@ local packed = {
 49080	Recuerdo de camorrista
 49116	Talismán Fardobirra amarga
 49118	Talismán Brillobirra en ebullición
+49120	Faca de cerveza temible sangrienta
+49121	Anillo de regocijo macabro
+49123	Sello de El Jinete
+49124	Sortija de bruja mala
+49126	Yelmo espantoso de El Jinete
+49128	Hoja aciaga de El Jinete
 49205	Pergamino pequeño
 49231	Botas del alma apenada
 49232	Sandalias del alma apenada
@@ -32909,6 +34864,8 @@ local packed = {
 49643	Cabeza de Onyxia
 49644	Cabeza de Onyxia
 49682	Daga de rodela del Caballero Negro
+49715	Rosa eternamente preciosa
+49723	El martillo del maestro de forja
 49783	Viejo sol de la suerte
 49784	Quijotes principales del secretario
 49785	Hombreras desconcertantes
@@ -32978,6 +34935,7 @@ local packed = {
 49888	Filo de las Sombras
 49908	Saronita primordial
 49919	Creadora de criptas
+49927	Prueba de amor
 49949	Sortija del coloso de hueso
 49950	Botas de pelaje congeladas
 49951	Loriga de gendarme
@@ -33125,6 +35083,7 @@ local packed = {
 50235	Pulgar putrefacto de Agh
 50240	Guantes del Aquelarre oscuro
 50242	Leotardos del Aquelarre oscuro
+50250	Gran cohete de amor
 50259	Cristal de hielo perenne
 50260	Copo de nieve efímero
 50262	Lanzasaetas de glaciar vil
@@ -33234,12 +35193,14 @@ local packed = {
 50428	Cetro real de Terenas II
 50429	Archus, gran bastón de Antonidas
 50444	Rifle de balas de plata de Rowan
+50446	Desperdicio tóxico
 50447	Sortija de hueso de presagista
 50449	Hombreras de cadáver tieso
 50450	Leotardos de talismanes dudosos
 50451	Cinturón del noble solitario
 50452	Collar de la suerte de Wodin
 50453	Anillo de tendones podridos
+50471	El Rompecorazones
 50472	Exterminadora de pesadillas
 50603	Creadora de criptas
 50604	Sortija del coloso de hueso
@@ -33370,6 +35331,7 @@ local packed = {
 50736	Caída del Cielo, el kris de las mil mentiras
 50737	Llamada del caos, hoja de los Reyes de Lordaeron
 50738	Mithrios, legado de Barbabronce
+50741	Máscara de fumigador vil
 50759	Machacador de celador de huesos
 50760	Cetro rompehuesos
 50761	Mandoble de déspota de la Ciudadela
@@ -33476,6 +35438,8 @@ local packed = {
 51023	Zapatillas suaves de Taldaram
 51024	Sello de tres colmillos
 51025	Musleras de doncella de batalla
+51026	Esencia cristalina de Sindragosa
+51027	Esencia cristalina de Sindragosa
 51126	Quijotes de Señor de la Plaga santificados
 51128	Guanteletes de Señor de la Plaga santificados
 51131	Musleras de Señor de la Plaga santificadas
@@ -33805,6 +35769,7 @@ local packed = {
 52570	Sortija Cinérea de poderío superior
 52571	Sortija Cinérea de poderío sin igual
 52572	Sortija Cinérea de poderío infinito
+52676	Alijo del Guardián-Ley
 53103	Obsequio de Baltharus
 53110	Ofrenda de Zarithrian
 53111	Botines de sucesor
@@ -33829,6 +35794,11 @@ local packed = {
 53488	Cinturón de forma partida
 53489	Capa de ocaso ardiente
 53490	Anillo de regeneración por fase
+53641	Trozo de hielo
+54516	Calabaza llena de botín
+54535	Arqueta con forma de barril
+54536	Cartera de bienes fríos
+54537	Caja con forma de corazón
 54556	Capa de abducción
 54557	Obsequio de Baltharus
 54558	Botas de ser dividido
@@ -33866,16 +35836,26 @@ local packed = {
 54803	Esbozo de batalla del Señor de la Escarcha
 54804	Embozo del frío invierno
 54805	Capa de los gélidos vientos
+54806	Guadaña de Escarcha de Lord Ahune
 ]===],
     esMX = [===[
+414	Pincho de Dalaran
+422	Queso enano
 720	Guantes de camorrista
+730	Ojo de múrloc
 754	Espada corta de Venganza
+765	Hojaplata
 774	Malaquita
+785	Marregal
 791	Bastón nudoso de fresno
+804	Costal azul grande
 809	Cuchilla de sangre
 810	Martillo del Viento del Norte
 812	Bastón Madera brillante resplandeciente
 818	Ojo de tigre
+856	Bolsa de cuero azul
+857	Costal rojo grande
+858	Poción de sanación inferior
 862	Anillo rúnico
 867	Guantes de Poderío Sagrado
 868	Custodiador candente
@@ -33883,14 +35863,22 @@ local packed = {
 872	Cercenarrocas
 888	Guantes de batalla naga
 918	Talega de pellejo descarriado
+929	Poción de sanación
 940	Togas de Perspicacia
 943	Bastón de celador
 944	Bastón de mago elemental
+955	Pergamino de intelecto
+1015	Costillar de lobo magro
 1155	Vara del Insomne
 1156	Anillo con una piedra magnífica
 1168	Escudo Llamacráneos
 1169	Escudo de cráneo negro
+1177	Aceite de Olaf
+1179	Leche fría como el hielo
+1180	Pergamino de aguante
+1181	Pergamino de espíritu
 1203	Égida de Ventormenta
+1205	Zumo de melón
 1206	Ágata musgosa
 1210	Gema de las Sombras
 1263	Rebanasesos
@@ -33902,6 +35890,9 @@ local packed = {
 1443	Amuleto de Cainwyn enjoyado
 1447	Anillo de salvadores
 1454	Hacha del Déspota
+1468	Aleta de múrloc
+1470	Bolsa de piel de múrloc
+1478	Pergamino de protección II
 1481	Zarpadura
 1482	Colmillo Oscuro
 1483	Machacacaras
@@ -33911,7 +35902,12 @@ local packed = {
 1489	Armadura de embozo luminiscente
 1490	Dije guardián
 1491	Anillo de Precisión
+1645	Zumo de baya lunar
+1685	Bolsa de pellejo de trol
 1705	Piedra lunar inferior
+1708	Néctar dulce
+1711	Pergamino de aguante II
+1712	Pergamino de espíritu II
 1713	Ankh de vida
 1714	Collar de Calisea
 1715	Armadura de brigandina pulida
@@ -33958,18 +35954,33 @@ local packed = {
 2271	Bastón del vidente bendito
 2278	Cubrehombros de rastreador de bosque
 2280	Cachava de Kam
+2287	Anca de carne
+2289	Pergamino de fuerza II
+2290	Pergamino de intelecto II
 2291	Kang el Decapitador
 2292	Togas de necrología
 2299	Hacha de guerra ardiente
+2304	Refuerzo para armadura ligero
+2313	Refuerzo para armadura medio
 2407	Patrón: chaleco de cuero blanco
 2408	Patrón: guantes de cuero refinado
 2409	Patrón: guerrera de cuero oscuro
+2447	Flor de paz
+2449	Raíz de tierra
+2450	Brezospina
+2452	Cardopresto
+2453	Hierba cardenal
+2455	Poción de maná menor
+2459	Poción de presteza
 2549	Bastón de la Sombra
 2555	Receta: poción de presteza
 2564	Garras de espíritu élficas
+2589	Paño de lino
+2592	Paño de lana
 2601	Patrón: toga de lana gris
 2662	Carcaj de Ribbly
 2663	Bandolera de Ribbly
+2677	Costillas de jabalí
 2721	Embozo Sagrado
 2800	Togas de terciopelo negro
 2801	Hoja de Hanna
@@ -33989,15 +36000,21 @@ local packed = {
 2926	Cabeza de Bazil Thredd
 2941	Corvo de prisión
 2942	Nudillos de hierro
+3013	Pergamino de protección
 3020	Almete duradero
 3075	Ojo de Llama
 3078	Troceacorazones naga
+3172	Intestinos de jabalí
 3191	Hacha de guerra arqueada
 3194	Malicia negra
 3203	Maza triangular densa
 3228	Esposas forzadas
 3230	Brazales de lobo negro
+3311	Tobilleras de cuero ceremonial
 3324	Manto fantasmal
+3385	Poción de maná inferior
+3393	Receta: poción de resistencia a la magia menor
+3394	Receta: poción de curación
 3395	Receta: poción de invulnerabilidad limitada
 3396	Receta: elixir de agilidad inferior
 3400	Tizona Lucine
@@ -34006,6 +36023,7 @@ local packed = {
 3415	Bastón del Fraile
 3416	Cota de malla de mártir
 3417	Mandoble de ónice
+3456	Silbato para perros
 3475	Capa de llamas
 3562	Cinturón de Vindicación
 3608	Diseño: martillo de hierro poderoso
@@ -34014,22 +36032,34 @@ local packed = {
 3630	Cabeza de Targorr
 3637	Cabeza de VanCleef
 3640	Cabeza de Furiahonda
+3712	Carne de tortuga
 3748	Manto felino
+3770	Pata de cordero
+3771	Pata de marrano salvaje
+3830	Receta: elixir de entereza
+3857	Carbón
 3864	Citrino
 3869	Diseño: hacha curva de las Sombras
 3871	Diseño: sobrehombros de escamas doradas
 3872	Diseño: leotardos de escamas doradas
 3874	Diseño: botas de acero pulido
 3875	Diseño: botas de escamas doradas
+3914	Mochila de oficial
+3927	Queso cheddar curado bueno
 3928	Poción de sanación excelente
 4090	Jarra O' Daño
 4091	Creaviudas
 4197	Protectores de Berilo
+4265	Refuerzo para armadura pesado
 4292	Patrón: bolsa de lana verde
 4293	Patrón: jubón de cuero de montañero
 4296	Patrón: sobrehombros de cuero oscuro
 4297	Patrón: guantes barbáricos
 4300	Patrón: brazales de cuero de guardián
+4301	Patrón: cinturón barbárico
+4306	Paño de seda
+4337	Seda de araña espesa
+4338	Paño de tejido mágico
 4345	Patrón: botas de lana roja
 4346	Patrón: capa de lana gruesa
 4347	Patrón: sobrehombros de lana reforzada
@@ -34037,6 +36067,11 @@ local packed = {
 4349	Patrón: pantalones Fénix
 4350	Patrón: zapatillas de seda de araña
 4352	Patrón: botas del encantador
+4359	Puñado de tornillos de cobre
+4363	Modulador de cobre
+4364	Pólvora burda
+4377	Pólvora potente
+4382	Marco de bronce
 4409	Esquema: carga de seforio pequeña
 4410	Esquema: gafas de las Sombras
 4411	Esquema: deflector de llamas
@@ -34046,14 +36081,33 @@ local packed = {
 4415	Esquema: monóculo de artesano
 4416	Esquema: mina terrestre goblin
 4417	Esquema: carga de seforio grande
+4419	Pergamino de intelecto III
+4421	Pergamino de protección III
+4422	Pergamino de aguante III
+4424	Pergamino de espíritu III
+4425	Pergamino de agilidad III
+4426	Pergamino de fuerza III
 4438	Brazales de pugilista
 4500	Mochila de viajero
 4534	Brazales con cierre de acero
+4537	Banana Tel'Abim
+4538	Sandía Viñarrota
+4539	Manzana de Corteza de oro
+4541	Pan recién horneado
+4542	Pan de maíz húmedo
+4595	Vino de vid de jungla
+4599	Filete de jamón curado
+4601	Pan de plátano tierno
+4603	Serviola moteada cruda
+4605	Champiñón con motas rojas
+4606	Colmenilla esponjosa
+4607	Moho de cueva delicado
 4633	Arcón de bronce pesado
 4637	Arcón de acero
 4638	Arcón de acero reforzado
 4643	Manteo de acero rictus
 4696	Pichel de la lápida de Tidesippe
+4791	Agua encantada
 4987	Espada de capitán enano
 5187	Martillo de Rhahk'Zor
 5191	Púa cruel
@@ -34072,25 +36126,46 @@ local packed = {
 5254	Bufas bastas
 5266	Ojo de Adaegus
 5267	Kris Escarlata
+5339	Reptilia
 5342	Ponche de raptor
 5343	Capa de posadero
+5359	Manuscrito de Lorgalis
 5404	Sobrehombros de serpiente
 5442	Cabeza de Arugal
 5443	Rodela con placas de oro
 5444	Manteo de minero
+5470	Cola de truenagarto
 5498	Perla lustrosa pequeña
 5500	Perla iridiscente
+5523	Percebe pequeño
+5524	Almeja gruesa
+5535	Compendio de los Caídos
+5536	Mitología de los titanes
 5543	Diseño: martillo iridiscente
+5573	Bolsa de cuero verde
+5574	Bolsa de cuero blanco
+5575	Costal verde grande
+5576	Costal marrón grande
 5616	Desgarrantrañas
+5635	Garra afilada
+5637	Colmillo grande
+5740	Cohete de fuegos artificiales rojos
 5756	Hoja tajante
 5758	Arcón de mitril
 5759	Arcón de torio
 5774	Patrón: talega de seda verde
+5784	Escama de múrloc babosa
+5786	Patrón: cinturón de escamas de múrloc
+5787	Patrón: coraza de escamas de múrloc
 5792	Medallón de Filonavaja
 5793	Corazón de Filonavaja
 5805	Corazón de fanatismo
 5819	Almófar Llamarada sol
+5824	Tablilla de Voluntad
 5825	Colgante de Treshala
+5833	Mena de indurio
+5861	Comienzos de la amenaza de los no-muertos
+5876	Tubérculo hojazul
 5881	Cabeza de Kelris
 5952	Bulbo raquídeo corrupto
 5970	Guantes de serpiente
@@ -34101,10 +36176,15 @@ local packed = {
 6094	Hacha penetrante
 6149	Poción de maná superior
 6181	Fetiche de Hakkar
+6211	Receta: elixir de fuerza de ogro
 6212	Cabeza de Jammal'an
 6220	Fragmento de meteorito
 6226	Mandil sangriento
 6271	Patrón: jubón de lino rojo
+6283	El libro de Ur
+6289	Pargo de lodo boquilargo crudo
+6299	Pescado con mala pinta
+6308	Siluro mostacherizo crudo
 6314	Manteo de maestro de lobos
 6318	Bastón de Ley de Odo
 6319	Faja del Cegato
@@ -34114,10 +36194,12 @@ local packed = {
 6324	Togas de Arugal
 6335	Botas grisáceas
 6340	Pellejo de Fenrus
+6341	Lámpara de establo siniestra
 6342	Fórmula: encantar pechera: maná menor
 6344	Fórmula: encantar brazales: espíritu menor
 6347	Fórmula: encantar brazales: fuerza menor
 6348	Fórmula: encantar arma: Destripadora de bestias menor
+6361	Atún blanco arco iris crudo
 6375	Fórmula: encantar brazales: espíritu inferior
 6390	Patrón: camisa azul con estilo
 6391	Patrón: camisa verde con estilo
@@ -34130,12 +36212,15 @@ local packed = {
 6448	Punta de cola
 6449	Capa de escamas de lagarto resplandeciente
 6454	Manual: contraveneno fuerte
+6458	Pescado cubierto de aceite
 6459	Botines indómitos
 6460	Garra de Cobrahn
 6461	Hombreras taraceadas con babosas
 6463	Anillo de fantasma profundo
 6465	Toga del Mocasín
 6469	Golpe venenoso
+6470	Escama descarriada
+6471	Escama descarriada perfecta
 6472	Víbora hiriente
 6473	Armadura del Colmillo
 6476	Patrón: cinturón de escamas descarriadas
@@ -34143,6 +36228,7 @@ local packed = {
 6481	Guanteletes de Damire
 6504	Espada de ala
 6505	Bastón creciente
+6530	Reptadores nocturnos
 6622	Espada de fanatismo
 6627	Coraza de escama mutante
 6629	Manteo esporidio
@@ -34152,6 +36238,7 @@ local packed = {
 6633	Cercenadora de carnicero
 6641	Hoja inquietante
 6642	Armadura fantasma
+6679	Perforador de armaduras
 6681	Pincho de espinas
 6682	Togas del portavoz de la muerte
 6685	Manto del portavoz de la muerte
@@ -34184,6 +36271,8 @@ local packed = {
 6830	Masticahuesos
 6831	Amenaza negra
 6841	Vial de flogisto
+6893	Llave de taller
+6895	Martillo de herrería de Jordan
 6898	Orbe de Soran'ruk
 6901	Manteo de trillador resplandeciente
 6902	Braciles de Serra'kis
@@ -34203,21 +36292,35 @@ local packed = {
 7002	Rodela ártica
 7003	Broches de alfazaques
 7004	Manteo de prelación
+7068	Fuego elemental
+7070	Agua elemental
+7072	Escama naga
+7075	Núcleo de tierra
+7076	Esencia de tierra
+7077	Corazón de fuego
+7078	Esencia de Fuego
+7079	Globo de agua
+7080	Esencia de agua
 7085	Patrón: sobrehombros azur
 7086	Patrón: cinturón de seda terránea
 7090	Patrón: armadura de seda verde
 7091	Patrón: guantes de fe verdadera
 7120	Bastión de Ruga
 7230	Martillo poderoso de acometida
+7274	Rituales de Poder
 7360	Patrón: guantes de cuero oscuro
 7363	Patrón: guantes de ratero
 7364	Patrón: guantes terráneos gruesos
 7365	Dentrituradora goblin
 7449	Patrón: leotardos de cuero oscurecido
 7450	Patrón: armadura de cría verde
+7452	Patrón: botas oscurecidas
 7606	Guanteletes polares
 7607	Varita de dientes de sable
+7666	Collar destrozado
+7669	Rubí del collar destrozado
 7670	Zafiro del collar destrozado
+7671	Topacio del collar destrozado
 7672	Fuente de alimentación del collar destrozado
 7682	Atizador de tortura
 7683	Nudillos de latón sangrientos
@@ -34251,7 +36354,9 @@ local packed = {
 7731	Dije de fragmento fantasmal
 7734	Bolsa de seis demonios
 7736	Garrote de lucha
+7740	Medallón de Gni'kiv
 7741	El bastón de Tsol
+7742	Esquema: aparato de invisibilidad gnómico
 7746	Mención de honor de la Liga de Expedicionarios
 7747	Protector vil
 7749	Orbe omega
@@ -34268,6 +36373,9 @@ local packed = {
 7761	Espetadora Garra de acero
 7909	Aguamarina
 7910	Rubí estrella
+7912	Piedra sólida
+7972	Icor de no-muerto
+7973	Almeja de boca grande
 7975	Diseño: pantalones de mitril pesado
 7976	Diseño: punta de escudo de mitril
 7989	Diseño: espuelas de mitril
@@ -34277,12 +36385,18 @@ local packed = {
 7993	Diseño: estoque de mitril deslumbrante
 8028	Diseño: martillo rúnico de mitril
 8029	Diseño: hoja de mitril maligna
+8047	Seta magenta
 8053	Fuente de poder obsidiano
 8071	Palo de fritura
+8150	Sal de roca
+8151	Frasco de mojo
+8152	Frasco de gran mojo
 8170	Cuero basto
 8171	Pellejo basto
+8173	Refuerzo para armadura grueso
 8225	Perforadora corrupta
 8384	Patrón: sombrero de cuero cómodo
+8385	Patrón: guantes de escamas de tortuga
 8386	Patrón: toga de gran vudú
 8387	Patrón: máscara de gran vudú
 8389	Patrón: pantalones de gran vudú
@@ -34291,14 +36405,23 @@ local packed = {
 8548	Vara divinomática
 8623	Localizador de emergencia OOX-17/TN
 8707	Escama electrificada de Gahz'rilla
+8766	Rocío de gloria matinal
+8932	Queso curado de Alterac
+8948	Boletus edulis seco
+8950	Tarta de cerezas casera
+8952	Codorniz asada
+9153	Planos de la plataforma
 9224	Elixir de matanza de demonios
 9234	Tiara de las profundidades
 9243	Corazón marchito
+9278	Esencia artificial
 9293	Receta: poción de resistencia a la magia
 9295	Receta: poción de invisibilidad
 9298	Receta: elixir de gigantes
 9299	Combinación de la caja fuerte de Termochufe
+9308	Objeto con mugre incrustada
 9309	Entrañas robomecánicas
+9326	Anillo con mugre incrustada
 9327	Tarjeta de acceso de nivel de seguridad DELTA
 9359	La tercera pierna de Wirt
 9363	Caja envuelta del Destellamatic
@@ -34349,6 +36472,7 @@ local packed = {
 9448	Trapo grasiento de tanque araña
 9449	Moledora manual de muchedumbre
 9450	Botas de gnomobot
+9451	Agua burbujeante
 9452	Hidrocaña
 9453	Desfacedor tóxico
 9454	Botos ácidos
@@ -34378,6 +36502,7 @@ local packed = {
 9486	Hacha de batalla de carga superior
 9487	Superpistola de alta tecnología
 9488	Martillo de poder oscilador
+9489	Hielera giromática
 9490	Megacortadora Gizmotrón
 9491	Guantes de piloto célebre
 9492	Reactivador de gigaflujo electromagnético
@@ -34412,9 +36537,19 @@ local packed = {
 9739	Gema de Anacondra
 9740	Gema de Pythas
 9741	Gema de Serpentis
+10285	Seda de las Sombras
+10286	Corazón de fiera
+10298	Sortija de Gnomeregan
+10299	Amuleto de Gnomeregan
 10300	Patrón: jubón de tejido mágico rojo
 10301	Patrón: máscara de bandido blanca
 10302	Patrón: pantalones de tejido mágico rojos
+10305	Pergamino de protección IV
+10306	Pergamino de espíritu IV
+10307	Pergamino de aguante IV
+10308	Pergamino de intelecto IV
+10309	Pergamino de agilidad IV
+10310	Pergamino de fuerza IV
 10312	Patrón: guantes de tejido mágico rojos
 10315	Patrón: sobrehombros de tejido mágico rojos
 10316	Patrón: falda de colores
@@ -34430,6 +36565,7 @@ local packed = {
 10401	Guantes ennegrecidos Defias
 10402	Botas ennegrecidas Defias
 10403	Cinturón ennegrecido Defias
+10407	Hombreras de asaltante
 10410	Leotardos del Colmillo
 10411	Escarpines del Colmillo
 10412	Cinturón del Colmillo
@@ -34534,6 +36670,7 @@ local packed = {
 10999	Ferrovil
 11000	Llave de Forjatiniebla
 11039	Fórmula: encantar capa: agilidad menor
+11078	Llave del arca de reliquias
 11081	Fórmula: encantar escudo: protección inferior
 11086	Jang'thraze la Protectora
 11098	Fórmula: encantar capa: Resistencia a las Sombras inferior
@@ -34543,8 +36680,10 @@ local packed = {
 11124	Yelmo de Exilio
 11126	Tablilla de Kurniya
 11129	Esencia de los elementos
+11140	Llave de celda de prisión
 11164	Fórmula: encantar arma: Destripadora de bestias inferior
 11165	Fórmula: encantar arma: mataelementales inferior
+11168	Fórmula: encantar escudo: bloqueo inferior
 11202	Fórmula: encantar escudo: aguante
 11204	Fórmula: encantar brazales: espíritu superior
 11207	Fórmula: encantar arma: arma ígnea
@@ -34554,16 +36693,24 @@ local packed = {
 11262	Orbe de Lorica
 11268	Cabeza de Argelmach
 11302	Fuerza de Uther
+11309	El corazón de la montaña
 11310	Manto de vidente de llamas
 11311	Manteo de escamas de ascuas
 11312	Receta de Cebatruenos perdida
 11313	Cabeza de Ribbly
 11325	Jarra de cerveza Hierro Negro
+11370	Mena de hierro negro
+11382	Sangre de la montaña
+11404	Ojo de murciélago maligno
+11446	Una nota arrugada
 11464	Información perdida del mariscal Windsor
 11465	Información perdida del mariscal Windsor
 11468	Riñonera Hierro Negro
 11610	Diseño: pulverizador Hierro Negro
+11611	Diseño: Taladora Hierro Negro
 11612	Diseño: placa Hierro Negro
+11614	Diseño: malla Hierro Negro
+11615	Diseño: sobrehombros Hierro Negro
 11623	Manteo de lanzaduendes
 11624	Amito duro
 11625	Esfera embrujada
@@ -34608,6 +36755,9 @@ local packed = {
 11748	Caduceo pírico
 11749	Leotardos de escamas abrasadoras
 11750	Báculo de astillas
+11751	Esencia ardiente
+11752	Sangre negra de los Atormentados
+11753	Ojo de Kajal
 11754	Diamante negro
 11755	Collera de Verek
 11764	Braquiales de pellejo de ceniza
@@ -34643,6 +36793,7 @@ local packed = {
 11828	Esquema: Bombita
 11832	Ráfaga de conocimiento
 11839	Monóculo de arquitecto jefe
+11840	Camisa de maestro constructor
 11841	Bombachos de diseñador sénior
 11842	Manto de perito jefe
 11865	Botas de rencor
@@ -34664,12 +36815,14 @@ local packed = {
 11933	Joya imperial
 11934	Sello de emperador
 11935	Piedra Magmus
+11945	Anillo Hierro Negro
 11946	Collar de ópalo de fuego
 11962	Esposas
 11963	Bufas de penitencia
 11964	Cayada Golpepresto
 12000	Cuchilla de extremidad
 12003	Cerveza negra enana
+12033	Joyas de familia Thaurissan
 12038	Sello de Lagrave
 12049	Armadura de acero seccionador
 12059	Medallón de conquistador
@@ -34687,6 +36840,10 @@ local packed = {
 12114	Guantes Ocaso
 12115	Agarre de adepto
 12144	Ovosciloscopio
+12203	Carne de lobo rojo
+12205	Carne de araña blanca
+12208	Carne de lobo tierna
+12219	Sello de ascensión sin adornar
 12243	Garra humeante
 12264	Transportador de huargos
 12335	Gema de Espina Ahumada
@@ -34710,6 +36867,7 @@ local packed = {
 12530	Huevo de araña de la cumbre
 12531	Aguja abrasadora
 12532	Aguja del Tallapiedras
+12534	Cabeza de Omokk
 12535	Regla de Forja Maldita
 12542	Vestimentas de pira funeraria
 12543	Piedracanto de Forjaz
@@ -34752,6 +36910,7 @@ local packed = {
 12651	Cuervo negro
 12653	Garfio desgarrador
 12654	Tiro maldito
+12662	Runa demoníaca
 12682	Diseño: armadura de torio
 12683	Diseño: cinturón de torio
 12684	Diseño: brazales de torio
@@ -34776,7 +36935,9 @@ local packed = {
 12727	Diseño: coraza de torio encantado
 12728	Diseño: malla invulnerable
 12731	Pellejo de la Bestia prístino
+12734	Hilo escarlata encantado
 12735	Costuras desgarradas de abominación
+12736	Líquido de embalsamar de Murmuhielo
 12740	Quinta tablilla Mosh'aru
 12741	Sexta tablilla Mosh'aru
 12752	Almete del Sabio Escarlata
@@ -34786,18 +36947,24 @@ local packed = {
 12780	Orden del general Drakkisath
 12791	Casco de camarero
 12793	Guerrera de mixólogo
+12804	Mojo potente
 12806	Coraza cubierta de runas sin forjar
+12811	Orbe recto
 12812	Guanteletes de placas sin templar
 12821	Diseño: Filo del Alba
 12824	Diseño: martillo de batalla encantado
 12825	Diseño: Estoque llameante
+12827	Diseño: serenidad
+12830	Diseño: Corrupción
 12833	Diseño: martillo de los titanes
 12834	Diseño: Campeona de arcanita
 12835	Diseño: Aniquiladora
 12837	Diseño: martillo de tormenta magistral
 12838	Diseño: Segadora de arcanita
 12839	Diseño: Buscacorazones
+12841	Piedra de la Plaga del invasor
 12843	Piedra de la Plaga del corruptor
+12845	Medallón de fe
 12849	Saco besado por demonio
 12871	Caparazón cromático
 12895	Coraza del Vuelo Cromático
@@ -34937,9 +37104,11 @@ local packed = {
 13172	Tabaco de calidad de Grimm
 13174	Muestra de carne apestada
 13175	Arco tirante de Voone
+13176	Información sobre la Plaga
 13177	Dije de evasión
 13178	Círculo rosado
 13179	Guardabrazos cuorobronce
+13180	Agua bendita de Stratholme
 13181	Guantes de piel de demonio
 13182	Hoja fase
 13183	Escupeveneno
@@ -35031,13 +37200,23 @@ local packed = {
 13405	Espaldares Penumbría dolido
 13408	Quebrador de almas
 13409	Brazales lágrima
+13443	Poción de maná excelente
+13444	Poción de maná sublime
 13446	Poción de sanación sublime
+13448	Las escrituras de Castel Darrow
+13450	Las escrituras de Costasur
+13451	Las escrituras de Molino Tarren
+13471	Las escrituras de Rémol
 13490	Receta: poción de escudo de piedra superior
 13492	Receta: poción de purificación
+13494	Receta: poción de Protección contra el Fuego superior
 13498	Leotardos artesanales de maestro herrero
 13501	Receta: poción de maná sublime
 13502	Faja artesanal de maestro herrero
 13505	Hojarruna del Barón Osahendido
+13508	Ojo de Arachnida
+13509	Agarre de previsión
+13514	Lamento de alma en pena
 13515	Descargas de relámpagos de Ramstein
 13519	Receta: frasco de los titanes
 13520	Receta: frasco de sabiduría destilada
@@ -35062,7 +37241,9 @@ local packed = {
 13544	Esencia espectral
 13626	Cabeza humana de Ras Murmuhielo
 13725	Bolsa de los horrores de Krastinov
+13873	Llave de la Sala de visión
 13874	Cajón pesado
+13920	Escama de dragón sana
 13937	Carga de rector
 13938	Pluma amarrahuesos
 13944	Coraza de lápida
@@ -35092,12 +37273,14 @@ local packed = {
 13986	Corona de Castel Darrow
 14002	Guarda fuerte de Villa Darrow
 14024	Garfa de miedo
+14047	Paño rúnico
 14145	Hoja mácula maldita
 14147	Brazales de morador de cuevas
 14148	Puños cristalinos
 14149	Manteo subterráneo
 14150	Toga de Evocación
 14151	Hoja de canto
+14227	Seda de araña Tejehierro
 14340	Togas de exánime heladas
 14466	Patrón: guerrera de tejido de Escarcha
 14467	Patrón: toga de tejido de Escarcha
@@ -35112,6 +37295,7 @@ local packed = {
 14491	Patrón: pantalones de paño rúnico
 14492	Patrón: botas de tela vil
 14494	Patrón: pantalones de paño brillante
+14495	Patrón: pantalones de tejido fantasmal
 14496	Patrón: caperuza de tela vil
 14498	Patrón: cinta de paño rúnico
 14499	Patrón: bolsa de tela lunar
@@ -35125,6 +37309,7 @@ local packed = {
 14510	Patrón: bolsa sin fondo
 14511	Patrón: guantes de maestría en hechizos
 14512	Patrón: vestimentas de fe verdadera
+14513	Patrón: toga del archimago
 14514	Patrón: toga del Vacío
 14522	Leotardos de La Vorágine
 14525	Guanteletes de huesos apretados
@@ -35152,6 +37337,7 @@ local packed = {
 14614	Cinturón Mallasangre
 14615	Guanteletes Mallasangre
 14616	Botas Mallasangre
+14617	Camisa de matasanos
 14620	Faja de hueso de muerto
 14621	Escarpes de hueso de muerto
 14622	Guanteletes de hueso de muerto
@@ -35167,6 +37353,7 @@ local packed = {
 14638	Leotardos de cadáver
 14640	Guantes de cadáver
 14641	Botos de cadáver
+14679	Del amor y la familia
 15109	Bastón de Soran'ruk
 15449	Calzas espantosas
 15450	Leotardos de cenagal
@@ -35175,12 +37362,21 @@ local packed = {
 15453	Brazales de sabana
 15730	Patrón: coraza de dragontina roja
 15731	Patrón: guanteletes de cuero rúnico
+15733	Patrón: leotardos de dragontina verde
 15737	Patrón: botas quiméricas
 15743	Patrón: cinturón de escórpido grueso
 15745	Patrón: cinturón de cuero rúnico
 15746	Patrón: leotardos quiméricos
+15749	Patrón: coraza volcánica
 15757	Patrón: pantalones de cuero maligno
 15765	Patrón: pantalones de cuero rúnico
+15768	Patrón: cinturón de cuero maligno
+15770	Patrón: sobrehombros de dragontina negra
+15773	Patrón: armadura de cuero maligno
+15775	Patrón: sobrehombros volcánicos
+15776	Patrón: armadura de cuero rúnico
+15777	Patrón: sobrehombros de cuero rúnico
+15781	Patrón: leotardos de dragontina negra
 15805	Rosa de Penelope
 15806	Canción de Mirah
 15824	Togas de Astoria
@@ -35198,12 +37394,24 @@ local packed = {
 15873	Copa interminable de John Andrajoso
 15880	Cabeza de Ramstein el Empachador
 16043	Esquema: rifle de torio
+16048	Esquema: rifle Hierro Negro
+16049	Esquema: bomba Hierro Negro
 16051	Esquema: proyectiles de torio
+16052	Esquema: modulador de amplificación de voz
+16053	Esquema: gafas de maestro ingeniero
 16215	Fórmula: encantar botas: aguante superior
+16216	Fórmula: encantar capa: resistencia superior
 16218	Fórmula: encantar brazales: espíritu excelente
 16220	Fórmula: encantar botas: espíritu
+16244	Fórmula: encantar guantes: fuerza superior
 16245	Fórmula: encantar botas: agilidad superior
+16247	Fórmula: encantar arma de 2M: impacto excelente
+16248	Fórmula: encantar arma: profano
+16249	Fórmula: encantar arma de 2M: intelecto sublime
+16250	Fórmula: encantar arma: golpes excelentes
 16251	Fórmula: encantar brazales: aguante excelente
+16254	Fórmula: encantar arma: robo de vida
+16255	Fórmula: encantar arma de 2M: espíritu sublime
 16309	Amuleto Pirodraco
 16663	Sangre de dragón Negro Campeón
 16666	Jubón de elementos
@@ -35265,6 +37473,7 @@ local packed = {
 16734	Botas de valor
 16735	Brazales de valor
 16737	Guanteletes de valor
+16762	Núcleo de las profundidades
 16782	Globo de agua extraño
 16786	Ojo de dragauro negro
 16795	Corona arcanista
@@ -35415,6 +37624,9 @@ local packed = {
 16995	Manto Alaocaso
 17001	Círculo elemental
 17007	Guanteletes de creapiedras
+17010	Núcleo ígneo
+17011	Núcleo de lava
+17012	Cuero del Núcleo
 17039	Partecalaveras
 17042	Escupeuñas
 17043	Toga de zelote
@@ -35485,6 +37697,7 @@ local packed = {
 17744	Corazón de Noxxion
 17745	Lanzaponzoña
 17746	Grilletes de Noxxion
+17747	Raíz de latisable
 17748	Botas de viña pútrida
 17749	Bufas de fitopiel
 17750	Faja de clororrejilla
@@ -35518,10 +37731,12 @@ local packed = {
 18103	Sortija de Reflexión
 18104	Faja Ola feral
 18203	Garra derecha de Eskhandar
+18240	Tanino de ogro
 18249	Llave creciente
 18250	Llave de los grilletes de Gordok
 18252	Patrón: refuerzo para armadura del Núcleo
 18253	Poción de rejuvenecimiento sublime
+18255	Tubérculo runtún
 18257	Receta: poción de rejuvenecimiento sublime
 18258	Disfraz de ogro Gordok
 18259	Fórmula: encantar arma: poder con hechizos
@@ -35530,6 +37745,7 @@ local packed = {
 18264	Diseño: piedra de afilar elemental
 18265	Patrón: brazaletes Bengala del Núcleo
 18267	Receta: sorpresa de tubérculo runtún
+18268	Llave de puerta interior de Gordok
 18269	Grog verde de Gordok
 18284	Cerveza negra de Kreeg
 18290	Esquema: Acurascopio 247x128 de Biznicks
@@ -35567,6 +37783,7 @@ local packed = {
 18333	Tratado sobre enfoque
 18334	Tratado sobre protección
 18335	Diamante negro prístino
+18336	Guante del Poderío de Gordok
 18345	Anillo murmurante
 18346	Calzas sin hilos
 18347	Hacha bien equilibrada
@@ -35620,6 +37837,7 @@ local packed = {
 18401	Compendio de matar dragones de Nostro
 18410	Espada de esprínter
 18411	Botas de soltura
+18412	Trozo del Núcleo
 18414	Patrón: cinturón del archimago
 18415	Patrón: guantes de tela vil
 18416	Patrón: guantes inferno
@@ -35647,6 +37865,14 @@ local packed = {
 18471	Sello real de Eldre'Thalas
 18472	Sello real de Eldre'Thalas
 18473	Sello real de Eldre'Thalas
+18475	Cinturón mágico curioso
+18476	Botas manchadas de barro
+18477	Leotardos peludos
+18478	Chaleco de pellejo de hiena
+18479	Yelmo de escórpido carroñero
+18480	Yelmo de placas escarabajo
+18481	Maza Aplastacalaveras
+18482	Lanzamondadientes de ogro
 18483	Varita de mediación de maná
 18484	Hoja de Cho'Rush
 18485	Escudo de observador
@@ -35687,14 +37913,19 @@ local packed = {
 18534	Vara de los magi ogros
 18537	Magnetita de contraataque
 18538	Aterrantárboles
+18562	Mena de elementium
 18563	Ataduras del Hijo del Viento
 18564	Ataduras del Hijo del Viento
 18592	Diseño: martillo de Sulfuron
 18600	Escrito sobre Luminosidad Arcana
+18640	Roca de diversión
 18646	El Ojo de divinidad
 18653	Esquema: desfibriladores goblin XL
+18654	Esquema: roboalarma gnómico
 18655	Esquema: recombobulador sublime
 18657	Esquema: reflector de llamas hiperradiante
+18658	Esquema: reflector de las Sombras ultradeslumbrante
+18661	Esquema: amplificador de mundo
 18680	Arco de hueso antiguo
 18681	Chal de entierro
 18682	Leotardos de piel de necrófago
@@ -35737,6 +37968,10 @@ local packed = {
 18744	Guantes de pelaje de murcipeste
 18745	Leotardos de paño sacro
 18749	Alma perdida de cargador
+18754	Brazales viles endurecidos
+18755	Palo de fuego xorothiano
+18756	Protector del Guardia del Terror
+18757	Manto diabólico
 18758	Espada de espectro
 18759	Hacha maliciosa
 18760	Sortija nigromántica
@@ -35774,6 +38009,7 @@ local packed = {
 18878	Daga de hechicero
 18879	Anillo pesado de Hierro Negro
 18880	Cabeza de Atracoscuro
+18945	Residuo de hierro negro
 19002	Cabeza de Nefarian
 19003	Cabeza de Nefarian
 19017	Esencia del Señor del Fuego
@@ -35820,11 +38056,14 @@ local packed = {
 19351	Maladath, Hoja rúnica del Vuelo Negro
 19352	Espada templada cromáticamente
 19353	Cuchilla de garfa de draco
+19354	Vengador dracónico
 19355	Bastón de enfoque de Alasombra
 19356	Bastón de la Llama de las Sombras
 19357	Heraldo de tragedia
+19358	Gran maza dracónica
 19360	Lok'amir il Romathis
 19361	Ashjre'thul, Ballesta de paliza
+19362	Filo de la Fatalidad
 19363	Crul'shorukh, Filo del Caos
 19364	Ashkandi, Espada magna de la Hermandad
 19365	Garra del draco negro
@@ -35870,6 +38109,12 @@ local packed = {
 19431	Escarabajo trabador de Styleen
 19432	Círculo de fuerza aplicada
 19433	Leotardos de tejido de ascuas
+19434	Sortija del Dominio oscuro
+19435	Recolector de esencia
+19436	Capa de Poderío dracónico
+19437	Botas de pensamiento puro
+19438	Botas de Ventisca de Ringo
+19439	Chaleco de las Sombras entrelazado
 19507	Chal de inquisidor
 19508	Brazales de cuero marcado
 19509	Botas de malla polvorientas
@@ -35909,6 +38154,24 @@ local packed = {
 19619	Zarcillo de La Vorágine
 19620	Zarcillo de La Vorágine
 19621	Cólera de La Vorágine
+19698	Moneda Zulian
+19699	Moneda Razzashi
+19700	Moneda Hakkari
+19701	Moneda Gurubashi
+19702	Moneda Vilrama
+19703	Moneda Secacorteza
+19704	Moneda Furiarena
+19705	Moneda Machacacráneos
+19706	Moneda Sangrapellejo
+19707	Presea Hakkari roja
+19708	Presea Hakkari azul
+19709	Presea Hakkari amarilla
+19710	Presea Hakkari naranja
+19711	Presea Hakkari verde
+19712	Presea Hakkari morada
+19713	Presea Hakkari de bronce
+19714	Presea Hakkari de plata
+19715	Presea Hakkari de oro
 19716	Ataduras Hakkari primigenias
 19717	Cabestrillo Hakkari primigenio
 19718	Puntal Hakkari primigenio
@@ -35918,6 +38181,9 @@ local packed = {
 19722	Tabardo Hakkari primigenio
 19723	Casaca Hakkari primigenia
 19724	Égida Hakkari primigenia
+19727	Guadaña de sangre
+19767	Cuero de murciélago primigenio
+19768	Cuero de tigre primigenio
 19782	Presencia de poderío
 19783	Sigilo de Sincretista
 19784	Abrazo de la Muerte
@@ -36033,6 +38299,7 @@ local packed = {
 19940	Diente de Renataki
 19941	Melena de Wushoolay
 19942	Hilo de sueño de Hazza'rah
+19943	Mojo macizo
 19944	Ejecutor de pescado de Nat Pagle
 19945	Parche para ojo de escamas de lagarto
 19946	Arpón de Tigule
@@ -36047,6 +38314,7 @@ local packed = {
 19965	Atizador de Wushoolay
 19967	Entorpecedor
 19968	Castigador ígneo
+19975	Fangoapestoso Zulian
 19982	Mantón de Murciumbrío
 19984	Máscara de ébano
 19990	Cuentas de rezo benditas
@@ -36084,22 +38352,51 @@ local packed = {
 20257	Guanteletes de furia marina
 20260	Leotardos de furia marina
 20262	Botas de furia marina
+20263	Yelmo Gurubashi
 20264	Guanteletes de pacificador
 20265	Botas de pacificador
 20266	Leotardos de pacificador
 20369	Puños azurita
 20383	Cabeza del Señor de linaje Capazote
+20388	Chupachús
+20389	Trigo de caramelo
+20390	Chocolatina
+20391	Máscara de gnomo endeble
+20392	Máscara de gnoma endeble
+20397	Varita sacralizada: Pirata
+20398	Varita sacralizada: Ninja
+20399	Varita sacralizada: Gnomo paria
 20403	Poder de Nozdormu
+20409	Varita sacralizada: Fantasma
+20410	Varita sacralizada: Murciélago
+20411	Varita sacralizada: Esqueleto
+20413	Varita sacralizada: Aleatorio
+20414	Varita sacralizada: Fuego fatuo
 20503	Espíritu de agua enamorado
 20504	Hoja forjada con luz
 20505	Sello caballeresco
 20512	Orbe santificado
 20517	Sobrehombros Acero afilado
+20520	Runa oscura
 20521	Visor de furia
 20530	Togas de Servidumbre
 20534	Fragmento Abisal
 20536	Cosechador de almas
 20556	Bastón salvaje
+20561	Máscara de enano endeble
+20562	Máscara de enana endeble
+20563	Máscara de elfa de la noche endeble
+20564	Máscara de elfo de la noche endeble
+20565	Máscara de humana endeble
+20566	Máscara de humano endeble
+20567	Máscara de trol hembra endeble
+20568	Máscara de trol macho endeble
+20569	Máscara de orco hembra endeble
+20570	Máscara de orco endeble
+20571	Máscara de tauren hembra endeble
+20572	Máscara de tauren macho endeble
+20573	Máscara de no-muerto endeble
+20574	Máscara de no-muerta endeble
 20606	Pluma vudú ámbar
 20607	Pluma vudú azul
 20608	Pluma vudú verde
@@ -36154,14 +38451,20 @@ local packed = {
 20951	Gafas de visión de Narain
 20976	Boceto: colgante de citrino de sanación dorada
 21100	Moneda de linaje
+21108	Dracónico para torpes
+21110	Dracónico para torpes
 21126	Aguijón de la Muerte
 21128	Bastón de los Profetas qiraji
 21134	Filo oscuro de la locura
 21138	Fragmento de cetro rojo
 21142	De la mesa de Lord Victor Nefarius
+21156	Bolsa escarabajo
 21214	Escrito sobre Descarga de Escarcha XI
+21218	Cristal resonador qiraji azul
 21220	Cabeza de Osirio el Sinmarcas
 21221	Ojo de C'Thun
+21229	Insignia de Señor qiraji
+21230	Artefacto qiraji antiguo
 21232	Armamentos imperiales qiraji
 21237	Atavío imperial qiraji
 21242	Hacha de guerra qiraji bendita
@@ -36195,6 +38498,9 @@ local packed = {
 21304	Guía: Multidisparo V
 21306	Guía: Picadura de serpiente IX
 21307	Guía: Aspecto del halcón VII
+21321	Cristal resonador qiraji rojo
+21323	Cristal resonador qiraji verde
+21324	Cristal resonador qiraji amarillo
 21329	Corona de conquistador
 21330	Bufas de conquistador
 21331	Coraza de conquistador
@@ -36323,6 +38629,8 @@ local packed = {
 21505	Gargantilla del Mar de Dunas
 21506	Colgante del Mar de Dunas
 21507	Amuleto del Mar de Dunas
+21524	Sombrero de invierno rojo
+21525	Sombrero de invierno verde
 21529	Amuleto de Escudo de las Sombras
 21530	Leotardos incrustados de ónice
 21579	Tentáculo derrotado de C'Thun
@@ -36418,6 +38726,8 @@ local packed = {
 21710	Capa del Dios caído
 21712	Amuleto del Dios caído
 21715	Martillo pulido con arena
+21761	Llave del arca del Escarabajo
+21762	Llave del arca del Escarabajo superior
 21800	Lanzacoraza de silítido
 21801	Antena de tonificación
 21802	El kris perdido de Zedd
@@ -36428,10 +38738,18 @@ local packed = {
 21809	Furia del Enjambre olvidado
 21810	Botines de nómada errante
 21814	Coraza de Aniquilación
+21837	Martillo de guerra Anubisath
+21838	Atuendo de Ascensión Real
 21839	Cetro del falso profeta
+21856	Neretzek, el Sediento de Sangre
+21881	Seda de araña Tejeabismo
+21888	Guantes del Inmortal
+21889	Guantes de la Profecía redimida
+21891	Fragmento de la estrella caída
 21903	Patrón: sobrehombros de paño de alma
 21904	Patrón: jubón de paño de alma
 21907	Patrón: toga de tejido Arcano
+21910	Patrón: toga de fuego de hechizo
 21955	Boceto: cangrejo de diamante negro
 21956	Boceto: escórpido de hierro negro
 21982	Abalorios de guerra de ogro
@@ -36501,8 +38819,11 @@ local packed = {
 22150	Cuentas de Poderío de ogro
 22192	Elixir de esquivez de alga de sangre
 22193	Elixir de resistencia de alga de sangre
+22202	Fragmento de obsidiana pequeño
+22203	Fragmento de obsidiana grande
 22204	Guardamuñecas de Renombre
 22205	Ataduras de acero negro
+22206	Ramo de rosas rojas
 22207	Fajín del Gran cazador
 22208	Martillo de piedra de lava
 22212	Espaldares a medida gólem
@@ -36534,6 +38855,7 @@ local packed = {
 22272	Abrazo del bosque
 22274	Pelambre grisácea
 22275	Botas Musgo de Fuego
+22301	Toga de tejido de hierro
 22302	Capucha de tejido de hierro
 22303	Pantalones de tejido de hierro
 22304	Guantes de tejido de hierro
@@ -36552,10 +38874,14 @@ local packed = {
 22322	El rompe mandíbulas
 22325	Cinturón del Timador
 22326	Sortija de amalgama
+22327	Amuleto de los redimidos
+22328	Quijotes de Vigilancia
+22329	Cetro de Enfoque interminable
 22330	Embozo de Maestría Arcana
 22331	Sortija del Héroe férreo
 22332	Hoja de Nigromancia
 22333	Martillo de Poderío divino
+22334	Sortija de alivio
 22335	Bastón de mando de Lord Valthalak
 22336	Égida draconiana de la Legión
 22337	Embozo de Dominación
@@ -36598,6 +38924,11 @@ local packed = {
 22444	Vid pútrida
 22458	Báculo Sombra Lunar
 22472	Botas de ferocidad
+22525	Trozos de maligno de cripta
+22526	Trozos de huesos
+22527	Núcleo de elementos
+22528	Fragmentos de hierro negro
+22529	Hojas salvajes
 22559	Fórmula: encantar arma: mangosta
 22560	Fórmula: encantar arma: Fuego solar
 22561	Fórmula: encantar arma: escarcha de alma
@@ -36666,6 +38997,7 @@ local packed = {
 24094	Martillo de guerra de corazón de fuego
 24096	Abalorios de oración de corazón de sangre
 24101	Libro de Mordedura feroz V
+24102	Manual de Eviscerar IX
 24139	Esencia arcana intangible
 24150	Capa salvaje Mok'Nathal
 24151	Anillo de clan Mok'Nathal
@@ -36673,6 +39005,8 @@ local packed = {
 24155	Garra de Ursol
 24160	Boceto: sortija de korio del inferno
 24173	Boceto: aro de poderío Arcano
+24224	Cajón de lingotes forjados con sangre
+24246	Hibisco sanguino
 24248	Cerebro de la Acechadora Negra
 24308	Patrón: pantalones con remiendos blancos
 24309	Patrón: pantalones de golpe de hechizo
@@ -36731,7 +39065,10 @@ local packed = {
 24465	Coselete de pellejo de arrastrado
 24466	Leotardos del fullero
 24481	Togas de augurador
+24487	Segundo trozo de la llave
+24488	Tercer trozo de la llave
 24490	La llave del maestro
+24514	Primer trozo de la llave
 25461	Libro de los Nombres Olvidados
 25462	Escrito del Ocaso
 25540	Capa oscura de la marisma
@@ -37631,6 +39968,13 @@ local packed = {
 30306	Patrón: botas de oscuridad absoluta
 30307	Patrón: botas de halcón carmesí
 30308	Patrón: botas de huracán
+30311	Cercenador de distorsión
+30312	Hoja de infinidad
+30313	Bastón de desintegración
+30314	Baluarte de cambio de fase
+30316	Devastación
+30317	Inyector cósmico
+30318	Arco largo de fibra abisal
 30321	Diseño: cinturón del guardián
 30322	Diseño: cinturón de batalla rojo
 30323	Diseño: botas del protector
@@ -37639,6 +39983,8 @@ local packed = {
 30358	Tubérculo de agilidad de Oronok
 30359	Tubérculo de fuerza de Oronok
 30361	Tubérculo de poder con hechizos de Oronok
+30436	Cristal azul dentado
+30437	Cristal rojo dentado
 30446	Zafiro solar
 30447	Escrito sobre Redención ígnea
 30448	Garfa de Al'ar
@@ -37733,6 +40079,7 @@ local packed = {
 30710	Collar de ferocidad de Guardia de sangre
 30720	Trenza espiral de serpiente
 30808	Libro de Nombres Viles
+30809	Marca de Sargeras
 30827	Lexicón demoníaco
 30828	Vial de humus de submundo
 30829	Lágrima de la Madre Tierra
@@ -37856,6 +40203,7 @@ local packed = {
 31562	Guerrera de acechador celeste
 31570	Guerrera sayobruma
 31578	Coraza de aceropizarra
+31716	Hacha del verdugo sin usar
 31721	Tridente de Kalithresh
 31722	Esencia de Murmullo
 31744	Guía de Campo para Botánicos
@@ -38044,6 +40392,7 @@ local packed = {
 33055	Sortija de agresión vil
 33058	Sortija del Vigilante
 33102	Sangre de Zul'jin
+33154	Calabacino siniestro
 33191	Apisonadoras de la selva
 33203	Togas de propósito celestial
 33206	Espaldares de furia primigenia
@@ -38051,10 +40400,13 @@ local packed = {
 33214	Hoja de garra de Akil'zon
 33215	Jubón de batalla élfico manchado de sangre
 33216	Coselete de propósito oculto
+33226	Dulce de Halloween
+33277	Escrito de Thomas Thomson
 33281	Broche de misericordia de la Naturaleza
 33283	Castigador Amani
 33285	Furia de los osunos
 33286	Máscara de artesano del mojo
+33292	Yelmo sacralizado
 33293	Sello de magias antiguas
 33297	Gargantilla del salvaje
 33298	Hoja de golpe de merodeador
@@ -38068,6 +40420,7 @@ local packed = {
 33327	Máscara de introspección
 33328	Coselete antiflechas
 33329	Loriga de piel de trol diente oscuro
+33330	Cabeza de Ingvar
 33332	Disco de mojo esmaltado
 33354	Hoja maleficio maldita de Wub
 33356	Yelmo de regeneración natural
@@ -38085,6 +40438,7 @@ local packed = {
 33467	Hoja de visiones retorcidas
 33468	Bendición oscura
 33469	Camisote del Campeón del imperio
+33470	Tela de tejido de Escarcha
 33471	Sandalias para dos dedos
 33473	Coselete del Señor de la Guerra
 33474	Arco largo Amani antiguo
@@ -38107,6 +40461,7 @@ local packed = {
 33499	Sello del último defensor
 33500	Sello de vida eterna
 33533	Falda de avalancha
+33568	Cuero boreal
 33590	Capa de malignos
 33591	Mantón de taumaturgo umbrío
 33592	Sudario de antiguos rituales
@@ -38131,8 +40486,14 @@ local packed = {
 33860	Proyector de Pathaleon
 33861	El pergamino de Cieloriss
 33971	Leotardos imbuidos con elunita
+33977	Carnero de la Fiesta de la cerveza presto
+34000	Máscara de elfa de sangre endeble
+34001	Máscara de draenei hembra endeble
+34002	Máscara de elfo de sangre endeble
+34003	Máscara de draenei macho endeble
 34029	Máscara de vudú diminuta
 34067	Saco de tela de maleficio andrajoso
+34068	Calabaza iluminada pesada
 34140	Pichel Hierro Negro
 34157	Cabeza de Kael'thas
 34160	El sello del príncipe Kael'thas
@@ -38309,6 +40670,7 @@ local packed = {
 35218	Patrón: caparazón de sol y sombra
 35219	Patrón: coselete de escamas caladas de sol
 35273	Estudio de Fundición Avanzado
+35275	Orbe de los sin'dorei
 35279	Tabardo de cielos estivales
 35280	Tabardo de llamas estivales
 35282	Sortija de dominación de los sin'dorei
@@ -38317,7 +40679,11 @@ local packed = {
 35290	Colgante de conquista de los sin'dorei
 35291	Colgante de salvación de los sin'dorei
 35292	Colgante de triunfo de los sin'dorei
+35294	Receta: elixir de potenciación
+35295	Receta: poción de celeridad
+35296	Diseño: cadena de adamantita
 35297	Fórmula: encantar botas: velocidad de jabalí
+35298	Fórmula: encantar botas: vitalidad
 35299	Fórmula: encantar botas: presteza felina
 35300	Patrón: guantes de golpe de viento
 35301	Patrón: guantes de draco abisal
@@ -38419,6 +40785,7 @@ local packed = {
 35678	Quijotes de afilador
 35679	Capucha estática
 35680	Amuleto de voluntades
+35720	Etiqueta privada del Señor de la Escarcha
 35723	Fragmentos de Ahune
 35756	Fórmula: encantar capa: tejido de acero
 35807	Gran bastón de zarza
@@ -38431,6 +40798,12 @@ local packed = {
 35815	Arnés tejido con huesos
 35817	Caparazón interior nerubiano
 36739	Corazón de los ancestros
+36918	Rubí escarlata
+36921	Brillo del otoño
+36924	Zafiro celestial
+36927	Ópalo crepuscular
+36930	Topacio monarca
+36933	Esmeralda del bosque
 36943	Cuentas intemporales de Eternos
 36944	Hoja de vida de Belgaristrasz
 36945	Puños de ensueño de Verdisa
@@ -38467,6 +40840,8 @@ local packed = {
 36994	Activador de proyectil
 36995	Puños de Loken
 36996	Caperuza del asesino furtivo
+37011	Escoba mágica
+37012	Riendas de Jinete decapitado
 37037	Athame ritualista
 37038	Encendedor de blandón
 37040	Grilletes ensangrentados de Svala
@@ -38608,11 +40983,17 @@ local packed = {
 37456	Leotardos de anillas cauterizadores
 37562	Furia del draco carmesí
 37564	Capa de escamas de llama
+37582	Bola de canela de piroexplosión
+37583	C.H.U.C.H.E.G.
+37584	Caramelo de menta refrescante
+37585	Caramelo masticable vil
 37591	Anillo de escudo nerubiano
 37592	Yelmo de peste de linaje
 37593	Hombreras de precipitación
 37594	Celada vieja
 37595	Collar de Taldaram
+37604	Mondadientes
+37606	Bolsita
 37612	Coraza muelehuesos
 37613	Ataduras de esfera de llamas
 37614	Guanteletes de geist desvalijador
@@ -38679,6 +41060,11 @@ local packed = {
 37694	Sortija de astucia
 37695	Musleras de poder de la naturaleza
 37696	Brazales infectados por la peste
+37700	Aire cristalizado
+37701	Tierra cristalizada
+37702	Fuego cristalizado
+37704	Vida cristalizada
+37705	Agua cristalizada
 37712	Botas de defensa del bancal
 37714	Cordón de jinete de murciélagos
 37715	Capucha de trol temible
@@ -38724,6 +41110,7 @@ local packed = {
 37820	Anillo de Revitalización de huargen
 37825	Manoplas teñidas de forma tradicional
 37826	Faja de acero del General
+37828	Gran kodo de la Fiesta de la cerveza
 37835	Campana de Je'Tze
 37840	Embozo de la reverberación
 37841	Guardapiés de escoria
@@ -38743,6 +41130,7 @@ local packed = {
 37855	Faja de malla de tierra escucha
 37861	Collar de esferas Arcanas
 37862	Guanteletes de aparecido de agua
+37863	Control remoto de Cerveza Temible
 37867	Borceguíes de teletransporte
 37868	Faja de lo etéreo
 37869	Sello de glóbulo
@@ -38765,6 +41153,7 @@ local packed = {
 38276	Sombrero con ala de haliscan
 38280	Cerveza temible de Cerveza Temible
 38281	Cerveza temible de Cerveza Temible
+38558	Quitina nerubiana
 38611	Rizo de reposo
 38613	Cadena de orbes ígneas
 38614	Abrazo de pena
@@ -38792,6 +41181,7 @@ local packed = {
 39141	Sortija de Desvío
 39142	Maza de servidumbre
 39146	Collar de disolución
+39152	Manual: venda de tejido de Escarcha gruesa
 39188	Coselete caballeresco
 39189	Botas de Persistencia
 39190	Fajín agónico
@@ -39669,6 +42059,7 @@ local packed = {
 42080	Capa de liberación de Gladiador incansable
 42081	Capa de triunfo de Gladiador incansable
 42082	Capa de victoria de Gladiador incansable
+42107	Fragmento de armadura elemental
 42114	Sortija de ascendencia de Gladiador mortal
 42115	Sortija de victoria de Gladiador mortal
 42116	Sortija de dominancia de Gladiador furioso
@@ -39684,6 +42075,7 @@ local packed = {
 42766	Botines con pinchos de mutación
 42767	Escarpes vigorizadores
 42768	Botas del protector erguido
+42780	Reliquia de Ulduar
 42792	Vestimentas de Dun Niffelem
 42793	Guardapelo de cresta de nieve
 42805	Espaldares de Njormeld
@@ -39723,8 +42115,11 @@ local packed = {
 42890	Pantalones de protoescama
 42891	Chanclos de nieve de Brunnhildar
 42893	Sobrehombros de poder terráneo
+43013	Carne fría
 43085	Blasón real de Lordaeron
 43102	Orbe congelado
+43151	Lengua de Loken
+43158	Fragmento del coloso Drakkari
 43164	Fajín de mojo sigiloso
 43165	Cinturón vudú extraño
 43167	Cinturón del imperio caído de forestal
@@ -39793,11 +42188,13 @@ local packed = {
 43408	Solitario de rayos reflectantes
 43409	Lanza corroída de saliva
 43410	Coselete de Moragg
+43411	Caparazón de Anub'arak roto
 43500	Quijotes acolchados
 43573	Lágrimas de angustia amarga
 43876	Una guía para rebuscar tela del norte
 43951	Riendas del draco bronce
 43952	Riendas del draco azur
+43953	Riendas del draco azul
 43954	Riendas del draco Crepuscular
 43959	Riendas del gran mamut de guerra negro
 43986	Riendas del draco negro
@@ -39885,6 +42282,8 @@ local packed = {
 44577	Llave heroica del Iris de enfoque
 44581	Llave heroica del Iris de enfoque
 44582	Llave del Iris de enfoque
+44650	Corazón de magia
+44651	Corazón de magia
 44657	Torque del Vuelo Rojo
 44658	Cadena de la antigua vermis
 44659	Colgante del juradragones
@@ -39893,6 +42292,7 @@ local packed = {
 44662	Guardapelo de la Protectora
 44664	Favor de la reina de dragones
 44665	Abalorios de campeón de guerra nexos
+44731	Ramo de rosas de ébano
 44956	Guía goblin sobre el elementium
 44990	Sello de Campeón
 45038	Fragmento de Val'anyr
@@ -40126,6 +42526,7 @@ local packed = {
 45452	Grebas de placas de escarcha
 45453	Abrazo helado del invierno
 45454	Brazales de anillas vinculados a la escarcha
+45455	Cinturón del árbol de cristal
 45456	Anillo del ágil
 45457	Bastón de Invierno interminable
 45458	Filo de tempestad
@@ -40215,6 +42616,36 @@ local packed = {
 45618	Capa de rayo tenue de sol
 45619	Atadura de vigía de estrellas
 45620	Filo de fragmento estelar
+45632	Coraza del conquistador díscolo
+45633	Coraza del protector díscolo
+45634	Coraza del vencedor díscolo
+45635	Coselete del conquistador díscolo
+45636	Coselete del protector díscolo
+45637	Coselete del vencedor díscolo
+45638	Corona del conquistador díscolo
+45639	Corona del protector díscolo
+45640	Corona del vencedor díscolo
+45641	Guanteletes del conquistador díscolo
+45642	Guanteletes del protector díscolo
+45643	Guanteletes del vencedor díscolo
+45644	Guantes del conquistador díscolo
+45645	Guantes del protector díscolo
+45646	Guantes del vencedor díscolo
+45647	Yelmo del conquistador díscolo
+45648	Yelmo del protector díscolo
+45649	Yelmo del vencedor díscolo
+45650	Leotardos del conquistador díscolo
+45651	Leotardos del protector díscolo
+45652	Leotardos del vencedor díscolo
+45653	Quijotes del conquistador díscolo
+45654	Quijotes del protector díscolo
+45655	Quijotes del vencedor díscolo
+45656	Manto del conquistador díscolo
+45657	Manto del protector díscolo
+45658	Manto del vencedor díscolo
+45659	Bufas del conquistador díscolo
+45660	Bufas del protector díscolo
+45661	Bufas del vencedor díscolo
 45663	Bandas de algarabía
 45665	Guantes de faro
 45675	Anillo de mejora de poder
@@ -40244,8 +42675,16 @@ local packed = {
 45711	Manto de Hierraya desechado
 45712	Peto de furia titánica
 45713	Toque de nutrición
+45784	Sigilo de Thorim
+45786	Sigilo de Hodir
+45787	Sigilo de Mimiron
+45788	Sigilo de Freya
 45796	Llave de El Planetario Celestial
 45798	Llave de El Planetario Celestial heroico
+45814	Sigilo de Freya
+45815	Sigilo de Hodir
+45816	Sigilo de Mimiron
+45817	Sigilo de Thorim
 45832	Manto del valedor
 45857	Disco de datos de El Archivum
 45864	Casquete de los Guardianes
@@ -40271,6 +42710,7 @@ local packed = {
 45894	Leotardos de descarga inestable
 45895	Cinturón del foso de sangre
 45897	Martillo reforjado de los antiguos reyes
+45912	Libro sobre maestría en glifos
 45927	Manijas de resonancia
 45928	Guanteletes del Dios del Trueno
 45929	Recuerdo de Sif
@@ -40799,6 +43239,7 @@ local packed = {
 47552	Resplandor de Jaina
 47553	Devoción de Bolvar
 47554	Convicción de Lady Liadrin
+47556	Orbe de cruzado
 47557	Atavío del Gran conquistador
 47558	Atavío del Gran protector
 47559	Atavío del Gran vencedor
@@ -41256,6 +43697,7 @@ local packed = {
 48655	Musleras de conquista de Liadrin
 48658	Manoplas de triunfo de Liadrin
 48660	Musleras de triunfo de Liadrin
+48663	Pichel del terror
 48666	Mantón de los Atracasol
 48667	Chal del cruzado devoto
 48668	Capa de hojas dentadas
@@ -41288,6 +43730,12 @@ local packed = {
 49080	Recuerdo de camorrista
 49116	Talismán Fardobirra amarga
 49118	Talismán Brillobirra burbujeante
+49120	Faca de cerveza temible sangrienta
+49121	Anillo de regocijo macabro
+49123	Sello de El Jinete
+49124	Sortija de bruja mala
+49126	Yelmo espantoso de El Jinete
+49128	Hoja aciaga de El Jinete
 49205	Pergamino pequeño
 49231	Botas del alma apenada
 49232	Sandalias del alma apenada
@@ -41377,6 +43825,8 @@ local packed = {
 49643	Cabeza de Onyxia
 49644	Cabeza de Onyxia
 49682	Daga de rodela del Caballero Negro
+49715	Rosa eternamente preciosa
+49723	El martillo del maestro de forja
 49783	Viejo sol de la suerte
 49784	Quijotes principales del secretario
 49785	Hombreras desconcertantes
@@ -41446,6 +43896,7 @@ local packed = {
 49888	Filo de las Sombras
 49908	Saronita primordial
 49919	Creadora de criptas
+49927	Prueba de amor
 49949	Sortija del coloso de hueso
 49950	Botas de pelaje congeladas
 49951	Loriga de gendarme
@@ -41593,6 +44044,7 @@ local packed = {
 50235	Pulgar putrefacto de Agh
 50240	Guantes del Aquelarre oscuro
 50242	Leotardos del Aquelarre oscuro
+50250	Gran cohete de amor
 50259	Cristal de hielo perenne
 50260	Copo de nieve efímero
 50262	Lanzasaetas de glaciar vil
@@ -41702,12 +44154,14 @@ local packed = {
 50428	Cetro real de Terenas II
 50429	Archus, gran bastón de Antonidas
 50444	Rifle de balas de plata de Rowan
+50446	Desperdicio tóxico
 50447	Sortija de hueso de presagista
 50449	Hombreras de cadáver tieso
 50450	Leotardos de talismanes dudosos
 50451	Cinturón del noble solitario
 50452	Collar de la suerte de Wodin
 50453	Anillo de tendones podridos
+50471	El Rompecorazones
 50472	Exterminadora de pesadillas
 50603	Creadora de criptas
 50604	Sortija del coloso de hueso
@@ -41838,6 +44292,7 @@ local packed = {
 50736	Caída del Cielo, el kris de las mil mentiras
 50737	Llamada del caos, hoja de los Reyes de Lordaeron
 50738	Mithrios, legado de Barbabronce
+50741	Máscara de fumigador vil
 50759	Machacador de celador de huesos
 50760	Cetro rompehuesos
 50761	Mandoble de déspota de la Ciudadela
@@ -41944,6 +44399,8 @@ local packed = {
 51023	Zapatillas suaves de Taldaram
 51024	Sello de tres colmillos
 51025	Musleras de doncella de batalla
+51026	Esencia cristalina de Sindragosa
+51027	Esencia cristalina de Sindragosa
 51126	Quijotes de Señor de la Plaga santificados
 51128	Guanteletes de Señor de la Plaga santificados
 51131	Musleras de Señor de la Plaga santificadas
@@ -42273,6 +44730,7 @@ local packed = {
 52570	Sortija Cinérea de poderío superior
 52571	Sortija Cinérea de poderío sin igual
 52572	Sortija Cinérea de poderío infinito
+52676	Alijo del Guardián-Ley
 53103	Obsequio de Baltharus
 53110	Ofrenda de Zarithrian
 53111	Botines de sucesor
@@ -42297,6 +44755,11 @@ local packed = {
 53488	Cinturón de forma partida
 53489	Capa de ocaso ardiente
 53490	Anillo de regeneración por fase
+53641	Trozo de hielo
+54516	Calabaza llena de botín
+54535	Arqueta con forma de barril
+54536	Cartera de bienes fríos
+54537	Caja con forma de corazón
 54556	Capa de abducción
 54557	Obsequio de Baltharus
 54558	Botas de ser dividido
@@ -42334,17 +44797,27 @@ local packed = {
 54803	Embozo de batalla del Señor de la Escarcha
 54804	Embozo del frío invierno
 54805	Capa de los gélidos vientos
+54806	Guadaña de Escarcha de Lord Ahune
 ]===],
     ruRU = [===[
+414	Даларанский острый сыр
+422	Дворфийский мягкий сыр
 720	Перчатки буяна
+730	Глаз мурлока
 754	Короткий меч отмщения
+765	Сребролист
 774	Малахит
 776	Вендетта
+785	Магороза
 791	Корявый ясеневый посох
+804	Большой синий мешок
 809	Кровавая бритва
 810	Молот Северного ветра
 812	Светящийся посох Светлой рощи
 818	Тигровый глаз
+856	Синяя кожаная сумка
+857	Большой красный мешок
+858	Маленький флакон с лечебным зельем
 862	Руническое кольцо
 867	Перчатки Священной Мощи
 868	Ревностный хранитель
@@ -42352,14 +44825,22 @@ local packed = {
 872	Камнерез
 888	Кулачные перчатки наги
 918	Сума из искаженной шкуры
+929	Лечебное зелье
 940	Одеяния Прозрения
 943	Посох тюремщика
 944	Посох магии стихий
+955	Свиток интеллекта
+1015	Постный волчий бок
 1155	Жезл сноходца
 1156	Щедро изукрашенное кольцо
 1168	Щит пылающего черепа
 1169	Черночерепный щит
+1177	Масло Олафа
+1179	Ледяное молоко
+1180	Свиток выносливости
+1181	Свиток духа
 1203	Эгида Штормграда
+1205	Дынный сок
 1206	Моховой агат
 1210	Камень теней
 1263	Мозгоруб
@@ -42371,6 +44852,9 @@ local packed = {
 1443	Изукрашенный амулет Кайнвин
 1447	Кольцо спасителей
 1454	Топор головореза
+1468	Плавник мурлока
+1470	Сумка из кожи мурлока
+1478	Охранный свиток II
 1481	Лютый Коготь
 1482	Тенеклык
 1483	Мордокрушитель
@@ -42381,7 +44865,12 @@ local packed = {
 1490	Талисман-хранитель
 1491	Кольцо точности
 1529	Нефрит
+1645	Сок луноягоды
+1685	Сумка из шкуры тролля
 1705	Малый лунный камень
+1708	Сладкий нектар
+1711	Свиток выносливости II
+1712	Свиток духа II
 1713	Крест Жизни
 1714	Ожерелье Калисеи
 1715	Полированная джазерентская броня
@@ -42428,18 +44917,33 @@ local packed = {
 2271	Посох Благословенного Провидца
 2278	Эполеты лесного следопыта
 2280	Трость Кэма
+2287	Окорок
+2289	Свиток силы II
+2290	Свиток интеллекта II
 2291	Канг Обезглавливатель
 2292	Некрологические одеяния
 2299	Горящая секира
+2304	Комплект легкой брони
+2313	Накладки из жесткой кожи
 2407	Выкройка: белый кожаный жакет
 2408	Выкройка: тонкие кожаные перчатки
 2409	Выкройка: темный кожаный мундир
+2447	Мироцвет
+2449	Земляной корень
+2450	Остротерн
+2452	Скорополох
+2453	Синячник
+2455	Крохотный флакон с зельем маны
+2459	Зелье скорости
 2549	Посох Призрака
 2555	Рецепт: зелье скорости
 2564	Когти эльфийского духа
+2589	Льняной материал
+2592	Шерсть
 2601	Выкройка: серое шерстяное одеяние
 2662	Колчан Риббли
 2663	Нагрудный патронташ Риббли
+2677	Ребра вепря
 2721	Святой капюшон
 2800	Черные бархатные одеяния
 2801	Клинок Ханны
@@ -42459,15 +44963,21 @@ local packed = {
 2926	Голова Базиля Тредда
 2941	Тюремная заточка
 2942	Железный кастет
+3013	Охранный свиток
 3020	Шапка терпения
 3075	Глаз Пламени
 3078	Нагский сердцекол
+3172	Кишки вепря
 3191	Изогнутая секира
 3194	Черная Злоба
 3203	Массивная треугольная палица
 3228	Взломанные кандалы
 3230	Наручи черного волка
+3311	Церемониальные кожаные обмотки
 3324	Призрачное оплечье
+3385	Маленький флакон с зельем маны
+3393	Рецепт: cлабое зелье защиты от магии
+3394	Рецепт: эликсир излечения
 3395	Рецепт: слабое зелье неуязвимости
 3396	Рецепт: разбавленный эликсир ловкости
 3400	Длинный меч Люцина
@@ -42476,6 +44986,7 @@ local packed = {
 3415	Братский посох
 3416	Кольчуга мученика
 3417	Ониксовый клеймор
+3456	Собачий свисток
 3475	Плащ-пламя
 3562	Пояс оправдания
 3608	Чертеж: мощный железный молот
@@ -42484,22 +44995,34 @@ local packed = {
 3630	Голова Таргорра
 3637	Голова ван Клифа
 3640	Голова Гневливого
+3712	Черепашье мясо
 3748	Кошачье оплечье
+3770	Баранья котлета
+3771	Рулька дикой свиньи
+3830	Рецепт: эликсир стойкости
+3857	Уголь
 3864	Цитрин
 3869	Чертеж: серповидная секира тени
 3871	Чертеж: золотые чешуйчатые наплечники
 3872	Чертеж: золотые чешуйчатые поножи
 3874	Чертеж: полированные стальные сапоги
 3875	Чертеж: золотые чешуйчатые сапоги
+3914	Заплечный мешок подмастерья
+3927	Кусок старого чеддера
 3928	Мощное лечебное зелье
 4090	Кубок боли
 4091	Вдоводел
 4197	Берилловое оплечье
+4265	Накладки из толстой кожи
 4292	Выкройка: зеленая шерстяная сумка
 4293	Выкройка: кожаный жилет жителя холмов
 4296	Выкройка: темные кожаные наплечники
 4297	Выкройка: варварские перчатки
 4300	Выкройка: кожаные наручи стража
+4301	Выкройка: варварский пояс
+4306	Шелковый материал
+4337	Плотная паутина
+4338	Магическая ткань
 4345	Выкройка: красные шерстяные сапоги
 4346	Выкройка: плотный шерстяной плащ
 4347	Выкройка: усиленные шерстяные наплечники
@@ -42507,6 +45030,11 @@ local packed = {
 4349	Выкройка: штаны феникса
 4350	Выкройка: туфли из паутины
 4352	Выкройка: сапоги заклинателя
+4359	Горсть медных винтов
+4363	Медный регулятор
+4364	Низкосортное взрывчатое вещество
+4377	Тяжелое взрывчатое вещество
+4382	Бронзовый каркас
 4409	Схема: малый сефориевый заряд
 4410	Схема: теневые очки
 4411	Чертеж: отражатель пламени
@@ -42516,14 +45044,33 @@ local packed = {
 4415	Схема: монокль ремесленника
 4416	Чертеж: гоблинская противопехотная мина
 4417	Схема: большой сефориевый заряд
+4419	Свиток интеллекта III
+4421	Охранный свиток III
+4422	Свиток выносливости III
+4424	Свиток духа III
+4425	Свиток ловкости III
+4426	Свиток силы III
 4438	Наручи борца
 4500	Заплечный мешок путника
 4534	Наручи со стальными застежками
+4537	Тел'абимские бананы
+4538	Дикий арбуз
+4539	Золотистое яблоко
+4541	Свежевыпеченный хлеб
+4542	Подмокший кукурузный хлеб
+4595	Экзотическое вино
+4599	Кусок ветчины
+4601	Свежий банановый хлеб
+4603	Сырой пятнистый желтохвост
+4605	Гриб с красной шляпкой
+4606	Губчатые сморчки
+4607	Вкуснейший пещерный гриб
 4633	Тяжелый бронзовый сейф
 4637	Стальной сейф
 4638	Укрепленный стальной сейф
 4643	Накидка неумолимой стали
 4696	Лапидийская пинта Пьющего Прибой
+4791	Заколдованная вода
 4987	Меч дворфийского капитана
 5187	Молот Рак'Зора
 5191	Жестокая колючка
@@ -42542,25 +45089,46 @@ local packed = {
 5254	Рваный наплеч
 5266	Око Адегуса
 5267	Крис Алого ордена
+5339	Змеецвет
 5342	Пунш Ящера
 5343	Плащ кабатчика
+5359	Манускрипт Лоргалиса
 5404	Наплечники змея
 5442	Голова Аругала
 5443	Позолоченный кулачный щит
 5444	Шахтерская накидка
+5470	Хвост рокочущего ящера
 5498	Маленькая блестящая жемчужина
 5500	Радужная жемчужина
+5523	Небольшой сушеный моллюск
+5524	Тонкостенный моллюск
+5535	"Компендиум павших"
+5536	"Мифология Титанов"
 5543	Чертеж: радужный молот
+5573	Зеленая кожаная сумка
+5574	Белая кожаная сумка
+5575	Большая зеленая сумка
+5576	Большой коричневый мешок
 5616	Вспарыватель
+5635	Острый коготь
+5637	Большой клык
+5740	Красный фейерверк
 5756	Серебряный клинок
 5758	Мифриловый сейф
 5759	Ториевый сейф
 5774	Выкройка: зеленая шелковая сумка
+5784	Склизкая чешуя мурлока
+5786	Выкройка: пояс из чешуи мурлока
+5787	Выкройка: кираса из чешуи мурлока
 5792	Медальон Чарлги Остробок
 5793	Сердце Чарлги Остробок
 5805	Сердце доблести
 5819	Капюшон жара солнца
+5824	Табличка воли
 5825	Подвеска Трешалы
+5833	Индарилиевая руда
+5861	"Истоки угрозы нежити"
+5876	Корень синелиста
 5881	Голова Келриса
 5952	Оскверненный ствол мозга
 5970	Перчатки змея
@@ -42571,10 +45139,15 @@ local packed = {
 6094	Пронзающий топор
 6149	Средний флакон с зельем маны
 6181	Фетиш Хаккара
+6211	Рецепт: эликсир силы огра
 6212	Голова Джаммал'ана
 6220	Осколок метеорита
 6226	Кровавый фартук
 6271	Выкройка: красный льняной жилет
+6283	Книга Ура
+6289	Сырой острозубый илистый луциан
+6299	Хилая рыбка
+6308	Сырая ощетиненная зубатка
 6314	Накидка командира воргенов
 6318	Посох залога Одо
 6319	Ремень Слепого Стража
@@ -42584,10 +45157,12 @@ local packed = {
 6324	Одеяния Аругала
 6335	Серые сапоги
 6340	Шкура Фенруса
+6341	Зловещий светильник
 6342	Формула чар для нагрудника: мана I
 6344	Формула чар для наручей: восполнение маны
 6347	Формула чар для наручей: сила I
 6348	Формула чар для оружия: зверобой I
+6361	Сырой радужный тунец
 6375	Формула чар для наручей: дух II
 6390	Выкройка: стильная синяя рубашка
 6391	Выкройка: стильная зеленая рубашка
@@ -42600,12 +45175,15 @@ local packed = {
 6448	Хвостовой зубец
 6449	Плащ из светящейся чешуи ящеров
 6454	Руководство: сильное противоядие
+6458	Рыба в масле
 6459	Тяжелые ботинки Дикаря
 6460	Перевязь Кобрана
 6461	Тонкоукрашенное оплечье
 6463	Кольцо глубины
 6465	Одеяние Щитомордника
 6469	Ядовитый удар
+6470	Загадочная чешуя
+6471	Идеальная загадочная чешуя
 6472	Жалящая гадюка
 6473	Броня Клыка
 6476	Выкройка: пояс из загадочной чешуи
@@ -42613,6 +45191,7 @@ local packed = {
 6481	Рукавицы Грязнотопи
 6504	Крыло-клинок
 6505	Посох Полумесяца
+6530	Выползки
 6622	Меч рвения
 6627	Кираса из чешуи мутанта
 6629	Накидка Спорид
@@ -42622,6 +45201,7 @@ local packed = {
 6633	Тесак мясника
 6641	Клинок проклятия
 6642	Призрачная броня
+6679	Бронекол
 6681	Терновый шип
 6682	Одеяния вестника смерти
 6685	Оплечье вестника смерти
@@ -42654,6 +45234,8 @@ local packed = {
 6830	Костекус
 6831	Черная угроза
 6841	Сосуд флогистона
+6893	Ключ от мастерской
+6895	Дробящий молот Джордана
 6898	Сфера Соран'рука
 6901	Светящаяся накидка молотильщика
 6902	Поручи Серракиса
@@ -42673,21 +45255,35 @@ local packed = {
 7002	Арктический кулачный щит
 7003	Жучиные застежки
 7004	Накидка прелата
+7068	Первородный огонь
+7070	Первородная вода
+7072	Чешуя наги
+7075	Ядро земли
+7076	Субстанция Земли
+7077	Сердце огня
+7078	Субстанция Огня
+7079	Магическая сфера воды
+7080	Субстанция Воды
 7085	Выкройка: лазурные наплечники
 7086	Выкройка: шелковый пояс земли
 7090	Выкройка: зеленые шелковые доспехи
 7091	Выкройка: перчатки истинной веры
 7120	Оплот Руги
 7230	Грозный молот мистера Каюка
+7274	Обряды силы
 7360	Выкройка: темные кожаные перчатки
 7363	Выкройка: перчатки жулика
 7364	Выкройка: тяжелые перчатки земли
 7365	Зубчатый спрек-механизм гномов
 7449	Выкройка: мглистые кожаные поножи
 7450	Выкройка: доспехи из чешуи зеленого дракончика
+7452	Выкройка: мглистые сапоги
 7606	Снежные рукавицы
 7607	Соболий жезл
+7666	Рассыпавшееся ожерелье
+7669	Рубин рассыпавшегося ожерелья
 7670	Сапфир рассыпавшегося ожерелья
+7671	Топаз рассыпавшегося ожерелья
 7672	Источник Силы рассыпавшегося ожерелья
 7682	Пыточный инструмент
 7683	Окровавленный латунный кастет
@@ -42721,7 +45317,9 @@ local packed = {
 7731	Талисман призрачного осколка
 7734	Сумка Шести Демонов
 7736	Боевая дубина
+7740	Медальон Вогникив
 7741	Стержень Хыннещихоп
+7742	Чертеж: гномский маскировочный механизм
 7746	Амулет Лиги исследователей
 7747	Погибельная защита
 7749	Сфера Омеги
@@ -42738,6 +45336,9 @@ local packed = {
 7761	Стальной Коготь
 7909	Аквамарин
 7910	Звездный рубин
+7912	Твердый камень
+7972	Лимфа нежити
+7973	Моллюск-болтун
 7975	Чертеж: тяжелые мифриловые штаны
 7976	Чертеж: мифриловый шип для щита
 7989	Чертеж: мифриловые шпоры
@@ -42747,12 +45348,18 @@ local packed = {
 7993	Чертеж: ослепительная мифриловая рапира
 8028	Чертеж: рунический мифриловый молот
 8029	Чертеж: гибельный мифриловый клинок
+8047	Гриб-малиновик
 8053	Обсидиановый источник силы
 8071	Шипящее древко
+8150	Глубокоскальная соль
+8151	Настой колдунства
+8152	Настой большого колдунства
 8170	Грубая кожа
 8171	Грубая шкура
+8173	Накладки из толстой кожи
 8225	Гниющий пронзатель
 8384	Выкройка: удобная кожаная шляпа
+8385	Выкройка: черепашьи чешуйчатые перчатки
 8386	Выкройка: одеяние большого вуду
 8387	Выкройка: маска большого вуду
 8389	Выкройка: штаны большого вуду
@@ -42761,14 +45368,23 @@ local packed = {
 8548	Изыскательский жезл
 8623	Аварийный маяк КПХ-17/TN
 8707	Искрящая чешуя Газ'риллы
+8766	Славная утренняя роса
+8932	Альтеракский сыр
+8948	Сушеные белые грибы
+8950	Домашний пирог с вишней
+8952	Жареная куропатка
+9153	Чертежи буровой установки
 9224	Эликсир истребления демонов
 9234	Тиара глубин
 9243	Иссохшее сердце
+9278	Базовый элемент
 9293	Рецепт: зелье защиты от магии
 9295	Рецепт: зелье невидимости
 9298	Рецепт: эликсир великанов
 9299	Код от сейфа Термоштепселя
+9308	Покрытый грязью предмет
 9309	Механические внутренности робота
+9326	Покрытое грязью кольцо
 9327	Карта безопасного доступа ДЕЛЬТА
 9359	Третья нога Вирта
 9363	Коробка, упакованная "Чистером"
@@ -42819,6 +45435,7 @@ local packed = {
 9448	Масляная тряпка Паучатника
 9449	Ручной пробойник толпы
 9450	Рабочие сапоги гнома-робота
+9451	Вода с пузырьками
 9452	Гидротрость
 9453	Отравляющий мститель
 9454	Кислотоступы
@@ -42848,6 +45465,7 @@ local packed = {
 9486	Боевой топор Сверхатакующего
 9487	Высокотехничное сверхружье
 9488	Отбойный молоток
+9489	Гироматический генератор льда
 9490	Механический мегасекач
 9491	Перчатки лихого пилота
 9492	Электромагнитный реактиватор Гигафлюса
@@ -42882,9 +45500,19 @@ local packed = {
 9739	Самоцвет Анакондры
 9740	Самоцвет Питонаса
 9741	Самоцвет Серпентиса
+10285	Тенешелк
+10286	Сердце дикой природы
+10298	Гномреганское кольцо
+10299	Гномреганский амулет
 10300	Выкройка: красный жилет из магической ткани
 10301	Выкройка: белая бандитская маска
 10302	Выкройка: красные штаны из магической ткани
+10305	Охранный свиток IV
+10306	Свиток духа IV
+10307	Свиток выносливости IV
+10308	Свиток интеллекта IV
+10309	Свиток ловкости IV
+10310	Свиток силы IV
 10312	Выкройка: красные перчатки из магической ткани
 10315	Выкройка: красные наплечники из магической ткани
 10316	Выкройка: многоцветный килт
@@ -42900,6 +45528,7 @@ local packed = {
 10401	Черненые перчатки Братства Справедливости
 10402	Черненые сапоги Братства Справедливости
 10403	Черненый пояс Братства Справедливости
+10407	Разбойничьи наплечные пластины
 10410	Поножи Клыка
 10411	Сапоги клыка
 10412	Пояс Клыка
@@ -43004,6 +45633,7 @@ local packed = {
 10999	Железный Друг
 11000	Ключ Тенегорна
 11039	Формула чар для плаща: ловкость I
+11078	Ключ от древнего сундука
 11081	Формула чар для щита: броня
 11086	Охранитель Джанг'траз
 11098	Формула чар для плаща: сопротивление темной магии I
@@ -43013,8 +45643,10 @@ local packed = {
 11124	Шлем изгнания
 11126	Табличка Каринья
 11129	Суть Стихий
+11140	Ключ от тюремной камеры
 11164	Формула чар для оружия: зверобой II
 11165	Формула чар для оружия: начинающий убийца элементалей
+11168	Формула чар для щита: блок I
 11202	Формула чар для щита: броня
 11204	Формула чар для наручей: дух IV
 11207	Формула чар для оружия: огненное оружие
@@ -43024,16 +45656,24 @@ local packed = {
 11262	Сфера Лорики
 11268	Голова Аргелмаха
 11302	Сила Утера
+11309	Сердце горы
 11310	Оплечье провидящего в огне
 11311	Накидка Угольной чешуи
 11312	Украденный рецепт громоварского
 11313	Голова Риббли
 11325	Кружка эля Черного Железа
+11370	Руда черного железа
+11382	Кровь Горы
+11404	Глаз злобной летучей мыши
+11446	Измятая записка
 11464	Утерянная информация маршала Виндзора
 11465	Утерянная информация маршала Виндзора
 11468	Поясная сумка дворфов Черного Железа
 11610	Чертеж: распылитель из черного железа
+11611	Чертеж: рассекатель из черного железа
 11612	Чертеж: латы из черного железа
+11614	Чертеж: кольчуга из черного железа
+11615	Чертеж: наплечники из черного железа
 11623	Накидка волшебника
 11624	Кентский нарамник
 11625	Порабощенная сфера
@@ -43078,6 +45718,9 @@ local packed = {
 11748	Огневой кадуцей
 11749	Поножи Огненной чешуи
 11750	Зажигательный посох
+11751	Пылающая сущность
+11752	Черная кровь замученных
+11753	Глаз Каджала
 11754	Черный алмаз
 11755	Ошейник Верека
 11764	Защитные наручи из пепельной шкуры
@@ -43113,6 +45756,7 @@ local packed = {
 11828	Чертеж: крошечная ходячая бомба
 11832	Кладезь знаний
 11839	Монокль главного архитектора
+11840	Рубашка мастера-строителя
 11841	Кюлоты Старшего дизайнера
 11842	Оплечье главного геодезиста
 11865	Сапоги озлобления
@@ -43134,12 +45778,14 @@ local packed = {
 11933	Имперский самоцвет
 11934	Императорская печать
 11935	Застывшая магма
+11945	Кольцо из черного железа
 11946	Ожерелье Огненного опала
 11962	Кандалы
 11963	Наплеч кары
 11964	Деревянная рапира молниеносного удара
 12000	Расчленитель
 12003	Темное дворфийское пиво
+12033	Фамильные самоцветы Тауриссана
 12038	Печатка Лягроб
 12049	Стальноосколочная броня
 12059	Медальон Завоевателя
@@ -43157,6 +45803,10 @@ local packed = {
 12114	Сумрачные перчатки
 12115	Стойкий поясок
 12144	Яйцехладоскоп
+12203	Красное волчье мясо
+12205	Белое мясо паука
+12208	Нежная волчатина
+12219	Простая печать вознесения
 12243	Тлеющий коготь
 12264	Клетка для ворга
 12335	Самоцвет Тлеющего Терновника
@@ -43180,6 +45830,7 @@ local packed = {
 12530	Яйцо скального паука
 12531	Пылающая игла
 12532	Шпиль гранильщика
+12534	Голова Омокка
 12535	Клинок Кузни Рока
 12542	Одеяние Погребального костра
 12543	Поющий камень Стальгорна
@@ -43222,6 +45873,7 @@ local packed = {
 12651	Черный ворон
 12653	Обдирочный крюк
 12654	Роковой снаряд
+12662	Демоническая руна
 12682	Чертеж: ториевая броня
 12683	Чертеж: ториевый пояс
 12684	Чертеж: ториевые наручи
@@ -43246,7 +45898,9 @@ local packed = {
 12727	Чертеж: зачарованная ториевая кираса
 12728	Чертеж: неуязвимая кольчуга
 12731	Нетронутая звериная шкура
+12734	Зачарованная алая нить
 12735	Истлевшая шовная нить поганища
+12736	Бальзамировочный состав Ледяного Шепота
 12740	Пятая табличка Мошару
 12741	Шестая табличка Мошару
 12752	Шапка ученого из Алого ордена
@@ -43256,18 +45910,24 @@ local packed = {
 12780	Приказ генерала Драккисата
 12791	Заточка бармена
 12793	Мундир бармена
+12804	Мощный амулет
 12806	Заготовка рунической кирасы
+12811	Сфера Праведности
 12812	Неопалимые латные рукавицы
 12821	Чертеж: клинок рассвета
 12824	Чертеж: зачарованный боевой молот
 12825	Чертеж: пылающая рапира
+12827	Чертеж: Безмятежность
+12830	Чертеж: Порча
 12833	Чертеж: молот титанов
 12834	Чертеж: арканитовый защитник
 12835	Чертеж: аннигилятор
 12837	Чертеж: молот бури искусной работы
 12838	Чертеж: арканитовый жнец
 12839	Чертеж: пронзатель сердец
+12841	Камень захватчика Плети
 12843	Камень осквернителя Плети
+12845	Медальон веры
 12849	Сумка Поцелуя демона
 12871	Всецветный панцирь
 12895	Кираса Всецветных драконов
@@ -43408,9 +46068,11 @@ local packed = {
 13172	Отличный табак Гримма
 13174	Образец чумной плоти
 13175	Натянутый лук Вуна
+13176	Сведения о Плети
 13177	Талисман Ускользания
 13178	Розововинный обруч
 13179	Боевые наручи кованой сердцевины
+13180	Святая вода Стратхольма
 13181	Перчатки из кожи демона
 13182	Фазовый клинок
 13183	Ядовитый обломок
@@ -43502,13 +46164,23 @@ local packed = {
 13405	Наплечье Воющего бешеного волка
 13408	Разрушитель душ
 13409	Наручи Плача
+13443	Мощное зелье маны
+13444	Сильнейшее зелье маны
 13446	Сильнейшее лечебное зелье
+13448	Документы на Каэр Дарроу
+13450	Документы на Южнобережье
+13451	Документы на Мельницу Таррен
+13471	Документы на Брилл
 13490	Рецепт: сильное зелье каменного щита
 13492	Рецепт: зелье очищения
+13494	Рецепт: мощное зелье защиты от огня
 13498	Поножи ручной работы мастера-кузнеца
 13501	Рецепт: сильнейшее зелье маны
 13502	Ремень ручной работы мастера-кузнеца
 13505	Рунический клинок барона Ривендера
+13508	Глаз Арахниды
+13509	Поясок предвидения
+13514	Вой банши
 13515	Молнии Рамштайна
 13519	Рецепт: настой титанов
 13520	Рецепт: настой чистой мудрости
@@ -43533,7 +46205,9 @@ local packed = {
 13544	Сущность привидения
 13626	Человеческая голова Раса Ледяного Шепота
 13725	Мешок ужасов Крастинова
+13873	Ключ от смотровой
 13874	Тяжелый ящик
+13920	Здоровая чешуя дракона
 13937	Посох ректора
 13938	Стило Костеползателя
 13944	Могильная кираса
@@ -43563,12 +46237,14 @@ local packed = {
 13986	Корона Каэр Дарроу
 14002	Сильностраж Дарроушира
 14024	Жуткокоготь
+14047	Руническая ткань
 14145	Проклятый клинок Скверны
 14147	Наручи пещерного жителя
 14148	Кристаллические манжеты
 14149	Подземная накидка
 14150	Дающие силу одеяния
 14151	Молящийся клинок
+14227	Железношелковая паутина
 14340	Одеяния замораживающего лича
 14466	Выкройка: мундир из ледяной ткани
 14467	Выкройка: одеяние из ледяной ткани
@@ -43583,6 +46259,7 @@ local packed = {
 14491	Выкройка: штаны из рунической ткани
 14492	Выкройка: сапоги из ткани Скверны
 14494	Выкройка: штаны из яркой ткани
+14495	Выкройка: штаны из призрачной ткани
 14496	Выкройка: капюшон из ткани Скверны
 14498	Выкройка: головная повязка из рунической ткани
 14499	Выкройка: сумка из луноткани
@@ -43596,6 +46273,7 @@ local packed = {
 14510	Выкройка: бездонная сумка
 14511	Выкройка: перчатки волшебства
 14512	Выкройка: одеяние истинной веры
+14513	Выкройка: одеяние верховного мага
 14514	Выкройка: одеяние Бездны
 14522	Поножи Водоворота
 14525	Рукавицы Стиснутой кости
@@ -43623,6 +46301,7 @@ local packed = {
 14614	Кровнолатный пояс
 14615	Кровнолатные рукавицы
 14616	Кровнолатные сапоги
+14617	Рубашка костоправа
 14620	Ремень Костяного Стража
 14621	Башмаки Костяного Стража
 14622	Рукавицы Костяного Стража
@@ -43638,6 +46317,7 @@ local packed = {
 14638	Трупные поножи
 14640	Трупные перчатки
 14641	Трупные башмаки
+14679	Символ семейной любви
 15109	Посох Соран'рука
 15449	Мертвенные брюки
 15450	Поножи болотного черпателя
@@ -43646,12 +46326,21 @@ local packed = {
 15453	Наручи саванны
 15730	Выкройка: кираса из чешуи красного дракона
 15731	Выкройка: рунические кожаные рукавицы
+15733	Выкройка: поножи из чешуи зеленого дракона
 15737	Выкройка: химерические сапоги
 15743	Выкройка: пояс из толстой чешуи скорпида
 15745	Выкройка: рунический кожаный пояс
 15746	Выкройка: химерические поножи
+15749	Выкройка: вулканическая кираса
 15757	Выкройка: гибельные кожаные штаны
 15765	Выкройка: рунические кожаные штаны
+15768	Выкройка: гибельный кожаный пояс
+15770	Выкройка: наплечники из чешуи черного дракона
+15773	Выкройка: гибельный кожаный доспех
+15775	Выкройка: вулканические наплечники
+15776	Выкройка: рунический кожаный доспех
+15777	Выкройка: рунические кожаные наплечники
+15781	Выкройка: поножи из чешуи черного дракона
 15805	Роза Пенелопы
 15806	Песня Мираха
 15824	Асторийские одеяния
@@ -43669,12 +46358,24 @@ local packed = {
 15873	Бездонная чаша Джона-Оборванца
 15880	Голова Рамштайна Ненасытного
 16043	Схема: ториевая винтовка
+16048	Схема: винтовка из черного железа
+16049	Схема: бомба из черного железа
 16051	Схема: ториевые патроны
+16052	Чертеж: модулирующий усилитель голоса
+16053	Схема: очки старшего инженера
 16215	Формула чар для обуви: выносливость IV
+16216	Формула чар для плаща: сопротивление III
 16218	Формула чар для наручей: дух V
 16220	Формула чар для обуви: дух II
+16244	Формула чар для перчаток: сила II
 16245	Формула чар для обуви: ловкость IV
+16247	Формула чар для двуручного оружия: импульс V
+16248	Формула чар для оружия: нечестивое оружие
+16249	Формула чар для двуручного оружия: интеллект II
+16250	Формула чар для оружия: удар V
 16251	Формула чар для наручей: выносливость V
+16254	Формула чар для оружия: похищение жизни
+16255	Формула чар для двуручного оружия: дух II
 16309	Амулет Пламени дракона
 16663	Кровь могучего черного дракона
 16666	Жилет Стихий
@@ -43736,6 +46437,7 @@ local packed = {
 16734	Сапоги доблести
 16735	Наручи доблести
 16737	Рукавицы доблести
+16762	Глубинный сердечник
 16782	Странная водяная сфера
 16786	Глаз черного драконида
 16795	Корона чародея
@@ -43886,6 +46588,9 @@ local packed = {
 16995	Оплечье Тенекрыла
 17001	Обруч стихий
 17007	Рукавицы Кам
+17010	Огненное ядро
+17011	Ядро лавы
+17012	Кожа Недр
 17039	Пробиватель черепов
 17042	Гвоздомет
 17043	Одеяние фанатика
@@ -43956,6 +46661,7 @@ local packed = {
 17744	Сердце Ноксиона
 17745	Пагубный жезл
 17746	Оковы Ноксиона
+17747	Корень бритвохлеста
 17748	Сандалии гнилой лозы
 17749	Наплеч из фитокожи
 17750	Хлоросетчатый ремень
@@ -43989,10 +46695,12 @@ local packed = {
 18103	Кольцо размышлений
 18104	Ремень Дикого Сердца
 18203	Правый коготь Эсхандара
+18240	Огрская дубильная кислота
 18249	Серповидный ключ
 18250	Ключ от оков Гордока
 18252	Выкройка: накладки из кожи недр
 18253	Сильное зелье омоложения
+18255	Корень Рун-Тум
 18257	Рецепт: сильное зелье омоложения
 18258	Броня огров Гордока
 18259	Формула чар для оружия - сила заклинаний I
@@ -44001,6 +46709,7 @@ local packed = {
 18264	Чертеж: точило стихий
 18265	Выкройка: напульсники пламенных недр
 18267	Рецепт: десерт из корня рун-тум
+18268	Ключ от внутренней двери Гордока
 18269	Зеленый грог Гордока
 18284	Убойное пойло Крига
 18290	Чертеж: прицел "Бизникс 247x128"
@@ -44038,6 +46747,7 @@ local packed = {
 18333	"Манускрипт Средоточия"
 18334	"Манускрипт Защиты
 18335	Нетронутый черный алмаз
+18336	Латная рукавица Мощи Гордока
 18345	Шепчущее кольцо
 18346	Вытертые брюки
 18347	Хорошо сбалансированный топор
@@ -44091,6 +46801,7 @@ local packed = {
 18401	Справочник Ностро по истреблению драконов
 18410	Меч спринтера
 18411	Подвижные сапоги
+18412	Осколок из Огненных Недр
 18414	Выкройка: пояс верховного мага
 18415	Выкройка: перчатки из ткани Скверны
 18416	Выкройка: инфернальные перчатки
@@ -44118,6 +46829,14 @@ local packed = {
 18471	Королевская печать Эльдре'Таласа
 18472	Королевская печать Эльдре'Таласа
 18473	Королевская печать Эльдре'Таласа
+18475	Чудной магический пояс
+18476	Запятнанные грязью сапоги
+18477	Мохнатые поножи
+18478	Жакет из гиеновой шкуры
+18479	Шлем скорпида-падальщика
+18480	Латный шлем скарабея
+18481	Палица Череподробительница
+18482	Огрский зубочисткострел
 18483	Направляющий ману жезл
 18484	Клинок Чо-Раша
 18485	Щит наблюдателя
@@ -44158,14 +46877,19 @@ local packed = {
 18534	Жезл огрских магов
 18537	Магнит контратаки
 18538	Погибель древня
+18562	Элементиевая руда
 18563	Наручники Искателя Ветра
 18564	Наручники Искателя Ветра
 18592	Чертеж: сульфуронский молот
 18600	Фолиант чародейской гениальности
+18640	Веселый камень
 18646	Око Божественности
 18653	Чертеж: гоблинский кабельный максидефибриллятор
+18654	Схема: гномский тревого-бот
 18655	Чертеж: большой перенаправлятор
 18657	Чертеж: гипер-излучающий отражатель огня
+18658	Чертеж: ультра-вспышечный отражатель тьмы
+18661	Схема: увеличитель мира
 18680	Древний костяной лук
 18681	Погребальная наплечная накидка
 18682	Поножи из кожи вурдалака
@@ -44208,6 +46932,10 @@ local packed = {
 18744	Перчатки из кожи чумной летучей мыши
 18745	Священные матерчатые поножи
 18749	Утраченная душа рыцарского коня
+18754	Закаленные Скверной наручи
+18755	Зоротианский огнепал
+18756	Защитник грозного стража
+18757	Дьявольское оплечье
 18758	Клинок Призрака
 18759	Злобный топор
 18760	Кольцо некромантов
@@ -44245,6 +46973,7 @@ local packed = {
 18878	Волшебный кинжал
 18879	Тяжелое кольцо из черного железа
 18880	Голова Темного Терзателя
+18945	Окалина черного железа
 19002	Голова Нефариана
 19003	Голова Нефариана
 19017	Сущность повелителя огня
@@ -44291,11 +47020,14 @@ local packed = {
 19351	Маладат, рунический клинок Черного полета
 19352	Закаленный меч с разноцветным отливом
 19353	Колун из драконьего когтя
+19354	Драконье возмездие
 19355	Фокусирующий посох Крыла тени
 19356	Посох Темного пламени
 19357	Горевестник
+19358	Драконья кувалда
 19360	Локамир иль Роматис
 19361	Аширетул, разящий арбалет
+19362	Лезвие Рока
 19363	Грул-шорук, лезвие Хаоса
 19364	Ашканди, большой меч Братства
 19365	Коготь черного дракона
@@ -44341,6 +47073,12 @@ local packed = {
 19431	Упрямый скарабей Стилины
 19432	Обруч примененной силы
 19433	Поножи из мерцающей ткани
+19434	Кольцо темной власти
+19435	Собиратель сущности
+19436	Плащ Драконей мощи
+19437	Сапоги незамутненной мысли
+19438	Сапоги снежной бури Ринго
+19439	Шнурованный теневой жакет
 19507	Инквизиторская наплечная накидка
 19508	Клейменые кожаные наручи
 19509	Пыльные кольчужные сапоги
@@ -44380,6 +47118,24 @@ local packed = {
 19619	Ожерелье Водоворота
 19620	Ожерелье Водоворота
 19621	Ярость Водоворота
+19698	Зулианская монета
+19699	Монета Раззаши
+19700	Монета племени Хаккари
+19701	Монета племени Гурубаши
+19702	Монета племени Порочной Ветви
+19703	Монета племени Сухокожих
+19704	Монета Песчаной Бури
+19705	Монета клана Дробителей Черепов
+19706	Монета Кровавого Скальпа
+19707	Красный брелок племени Хаккари
+19708	Синий брелок племени Хаккари
+19709	Желтый брелок племени Хаккари
+19710	Оранжевый брелок племени Хаккари
+19711	Зеленый брелок племени Хаккари
+19712	Лиловый брелок племени Хаккари
+19713	Бронзовый брелок племени Хаккари
+19714	Серебряный брелок племени Хаккари
+19715	Золотой брелок племени Хаккари
 19716	Изначальные наручники племени Хаккари
 19717	Изначальные обручья племени Хаккари
 19718	Изначальный браслет племени Хаккари
@@ -44389,6 +47145,9 @@ local packed = {
 19722	Изначальная гербовая накидка Хаккари
 19723	Изначальная рубашка племени Хаккари
 19724	Изначальная эгида племени Хаккари
+19727	Кровокос
+19767	Кожа древней летучей мыши
+19768	Кожа древнего тигра
 19782	Явление Силы
 19783	Печать синкретиста
 19784	Объятия смерти
@@ -44504,6 +47263,7 @@ local packed = {
 19940	Зуб Ренатаки
 19941	Грива Вушулая
 19942	Нить мечтаний Хазза'раха
+19943	Массивный амулет
 19944	Уничтожитель рыбы Ната Пэгла
 19945	Глазная повязка из чешуи ящера
 19946	Гарпун Тигуля
@@ -44518,6 +47278,7 @@ local packed = {
 19965	Укол Вушулая
 19967	Больной разум
 19968	Огненный Мститель
+19975	Зулианский грязнотинник
 19982	Пелерина из сумеречницы
 19984	Эбеновая маска
 19990	Благословенные четки
@@ -44555,22 +47316,51 @@ local packed = {
 20257	Рукавицы Ярости моря
 20260	Поножи Ярости моря
 20262	Сапоги ярости моря
+20263	Шлем племени Гурубаши
 20264	Рукавицы мирохранителя
 20265	Сапоги мирохранителя
 20266	Поножи мирохранителя
 20369	Азуритовые кулачные перчатки
 20383	Голова предводителя драконидов Разящего Бича
+20388	Леденец
+20389	Сладкое зернышко
+20390	Сладкий батончик
+20391	Тонкая мужская маска гнома
+20392	Тонкая женская маска гнома
+20397	Волшебная палочка – костюм пирата
+20398	Волшебная палочка – костюм ниндзя
+20399	Волшебная палочка – костюм лепрогнома
 20403	Доверенный Ноздорму
+20409	Волшебная палочка – костюм призрака
+20410	Волшебная палочка – костюм летучей мыши
+20411	Волшебная палочка – костюм скелета
+20413	Волшебная палочка – случайный костюм
+20414	Волшебная палочка – костюм огонька
 20503	Влюбленный водный дух
 20504	Клинок из светлостали
 20505	Рыцарский перстень
 20512	Священная сфера
 20517	Остростальные наплечники
+20520	Темная руна
 20521	Щиток Ярости
 20530	Одеяния служения
 20534	Осколок Бездны
 20536	Пожинатель душ
 20556	Зверопосох
+20561	Тонкая мужская маска дворфа
+20562	Тонкая женская маска дворфа
+20563	Тонкая маска ночной эльфийки
+20564	Тонкая мужская маска ночного эльфа
+20565	Тонкая женская маска
+20566	Тонкая мужская маска
+20567	Тонкая женская маска тролля
+20568	Тонкая мужская маска тролля
+20569	Тонкая женская маска орка
+20570	Тонкая мужская маска орка
+20571	Тонкая женская маска таурена
+20572	Тонкая мужская маска таурена
+20573	Тонкая мужская маска нежити
+20574	Тонкая женская маска нежити
 20606	Янтарное перо вуду
 20607	Синее вудуистское перо
 20608	Зеленое вудуистское перо
@@ -44625,14 +47415,20 @@ local packed = {
 20951	Гадальные очки Нарайна
 20976	Эскиз: цитриновая подвеска исцеления
 21100	Монета Наследия
+21108	Драконий язык для чайников
+21110	Драконий язык для чайников
 21126	Жало смерти
 21128	Посох Пророка Кирая
 21134	Темное лезвие безумия
 21138	Осколок красного скипетра
 21142	Со стола лорда Виктора Нефария
+21156	Сумка Скарабея
 21214	Фолиант ледяной стрелы XI
+21218	Синий киражский резонирующий кристалл
 21220	Голова Оссириана Неуязвимого
 21221	Око К'Туна
+21229	Знаки различия киражского владыки
+21230	Древний киражский артефакт
 21232	Киражское императорское оружие
 21237	Киражские монаршие регалии
 21242	Благословенная киражская секира
@@ -44666,6 +47462,9 @@ local packed = {
 21304	Руководство по залпу V
 21306	Руководство по укусу змеи IX
 21307	Руководство: дух ястреба VII
+21321	Красный киражский резонирующий кристалл
+21323	Зеленый киражский резонирующий кристалл
+21324	Желтый киражский резонирующий кристалл
 21329	Корона Завоевателя
 21330	Наплеч Завоевателя
 21331	Кираса Завоевателя
@@ -44794,6 +47593,8 @@ local packed = {
 21505	Колье Зыбучих песков
 21506	Подвеска зыбучих песков
 21507	Амулет Зыбучих песков
+21524	Красный новогодний колпак
+21525	Зеленый новогодний колпак
 21529	Амулет барьера теней
 21530	Поножи, инкрустированные ониксом
 21579	Безжизненное щупальце К'Туна
@@ -44889,6 +47690,8 @@ local packed = {
 21710	Плащ падшего бога
 21712	Амулет падшего бога
 21715	Отполированный песком молот
+21761	Ключ от сундука Скарабея
+21762	Ключ от большого сундука Скарабея
 21800	Силитидское хитиновое ружье
 21801	Жезл Оздоровления
 21802	Потерянный крис Зедда
@@ -44899,10 +47702,18 @@ local packed = {
 21809	Ярость Забытого Роя
 21810	Ботфорты кочевника
 21814	Кираса Истребления
+21837	Боевой молот Анубиса
+21838	Костюм королевского восхождения
 21839	Скипетр лжепророка
+21856	Неретзек Кровопийца
+21881	Шелковая паутина Пустоты
+21888	Перчатки бессмертных
+21889	Перчатки исполнившегося пророчества
+21891	Осколок Упавшей звезды
 21903	Выкройка: наплечники из ткани Душ
 21904	Выкройка: жилет из ткани Душ
 21907	Выкройка: одеяние из тайной ткани
+21910	Выкройка: одеяние из огненной чароткани
 21955	Эскиз: черный алмазный краб
 21956	Эскиз: скорпид из черного железа
 21982	Боевые бусы огров
@@ -44972,8 +47783,11 @@ local packed = {
 22150	Бусы Огрской Мощи
 22192	Кровавый эликсир уклонения
 22193	Кровавый эликсир сопротивления
+22202	Небольшой обсидиановый осколок
+22203	Большой обсидиановый осколок
 22204	Накулачники Известности
 22205	Черные стальные наручники
+22206	Букет красных роз
 22207	Кушак великой охоты
 22208	Лавовый молот
 22212	Наплечье размером на голема
@@ -45005,6 +47819,7 @@ local packed = {
 22272	Облачение леса
 22274	Седая шкура
 22275	Сапоги огненного мха
+22301	Железнотканое одеяние
 22302	Железнотканый клобук
 22303	Железнотканые штаны
 22304	Железнотканые перчатки
@@ -45023,10 +47838,14 @@ local packed = {
 22322	Сокрушитель челюстей
 22325	Шутовской пояс
 22326	Кольцо Амальгама
+22327	Амулет Спасенных
+22328	Ножные латы Бдительности
+22329	Скипетр беспредельного сосредоточения
 22330	Накидка чародейства
 22331	Кольцо непреклонного героя
 22332	Клинок Некромантии
 22333	Молот божественной мощи
+22334	Кольцо лечения
 22335	Посох властности Лорда Вальтхалака
 22336	Драконья эгида Легиона
 22337	Накидка Господства
@@ -45069,6 +47888,11 @@ local packed = {
 22444	Гнилая лоза
 22458	Посох лунной тени
 22472	Сапоги лютости
+22525	Конечности и панцири некрорахнидов
+22526	Обломки костей
+22527	Средоточие стихий
+22528	Лом черного железа
+22529	Дикий росток
 22559	Формула чар для оружия - мангуст
 22560	Формула чар для оружия - солнечный огонь
 22561	Формула чар для оружия - ледяная душа
@@ -45138,6 +47962,7 @@ local packed = {
 24094	Боевой молот Сердечного огня
 24096	Молитвенные бусы озаренной крови
 24101	Книга свирепого укуса V
+24102	Руководство по потрошению IX
 24139	Слабая чародейская сущность
 24150	Мохнатый плащ клана Мок'Натал
 24151	Кольцо клана Мок'Натал
@@ -45145,6 +47970,8 @@ local packed = {
 24155	Коготь Урсола
 24160	Эскиз: инфернальное кориевое кольцо
 24173	Эскиз: венец Чародейской мощи
+24224	Ящик с закаленными в крови слитками
+24246	Кровавый гибискус
 24248	Мозг Черной Охотницы
 24308	Выкройка: штаны Белого целителя
 24309	Выкройка: штаны сокрушительной магии
@@ -45203,7 +48030,10 @@ local packed = {
 24465	Нагрудный доспех расторопности
 24466	Поножи Надувателя
 24481	Одеяния Авгура
+24487	Второй фрагмент ключа
+24488	Третий фрагмент ключа
 24490	Хозяйский ключ
+24514	Первый фрагмент ключа
 25461	Книга Забытых Имен
 25462	Фолиант сумерек
 25540	Темный плащ трясины
@@ -46105,6 +48935,13 @@ local packed = {
 30306	Выкройка: сапоги непроглядной тьмы
 30307	Выкройка: сапоги багрового ястреба
 30308	Выкройка: сапоги урагана
+30311	Астральный тесак
+30312	Клинок Бесконечности
+30313	Посох распыления
+30314	Фазовый щит
+30316	Сокрушитель
+30317	Вселенский вдохновитель
+30318	Длинный лук Края Пустоты
 30321	Чертеж: пояс хранителя
 30322	Чертеж: красный пояс битвы
 30323	Чертеж: сапоги защитника
@@ -46113,6 +48950,8 @@ local packed = {
 30358	Корень ловкости Оронока
 30359	Корень силы Оронока
 30361	Корень силы заклинаний Оронока
+30436	Зазубренный синий кристалл
+30437	Зазубренный красный кристалл
 30446	Сапфир Солнечника
 30447	Фолиант огненного искупления
 30448	Коготь Ала'ра
@@ -46207,6 +49046,7 @@ local packed = {
 30710	Ожерелье лютости кровавого стража
 30720	Сплетение змеиных колец
 30808	Книга Имен Скверны
+30809	Знак Саргераса
 30827	Лексикон демоника
 30828	Фиал с суглинком из Нижнего мира
 30829	Слеза Матери-Земли
@@ -46330,6 +49170,7 @@ local packed = {
 31562	Мундир небесного следопыта
 31570	Мундир туманного покрова
 31578	Серостальная кираса
+31716	Неиспользованный топор палача
 31721	Трезубец Калитреша
 31722	Сущность Бормотуна
 31744	Полевой справочник ботаника
@@ -46518,6 +49359,7 @@ local packed = {
 33055	Кольцо подлой агрессии
 33058	Кольцо бдительных
 33102	Кровь Зул'джина
+33154	Зловещая тыковка
 33191	Высокие ботинки джунглей
 33203	Одеяния небесной цели
 33206	Наплечье изначального неистовства
@@ -46525,10 +49367,13 @@ local packed = {
 33214	Клинок-коготь Акил'зона
 33215	Запятнанный кровью эльфийский боевой жилет
 33216	Нагрудный доспех скрытой цели
+33226	Тыквовинские сладости
+33277	Книга Томаса Томсона
 33281	Брошь милости природы
 33283	Аманийский каратель
 33285	Ярость медведеподобного
 33286	Маска мастера амулетов
+33292	Благословенный шлем
 33293	Перстень древней магии
 33297	Колье дикаря
 33298	Боевой клинок лесного хищника
@@ -46542,6 +49387,7 @@ local packed = {
 33327	Маска Самоанализа
 33328	Стрелоотражающий нагрудный доспех
 33329	Кожаный панцирь Темнозубов
+33330	Голова Ингвара
 33332	Эмалевый диск колдунства
 33354	Проклятый ведьминский клинок Ваба
 33356	Шлем естественной регенерации
@@ -46559,6 +49405,7 @@ local packed = {
 33467	Клинок искаженных видений
 33468	Темное благословение
 33469	Хауберк защитника империи
+33470	Ледяная ткань
 33471	Дважды подбитые сандалии
 33473	Нагрудный доспех Вождя
 33474	Древний длинный лук Амани
@@ -46581,6 +49428,7 @@ local packed = {
 33499	Перстень последнего поборника
 33500	Перстень вечной жизни
 33533	Лавинные поножи
+33568	Борейская кожа
 33590	Плащ бесов
 33591	Пелерина Темного чародея
 33592	Плащ Древних Ритуалов
@@ -46605,8 +49453,14 @@ local packed = {
 33860	Проектор Паталеона
 33861	Свиток Скайрисса
 33971	Прочные элунитовые поножи
+33977	Стремительный баран Хмельного фестиваля
+34000	Тонкая маска эльфийки крови
+34001	Тонкая женская маска дренея
+34002	Тонкая мужская маска эльфа крови
+34003	Тонкая мужская маска дренея
 34029	Крошечная маска вуду
 34067	Потрепанный мешок из проклятой ткани
+34068	Утяжеленный фонарь из тыквы
 34140	Кружка Черного Железа
 34157	Голова Кель'таса
 34160	Перстень-печатка принца Кель'таса
@@ -46784,6 +49638,7 @@ local packed = {
 35218	Выкройка: панцирь Солнца и Тени
 35219	Выкройка: пронизанный солнцем нагрудный доспех
 35273	Секреты выплавки металлов
+35275	Сфера син'дорай
 35279	Гербовая накидка летних небес
 35280	Гербовая накидка летнего пламени
 35282	Син'дорайское кольцо господства
@@ -46792,7 +49647,11 @@ local packed = {
 35290	Син'дорайская подвеска Завоевания
 35291	Син'дорайская подвеска спасения
 35292	Син'дорайская подвеска триумфа
+35294	Рецепт: эликсир подавления
+35295	Рецепт: зелье ускорения
+35296	Чертеж: адамантитовая оружейная цепь
 35297	Формула чар для обуви - быстрота вепря
+35298	Формула чар для обуви - живучесть I
 35299	Формула чар для обуви - проворство кошки
 35300	Выкройка: перчатки налетевшего ветра
 35301	Выкройка: перчатки дракона Пустоты
@@ -46894,6 +49753,7 @@ local packed = {
 35678	Ножные латы Литейщика
 35679	Клобук статичности
 35680	Амулет желаний
+35720	Любимый сорт Повелителя Холода
 35723	Осколки Ахуна
 35756	Формула чар для плаща: стальная ткань
 35807	Ежевичный колючий большой посох
@@ -46906,6 +49766,12 @@ local packed = {
 35815	Расшитая костями куртка
 35817	Внутренний панцирь неруба
 36739	Сердце древних
+36918	Алый рубин
+36921	Сияние осени
+36924	Небесный сапфир
+36927	Сумеречный опал
+36930	Императорский топаз
+36933	Лесной изумруд
 36943	Вневременные бусы Этерноса
 36944	Клинок жизни Белгаристраза
 36945	Сновидческие манжеты Вердисы
@@ -46942,6 +49808,8 @@ local packed = {
 36994	Снарядозапускатель
 36995	Кулачные перчатки Локена
 36996	Шлем незаметного убийцы
+37011	Волшебная метла
+37012	Поводья скакуна Всадника без головы
 37037	Ритуальный нож
 37038	Жаркий поджигатель
 37040	Окровавленные оковы Свалы
@@ -47083,11 +49951,17 @@ local packed = {
 37456	Плетеные поножи бессердечности
 37562	Ярость алого дракона
 37564	Чешуйчатый пламенный плащ
+37582	Коричная огненная глыба
+37583	Г.Л.А.Д.О.С.Т.И.
+37584	Успокоительная мятная конфетка
+37585	Жевательная сквернучка
 37591	Кольцо нерубского щита
 37592	Шлем родового мора
 37593	Ускоряющие наплечные пластины
 37594	Головной убор старейшины
 37595	Ожерелье Талдарама
+37604	Зубочистка
+37606	Кошелек для мелочи
 37612	Кираса костомола
 37613	Наручники пламенной сферы
 37614	Рукавицы упыря-расхитителя
@@ -47154,6 +50028,11 @@ local packed = {
 37694	Кольцо коварства
 37695	Набедренники могущества природы
 37696	Зачумленные наручи
+37700	Кристаллизованный воздух
+37701	Кристаллизованная земля
+37702	Кристаллизованный огонь
+37704	Кристаллизованная жизнь
+37705	Кристаллизованная вода
 37712	Сапоги защитника Террасы
 37714	Шнурованный ремень объездчика нетопырей
 37715	Клобук свирепого тролля
@@ -47199,6 +50078,7 @@ local packed = {
 37820	Воргенское кольцо возрождения
 37825	Боевые рукавицы с традиционной раскраской
 37826	Генеральский стальной ремень
+37828	Большой кодо Хмельного фестиваля
 37835	Колокол Дже'Тце
 37840	Покров рокота
 37841	Жженые прочные ботинки
@@ -47218,6 +50098,7 @@ local packed = {
 37855	Кольчужный ремень Озаренной благодатью земли
 37861	Ожерелье Волшебных сфер
 37862	Рукавицы загробника воды
+37863	Пульт управления Худовара
 37867	Обмотки Телепортации
 37868	Ремень эфириалов
 37869	Гранулярный перстень
@@ -47240,6 +50121,7 @@ local packed = {
 38276	Широкополая шляпа Халискана
 38280	Худое варево Худовара
 38281	Худое варево Худовара
+38558	Нерубский хитин
 38611	Колечко доверия
 38613	Цепь огненных сфер
 38614	Облачение скорби
@@ -47267,6 +50149,7 @@ local packed = {
 39141	Кольцо отражения
 39142	Палица рабства
 39146	Ошейник растворения
+39152	Учебник: плотные бинты из ледяной ткани
 39188	Рыцарственный нагрудный доспех
 39189	Сапоги непоколебимости
 39190	Кушак агонии
@@ -48144,6 +51027,7 @@ local packed = {
 42080	Плащ избавления неумолимого гладиатора
 42081	Плащ триумфа неумолимого гладиатора
 42082	Плащ победы неумолимого гладиатора
+42107	Осколок элементальной брони
 42114	Кольцо влияния смертоносного гладиатора
 42115	Кольцо победы смертоносного гладиатора
 42116	Кольцо господства гневного гладиатора
@@ -48159,6 +51043,7 @@ local packed = {
 42766	Шипастые ботфорты перемен
 42767	Придающие бодрость башмаки
 42768	Сапоги несломленного заступника
+42780	Реликвия Ульдуара
 42792	Одежды Дун Ниффелема
 42793	Медальон снежного гребня
 42805	Наплечье Ньормельда
@@ -48198,8 +51083,11 @@ local packed = {
 42890	Штаны из чешуи протодракона
 42891	Бруннхильдарские снегоступы
 42893	Наплечники мощи земли
+43013	Охлажденное мясо
 43085	Королевский рыцарский щит Лордерона
 43102	Ледяной шар
+43151	Язык Локена
+43158	Фрагмент колосса Драккари
 43164	Потайной колдунский кушак
 43165	Странный пояс вуду
 43167	Охотничий пояс павшей империи
@@ -48268,11 +51156,13 @@ local packed = {
 43408	Перстень Отражающих лучей
 43409	Изъеденная слюной пика
 43410	Нагрудный доспех Морагга
+43411	Разбитый панцирь Ануб'арака
 43500	Ножные латы с подкладкой
 43573	Слезы горькой тоски
 43876	Руководство по очистке северной ткани
 43951	Поводья бронзового дракона
 43952	Поводья лазурного дракончика
+43953	Поводья синего дракона
 43954	Поводья сумеречного дракона
 43959	Поводья большого черного боевого мамонта
 43986	Поводья черного дракона
@@ -48360,6 +51250,8 @@ local packed = {
 44577	Ключ для доступа к героическому режиму Радужного Средоточия
 44581	Ключ для доступа к героическому режиму Радужного Средоточия
 44582	Ключ к Радужному Средоточию
+44650	Сердце Магии
+44651	Сердце Магии
 44657	Ожерелье красных драконов
 44658	Цепь древнего змея
 44659	Подвеска драконьего обета
@@ -48368,6 +51260,7 @@ local packed = {
 44662	Медальон Хранительницы Жизни
 44664	Милость королевы драконов
 44665	Бусы героя войны Нексуса
+44731	Букет черных роз
 44956	Гоблинский учебник по выплавке элементия
 44990	Печать чемпиона
 45038	Осколок Вал'анира
@@ -48601,6 +51494,7 @@ local packed = {
 45452	Наголенники из ледяной брони
 45453	Ледяное зимнее облачение
 45454	Скованые льдом наручи
+45455	Пояс хрустального дерева
 45456	Петля подвижного
 45457	Посох нескончаемой зимы
 45458	Лезвие шторма
@@ -48692,6 +51586,36 @@ local packed = {
 45618	Плащ тусклого солнца
 45619	Ремень звездочета
 45620	Осколок звезды
+45632	Кираса своенравного завоевателя
+45633	Кираса своенравного защитника
+45634	Кираса своенравного покорителя
+45635	Нагрудный доспех своенравного завоевателя
+45636	Нагрудный доспех своенравного защитника
+45637	Нагрудный доспех своенравного покорителя
+45638	Корона своенравного завоевателя
+45639	Корона своенравного защитника
+45640	Корона своенравного покорителя
+45641	Рукавицы своенравного завоевателя
+45642	Рукавицы своенравного защитника
+45643	Рукавицы своенравного покорителя
+45644	Перчатки своенравного завоевателя
+45645	Перчатки своенравного защитника
+45646	Перчатки своенравного покорителя
+45647	Шлем своенравного завоевателя
+45648	Шлем своенравного защитника
+45649	Шлем своенравного покорителя
+45650	Поножи своенравного завоевателя
+45651	Поножи своенравного защитника
+45652	Поножи своенравного покорителя
+45653	Ножные латы своенравного завоевателя
+45654	Ножные латы своенравного защитника
+45655	Ножные латы своенравного покорителя
+45656	Мантия своенравного завоевателя
+45657	Мантия своенравного защитника
+45658	Мантия своенравного покорителя
+45659	Наплеч своенравного завоевателя
+45660	Наплеч своенравного защитника
+45661	Наплеч своенравного покорителя
 45663	Поручи бедлама
 45665	Перчатки Фароса
 45675	Петля увеличения мощи
@@ -48721,8 +51645,16 @@ local packed = {
 45711	Выброшенная мантия Иронайи
 45712	Бригантина титанической ярости
 45713	Заботливое Касание
+45784	Печать Торима
+45786	Печать Ходира
+45787	Печать Мимирона
+45788	Печать Фрейи
 45796	Ключ к Священному планетарию
 45798	Ключ к Священному планетарию (героич.)
+45814	Печать Фрейи
+45815	Печать Ходира
+45816	Печать Мимирона
+45817	Печать Торима
 45832	Мантия оберегателя
 45857	Диск доступа к Архиву
 45864	Убор хранителей
@@ -48748,6 +51680,7 @@ local packed = {
 45894	Поножи внезапного разряда
 45895	Пояс кровавого котла
 45897	Перекованный молот древних королей
+45912	Книга познания символов
 45927	Перчатки резонанса
 45928	Рукавицы бога грома
 45929	Воспоминание Сиф
@@ -49277,6 +52210,7 @@ local packed = {
 47552	Сияние Джайны
 47553	Преданность Болвара
 47554	Приговор леди Лиадрин
+47556	Сфера рыцаря
 47557	Регалии великого завоевателя
 47558	Регалии великого защитника
 47559	Регалии великого покорителя
@@ -49734,6 +52668,7 @@ local packed = {
 48655	Набедренники завоеваний Лиадрин
 48658	Боевые рукавицы триумфа Лиадрин
 48660	Набедренники триумфа Лиадрин
+48663	Пинта Ужаса
 48666	Пелерина Похитителей Солнца
 48667	Шаль благочестивого рыцаря
 48668	Плащ зазубренных клинков
@@ -49766,6 +52701,12 @@ local packed = {
 49080	Сувенир буяна
 49116	Амулет горького темного пива
 49118	Амулет пузырящегося светлого пива
+49120	Кровавая розочка Худовара
+49121	Кольцо ликования вурдалака
+49123	Печать Всадника
+49124	Кольцо злобной ведьмы
+49126	Ужасающий шлем Всадника
+49128	Губительный клинок Всадника
 49205	Маленький свиток
 49231	Сапоги скорбящей души
 49232	Сандалии скорбящей души
@@ -49855,6 +52796,8 @@ local packed = {
 49643	Голова Ониксии
 49644	Голова Ониксии
 49682	Рондел Черного рыцаря
+49715	Вечно прекрасная роза
+49723	Молот начальника кузни
 49783	Старое доброе солнце
 49784	Любимые ножные латы министра
 49785	Ошеломляющие наплечные пластины
@@ -49924,6 +52867,7 @@ local packed = {
 49888	Грань Тьмы
 49908	Древнейший саронит
 49919	Ваятель гробниц
+49927	Знак любви
 49949	Кольцо костяного колосса
 49950	Оледенелые меховые сапоги
 49951	Панцирь жандарма
@@ -50072,6 +53016,7 @@ local packed = {
 50235	Гниющий палец Ика
 50240	Перчатки мрачного шабаша
 50242	Поножи мрачного шабаша
+50250	Большая ракета любви
 50259	Нетающий кристалл льда
 50260	Эфемерная снежинка
 50262	Осколкомет ледника скверны
@@ -50181,12 +53126,14 @@ local packed = {
 50428	Королевский скипетр Теренаса II
 50429	Аркус, большой посох Антонидаса
 50444	Винтовка Ровэна с серебряными пулями
+50446	Токсичный выбросец
 50447	Костяное кольцо провозвестника
 50449	Наплечные пластины окоченевшего трупа
 50450	Поножи неявных чар
 50451	Пояс одинокого благородства
 50452	Счастливое ожерелье Водина
 50453	Кольцо из гниющих сухожилий
+50471	Сердцеед
 50472	Избавление от кошмаров
 50603	Ваятель гробниц
 50604	Кольцо костяного колосса
@@ -50318,6 +53265,7 @@ local packed = {
 50736	Падение Небес, крис вечной лжи
 50737	Зов хаоса, топор королей Лордерона
 50738	Митриос, наследие Бронзоборода
+50741	Маска злобного фумигатора
 50759	Дробитель костяного хранителя
 50760	Скипетр костедробильщика
 50761	Клеймор охранника цитадели
@@ -50424,6 +53372,8 @@ local packed = {
 51023	Мягкие туфли Талдарама
 51024	Печатка тройных клыков
 51025	Набедренники воительницы
+51026	Хрустальная сущность Синдрагосы
+51027	Хрустальная сущность Синдрагосы
 51126	Освященные ножные латы повелителя Плети
 51128	Освященные рукавицы повелителя Плети
 51131	Освященные набедренники повелителя Плети
@@ -50753,6 +53703,7 @@ local packed = {
 52570	Пепельное кольцо великой мощи
 52571	Пепельное кольцо непревзойденной мощи
 52572	Пепельное кольцо безграничной мощи
+52676	Ларь хранителя энергии
 53103	Дар Балтара
 53110	Подношение Заритриана
 53111	Ботфорты потомка
@@ -50777,6 +53728,11 @@ local packed = {
 53488	Раздвоенный пояс
 53489	Плащ горящего заката
 53490	Перстень постепенной регенерации
+53641	Осколочек льда
+54516	Заполненная добычей тыква
+54535	Сундук сокровищ в форме бочонка
+54536	Сумка с замороженными товарами
+54537	Коробочка в виде сердца
 54556	Покрывало похищения
 54557	Дар Балтара
 54558	Сапоги раздвоенного бытия
@@ -50814,17 +53770,27 @@ local packed = {
 54803	Боевая накидка Повелителя Холода
 54804	Накидка зимней стужи
 54805	Плащ леденящих ветров
+54806	Ледяная коса повелителя Ахуна
 ]===],
     koKR = [===[
+414	달라란의 톡쏘는 치즈
+422	드워프의 부드러운 치즈
 720	투사의 장갑
+730	멀록 눈알
 754	복수의 쇼트소드
+765	은엽수잎
 774	공작석
 776	원한의 단검
+785	마법초 꽃잎
 791	옹이진 물푸레나무 지팡이
+804	큰 파란색 부대
 809	서슬피
 810	혹한의 망치
 812	빛나는 미명나무 지팡이
 818	호안석
+856	파란 가죽 가방
+857	큰 빨간색 부대
+858	하급 치유 물약
 862	룬문자 반지
 867	신성한 힘의 장갑
 868	헌신의 수호 철퇴
@@ -50832,14 +53798,22 @@ local packed = {
 872	바위 절단기
 888	나가 전투 장갑
 918	돌연변이 통가죽 배낭
+929	치유 물약
 940	통찰의 로브
 943	교도관 지팡이
 944	정령 마법사 지팡이
+955	지능의 두루마리
+1015	늑대 살코기
 1155	몽유술사의 지팡이
 1156	화려하게 보석 박힌 반지
 1168	해골 화염 방패
 1169	검은해골 방패
+1177	올라프 기름
+1179	시원한 우유
+1180	체력의 두루마리
+1181	정신력의 두루마리
 1203	스톰윈드의 아이기스
+1205	멜론 주스
 1206	태마노
 1210	음영석
 1263	파쇄의 도끼
@@ -50851,6 +53825,9 @@ local packed = {
 1443	케인윈의 보석 아뮬렛
 1447	구원의 반지
 1454	집행자의 도끼
+1468	멀록 지느러미
+1470	멀록 가죽 가방
+1478	보호의 두루마리 II
 1481	심연의 발톱
 1482	그림자송곳니 검
 1483	안면 분쇄기
@@ -50861,7 +53838,12 @@ local packed = {
 1490	수호 부적
 1491	명중의 반지
 1529	비취
+1645	달딸기 주스
+1685	트롤 가죽 가방
 1705	하급 월장석
+1708	달콤한 과즙
+1711	체력의 두루마리 II
+1712	정신력의 두루마리 II
 1713	생명의 십자가
 1714	칼리시의 목걸이
 1715	광택나는 쇠미늘 갑옷
@@ -50908,18 +53890,33 @@ local packed = {
 2271	축복받은 예언자의 지팡이
 2278	숲 순찰자의 견장
 2280	캄의 지팡이
+2287	허벅지 고기
+2289	힘의 두루마리 II
+2290	지능의 두루마리 II
 2291	참수 도끼 캉
 2292	사자의 로브
 2299	불타는 전투도끼
+2304	작은 방어구 키트
+2313	일반 방어구 키트
 2407	도안: 흰색 가죽 웃옷
 2408	도안: 고급 가죽 장갑
 2409	도안: 암색 가죽 튜닉
+2447	평온초 꽃잎
+2449	뱀뿌리
+2450	찔레가시
+2452	토끼엉겅퀴풀
+2453	생채기풀
+2455	최하급 마나 물약
+2459	신속의 물약
 2549	망령의 지팡이
 2555	조제법: 신속의 물약
 2564	엘프족 정기의 발톱
+2589	리넨 옷감
+2592	양모 옷감
 2601	도안: 회색 양모 로브
 2662	리블리의 화살통
 2663	리블리의 탄띠
+2677	돼지 갈비
 2721	성스러운 쓰개
 2800	검은 벨벳 로브
 2801	하나검
@@ -50939,15 +53936,21 @@ local packed = {
 2926	바질 스레드의 머리카락
 2941	지하감옥 나이프
 2942	철제 너클
+3013	보호의 두루마리
 3020	인내의 모자
 3075	화염의 눈
 3078	사레베스의 활
+3172	멧돼지 창자
 3191	곡선형 전투도끼
 3194	검은 원한의 마울
 3203	예리한 삼각 철퇴
 3228	쇠지레 수갑
 3230	검은 늑대 팔보호구
+3311	의식의 가죽 발목보호대
 3324	유령의 어깨보호대
+3385	하급 마나 물약
+3393	조제법: 최하급 마법 저항 물약
+3394	조제법: 독 치료의 물약
 3395	조제법: 제한된 무적 물약
 3396	조제법: 하급 민첩의 비약
 3400	약탈의 롱소드
@@ -50956,6 +53959,7 @@ local packed = {
 3415	수사의 지팡이
 3416	순교자의 사슬 갑옷
 3417	칠흑의 클레이모어
+3456	사냥개 호각
 3475	화염 망토
 3562	지지의 허리띠
 3608	도면: 거대한 철제 해머
@@ -50964,22 +53968,34 @@ local packed = {
 3630	타고르의 머리카락
 3637	밴클리프의 가면
 3640	딥퓨리의 머리카락
+3712	거북이 고기
 3748	고양이의 어깨보호대
+3770	양고기
+3771	멧돼지 통구이
+3830	조제법: 인내의 비약
+3857	석탄
 3864	황수정
 3869	도면: 암흑 초승달 도끼
 3871	도면: 황금 미늘 어깨보호구
 3872	도면: 황금 미늘 다리보호구
 3874	도면: 빛나는 강철 장화
 3875	도면: 황금 미늘 장화
+3914	장인의 배낭
+3927	숙성된 고급 체더 치즈
 3928	최상급 치유 물약
 4090	아야아야 머그잔
 4091	미망단도
 4197	담녹색 어깨보호대
+4265	고급 방어구 키트
 4292	도안: 녹색 양모 가방
 4293	도안: 산악인의 가죽 조끼
 4296	도안: 암색 가죽 어깨보호구
 4297	도안: 야만전사의 장갑
 4300	도안: 수호 가죽 팔보호구
+4301	도안: 야만전사의 허리띠
+4306	비단 옷감
+4337	굵은 거미줄
+4338	마법 옷감
 4345	도안: 붉은색 양모 장화
 4346	도안: 두꺼운 양모 망토
 4347	도안: 질긴 양모 어깨보호구
@@ -50987,6 +54003,11 @@ local packed = {
 4349	도안: 불사조 바지
 4350	도안: 거미줄 덧신
 4352	도안: 마법부여사의 장화
+4359	구리 나사 한 줌
+4363	구리 변조기
+4364	굵은 화약
+4377	강한 화약
+4382	청동 골격
 4409	설계도: 소형 시포리움 폭약
 4410	설계도: 그림자 고글
 4411	설계도: 화염 반사장치
@@ -50996,14 +54017,33 @@ local packed = {
 4415	설계도: 장인의 단안경
 4416	설계도: 고블린 지뢰
 4417	설계도: 대형 시포리움 폭약
+4419	지능의 두루마리 III
+4421	보호의 두루마리 III
+4422	체력의 두루마리 III
+4424	정신력의 두루마리 III
+4425	민첩성의 두루마리 III
+4426	힘의 두루마리 III
 4438	싸움꾼의 팔보호구
 4500	여행자용 배낭
 4534	강철죔쇠 팔보호구
+4537	텔아빔 바나나
+4538	줄무늬 덩굴수박
+4539	황금빛 사과
+4541	갓 구운 빵
+4542	촉촉한 옥수수 빵
+4595	밀림덩굴 포도주
+4599	훈제 햄 스테이크
+4601	부드러운 바나나 빵
+4603	점박이놀래기
+4605	붉은반점버섯
+4606	곰보버섯
+4607	진귀한 동굴이끼
 4633	튼튼한 청동 금고
 4637	강철 금고
 4638	튼튼한 강철 금고
 4643	한철 단망토
 4696	라피디스의 술잔
+4791	마법의 물
 4987	드워프 경비대장의 검
 5187	라크조르의 해머
 5191	섬뜩한 갈고리검
@@ -51022,25 +54062,46 @@ local packed = {
 5254	튼튼한 어깨갑옷
 5266	아데구스의 눈
 5267	붉은 크리스
+5339	불뱀꽃
 5342	랩터 펀치
 5343	바텐더 망토
+5359	로르갈리스 초본
 5404	불뱀 어깨보호구
 5442	아루갈의 머리카락
 5443	금도금 버클러
 5444	광부의 단망토
+5470	천둥도마뱀 꼬리
 5498	반짝이는 작은 진주
 5500	오색 진주
+5523	작은 조개
+5524	큰 조개
+5535	타락의 개요
+5536	티탄 신화
 5543	도면: 오색 망치
+5573	녹색 가죽 가방
+5574	흰색 가죽 가방
+5575	큰 녹색 부대
+5576	큰 갈색 부대
 5616	검은나무쐐기
+5635	날카로운 발톱
+5637	큰 송곳니
+5740	붉은 로켓 폭죽
 5756	은날 단검
 5758	미스릴 금고
 5759	토륨 금고
 5774	도안: 녹색 비단 배낭
+5784	끈끈한 멀록 비늘
+5786	도안: 멀록 비늘 허리띠
+5787	도안: 멀록 비늘 흉갑
 5792	차를가의 메달
 5793	차를가의 심장
 5805	열정의 증거
 5819	폭염의 코이프
+5824	결의의 서판
 5825	트레샬라의 펜던트
+5833	인듀리움 광석
+5861	언데드 위협의 기원
+5876	청엽수 줄기
 5881	켈리스의 머리카락
 5952	변이된 뇌간
 5970	서펜티스 장갑
@@ -51051,10 +54112,15 @@ local packed = {
 6094	예리한 도끼
 6149	상급 마나 물약
 6181	학카르의 우상
+6211	조제법: 오우거 힘의 비약
 6212	잠말란의 머리카락
 6220	유성 파편 단도
 6226	붉은 의복
 6271	도안: 붉은색 리넨 조끼
+6283	우르의 책
+6289	긴주둥이진흙퉁돔
+6299	병들어 보이는 물고기
+6308	표범메기
 6314	늑대왕 단망토
 6318	오도의 초원 지팡이
 6319	눈먼감시자의 벨트
@@ -51064,10 +54130,12 @@ local packed = {
 6324	아루갈의 로브
 6335	불곰 장화
 6340	펜루스의 가죽
+6341	으스스한 마구간 등불
 6342	주문식: 가슴보호구 마법부여 - 최하급 마나
 6344	주문식: 손목보호구 마법부여 - 최하급 정신력
 6347	주문식: 손목보호구 마법부여 - 최하급 힘
 6348	주문식: 무기 마법부여 - 최하급 야수 사냥
+6361	무지개날개다랑어
 6375	주문식: 손목보호구 마법부여 - 하급 정신력
 6390	도안: 세련된 파란색 셔츠
 6391	도안: 세련된 녹색 셔츠
@@ -51080,12 +54148,15 @@ local packed = {
 6448	꼬리 가시
 6449	빛나는 도마뱀비늘 망토
 6454	처방전: 강한 해독제
+6458	기름으로 범벅된 물고기
 6459	폭군의 장화
 6460	코브란의 허리띠
 6461	진흙투성이 어깨보호대
 6463	심연의 반지
 6465	살무사 로브
 6469	맹독의 쐐기활
+6470	돌연변이 비늘
+6471	완전한 돌연변이 비늘
 6472	가시 독사
 6473	송곳니의 갑옷
 6476	도안: 돌연변이 비늘 허리띠
@@ -51093,6 +54164,7 @@ local packed = {
 6481	수렁늪 건틀릿
 6504	날개검
 6505	초승달 지팡이
+6530	큰지렁이
 6622	열정의 검
 6627	돌연변이 비늘 흉갑
 6629	곰팡이 단망토
@@ -51102,6 +54174,7 @@ local packed = {
 6633	도살자의 칼
 6641	유령의 검
 6642	악령의 갑옷
+6679	갑옷 꼬챙이
 6681	가시뿔
 6682	죽음의예언자 로브
 6685	죽음의예언자 어깨보호대
@@ -51134,6 +54207,8 @@ local packed = {
 6830	각골의 도끼
 6831	검은 위협
 6841	연소 약병
+6893	작업장 열쇠
+6895	조던의 대장장이 망치
 6898	소랜루크 수정구
 6901	타오르는 트레샤돈 단망토
 6902	세라키스의 고리
@@ -51153,21 +54228,35 @@ local packed = {
 7002	북극의 버클러
 7003	딱정벌레 팔보호구
 7004	고위성직자의 단망토
+7068	불의 원소
+7070	물의 원소
+7072	나가 비늘
+7075	대지의 핵
+7076	대지의 정수
+7077	불의 심장
+7078	불의 정수
+7079	물의 보주
+7080	물의 정수
 7085	도안: 감청색 어깨보호구
 7086	도안: 대지의 비단 허리띠
 7090	도안: 녹색 비단 갑옷
 7091	도안: 신앙의 장갑
 7120	루가의 보루 방패
 7230	스마이트의 거대한 해머
+7274	마력의 의식
 7360	도안: 암색 가죽 장갑
 7363	도안: 좀도둑 장갑
 7364	도안: 두꺼운 대지의 장갑
 7365	노암 톱니구동장치
 7449	도안: 거무스름한 가죽 다리보호구
 7450	도안: 새끼 녹색용 갑옷
+7452	도안: 거무스름한 장화
 7606	북극의 건틀릿
 7607	칠흑의 마법봉
+7666	부서진 목걸이
+7669	부서진 목걸이의 루비
 7670	부서진 목걸이의 사파이어
+7671	부서진 목걸이의 토파즈
 7672	부서진 목걸이의 마력원천
 7682	고문용 부지깽이
 7683	피투성이의 청동 너클
@@ -51201,7 +54290,9 @@ local packed = {
 7731	영석 부적
 7734	도깨비 가방
 7736	격투 곤봉
+7740	그니키브 메달
 7741	티솔의 자루
+7742	설계도: 노움 은폐 장치
 7746	탐험가 연맹 증표
 7747	암흑의 수호 방패
 7749	최후의 보주
@@ -51218,6 +54309,9 @@ local packed = {
 7761	강철발톱 약탈도끼
 7909	남옥
 7910	별루비
+7912	견고한 암석
+7972	불사의 영액
+7973	큰입조개
 7975	도면: 견고한 미스릴 바지
 7976	도면: 미스릴 방패 스파이크
 7989	도면: 미스릴 박차
@@ -51227,12 +54321,18 @@ local packed = {
 7993	도면: 눈부신 미스릴 레이피어
 8028	도면: 룬문자 미스릴 해머
 8029	도면: 날카로운 미스릴 검
+8047	자홍버섯
 8053	흑요석 마력원천
 8071	불타는 나뭇가지
+8150	깊은바위 소금
+8151	모조 물약
+8152	왕모조 물약
 8170	튼튼한 가죽
 8171	거친 통가죽
+8173	두꺼운 방어구 키트
 8225	부패의 펜싱검
 8384	도안: 편한 가죽 모자
+8385	도안: 거북 껍질 장갑
 8386	도안: 부두교 로브
 8387	도안: 부두교 가면
 8389	도안: 부두교 바지
@@ -51241,14 +54341,23 @@ local packed = {
 8548	자동 탐사막대
 8623	OOX-17/TN 조난 탐지기
 8707	가즈릴라의 전기 비늘
+8766	아침 이슬
+8932	알터랙 스위스 치즈
+8948	말린 왕버섯
+8950	맛있는 체리 파이
+8952	메추라기 구이
+9153	장치 설계도
 9224	악마 사냥 전문화의 비약
 9234	심연의 티아라
 9243	주름진 심장
+9278	필수 인공장치
 9293	조제법: 마법 저항 물약
 9295	조제법: 투명 물약
 9298	조제법: 거인의 비약
 9299	텔마플러그의 금고 암호
+9308	꼬질꼬질한 물건
 9309	기계장치 부속품
+9326	꼬질꼬질한 반지
 9327	보안 등급 델타 데이터 액세스 카드
 9359	워트의 의족
 9363	빤질빤질세척기 포장 상자
@@ -51299,6 +54408,7 @@ local packed = {
 9448	거미전차 기름걸레
 9449	수동 고철 압축기
 9450	노움로봇 제어 장화
+9451	부글거리는 물
 9452	수력지팡이
 9453	맹독풀이 비수
 9454	방사능처리 장화
@@ -51328,6 +54438,7 @@ local packed = {
 9486	고출력 전투도끼
 9487	최첨단 산탄총
 9488	전동 망치
+9489	자동회전 빙수기
 9490	기즈모트론 대검
 9491	일등 조종사 장갑
 9492	기가볼트 전자반응기
@@ -51362,9 +54473,19 @@ local packed = {
 9739	아나콘드라의 보석
 9740	피타스의 보석
 9741	서펜티스의 보석
+10285	그늘 거미줄
+10286	야생의 싹
+10298	놈리건 고리
+10299	놈리건 아뮬렛
 10300	도안: 붉은 마법매듭 조끼
 10301	도안: 하얀 산적 복면
 10302	도안: 붉은 마법매듭 바지
+10305	보호의 두루마리 IV
+10306	정신력의 두루마리 IV
+10307	체력의 두루마리 IV
+10308	지능의 두루마리 IV
+10309	민첩성의 두루마리 IV
+10310	힘의 두루마리 IV
 10312	도안: 붉은 마법매듭 장갑
 10315	도안: 붉은 마법매듭 어깨보호구
 10316	도안: 붉은색 킬트
@@ -51380,6 +54501,7 @@ local packed = {
 10401	검은 데피아즈단 장갑
 10402	검은 데피아즈단 장화
 10403	검은 데피아즈단 허리띠
+10407	공격대 어깨보호대
 10410	송곳니의 다리보호구
 10411	송곳니의 장화
 10412	송곳니의 허리띠
@@ -51484,6 +54606,7 @@ local packed = {
 10999	무쇠지옥
 11000	어둠괴철로단 열쇠
 11039	주문식: 망토 마법부여 - 최하급 민첩성
+11078	유물 금고 열쇠
 11081	주문식: 방패 마법부여 - 하급 보호
 11086	보호의 장트라제
 11098	주문식: 망토 마법부여 - 하급 암흑 저항력
@@ -51493,8 +54616,10 @@ local packed = {
 11124	추방자의 투구
 11126	쿠르니야의 서판
 11129	원소의 정수
+11140	석실 감옥 열쇠
 11164	주문식: 무기 마법부여 - 하급 야수 사냥
 11165	주문식: 무기 마법부여 - 하급 정령 사냥
+11168	주문식: 방패 마법부여 - 하급 방어
 11202	주문식: 방패 마법부여 - 체력
 11204	주문식: 손목보호구 마법부여 - 상급 정신력
 11207	주문식: 무기 마법부여 - 불타는 무기
@@ -51504,16 +54629,24 @@ local packed = {
 11262	로리카의 보주
 11268	아젤마크의 머리카락
 11302	우서의 힘
+11309	산의 정수
 11310	불점쟁이 어깨보호대
 11311	불비늘 단망토
 11312	잃어버린 썬더브루 제조법
 11313	리블리의 머리카락
 11325	검은무쇠단 맥주잔
+11370	검은무쇠 광석
+11382	산의 피
+11404	더러운 박쥐 눈
+11446	꼬깃꼬깃한 쪽지
 11464	윈저의 잃어버린 두번째 단서
 11465	윈저의 잃어버린 첫번째 단서
 11468	검은무쇠단 벨트주머니
 11610	도면: 검은무쇠 분쇄기
+11611	도면: 검은무쇠 분리자
 11612	도면: 검은무쇠 판금 갑옷
+11614	도면: 검은무쇠 사슬 갑옷
+11615	도면: 검은무쇠 어깨보호구
 11623	요술사의 단망토
 11624	켄틱 아미스
 11625	매혹의 구슬
@@ -51558,6 +54691,9 @@ local packed = {
 11748	화염 마술봉
 11749	이글거리는 미늘 다리보호구
 11750	발화의 지팡이
+11751	불타는 정수
+11752	고통받는 자의 검은피
+11753	카잘의 눈
 11754	검은 다이아몬드
 11755	베레크의 목줄
 11764	잿가죽 팔보호구
@@ -51593,6 +54729,7 @@ local packed = {
 11828	설계도: 꼬마 폭탄
 11832	지식의 홍수
 11839	수석건축가의 단안경
+11840	전문건축가의 셔츠
 11841	선임설계자의 바지
 11842	선임측량사의 어깨보호대
 11865	원한의 장화
@@ -51614,12 +54751,14 @@ local packed = {
 11933	제왕의 보석
 11934	제왕 옥새
 11935	마그무스의 돌
+11945	검은무쇠단 반지
 11946	오팔 불꽃 목걸이
 11962	속박의 소매장식
 11963	고행의 어깨갑옷
 11964	일격의 곤봉
 12000	절단의 가로날도끼
 12003	검은 드워프 맥주잔
+12033	타우릿산 왕가의 보물
 12038	라그레이브의 인장
 12049	강철미늘 갑옷
 12059	정복자의 메달
@@ -51637,6 +54776,10 @@ local packed = {
 12114	땅거미 장갑
 12115	튼튼한 벨트
 12144	알껍질급속냉각기
+12203	붉은 늑대 고기
+12205	하얀 거미 고기
+12208	연한 늑대 고기
+12219	가공하지 않은 승천의 인장
 12243	이글거리는 발톱
 12264	검은늑대 우리
 12335	가시불꽃부족 보석
@@ -51660,6 +54803,7 @@ local packed = {
 12530	첨탑 거미알
 12531	이글거리는 쐐기
 12532	돌장이의 뾰족지팡이
+12534	오모크의 머리 장식
 12535	파멸괴철로 장도
 12542	장례 의복
 12543	아이언포지의 노랫돌
@@ -51702,6 +54846,7 @@ local packed = {
 12651	검은까마귀
 12653	갈퀴올가미
 12654	파멸의 화살
+12662	악마의 룬
 12682	도면: 토륨 갑옷
 12683	도면: 토륨 허리띠
 12684	도면: 토륨 팔보호구
@@ -51726,7 +54871,9 @@ local packed = {
 12727	도면: 마력 깃든 토륨 흉갑
 12728	도면: 무적의 사슬갑옷
 12731	온전한 괴수의 가죽
+12734	마력 깃든 붉은 실타래
 12735	닳아해진 누더기골렘 조각
+12736	프로스트위스퍼의 불변의 영액
 12740	다섯번째 모쉬아루 서판
 12741	여섯번째 모쉬아루 서판
 12752	붉은 학자의 모자
@@ -51736,18 +54883,24 @@ local packed = {
 12780	사령관 드라키사스의 명령서
 12791	바텐더의 술병
 12793	바텐더의 튜닉
+12804	강력한 모조
 12806	벼리지 않은 룬문자 흉갑
+12811	정의의 보주
 12812	불타지 않은 판금 건틀릿
 12821	도면: 여명의 도끼
 12824	도면: 마력 깃든 전투망치
 12825	도면: 불타는 레이피어
+12827	도면: 평온의 곤봉
+12830	도면: 부패의 검
 12833	도면: 티탄의 망치
 12834	도면: 용사의 아케이나이트검
 12835	도면: 파괴의 도끼
 12837	도면: 명인의 폭풍망치
 12838	도면: 아케이나이트 도끼
 12839	도면: 심장추적자
+12841	침입자의 스컬지석
 12843	타락자의 스컬지석
+12845	신념의 메달
 12849	악마의 가방
 12871	오색 등껍질
 12895	오색용군단 흉갑
@@ -51888,9 +55041,11 @@ local packed = {
 13172	그림의 최고급 담배
 13174	역병 걸린 살덩어리 견본
 13175	부네의 강궁
+13176	스컬지 자료
 13177	도피의 부적
 13178	붉은장미 고리
 13179	화염화로 손목보호대
+13180	스트라솔름 성수
 13181	악마가죽 장갑
 13182	차원의 검
 13183	불그물 독송곳니
@@ -51982,13 +55137,23 @@ local packed = {
 13405	울부짖는 밤의 어깨갑옷
 13408	영혼의 파괴자
 13409	눈물바다 팔보호구
+13443	최상급 마나 물약
+13444	일급 마나 물약
 13446	일급 치유 물약
+13448	카엘 다로우 증서
+13450	사우스쇼어 증서
+13451	타렌 밀농장 증서
+13471	브릴 증서
 13490	조제법: 상급 돌방패 물약
 13492	조제법: 정화 물약
+13494	조제법: 상급 화염 보호 물약
 13498	장인의 수제 다리보호구
 13501	조제법: 일급 마나 물약
 13502	장인의 수제 벨트
 13505	남작 리븐데어의 룬검
+13508	아라크니다의 눈
+13509	예언의 손아귀
+13514	밴시의 통곡
 13515	람스타인의 번개 나사
 13519	조제법: 티탄의 영약
 13520	조제법: 순수한 지혜의 영약
@@ -52013,7 +55178,9 @@ local packed = {
 13544	혼령의 정수
 13626	사람이 된 라스 프로스트위스퍼의 머리카락
 13725	소름끼치는 크라스티노브의 가방
+13873	강당 열쇠
 13874	무거운 상자
+13920	생기 있는 용비늘
 13937	교장의 해골지팡이
 13938	가시해골 쐐기
 13944	비석 흉갑
@@ -52043,12 +55210,14 @@ local packed = {
 13986	카엘 다로우의 관
 14002	다로우샤이어 수호 방패
 14024	섬뜩한 갈퀴발톱
+14047	룬무늬 옷감
 14145	저주받은 마검
 14147	혈거인의 팔보호구
 14148	수정 소매장식
 14149	지하굴 단망토
 14150	초혼의 로브
 14151	찬양의 단검
+14227	강철그물 거미줄
 14340	얼음리치 로브
 14466	도안: 서리매듭 튜닉
 14467	도안: 서리매듭 로브
@@ -52063,6 +55232,7 @@ local packed = {
 14491	도안: 룬매듭 바지
 14492	도안: 지옥매듭 장화
 14494	도안: 빛매듭 바지
+14495	도안: 유령매듭 바지
 14496	도안: 지옥매듭 두건
 14498	도안: 룬매듭 머리띠
 14499	도안: 달빛매듭 가방
@@ -52076,6 +55246,7 @@ local packed = {
 14510	도안: 무한의 가방
 14511	도안: 주문 전문화 장갑
 14512	도안: 신앙의 예복
+14513	도안: 대마법사의 로브
 14514	도안: 공허의 로브
 14522	소용돌이 다리보호구
 14525	뼈죔쇠 건틀릿
@@ -52103,6 +55274,7 @@ local packed = {
 14614	피고리 허리띠
 14615	피고리 건틀릿
 14616	피고리 장화
+14617	의사 셔츠
 14620	죽음의 뼈허리띠
 14621	죽음의 뼈발덮개
 14622	죽음의 뼈건틀릿
@@ -52118,6 +55290,7 @@ local packed = {
 14638	시체 다리보호구
 14640	시체 장갑
 14641	시체 장화
+14679	가족과 사랑
 15109	소랜루크의 지팡이
 15449	유령 반바지
 15450	진창늪 다리보호구
@@ -52126,12 +55299,21 @@ local packed = {
 15453	열대초원 팔보호구
 15730	도안: 붉은용비늘 흉갑
 15731	도안: 룬문자 가죽 건틀릿
+15733	도안: 녹색용비늘 다리보호구
 15737	도안: 키메라 장화
 15743	도안: 두꺼운 전갈 허리띠
 15745	도안: 룬문자 가죽 허리띠
 15746	도안: 키메라 다리보호구
+15749	도안: 화산 흉갑
 15757	도안: 악의의 가죽 바지
 15765	도안: 룬문자 가죽 바지
+15768	도안: 악의의 가죽 허리띠
+15770	도안: 검은용비늘 어깨보호구
+15773	도안: 악의의 가죽 갑옷
+15775	도안: 화산 어깨보호구
+15776	도안: 룬문자 가죽 갑옷
+15777	도안: 룬문자 가죽 어깨보호구
+15781	도안: 검은용비늘 다리보호구
 15805	페넬로프의 장미
 15806	미라의 노래
 15824	아스토리아 로브
@@ -52149,12 +55331,24 @@ local packed = {
 15873	털보 존의 마법 술잔
 15880	먹보 람스타인의 머리카락
 16043	설계도: 토륨 소총
+16048	설계도: 검은무쇠 소총
+16049	설계도: 검은무쇠 폭탄
 16051	설계도: 토륨 탄환
+16052	설계도: 주문 확성기
+16053	설계도: 전문 기술자의 고글
 16215	주문식: 장화 마법부여 - 상급 체력
+16216	주문식: 망토 마법부여 - 상급 저항력
 16218	주문식: 손목보호구 마법부여 - 최상급 정신력
 16220	주문식: 장화 마법부여 - 정신력
+16244	주문식: 장갑 마법부여 - 상급 힘
 16245	주문식: 장화 마법부여 - 상급 민첩성
+16247	주문식: 양손 무기 마법부여 - 최상급 충격
+16248	주문식: 무기 마법부여 - 부정의 무기
+16249	주문식: 양손 무기 마법부여 - 일급 지능
+16250	주문식: 무기 마법부여 - 최상급 공격력
 16251	주문식: 손목보호구 마법부여 - 최상급 체력
+16254	주문식: 무기 마법부여 - 생명력 흡수
+16255	주문식: 양손 무기 마법부여 - 일급 정신력
 16309	비룡불꽃 아뮬렛
 16663	검은용 용사의 피
 16666	정령의 조끼
@@ -52216,6 +55410,7 @@ local packed = {
 16734	용맹의 장화
 16735	용맹의 팔보호구
 16737	용맹의 건틀릿
+16762	심연의 핵
 16782	이상한 물구슬
 16786	검은 용혈족의 눈동자
 16795	신비술사 관
@@ -52366,6 +55561,9 @@ local packed = {
 16995	그늘날개 어깨보호구
 17001	정기의 고리
 17007	바위분쇄 건틀릿
+17010	불꽃의 정수
+17011	화산의 정수
+17012	용암 가죽
 17039	검은해골 곤봉
 17042	강철가시 소총
 17043	광신도의 로브
@@ -52436,6 +55634,7 @@ local packed = {
 17744	녹시온의 심장
 17745	맹독의 마법봉
 17746	녹시온의 족쇄
+17747	칼날채찍 뿌리
 17748	덩굴뿌리 덧신
 17749	나무껍질 어깨갑옷
 17750	뿌리그물 벨트
@@ -52469,10 +55668,12 @@ local packed = {
 18103	묵상의 고리
 18104	성난굽이 허리띠
 18203	에스칸다르의 오른발톱
+18240	오우거 타닌
 18249	초승달 열쇠
 18250	고르독 족쇄 열쇠
 18252	도안: 화산 방어구 키트
 18253	일급 회복 물약
+18255	룬툼 줄기
 18257	조제법: 일급 회복 물약
 18258	고르독 오우거 위장복
 18259	주문식: 무기 마법부여 - 주문력
@@ -52481,6 +55682,7 @@ local packed = {
 18264	도면: 원소 숫돌
 18265	도안: 화염핵 손목띠
 18267	조리법: 룬툼 줄기 별미
+18268	고르독 내실 열쇠
 18269	고르독 그린그로그주
 18284	크리그의 스타우트 맥주
 18290	설계도: 비즈닉스 247x128 조준경
@@ -52518,6 +55720,7 @@ local packed = {
 18333	집중의 성서
 18334	보호의 성서
 18335	온전한 검은 다이아몬드
+18336	권력의 고르독 건틀릿
 18345	속삭임의 반지
 18346	초라한 바지
 18347	균형 잡힌 고급 도끼
@@ -52571,6 +55774,7 @@ local packed = {
 18401	노스트로의 용사냥 개론
 18410	전력의 검
 18411	생기의 장화
+18412	핵 조각
 18414	도안: 대마법사의 허리띠
 18415	도안: 지옥매듭 장갑
 18416	도안: 지옥불 장갑
@@ -52598,6 +55802,14 @@ local packed = {
 18471	엘드레탈라스 옥새
 18472	엘드레탈라스 옥새
 18473	엘드레탈라스 옥새
+18475	기묘한 마법 허리띠
+18476	진흙투성이 장화
+18477	수풀나무 다리보호구
+18478	하이에나 가죽 웃옷
+18479	썩은전갈 투구
+18480	스카라베 판금 투구
+18481	두개골 철퇴
+18482	오우거 이쑤시개 활
 18483	마나집중 마법봉
 18484	초루쉬의 검
 18485	정찰병의 방패
@@ -52638,14 +55850,19 @@ local packed = {
 18534	오우거 마법사의 지팡이
 18537	반격의 자철광
 18538	나무정령 파멸의 도끼
+18562	엘레멘티움 광석
 18563	바람추적자의 족쇄
 18564	바람추적자의 족쇄
 18592	도면: 설퍼론 망치
 18600	마법서: 신비한 총명함
+18640	무거운 돌멩이
 18646	신앙의 눈
 18653	설계도: 고블린 점퍼 케이블 XL
+18654	설계도: 노움 자동경보기
 18655	설계도: 일급 유전자 역결합기
 18657	설계도: 극고온 화염 반사기
+18658	설계도: 초광자 암흑 반사기
+18661	설계도: 아제로스 확대기
 18680	고대의 해골 장궁
 18681	석실 어깨걸이
 18682	구울가죽 다리보호구
@@ -52688,6 +55905,10 @@ local packed = {
 18744	역병박쥐 모피 장갑
 18745	성의 다리보호구
 18749	타락한 군마의 영혼
+18754	지옥에서 벼려낸 팔보호구
+18755	소로시안 불막대
+18756	공포의 수호 방패
+18757	악마의 어깨보호대
 18758	유령의 칼날
 18759	악의의 도끼
 18760	강령술 고리
@@ -52725,6 +55946,7 @@ local packed = {
 18878	마력의 단검
 18879	무거운 검은무쇠 반지
 18880	다크리버의 머리카락
+18945	검은무쇠 잔류물
 19002	네파리안의 머리
 19003	네파리안의 머리
 19017	불의 군주의 정수
@@ -52771,11 +55993,14 @@ local packed = {
 19351	말라다스 - 검은용군단의 룬검
 19352	오색으로 달궈진 용검
 19353	비룡발톱 가로날도끼
+19354	용의 복수자
 19355	그림자날개 지팡이
 19356	암흑 불길의 지팡이
 19357	고뇌의 사자
+19358	용력의 마울
 19360	로크아미르 일 로마시스
 19361	아쉬즈레툴 - 일격의 석궁
+19362	파멸의 서슬
 19363	크룰쇼루크 - 혼돈의 서슬
 19364	아쉬칸디 - 기사단의 대검
 19365	검은 비룡의 발톱
@@ -52821,6 +56046,12 @@ local packed = {
 19431	스틸린의 방어 스카라베
 19432	집중된 마력의 둥근고리
 19433	잿불매듭 다리보호구
+19434	검은 지배의 고리
+19435	갈무리 마법봉
+19436	용력의 망토
+19437	참선의 장화
+19438	링고의 눈보라 장화
+19439	암흑매듭 조끼
 19507	종교재판관의 어깨걸이
 19508	낙인 찍힌 가죽 팔보호구
 19509	더러운 사슬 장화
@@ -52860,6 +56091,24 @@ local packed = {
 19619	혼돈의 소용돌이 덩굴손
 19620	혼돈의 소용돌이 덩굴손
 19621	혼돈의 소용돌이의 격노
+19698	줄리안부족 주화
+19699	래즈자쉬부족 주화
+19700	학카리부족 주화
+19701	구루바시부족 주화
+19702	썩은가지부족 주화
+19703	마른나무껍질부족 주화
+19704	성난모래부족 주화
+19705	백골가루부족 주화
+19706	붉은머리부족 주화
+19707	붉은색 학카리 장신구
+19708	파란색 학카리 장신구
+19709	노란색 학카리 장신구
+19710	주황색 학카리 장신구
+19711	녹색 학카리 장신구
+19712	보라색 학카리 장신구
+19713	청동색 학카리 장신구
+19714	은색 학카리 장신구
+19715	황금색 학카리 장신구
 19716	고대 학카리 팔보호구
 19717	고대 학카리 어깨갑옷
 19718	고대 학카리 손목갑옷
@@ -52869,6 +56118,9 @@ local packed = {
 19722	고대 학카리 휘장
 19723	고대 학카리 조끼
 19724	고대 학카리 아이기스
+19727	붉은 낫
+19767	원시 박쥐 가죽
+19768	원시 호랑이 가죽
 19782	힘의 문장
 19783	자비의 인장
 19784	죽음의 은총
@@ -52984,6 +56236,7 @@ local packed = {
 19940	레나타키의 이빨
 19941	우슐레이의 갈기
 19942	하자라의 꿈타래
+19943	강대한 모조
 19944	내트 페이글의 물고기종결자
 19945	도마뱀비늘 안대
 19946	티굴의 작살
@@ -52998,6 +56251,7 @@ local packed = {
 19965	우슐레이의 비수
 19967	신념의 파멸봉
 19968	불타는 복수자
+19975	줄리안 진흙노린재
 19982	그늘박쥐 망토
 19984	흑단 복면
 19990	축복받은 기원의 묵주
@@ -53035,22 +56289,51 @@ local packed = {
 20257	성난바다 건틀릿
 20260	성난바다 다리보호구
 20262	성난바다 장화
+20263	구루바시 투구
 20264	평화감시단 건틀릿
 20265	평화감시단 장화
 20266	평화감시단 다리보호구
 20369	아주라이트 장갑
 20383	용기대장 래쉬레이어의 머리
+20388	막대 사탕
+20389	콩사탕
+20390	초콜릿 바
+20391	얇은 남자 노움 가면
+20392	얇은 여자 노움 가면
+20397	할로윈 마법봉 - 해적
+20398	할로윈 마법봉 - 자객
+20399	할로윈 마법봉 - 오염된 노움
 20403	노즈도르무의 위임장
+20409	할로윈 마법봉 - 유령
+20410	할로윈 마법봉 - 박쥐
+20411	할로윈 마법봉 - 해골
+20413	할로윈 마법봉 - 무작위
+20414	할로윈 마법봉 - 위습
 20503	사로잡힌 물의 정령
 20504	빛으로 벼려낸 칼날
 20505	기사단 인장
 20512	축성의 보주
 20517	서슬강철 어깨보호구
+20520	암흑의 룬
 20521	맹위의 면갑
 20530	예속의 로브
 20534	나락의 조각
 20536	영혼 수확기
 20556	광야의 지팡이
+20561	얇은 남자 드워프 가면
+20562	얇은 여자 드워프 가면
+20563	얇은 여자 나이트 엘프 가면
+20564	얇은 남자 나이트 엘프 가면
+20565	얇은 여자 인간 가면
+20566	얇은 남자 인간 가면
+20567	얇은 여자 트롤 가면
+20568	얇은 남자 트롤 가면
+20569	얇은 여자 오크 가면
+20570	얇은 남자 오크 가면
+20571	얇은 여자 타우렌 가면
+20572	얇은 남자 타우렌 가면
+20573	얇은 남자 언데드 가면
+20574	얇은 여자 언데드 가면
 20606	황색 부두 깃털
 20607	청색 부두 깃털
 20608	녹색 부두 깃털
@@ -53105,14 +56388,20 @@ local packed = {
 20951	나라인의 수정점 고글
 20976	디자인: 황금빛 치유의 황수정 펜던트
 21100	선조의 주화
+21108	왕초보를 위한 용언 완전정복
+21110	왕초보를 위한 용언 완전정복
 21126	죽음의 쐐기
 21128	퀴라지 예언자의 지팡이
 21134	광기의 암흑 도끼
 21138	붉은색 홀 파편
 21142	군주 빅터 네파리우스의 책상에 남겨진 쪽지
+21156	스카라베 가방
 21214	마법서: 얼음 화살 XI
+21218	공명의 푸른 퀴라지 수정
 21220	무적의 오시리안의 머리
 21221	쑨의 눈
+21229	퀴라지 군주의 휘장
+21230	고대 퀴라지 유물
 21232	제국의 퀴라지 무기
 21237	제국의 퀴라지 표장
 21242	축복받은 퀴라지 전투도끼
@@ -53146,6 +56435,9 @@ local packed = {
 21304	길잡이: 일제 사격 V
 21306	길잡이: 독사 쐐기 IX
 21307	길잡이: 매의 상 VII
+21321	공명의 붉은 퀴라지 수정
+21323	공명의 녹색 퀴라지 수정
+21324	공명의 노란 퀴라지 수정
 21329	정복자의 왕관
 21330	정복자의 어깨갑옷
 21331	정복자의 흉갑
@@ -53274,6 +56566,8 @@ local packed = {
 21505	흐르는 모래의 목걸이
 21506	흐르는 모래의 펜던트
 21507	흐르는 모래의 아뮬렛
+21524	빨간색 겨울 모자
+21525	녹색 겨울 모자
 21529	그림자 보호의 아뮬렛
 21530	마노 장식 다리보호구
 21579	정복당한 쑨의 촉수
@@ -53369,6 +56663,8 @@ local packed = {
 21710	죽은 신의 망토
 21712	죽은 신의 목걸이
 21715	고결한 모래의 망치
+21761	스카라베 상자 열쇠
+21762	큰 스카라베 상자 열쇠
 21800	실리시드 껍질 손대포
 21801	활기의 지침봉
 21802	제드의 잃어버린 크리스
@@ -53379,10 +56675,18 @@ local packed = {
 21809	잊혀진 무리의 격노
 21810	방랑자의 장화
 21814	전멸의 흉갑
+21837	아누비사스 전투망치
+21838	왕실 대관 예복
 21839	거짓된 예언자의 홀
+21856	네레체크 - 피를 마시는 자
+21881	황천그물 거미줄
+21888	불사신의 장갑
+21889	실현된 예언의 장갑
+21891	운석 파편
 21903	도안: 영혼매듭 어깨보호구
 21904	도안: 영혼매듭 조끼
 21907	도안: 비전매듭 로브
+21910	도안: 마법불꽃 로브
 21955	디자인: 검은 다이아몬드 게
 21956	디자인: 검은무쇠 전갈
 21982	오우거 전투 목걸이
@@ -53452,8 +56756,11 @@ local packed = {
 22150	강력한 오우거의 부적목걸이
 22192	붉은물풀 회피의 비약
 22193	붉은물풀 저항의 비약
+22202	작은 흑요석 파편
+22203	큰 흑요석 파편
 22204	명성의 손목보호구
 22205	검은 강철 팔보호구
+22206	붉은 장미 꽃다발
 22207	위대한 수렵의 벨트
 22208	화산암 망치
 22212	골렘 전용 어깨갑옷
@@ -53485,6 +56792,7 @@ local packed = {
 22272	숲의 은총
 22274	불곰 모피 조끼
 22275	불꽃이끼 장화
+22301	무쇠매듭 로브
 22302	무쇠매듭 두건
 22303	무쇠매듭 바지
 22304	무쇠매듭 장갑
@@ -53503,10 +56811,14 @@ local packed = {
 22322	턱뼈 파쇄기
 22325	책략가의 허리띠
 22326	결정체 고리
+22327	구원의 아뮬렛
+22328	경계의 다리갑옷
+22329	무한한 집중의 홀
 22330	비전 숙련의 외투
 22331	흔들리지 않는 영웅의 고리
 22332	강령술의 검
 22333	성스러운 힘의 망치
+22334	치유의 고리
 22335	군주 발타라크의 지휘봉
 22336	군단 용기병 아이기스
 22337	지배의 장막
@@ -53549,6 +56861,11 @@ local packed = {
 22444	썩은 덩굴
 22458	달그림자 장대
 22472	야성의 장화
+22525	지하마귀 발톱
+22526	해골 조각
+22527	정령의 정수
+22528	검은무쇠 조각
+22529	야생 잎사귀
 22559	주문식: 무기 마법부여 - 살쾡이
 22560	주문식: 무기 마법부여 - 태양의 불꽃
 22561	주문식: 무기 마법부여 - 냉기의 영혼
@@ -53618,6 +56935,7 @@ local packed = {
 24094	심화의 전투망치
 24096	심혈의 묵주
 24101	서적: 흉포한 이빨 V
+24102	안내서: 절개 IX
 24139	희미한 비전 정수
 24150	모크나탈 야생망토
 24151	모크나탈 부족 반지
@@ -53625,6 +56943,8 @@ local packed = {
 24155	우르솔의 발톱
 24160	디자인: 불지옥의 코륨 고리
 24173	디자인: 신비한 힘의 화관
+24224	핏빛철로 주괴 상자
+24246	핏빛 불상화
 24248	검은 추적자의 머리
 24308	도안: 백마법 바지
 24309	도안: 마법 강타의 바지
@@ -53683,7 +57003,10 @@ local packed = {
 24465	성큼걸이 흉갑
 24466	해골 추적자의 다리보호구
 24481	길흉의 로브
+24487	두 번째 열쇠 조각
+24488	세 번째 열쇠 조각
 24490	주인의 열쇠
+24514	첫 번째 열쇠 조각
 25461	잊혀진 이름의 고서
 25462	어둠의 고서
 25540	습지대의 어둠 망토
@@ -54585,6 +57908,13 @@ local packed = {
 30306	도안: 철저한 암흑의 장화
 30307	도안: 붉은매 장화
 30308	도안: 폭풍우 장화
+30311	차원 절단기
+30312	무한의 비수
+30313	붕괴의 지팡이
+30314	위상 변화의 보루 방패
+30316	참상의 도끼
+30317	우주 에너지 주입기
+30318	황천매듭 장궁
 30321	도면: 수호병의 허리띠
 30322	도면: 전투의 붉은 허리띠
 30323	도면: 파수병의 장화
@@ -54593,6 +57923,8 @@ local packed = {
 30358	민첩성의 오로노크 줄기열매
 30359	힘의 오로노크 줄기열매
 30361	주문 강화의 오로노크 줄기열매
+30436	들쭉날쭉한 푸른 수정
+30437	들쭉날쭉한 붉은 수정
 30446	솔라리안의 사파이어
 30447	불타는 구원의 고서
 30448	알라르의 갈퀴발톱
@@ -54687,6 +58019,7 @@ local packed = {
 30710	야성의 혈투사 목걸이
 30720	불뱀똬리 매듭
 30808	저주받은 이름의 책
+30809	살게라스의 징표
 30827	악마어 사전
 30828	지하저수지의 흙이 담긴 병
 30829	대지모신의 눈물
@@ -54810,6 +58143,7 @@ local packed = {
 31562	하늘추적자 튜닉
 31570	안개장막 튜닉
 31578	회암강철 흉갑
+31716	사용되지 않은 집행자의 도끼
 31721	칼리스레쉬의 삼지창
 31722	울림의 정수
 31744	식물학자의 휴대용 도감
@@ -54998,6 +58332,7 @@ local packed = {
 33055	비열한 침략의 고리
 33058	경계의 고리
 33102	줄진의 피
+33154	사악한 작은 호박
 33191	정글 장화
 33203	천상의 결의 로브
 33206	원시 분노의 어깨갑옷
@@ -55005,10 +58340,13 @@ local packed = {
 33214	아킬존의 갈퀴검
 33215	피로 물든 엘프의 전투조끼
 33216	숨겨진 결의의 흉갑
+33226	축제 사탕
+33277	토마스 톰슨의 기도서
 33281	자연의 자비 브로치
 33283	아마니 응징의 철퇴
 33285	곰 신의 분노
 33286	치유사의 모조 가면
+33292	성스러운 투구
 33293	고대 마법의 인장
 33297	야만전사의 목걸이
 33298	추적자의 쐐기단검
@@ -55022,6 +58360,7 @@ local packed = {
 33327	내성의 가면
 33328	화살막이 흉갑
 33329	어둠의이빨 트롤가죽 흉갑
+33330	잉그바르의 머리카락
 33332	광택나는 모조 원반
 33354	우브의 저주받은 주술검
 33356	자연 재생의 투구
@@ -55039,6 +58378,7 @@ local packed = {
 33467	뒤틀린 환영의 검
 33468	어둠의 축복
 33469	황제의 용사 갑옷
+33470	서리매듭 옷감
 33471	두 발가락 덧신
 33473	장군의 흉갑
 33474	고대 아마니 장궁
@@ -55061,6 +58401,7 @@ local packed = {
 33499	최후의 수호자 인장 반지
 33500	영원한 삶의 인장 반지
 33533	눈사태 다리보호구
+33568	북풍 가죽
 33590	마귀의 망토
 33591	흑마술사의 망토
 33592	고대 의식의 망토
@@ -55085,8 +58426,14 @@ local packed = {
 33860	파탈리온의 투사기
 33861	스키리스의 두루마리
 33971	마력이 주입된 엘루니트 다리보호구
+33977	날쌘 가을 축제 산양
+34000	얇은 여자 블러드 엘프 가면
+34001	얇은 여자 드레나이 가면
+34002	얇은 남자 블러드 엘프 가면
+34003	얇은 남자 드레나이 가면
 34029	작은 부두 가면
 34067	누더기 주술옷감 자루
+34068	무거운 호박등
 34140	검은무쇠단 맥주잔
 34157	캘타스의 머리카락
 34160	캘타스 왕자의 인장 반지
@@ -55264,6 +58611,7 @@ local packed = {
 35218	도안: 해그림자 갑옷
 35219	도안: 태양빛에 물든 흉갑
 35273	고급 제련 연구서
+35275	신도레이의 보주
 35279	여름 하늘 휘장
 35280	여름 불꽃 휘장
 35282	지배의 신도레이 고리
@@ -55272,7 +58620,11 @@ local packed = {
 35290	정복의 신도레이 펜던트
 35291	구조의 신도레이 펜던트
 35292	승전의 신도레이 펜던트
+35294	조제법: 권능의 비약
+35295	조제법: 가속의 물약
+35296	도면: 아다만타이트 무기 사슬
 35297	주문식: 장화 마법부여 - 멧돼지의 속도
+35298	주문식: 장화 마법부여 - 활력
 35299	주문식: 장화 마법부여 - 살쾡이의 날렵함
 35300	도안: 바람쐐기 장갑
 35301	도안: 황천의 비룡 장갑
@@ -55374,6 +58726,7 @@ local packed = {
 35678	무쇠구체자의 다리갑옷
 35679	전자기 두건
 35680	의지의 아뮬렛
+35720	서리 군주의 얼음주
 35723	아훈의 파편
 35756	주문식: 망토 마법부여 - 강철매듭
 35807	가시나무 지팡이
@@ -55386,6 +58739,12 @@ local packed = {
 35815	뼈장식 멜빵
 35817	네루비안 내피 방패
 36739	선조의 심장
+36918	단홍빛 루비
+36921	단풍석
+36924	하늘 사파이어
+36927	황혼 오팔
+36930	제왕 토파즈
+36933	숲 에메랄드
 36943	영속의 이터노스 묵주
 36944	벨가리스트라즈의 생명검
 36945	베르디사의 꿈길 소매장식
@@ -55422,6 +58781,8 @@ local packed = {
 36994	투사 활성총
 36995	로켄의 주먹
 36996	은밀한 암살자의 두건
+37011	마법의 빗자루
+37012	저주받은 기사의 고삐
 37037	의식용 아삼
 37038	화로 점화봉
 37040	스발라의 피묻은 수갑
@@ -55563,11 +58924,17 @@ local packed = {
 37456	마비의 사슬 다리보호구
 37562	진홍십자군 비룡의 분노
 37564	비늘 불꽃 망토
+37582	불덩이 계피빵
+37583	노움 왕사탕
+37584	향긋한 박하 사탕
+37585	쫄깃한 악마 사탕
 37591	네루비안 보호 반지
 37592	역병종 투구
 37593	질주의 어깨보호구
 37594	장로의 모자
 37595	탈다람의 목걸이
+37604	이쑤시개
+37606	동전 주머니
 37612	해골분쇄자 흉갑
 37613	불꽃 구슬 손목띠
 37614	약탈하는 외눈깨비 건틀릿
@@ -55634,6 +59001,11 @@ local packed = {
 37694	간계의 고리
 37695	자연의 힘 다리보호대
 37696	역병에 오염된 팔보호구
+37700	바람의 결정
+37701	대지의 결정
+37702	불의 결정
+37704	생명의 결정
+37705	물의 결정
 37712	정원 수비의 장화
 37714	박쥐기수의 장식끈
 37715	광포한 트롤의 두건
@@ -55679,6 +59051,7 @@ local packed = {
 37820	활력의 늑대인간 반지
 37825	물들인 부족 전통 장갑
 37826	장군의 강철 벨트
+37828	거대한 가을 축제 코도
 37835	제츠의 종
 37840	여진의 수의
 37841	잿가루 경갑
@@ -55698,6 +59071,7 @@ local packed = {
 37855	귀 기울이는 대지의 쇠사슬 벨트
 37861	비전 마법구 목걸이
 37862	물의 망령 건틀릿
+37863	다이어브루의 원격 조종기
 37867	순간 이동의 장화
 37868	미묘한 허리띠
 37869	물방울 인장
@@ -55720,6 +59094,7 @@ local packed = {
 38276	악사의 챙 넓은 모자
 38280	다이어브루의 독한 맥주
 38281	다이어브루의 독한 맥주
+38558	네루비안 껍질
 38611	영면의 반지
 38613	불타는 구슬 목걸이
 38614	슬픔의 선물
@@ -55747,6 +59122,7 @@ local packed = {
 39141	재빠른 회피의 고리
 39142	노예의 철퇴
 39146	소멸의 목줄
+39152	처방전: 두꺼운 서리매듭 붕대
 39188	기사단 흉갑
 39189	끈기의 장화
 39190	고통의 장식띠
@@ -56624,6 +60000,7 @@ local packed = {
 42080	냉혹한 검투사의 해방 망토
 42081	냉혹한 검투사의 승전 망토
 42082	냉혹한 검투사의 승리 망토
+42107	정령 갑옷 조각
 42114	죽음을 부르는 검투사의 승기 고리
 42115	죽음을 부르는 검투사의 승리 고리
 42116	격노한 검투사의 지배 고리
@@ -56639,6 +60016,7 @@ local packed = {
 42766	돌연변이의 뾰족 장화
 42767	활기의 발덮개
 42768	굴하지 않는 수호자의 장화
+42780	울두아르의 유물
 42792	던 니펠렘 예복
 42793	눈마루 펜던트
 42805	요르멜드의 어깨갑옷
@@ -56678,8 +60056,11 @@ local packed = {
 42890	비룡비늘 바지
 42891	브룬힐다르 방설장화
 42893	대지력 어깨보호구
+43013	얼어붙은 고기
 43085	로데론의 왕실 문장 방패
 43102	얼어붙은 보주
+43151	로켄의 파편
+43158	드라카리 거대골렘 조각
 43164	교활한 모조 장식띠
 43165	이상한 부두교 허리띠
 43167	몰락한 제국의 순찰자 허리띠
@@ -56748,11 +60129,13 @@ local packed = {
 43408	반사 광선 보석
 43409	타액으로 부식된 장창
 43410	모라그의 흉갑
+43411	아눕아락의 부서진 허물
 43500	이중 판금 다리보호구
 43573	쓰라린 고뇌의 눈물
 43876	노스렌드 옷감 수거법 안내서
 43951	청동 비룡 고삐
 43952	하늘빛 비룡 고삐
+43953	푸른 비룡 고삐
 43954	황혼의 비룡 고삐
 43959	덩치 큰 검은색 전투 매머드 고삐
 43986	검은 비룡 고삐
@@ -56840,6 +60223,8 @@ local packed = {
 44577	집중의 눈동자 영웅 열쇠
 44581	집중의 눈동자 영웅 열쇠
 44582	집중의 눈동자 열쇠
+44650	마법의 심장
+44651	마법의 심장
 44657	붉은용군단의 목걸이
 44658	고대 고룡의 쇠사슬
 44659	용족 서약의 펜던트
@@ -56848,6 +60233,7 @@ local packed = {
 44662	생명의 어머니 펜던트
 44664	용 여왕의 문장
 44665	마력 전쟁 용사의 목걸이
+44731	검은 장미 꽃다발
 44956	고블린의 엘레멘티움 제련 안내서
 44990	용사의 인장
 45038	발아니르 조각
@@ -57081,6 +60467,7 @@ local packed = {
 45452	서리판금 경갑
 45453	한겨울 얼음의 선물
 45454	서리 내린 사슬 팔보호구
+45455	수정 나무 허리띠
 45456	기민함의 실반지
 45457	끝없는 겨울 지팡이
 45458	폭풍날 도끼
@@ -57172,6 +60559,36 @@ local packed = {
 45618	햇빛깜빡임 망토
 45619	별바라기의 허리띠
 45620	별조각 칼날
+45632	타협을 모르는 정복자 흉갑
+45633	타협을 모르는 수호자 흉갑
+45634	타협을 모르는 제압자 흉갑
+45635	타협을 모르는 정복자 가슴보호대
+45636	타협을 모르는 수호자 가슴보호대
+45637	타협을 모르는 제압자 가슴보호대
+45638	타협을 모르는 정복자 왕관
+45639	타협을 모르는 수호자 왕관
+45640	타협을 모르는 제압자 왕관
+45641	타협을 모르는 정복자 건틀릿
+45642	타협을 모르는 수호자 건틀릿
+45643	타협을 모르는 제압자 건틀릿
+45644	타협을 모르는 정복자 장갑
+45645	타협을 모르는 수호자 장갑
+45646	타협을 모르는 제압자 장갑
+45647	타협을 모르는 정복자 투구
+45648	타협을 모르는 수호자 투구
+45649	타협을 모르는 제압자 투구
+45650	타협을 모르는 정복자 다리보호구
+45651	타협을 모르는 수호자 다리보호구
+45652	타협을 모르는 제압자 다리보호구
+45653	타협을 모르는 정복자 다리갑옷
+45654	타협을 모르는 수호자 다리갑옷
+45655	타협을 모르는 제압자 다리갑옷
+45656	타협을 모르는 정복자 어깨보호대
+45657	타협을 모르는 수호자 어깨보호대
+45658	타협을 모르는 제압자 어깨보호대
+45659	타협을 모르는 정복자 어깨갑옷
+45660	타협을 모르는 수호자 어깨갑옷
+45661	타협을 모르는 제압자 어깨갑옷
 45663	대소동 완장
 45665	바닷길잡이 장갑
 45675	능력 강화 실반지
@@ -57201,8 +60618,16 @@ local packed = {
 45711	아이로나야의 폐기된 어깨보호대
 45712	티탄의 분노 흉갑
 45713	회복의 손길
+45784	토림의 인장
+45786	호디르의 인장
+45787	미미론의 인장
+45788	프레이야의 인장
 45796	별자리 투영관 열쇠
 45798	별자리 투영관 영웅 열쇠
+45814	프레이야의 인장
+45815	호디르의 인장
+45816	미미론의 인장
+45817	토림의 인장
 45832	보존자의 어깨갑옷
 45857	고대 기록관 자료 원반
 45864	수호자의 머리덮개
@@ -57228,6 +60653,7 @@ local packed = {
 45894	불안정한 방출의 다리보호구
 45895	피의 구덩이 허리띠
 45897	고대 왕의 재련된 망치
+45912	문양 숙련의 서적
 45927	공명의 장갑
 45928	천둥 신의 건틀릿
 45929	시프의 추억
@@ -57757,6 +61183,7 @@ local packed = {
 47552	제이나의 광휘
 47553	볼바르의 헌신
 47554	여군주 리아드린의 신념
+47556	성전사 보주
 47557	위대한 정복자의 의복
 47558	위대한 수호자의 의복
 47559	위대한 제압자의 의복
@@ -58214,6 +61641,7 @@ local packed = {
 48655	리아드린의 정복 다리보호대
 48658	리아드린의 승전 손보호대
 48660	리아드린의 승전 다리보호대
+48663	공포의 술잔
 48666	선리버 외투
 48667	신실한 성전사의 어깨망토
 48668	톱니 칼날 망토
@@ -58246,6 +61674,12 @@ local packed = {
 49080	싸움꾼의 기념품
 49116	쓰면서도 감미로운 고통의 맥주
 49118	풍부한 거품의 감미로운 투명 맥주
+49120	피투성이 다이어브루 술병
+49121	광적인 환희의 반지
+49123	저주받은 기사의 인장
+49124	사악한 마녀 고리
+49126	저주받은 기사의 끔찍한 투구
+49128	저주받은 기사의 불길한 칼날
 49205	작은 두루마리
 49231	탄식하는 영혼의 장화
 49232	탄식하는 영혼의 덧신
@@ -58335,6 +61769,8 @@ local packed = {
 49643	오닉시아의 머리
 49644	오닉시아의 머리
 49682	흑기사의 론델
+49715	영원히 아름다운 장미
+49723	제련장인의 망치
 49783	행운의 고대 태양
 49784	대리인의 최고 다리갑옷
 49785	혼란의 어깨보호구
@@ -58404,6 +61840,7 @@ local packed = {
 49888	어둠의 칼날도끼
 49908	태고의 사로나이트
 49919	지하창조자
+49927	사랑의 징표
 49949	해골 괴수의 고리
 49950	동상의 모피 장화
 49951	헌병의 흉갑
@@ -58552,6 +61989,7 @@ local packed = {
 50235	이크의 썩어가는 엄지
 50240	어둠의 집회 장갑
 50242	어둠의 집회 다리보호구
+50250	커다란 사랑의 로켓
 50259	영구결빙 수정
 50260	단명의 눈송이
 50262	지옥빙하 탈주자
@@ -58661,12 +62099,14 @@ local packed = {
 50428	테레나스 2세의 왕실 홀
 50429	아커스 - 안토니다스의 대지팡이
 50444	로완의 은탄환 소총
+50446	맹독 말랑이
 50447	선구자의 해골 고리
 50449	뻣뻣해진 시체의 어깨보호구
 50450	모호한 매력의 다리보호구
 50451	외로운 귀족의 허리띠
 50452	우딘의 행운깃든 목걸이
 50453	썩어가는 힘줄의 반지
+50471	실연제조기
 50472	악몽 종결자
 50603	지하창조자
 50604	해골 괴수의 고리
@@ -58798,6 +62238,7 @@ local packed = {
 50736	천국의 추락 - 거짓말 천 개의 크리스
 50737	파괴의 부름 - 로데론 왕의 칼날도끼
 50738	미트리오스 - 브론즈비어드의 유산
+50741	비열한 살포자의 복면
 50759	뼈 감시자의 절단기
 50760	해골파괴자 홀
 50761	성채 집행자의 클레이모어
@@ -58904,6 +62345,8 @@ local packed = {
 51023	탈다람의 폭신한 덧신
 51024	삼중 송곳니 인장
 51025	여전사의 다리보호대
+51026	신드리고사의 수정 정수
+51027	신드리고사의 수정 정수
 51126	정화된 스컬지군주 다리갑옷
 51128	정화된 스컬지군주 건틀릿
 51131	정화된 스컬지군주 다리보호대
@@ -59233,6 +62676,7 @@ local packed = {
 52570	보다 큰 힘의 잿빛 고리
 52571	비할 데 없는 힘의 잿빛 고리
 52572	끝없는 힘의 잿빛 고리
+52676	지맥 수호자의 보관함
 53103	발타루스의 선물
 53110	자리스리안의 공물
 53111	후예의 발보호대
@@ -59257,6 +62701,11 @@ local packed = {
 53488	균열 모양 허리띠
 53489	불타는 어스름 망토
 53490	단계적 재생의 반지
+53641	얼음 조각
+54516	전리품 가득한 호박
+54535	술통형 보물 상자
+54536	한기서린 물품 주머니
+54537	심장모양 상자
 54556	납치의 등덮개
 54557	발타루스의 선물
 54558	나누인 존재의 장화
@@ -59294,17 +62743,27 @@ local packed = {
 54803	서리 군주의 전투 쓰개
 54804	혹한의 추위 수의
 54805	얼어붙은 바람의 망토
+54806	군주 아훈의 서리낫
 ]===],
     zhCN = [===[
+414	达拉然奶酪
+422	矮人奶酪
 720	争战手套
+730	鱼人的眼球
 754	复仇短剑
+765	银叶草
 774	孔雀石
 776	仇杀
+785	魔皇草
 791	灰烬法杖
+804	蓝色布袋
 809	血刃
 810	北风
 812	亮木法杖
 818	虎眼石
+856	蓝色皮包
+857	红色布袋
+858	次级治疗药水
 862	符文之戒
 867	圣力手套
 868	热情监护者
@@ -59312,14 +62771,22 @@ local packed = {
 872	切石者
 888	纳迦军用手套
 918	变异皮包
+929	治疗药水
 940	洞察法袍
 943	典狱官法杖
 944	元素法杖
+955	智力卷轴
+1015	狼肋排
 1155	梦游者魔棒
 1156	豪华珠宝戒指
 1168	骨火
 1169	黑颅
+1177	奥拉夫的油
+1179	冰镇牛奶
+1180	耐力卷轴
+1181	精神卷轴
 1203	暴风城纹章盾
+1205	果汁
 1206	绿玛瑙
 1210	暗影石
 1263	碎灵
@@ -59331,6 +62798,9 @@ local packed = {
 1443	凯维恩的珠宝护符
 1447	救世之戒
 1454	执行者黑斧
+1468	鱼人的鳍
+1470	鱼人皮包
+1478	保护卷轴 II
 1481	冷酷之爪
 1482	暗影之牙
 1483	碎脸者
@@ -59341,7 +62811,12 @@ local packed = {
 1490	守护之符
 1491	精准之戒
 1529	翡翠
+1645	草莓汁
+1685	巨魔皮包
 1705	次级月亮石
+1708	蜂蜜饮料
+1711	耐力卷轴 II
+1712	精神卷轴 II
 1713	生命十字章
 1714	卡莉希的项链
 1715	抛光胸甲
@@ -59388,18 +62863,33 @@ local packed = {
 2271	神佑先知法杖
 2278	森林追踪者护肩
 2280	黑铁手杖
+2287	肉排
+2289	力量卷轴 II
+2290	智力卷轴 II
 2291	斩首者康恩
 2292	死者之袍
 2299	燃烧战斧
+2304	轻型护甲片
+2313	中型护甲片
 2407	图样：白色皮夹克
 2408	图样：优质皮手套
 2409	图样：黑皮外套
+2447	宁神花
+2449	地根草
+2450	石南草
+2452	雨燕草
+2453	跌打草
+2455	初级法力药水
+2459	迅捷药水
 2549	暗影法杖
 2555	配方：迅捷药水
 2564	幽魂熊爪
+2589	亚麻布
+2592	毛料
 2601	图样：灰色毛纺长袍
 2662	雷布里的箭袋
 2663	雷布里的油布包
+2677	猪排
 2721	神圣头巾
 2800	黑天鹅绒长袍
 2801	汉娜之刃
@@ -59419,15 +62909,21 @@ local packed = {
 2926	巴基尔·斯瑞德的徽记
 2941	监狱骨片
 2942	铁指虎
+3013	保护卷轴
 3020	不朽军帽
 3075	烈焰之眼
 3078	纳迦穿心者
+3172	猪大肠
 3191	曲刃战斧
 3194	黑暗怨念
 3203	厚重三棱锤
 3228	弯曲护腕
 3230	黑狼护腕
+3311	典礼皮护踝
 3324	鬼魂衬肩
+3385	次级法力药水
+3393	配方：初级抗魔药水
+3394	配方：治愈药水
 3395	配方：有限无敌药水
 3396	配方：次级敏捷药剂
 3400	磷铝长剑
@@ -59436,6 +62932,7 @@ local packed = {
 3415	修士法杖
 3416	殉难者链甲
 3417	玉髓双刃刀
+3456	狗哨
 3475	烈焰披风
 3562	辩护腰带
 3608	设计图：巨型铁锤
@@ -59444,22 +62941,34 @@ local packed = {
 3630	塔格尔的徽记
 3637	范克里夫的徽记
 3640	卡姆·深怒的徽记
+3712	海龟肉
 3748	猎豹衬肩
+3770	羊排
+3771	野猪火腿
+3830	配方：强力坚韧药剂
+3857	煤块
 3864	黄水晶
 3869	设计图：月牙斧
 3871	设计图：金鳞护肩
 3872	设计图：金鳞护腿
 3874	设计图：精钢战靴
 3875	设计图：金鳞战靴
+3914	旅者背包
+3927	陈年干酪
 3928	优质治疗药水
 4090	地精碎果器
 4091	寡妇制造者
 4197	绿宝石护肩
+4265	重型护甲片
 4292	图样：绿色毛纺包
 4293	图样：山地皮外衣
 4296	图样：黑皮护肩
 4297	图样：野人手套
 4300	图样：守护腕甲
+4301	图样：野人腰带
+4306	丝绸
+4337	粗蜘蛛丝
+4338	魔纹布
 4345	图样：红色毛纺靴
 4346	图样：高级毛纺披风
 4347	图样：强化毛纺护肩
@@ -59467,6 +62976,11 @@ local packed = {
 4349	图样：凤凰短裤
 4350	图样：蛛丝便鞋
 4352	图样：附魔师长靴
+4359	一把螺栓
+4363	铜质调节器
+4364	粗制火药粉
+4377	烈性火药
+4382	青铜框架
 4409	结构图：小型爆盐炸弹
 4410	结构图：暗影护目镜
 4411	结构图：火焰偏斜器
@@ -59476,14 +62990,33 @@ local packed = {
 4415	结构图：工匠眼镜
 4416	结构图：地精暗雷
 4417	结构图：大型爆盐炸弹
+4419	智力卷轴 III
+4421	保护卷轴 III
+4422	耐力卷轴 III
+4424	精神卷轴 III
+4425	敏捷卷轴 III
+4426	力量卷轴 III
 4438	拳王护腕
 4500	旅行者的背包
 4534	钢钉护腕
+4537	泰拉比姆香蕉
+4538	多汁的西瓜
+4539	金皮苹果
+4541	刚出炉的面包
+4542	玉米面包
+4595	密林葡萄酒
+4599	熏肉
+4601	软香蕉面包
+4603	新鲜的斑点黄尾鱼
+4605	红斑蘑菇
+4606	多孔蘑菇
+4607	美味的洞穴菇
 4633	厚重青铜宝箱
 4637	钢质宝箱
 4638	强化钢质宝箱
 4643	十字军斗篷
 4696	无尽酒杯
+4791	魔化水
 4987	矮人队长之剑
 5187	拉克佐之锤
 5191	残酷倒钩
@@ -59502,25 +63035,46 @@ local packed = {
 5254	皱褶肩甲
 5266	阿代古斯之眼
 5267	血色十字军波刃剑
+5339	毒蛇花
 5342	龙血酒
 5343	酒吧老板的披风
+5359	洛迦里斯手稿
 5404	坚硬的肩垫
 5442	阿鲁高的徽记
 5443	镀金圆盾
 5444	矿工斗篷
+5470	雷霆蜥蜴的尾巴
 5498	有光泽的小珍珠
 5500	彩色珍珠
+5523	小蚌壳
+5524	厚蚌壳
+5535	堕落者纲要
+5536	泰坦神话
 5543	设计图：彩虹之锤
+5573	绿色皮包
+5574	白色皮包
+5575	绿色布袋
+5576	棕色布袋
 5616	斩腰者
+5635	锋利的爪子
+5637	大牙齿
+5740	红色烟花
 5756	薄刃剑
 5758	秘银宝箱
 5759	瑟银宝箱
 5774	图样：绿色丝质包
+5784	粘糊糊的鱼人鳞片
+5786	图样：鱼人鳞片腰带
+5787	图样：鱼人鳞片胸甲
 5792	卡尔加·刺肋的徽章
 5793	卡尔加·刺肋的精华
 5805	狂热之链
 5819	烈焰头罩
+5824	意志石板
 5825	塔莎拉的坠饰
+5833	精铁矿石
+5861	亡灵的起源
+5876	蓝叶薯
 5881	克尔里斯的徽记
 5952	堕落者的脑干
 5970	毒蛇手套
@@ -59531,10 +63085,15 @@ local packed = {
 6094	破甲之斧
 6149	强效法力药水
 6181	哈卡神像
+6211	配方：食人魔力量药剂
 6212	迦玛兰的徽记
 6220	流星碎片
 6226	鲜血围裙
 6271	图样：红色亚麻外衣
+6283	乌尔之书
+6289	新鲜的长嘴泥鳅
+6299	病怏怏的鱼
+6308	新鲜的刺须鲶鱼
 6314	狼王斗篷
 6318	奥杜之杖
 6319	盲者束带
@@ -59544,10 +63103,12 @@ local packed = {
 6324	阿鲁高法袍
 6335	灰色长靴
 6340	芬鲁斯的外皮
+6341	怪异的马厩灯笼
 6342	公式：附魔胸甲 - 初级法力
 6344	公式：附魔护腕 - 初级精神
 6347	公式：附魔护腕 - 初级力量
 6348	公式：附魔武器 - 初级屠兽
+6361	新鲜的彩鳍鱼
 6375	公式：附魔护腕 - 次级精神
 6390	图样：漂亮的蓝衬衣
 6391	图样：漂亮的绿衬衣
@@ -59560,12 +63121,15 @@ local packed = {
 6448	尾钉
 6449	发光的蜥蜴披风
 6454	手册：强力抗毒药剂
+6458	滑腻的鱼
 6459	野蛮锁靴
 6460	考布莱恩的腰带
 6461	粘液覆盖的垫肩
 6463	深渊之戒
 6465	水蛇法袍
 6469	毒蛇
+6470	飞蛇鳞片
+6471	完美的飞蛇鳞片
 6472	毒蛇之刺
 6473	尖牙铠甲
 6476	图样：蛇鳞腰带
@@ -59573,6 +63137,7 @@ local packed = {
 6481	达格米尔护手
 6504	翼刃
 6505	新月法杖
+6530	夜色虫
 6622	狂热之剑
 6627	穆坦努斯的胸甲
 6629	蜘蛛斗篷
@@ -59582,6 +63147,7 @@ local packed = {
 6633	屠夫的剔骨刀
 6641	鬼魂之刃
 6642	幻影之甲
+6679	刺甲之矛
 6681	棘刺
 6682	亡语者长袍
 6685	亡语者衬肩
@@ -59614,6 +63180,8 @@ local packed = {
 6830	咬骨之斧
 6831	黑暗威胁
 6841	燃素
+6893	车间钥匙
+6895	乔丹的铁锤
 6898	索兰鲁克宝珠
 6901	发光的蛇颈龙斗篷
 6902	瑟拉吉斯护腕
@@ -59633,21 +63201,35 @@ local packed = {
 7002	极光圆盾
 7003	虫壳护腕
 7004	教士斗篷
+7068	元素火焰
+7070	元素之水
+7072	纳迦鳞片
+7075	大地之核
+7076	大地精华
+7077	火焰之心
+7078	火焰精华
+7079	纯水之球
+7080	水之精华
 7085	图样：碧蓝护肩
 7086	图样：土灵丝质腰带
 7090	图样：绿色丝甲
 7091	图样：信念手套
 7120	鲁迦的盾牌
 7230	重拳先生的大锤
+7274	能量仪祭
 7360	图样：黑皮手套
 7363	图样：窃贼手套
 7364	图样：重型土灵手套
 7365	小型高能发动机
 7449	图样：暗色皮护腿
 7450	图样：绿色幼龙护甲
+7452	图样：暗色长靴
 7606	极地护手
 7607	紫貂魔杖
+7666	破碎的项链
+7669	破碎项链上的红宝石
 7670	破碎项链上的蓝宝石
+7671	破碎项链上的黄宝石
 7672	破碎项链的能量源
 7682	烙铁棍
 7683	染血的手指虎
@@ -59681,7 +63263,9 @@ local packed = {
 7731	鬼魅碎片护符
 7734	六魔包
 7736	搏击棍棒
+7740	尼基夫徽章
 7741	索尔之杖
+7742	结构图：侏儒隐形装置
 7746	探险者协会的奖章
 7747	邪恶防护者
 7749	终结宝珠
@@ -59698,6 +63282,9 @@ local packed = {
 7761	钢爪利斧
 7909	青绿石
 7910	红宝石
+7912	坚固的石头
+7972	亡灵腐液
+7973	巨型蚌壳
 7975	设计图：秘银短裤
 7976	设计图：秘银盾刺
 7989	设计图：秘银马刺
@@ -59707,12 +63294,18 @@ local packed = {
 7993	设计图：秘银细剑
 8028	设计图：秘银符文战锤
 8029	设计图：秘银魔剑
+8047	紫色蘑菇
 8053	黑曜石能量源
 8071	烧灼之棒
+8150	石中盐
+8151	魔精
+8152	大瓶魔精
 8170	硬甲皮
 8171	硬甲毛皮
+8173	厚重护甲片
 8225	污秽穿刺者
 8384	图样：舒适的皮帽
+8385	图样：龟壳手套
 8386	图样：巫毒长袍
 8387	图样：巫毒面具
 8389	图样：巫毒短裤
@@ -59721,14 +63314,23 @@ local packed = {
 8548	探水棒
 8623	OOX-17/TN定位器
 8707	加兹瑞拉的鳞片
+8766	晨露酒
+8932	奥特兰克冷酪
+8948	晒干的牛肝菌
+8950	自制樱桃馅饼
+8952	烤鹌鹑
+9153	钻探设备蓝图
 9224	屠魔药剂
 9234	深渊皇冠
 9243	干枯的精华
+9278	基础模组
 9293	配方：抗魔药水
 9295	配方：隐形药水
 9298	配方：巨人药剂
 9299	麦克尼尔的保险箱密码
+9308	脏兮兮的东西
 9309	机械内胆
+9326	脏兮兮的戒指
 9327	秘密数据存取卡
 9359	维特的第三条腿
 9363	被清洁器包装过的盒子
@@ -59779,6 +63381,7 @@ local packed = {
 9448	蜘蛛坦克油布
 9449	手动惩戒器
 9450	侏儒机械人操作靴
+9451	泡沫水
 9452	水藤
 9453	剧毒复仇者
 9454	酸性长靴
@@ -59808,6 +63411,7 @@ local packed = {
 9486	增压战斧
 9487	高科技步枪
 9488	震荡动力战锤
+9489	侏儒制冰器
 9490	高能机械切割器
 9491	驾驶员手套
 9492	电磁熔合激活器
@@ -59842,9 +63446,19 @@ local packed = {
 9739	安娜科德拉宝石
 9740	皮萨斯宝石
 9741	瑟芬迪斯宝石
+10285	暗影蛛丝
+10286	野性之心
+10298	诺莫瑞根指环
+10299	诺莫瑞根护符
 10300	图样：红色魔纹外衣
 10301	图样：白色强盗面罩
 10302	图样：红色魔纹短裤
+10305	保护卷轴 IV
+10306	精神卷轴 IV
+10307	耐力卷轴 IV
+10308	智力卷轴 IV
+10309	敏捷卷轴 IV
+10310	力量卷轴 IV
 10312	图样：红色魔纹手套
 10315	图样：红色魔纹护肩
 10316	图样：多彩褶裙
@@ -59860,6 +63474,7 @@ local packed = {
 10401	黑暗迪菲亚手套
 10402	黑暗迪菲亚长靴
 10403	黑暗迪菲亚腰带
+10407	掠夺者护肩
 10410	尖牙护腿
 10411	尖牙足垫
 10412	尖牙腰带
@@ -59964,6 +63579,7 @@ local packed = {
 10999	铁胆之锤
 11000	暗炉钥匙
 11039	公式：附魔披风 - 初级敏捷
+11078	遗物宝箱钥匙
 11081	公式：附魔盾牌 - 次级防护
 11086	保护者迦萨斯
 11098	公式：附魔披风 - 抵抗次级暗影
@@ -59973,8 +63589,10 @@ local packed = {
 11124	流放者头盔
 11126	库尔尼亚石板
 11129	元素精华
+11140	监狱牢房钥匙
 11164	公式：附魔武器 - 次级屠兽
 11165	公式：附魔武器 - 次级元素杀手
+11168	公式：附魔盾牌 - 次级格挡
 11202	公式：附魔盾牌 - 耐力
 11204	公式：附魔护腕 - 强效精神
 11207	公式：附魔武器 - 灼热武器
@@ -59984,16 +63602,24 @@ local packed = {
 11262	洛瑞卡宝珠
 11268	阿格曼奇的徽记
 11302	乌瑟尔的力量
+11309	山脉之心
 11310	烈焰先知衬肩
 11311	灰烬之鳞
 11312	遗失的雷酒秘方
 11313	雷布里的徽记
 11325	黑铁酒杯
+11370	黑铁矿石
+11382	山脉之血
+11404	邪恶的蝙蝠眼
+11446	弄皱的便笺
 11464	温德索尔元帅遗失的情报
 11465	温德索尔元帅遗失的情报
 11468	黑铁挎包
 11610	设计图：黑铁粉碎者
+11611	设计图：黑铁斩碎者
 11612	设计图：黑铁板甲
+11614	设计图：黑铁锁甲
+11615	设计图：黑铁护肩
 11623	灵法斗篷
 11624	肯提克护肩
 11625	奴役之球
@@ -60038,6 +63664,9 @@ local packed = {
 11748	燃烧手杖
 11749	灼鳞护腿
 11750	引火手杖
+11751	燃烧精华
+11752	被折磨者的血液
+11753	卡加尔之眼
 11754	黑钻石
 11755	维雷克的镣铐
 11764	灰鳞护臂
@@ -60073,6 +63702,7 @@ local packed = {
 11828	结构图：炸弹宠物
 11832	博学坠饰
 11839	大石匠的眼镜
+11840	主建筑师的衬衣
 11841	主设计师的长裤
 11842	首席测量员的衬肩
 11865	怨恨之靴
@@ -60094,12 +63724,14 @@ local packed = {
 11933	帝王宝石
 11934	皇帝徽记
 11935	玛格姆斯之石
+11945	黑铁戒指
 11946	火白石项链
 11962	镣铐护腕
 11963	忏悔肩铠
 11964	迅捷木槌
 12000	叉刃巨斧
 12003	矮人黑啤酒
+12033	索瑞森家族宝石
 12038	拉格雷的徽记之戒
 12049	钢条护甲
 12059	征服者勋章
@@ -60117,6 +63749,10 @@ local packed = {
 12114	夜暮手套
 12115	坚定束腰
 12144	龙蛋冷冻器
+12203	红狼肉
+12205	白蜘蛛肉
+12208	嫩狼肉
+12219	原始晋升印章
 12243	烟熏之爪
 12264	座狼笼
 12335	燃棘宝钻
@@ -60140,6 +63776,7 @@ local packed = {
 12530	尖塔蜘蛛卵
 12531	灼热之针
 12532	塑石法杖
+12534	欧莫克的徽记
 12535	厄运长刀
 12542	火葬外衣
 12543	铁炉堡歌唱石
@@ -60182,6 +63819,7 @@ local packed = {
 12651	黑鸦
 12653	撕裂之钩
 12654	末日之击
+12662	恶魔符文
 12682	设计图：瑟银护甲
 12683	设计图：瑟银腰带
 12684	设计图：瑟银护腕
@@ -60206,7 +63844,9 @@ local packed = {
 12727	设计图：魔法瑟银胸甲
 12728	设计图：免伤锁甲
 12731	比斯巨兽的皮
+12734	魔化红线
 12735	磨损的憎恶缝合线
+12736	莱斯·霜语的防腐液
 12740	第五块摩沙鲁石板
 12741	第六块摩沙鲁石板
 12752	血色学者之帽
@@ -60216,18 +63856,24 @@ local packed = {
 12780	达基萨斯将军的命令
 12791	酒吧凶器
 12793	调酒大师的外套
+12804	强力魔精
 12806	未铸造的符文覆饰胸甲
+12811	正义宝珠
 12812	未淬火的板甲护手
 12821	设计图：黎明之刃
 12824	设计图：魔法战锤
 12825	设计图：闪耀轻剑
+12827	设计图：平静
+12830	设计图：腐蚀
 12833	设计图：泰坦之锤
 12834	设计图：奥金勇士剑
 12835	设计图：歼灭者
 12837	设计图：精工风暴战锤
 12838	设计图：奥金斧
 12839	设计图：觅心者
+12841	侵略者的天灾石
 12843	堕落者的天灾石
+12845	信仰奖章
 12849	魔吻背包
 12871	多彩龙鳞
 12895	多彩巨龙胸甲
@@ -60368,9 +64014,11 @@ local packed = {
 13172	格里姆的优质香烟
 13174	疫病肉块
 13175	沃恩的迅捷弓
+13176	天灾军团档案
 13177	闪避护符
 13178	红木之环
 13179	焰心护臂
+13180	斯坦索姆圣水
 13181	魔皮手套
 13182	相位之刃
 13183	喷毒者
@@ -60462,13 +64110,23 @@ local packed = {
 13405	哀嚎肩甲
 13408	破灵者
 13409	泪泉护腕
+13443	优质法力药水
+13444	特效法力药水
 13446	特效治疗药水
+13448	凯尔达隆地契
+13450	南海镇地契
+13451	塔伦米尔地契
+13471	布瑞尔地契
 13490	配方：强效石盾药水
 13492	配方：净化药水
+13494	配方：强效火焰防护药水
 13498	手工精制护腿
 13501	配方：特效法力药水
 13502	手工精制束带
 13505	瑞文戴尔之剑
+13508	蛛怪之眼
+13509	预知之眼
+13514	女妖之嚎
 13515	拉姆斯登的闪电钉
 13519	配方：泰坦合剂
 13520	配方：精炼智慧合剂
@@ -60493,7 +64151,9 @@ local packed = {
 13544	鬼灵精华
 13626	莱斯·霜语的徽记
 13725	卡斯迪诺夫的恐惧之袋
+13873	观察室钥匙
 13874	沉重的箱子
+13920	健康的龙鳞
 13937	院长之杖
 13938	噬骨铁针
 13944	墓碑胸甲
@@ -60523,12 +64183,14 @@ local packed = {
 13986	凯尔达隆之冠
 14002	达隆郡之盾
 14024	惊骇之爪
+14047	符文布
 14145	被诅咒的魔刃
 14147	洞穴护腕
 14148	水晶腕轮
 14149	地下斗篷
 14150	招魂法袍
 14151	圣歌之刃
+14227	铁网蛛丝
 14340	寒冰巫妖法袍
 14466	图样：霜纹外套
 14467	图样：霜纹长袍
@@ -60543,6 +64205,7 @@ local packed = {
 14491	图样：符文布短裤
 14492	图样：恶魔布靴
 14494	图样：亮布短裤
+14495	图样：鬼纹短裤
 14496	图样：恶魔布帽
 14498	图样：符文布头带
 14499	图样：月布包
@@ -60556,6 +64219,7 @@ local packed = {
 14510	图样：无底包
 14511	图样：法术掌握手套
 14512	图样：信念外衣
+14513	图样：大法师之袍
 14514	图样：虚空法袍
 14522	漩涡护腿
 14525	骨节护手
@@ -60583,6 +64247,7 @@ local packed = {
 14614	血链腰带
 14615	血链护手
 14616	血链战靴
+14617	外科医生衬衣
 14620	亡骨束带
 14621	亡骨马靴
 14622	亡骨护手
@@ -60598,6 +64263,7 @@ local packed = {
 14638	苍白护腿
 14640	苍白手套
 14641	苍白长靴
+14679	爱与家庭
 15109	索拉鲁克法杖
 15449	苍白长裤
 15450	泥泞护腿
@@ -60606,12 +64272,21 @@ local packed = {
 15453	草原狮护腕
 15730	图样：红龙鳞片胸甲
 15731	图样：符文皮甲护手
+15733	图样：绿龙鳞片护腿
 15737	图样：奇美拉长靴
 15743	图样：重型蝎壳腰带
 15745	图样：符文皮甲腰带
 15746	图样：奇美拉护腿
+15749	图样：火山胸甲
 15757	图样：邪恶皮甲短裤
 15765	图样：符文皮甲短裤
+15768	图样：邪恶皮甲腰带
+15770	图样：黑色龙鳞护肩
+15773	图样：邪恶皮甲
+15775	图样：火山护肩
+15776	图样：符文皮甲
+15777	图样：符文皮甲护肩
+15781	图样：黑色龙鳞护腿
 15805	波尼的玫瑰
 15806	米拉之歌
 15824	阿斯托里长袍
@@ -60629,12 +64304,24 @@ local packed = {
 15873	约翰的无尽之杯
 15880	吞咽者拉姆斯登的徽记
 16043	结构图：瑟银火枪
+16048	结构图：黑铁步枪
+16049	结构图：黑铁炸弹
 16051	结构图：瑟银弹
+16052	结构图：语音增强模组
+16053	结构图：高级技师护目镜
 16215	公式：附魔靴子 - 强效耐力
+16216	公式：附魔披风 - 强效抗性
 16218	公式：附魔护腕 - 超强精神
 16220	公式：附魔靴子 - 精神
+16244	公式：附魔手套 - 强效力量
 16245	公式：附魔靴子 - 强效敏捷
+16247	公式：附魔武器 - 超强冲击
+16248	公式：附魔武器 - 邪恶
+16249	公式：附魔双手武器 - 特效智力
+16250	公式：附魔武器 - 超强打击
 16251	公式：附魔护腕 - 超强耐力
+16254	公式：附魔武器 - 生命偷取
+16255	公式：附魔双手武器 - 特效精神
 16309	龙火护符
 16663	黑龙勇士之血
 16666	元素外衣
@@ -60696,6 +64383,7 @@ local packed = {
 16734	勇气战靴
 16735	勇气护腕
 16737	勇气护手
+16762	深渊之核
 16782	奇怪的水球
 16786	黑色龙人的眼球
 16795	奥术师头冠
@@ -60846,6 +64534,9 @@ local packed = {
 16995	暗翼衬肩
 17001	元素之环
 17007	碎石护手
+17010	炽热之核
+17011	熔岩之核
+17012	熔火犬皮
 17039	破颅者
 17042	钉枪
 17043	狂热长袍
@@ -60916,6 +64607,7 @@ local packed = {
 17744	诺克赛恩之心
 17745	诺克赛恩魔杖
 17746	诺克赛恩的镣铐
+17747	锐刺鞭笞者之根
 17748	腐藤便鞋
 17749	树皮肩铠
 17750	绿瘤束带
@@ -60949,10 +64641,12 @@ local packed = {
 18103	沉思指环
 18104	野性之潮腰带
 18203	艾斯卡达尔的右爪
+18240	食人魔鞣酸
 18249	月牙钥匙
 18250	戈多克镣铐钥匙
 18252	图样：熔火护甲片
 18253	特效活力药水
+18255	洛恩塔姆地薯
 18257	配方：特效活力药水
 18258	戈多克食人魔装
 18259	公式：附魔武器 - 法术能量
@@ -60961,6 +64655,7 @@ local packed = {
 18264	设计图：元素磨刀石
 18265	图样：光芒护腕
 18267	食谱：洛恩塔姆薯块
+18268	戈多克内门钥匙
 18269	戈多克绿酒
 18284	克雷格的烈酒
 18290	结构图：比兹尼克247x128精确瞄准镜
@@ -60998,6 +64693,7 @@ local packed = {
 18333	专注圣典
 18334	防护圣典
 18335	原始黑钻石
+18336	戈多克力量护手
 18345	低语戒指
 18346	无丝长裤
 18347	精衡战斧
@@ -61051,6 +64747,7 @@ local packed = {
 18401	诺斯特罗的屠龙技术纲要
 18410	奔行者之剑
 18411	活跃之靴
+18412	熔火碎片
 18414	图样：大法师腰带
 18415	图样：恶魔布手套
 18416	图样：地狱火手套
@@ -61078,6 +64775,14 @@ local packed = {
 18471	埃雷萨拉斯皇家徽记
 18472	埃雷萨拉斯皇家徽记
 18473	埃雷萨拉斯皇家徽记
+18475	古怪的魔法腰带
+18476	沾泥的靴子
+18477	粗糙的护腿
+18478	土狼皮外套
+18479	腐蝎头盔
+18480	板壳头盔
+18481	碎骨钉锤
+18482	食人魔牙签发射器
 18483	法力引导魔杖
 18484	克鲁什之刃
 18485	观察者盾牌
@@ -61118,14 +64823,19 @@ local packed = {
 18534	食人魔法师魔棒
 18537	反击磁石
 18538	古树天敌
+18562	源质矿石
 18563	逐风者禁锢徽记
 18564	逐风者禁锢徽记
 18592	设计图：萨弗隆之锤
 18600	奥术光辉宝典
+18640	趣味石块
 18646	神圣之眼
 18653	结构图：地精起搏器XL型
+18654	结构图：侏儒报警机器人
 18655	结构图：强力净化器
 18657	结构图：高辐射烈焰反射器
+18658	结构图：快速暗影反射器
+18661	结构图：世界放大器
 18680	上古骨弓
 18681	葬礼披肩
 18682	食尸鬼皮护腿
@@ -61168,6 +64878,10 @@ local packed = {
 18744	天灾蝙蝠皮手套
 18745	神圣布质护腿
 18749	失落的战马之魂
+18754	魔能护腕
+18755	克索诺斯火棍
+18756	恐怖卫士之盾
+18757	恶魔衬肩
 18758	鬼怪之刃
 18759	恶毒战斧
 18760	妖术指环
@@ -61205,6 +64919,7 @@ local packed = {
 18878	巫术匕首
 18879	沉重的黑铁戒指
 18880	达克雷尔的徽记
+18945	黑铁残油
 19002	奈法利安的徽记
 19003	奈法利安的徽记
 19017	火焰之王的精华
@@ -61251,11 +64966,14 @@ local packed = {
 19351	玛拉达斯，黑龙军团的符文之剑
 19352	多彩之剑
 19353	龙爪巨斧
+19354	巨龙复仇者
 19355	暗影之翼
 19356	暗影烈焰法杖
 19357	悲哀使者
+19358	龙人之槌
 19360	洛卡米尔·伊洛曼希斯
 19361	埃瑟利苏尔，惩戒之弩
+19362	末日之刃
 19363	克鲁索洛克恩，混乱之刃
 19364	阿什坎迪，兄弟会之剑
 19365	黑龙之爪
@@ -61301,6 +65019,12 @@ local packed = {
 19431	斯泰林的甲虫壳
 19432	源力之环
 19433	灰烬护腿
+19434	黑暗统御指环
+19435	精华收集者
+19436	飞龙披风
+19437	纯净思想长靴
+19438	林格的暴风雪长靴
+19439	交织暗影外衣
 19507	审讯者披肩
 19508	烙印皮护腕
 19509	生锈的锁甲战靴
@@ -61340,6 +65064,24 @@ local packed = {
 19619	漩涡之藤
 19620	漩涡之藤
 19621	漩涡之怒
+19698	祖利安硬币
+19699	拉扎什硬币
+19700	哈卡莱硬币
+19701	古拉巴什硬币
+19702	邪枝硬币
+19703	枯木硬币
+19704	沙怒硬币
+19705	碎颅硬币
+19706	血顶硬币
+19707	红色哈卡莱宝石
+19708	蓝色哈卡莱宝石
+19709	黄色哈卡莱宝石
+19710	橙色哈卡莱宝石
+19711	绿色哈卡莱宝石
+19712	紫色哈卡莱宝石
+19713	青铜哈卡莱宝石
+19714	银色哈卡莱宝石
+19715	金色哈卡莱宝石
 19716	原始哈卡莱护腕
 19717	原始哈卡莱护臂
 19718	原始哈卡莱直柱
@@ -61349,6 +65091,9 @@ local packed = {
 19722	原始哈卡莱徽章
 19723	原始哈卡莱套索
 19724	原始哈卡莱之盾
+19727	血镰刀
+19767	原始蝙蝠皮
+19768	原始虎皮
 19782	力量的证明
 19783	调和的徽记
 19784	死亡的拥抱
@@ -61464,6 +65209,7 @@ local packed = {
 19940	雷纳塔基之牙
 19941	乌苏雷之鬃
 19942	哈扎拉尔的梦境之丝
+19943	极效魔精
 19944	纳特·帕格的鱼类终结者
 19945	蜥蜴鳞片眼罩
 19946	提古勒的鱼叉
@@ -61478,6 +65224,7 @@ local packed = {
 19965	乌苏雷的火钳
 19967	心智凋零者
 19968	烈焰惩戒者
+19975	祖利安臭泥鱼
 19982	暗色蝠斗篷
 19984	乌黑面具
 19990	祝福珠串
@@ -61515,22 +65262,51 @@ local packed = {
 20257	海怒护手
 20260	海怒护腿
 20262	海怒长靴
+20263	古拉巴什头盔
 20264	和平守护者护手
 20265	和平守护者长靴
 20266	和平守护者护腿
 20369	蓝铜之拳
 20383	勒什雷尔的徽记
+20388	棒棒糖
+20389	糖球
+20390	糖块
+20391	劣质男性侏儒面具
+20392	劣质女性侏儒面具
+20397	万圣节魔棒 - 海盗
+20398	万圣节魔棒 - 忍者
+20399	万圣节魔棒 - 麻风侏儒
 20403	诺兹多姆的代理人
+20409	万圣节魔棒 - 幽灵
+20410	万圣节魔棒 - 蝙蝠
+20411	万圣节魔棒 - 骷髅
+20413	万圣节魔棒 - 随机
+20414	万圣节魔棒 - 小精灵
 20503	被迷惑的水之魂
 20504	光铸利刃
 20505	礼节徽记
 20512	神圣宝珠
 20517	刺钢护肩
+20520	黑暗符文
 20521	怒火面甲
 20530	束缚长袍
 20534	深渊碎片
 20536	灵魂收割者
 20556	荒野之杖
+20561	劣质男性矮人面具
+20562	劣质女性矮人面具
+20563	劣质女性暗夜精灵面具
+20564	劣质男性暗夜精灵面具
+20565	劣质女性人类面具
+20566	劣质男性人类面具
+20567	劣质女性巨魔面具
+20568	劣质男性巨魔面具
+20569	劣质女性兽人面具
+20570	劣质男性兽人面具
+20571	劣质女性牛头人面具
+20572	劣质男性牛头人面具
+20573	劣质男性亡灵面具
+20574	劣质女性亡灵面具
 20606	琥珀巫毒羽毛
 20607	蓝色巫毒羽毛
 20608	绿色巫毒羽毛
@@ -61585,14 +65361,20 @@ local packed = {
 20951	纳瑞安的占卜眼镜
 20976	图鉴：金色治疗之黄水晶坠饰
 21100	先祖硬币
+21108	龙语傻瓜教程
+21110	龙语傻瓜教程
 21126	死亡之钉
 21128	其拉预言者法杖
 21134	疯狂黑暗之刃
 21138	红色节杖碎片
 21142	维克多·奈法里奥斯桌上的物品
+21156	圣甲虫袋
 21214	秘典：寒冰箭 XI
+21218	蓝色其拉共鸣水晶
 21220	无疤者奥斯里安的徽记
 21221	克苏恩之眼
+21229	其拉领主徽记
+21230	上古其拉神器
 21232	其拉帝王武器
 21237	其拉帝王徽记
 21242	神圣其拉战斧
@@ -61626,6 +65408,9 @@ local packed = {
 21304	指南：多重射击 V
 21306	指南：毒蛇钉刺 IX
 21307	指南：雄鹰守护 VII
+21321	红色其拉共鸣水晶
+21323	绿色其拉共鸣水晶
+21324	黄色其拉共鸣水晶
 21329	征服者的皇冠
 21330	征服者的肩铠
 21331	征服者的胸甲
@@ -61754,6 +65539,8 @@ local packed = {
 21505	流沙颈饰
 21506	流沙坠饰
 21507	流沙咒符
+21524	红色冬帽
+21525	绿色冬帽
 21529	暗影屏蔽护符
 21530	玛瑙镶饰护腿
 21579	克苏恩的触须
@@ -61849,6 +65636,8 @@ local packed = {
 21710	堕落神明披风
 21712	堕落神明咒符
 21715	磨砂战锤
+21761	圣甲虫箱的钥匙
+21762	大型圣甲虫箱的钥匙
 21800	异种獠牙发射器
 21801	鼓舞触角
 21802	赛德的失落之剑
@@ -61859,10 +65648,18 @@ local packed = {
 21809	遗忘虫群之怒
 21810	游荡牧民之靴
 21814	灭绝胸甲
+21837	阿努比萨斯战锤
+21838	晋升衣饰
 21839	虚妄预言者节杖
+21856	奈雷萨克，饮血者
+21881	灵网蜘蛛丝
+21888	不朽手套
+21889	救赎预言者手套
+21891	坠落星辰碎片
 21903	图样：灵魂布护肩
 21904	图样：灵魂布外衣
 21907	图样：奥法交织长袍
+21910	图样：魔焰长袍
 21955	图鉴：黑钻石螃蟹
 21956	图鉴：黑铁蝎
 21982	食人魔珠串
@@ -61932,8 +65729,11 @@ local packed = {
 22150	食人魔的力量珠串
 22192	血藻闪避药剂
 22193	血藻抗性药剂
+22202	小块黑曜石碎片
+22203	大块黑曜石碎片
 22204	名望护腕
 22205	黑钢护腕
+22206	一束红玫瑰
 22207	追猎腰带
 22208	熔岩石锤
 22212	石傀儡肩铠
@@ -61965,6 +65765,7 @@ local packed = {
 22272	森林的拥抱
 22274	斑白毛皮
 22275	火苔长靴
+22301	铁纹长袍
 22302	铁纹罩帽
 22303	铁纹短裤
 22304	铁纹手套
@@ -61983,10 +65784,14 @@ local packed = {
 22322	腭骨粉碎者
 22325	狡诈者腰带
 22326	阿玛加姆的指环
+22327	救赎者项链
+22328	警觉腿铠
+22329	无限专注节杖
 22330	奥术掌握裹衣
 22331	坚韧英雄指环
 22332	通灵之刃
 22333	圣力之锤
+22334	修复之戒
 22335	瓦塔拉克公爵的命令法杖
 22336	军团徽记龙盾
 22337	统御裹衣
@@ -62029,6 +65834,11 @@ local packed = {
 22444	腐烂藤蔓
 22458	月影手杖
 22472	凶猛之靴
+22525	地穴魔的碎片
+22526	白骨碎片
+22527	元素之核
+22528	黑铁碎片
+22529	蛮荒之叶
 22559	公式：附魔武器 - 猫鼬
 22560	公式：附魔武器 - 阳炎
 22561	公式：附魔武器 - 魂霜
@@ -62098,6 +65908,7 @@ local packed = {
 24094	心火战锤
 24096	心血念珠
 24101	书卷：凶猛撕咬 V
+24102	手册：刺骨 IX
 24139	暗淡的奥术精华
 24150	莫克纳萨迷失披风
 24151	莫克纳萨氏族戒指
@@ -62105,6 +65916,8 @@ local packed = {
 24155	乌索尔之爪
 24160	图鉴：炼狱氪金指环
 24173	图鉴：奥术力量头饰
+24224	一箱血铸铁锭
+24246	红色木槿
 24248	黑色阔步者的大脑
 24308	图样：白色治愈短裤
 24309	图样：法术打击短裤
@@ -62163,7 +65976,10 @@ local packed = {
 24465	阔步者胸甲
 24466	欺诈护腿
 24481	预言者长袍
+24487	第二块钥匙碎片
+24488	第三块钥匙碎片
 24490	麦迪文的钥匙
+24514	第一块钥匙碎片
 25461	忘却之名
 25462	暮色魔典
 25540	沼泽黑暗披风
@@ -63065,6 +66881,13 @@ local packed = {
 30306	图样：无边黑暗之靴
 30307	图样：赤鹰之靴
 30308	图样：飓风长靴
+30311	迁跃切割者
+30312	无尽之刃
+30313	瓦解法杖
+30314	相位壁垒
+30316	毁灭
+30317	宇宙灌注者
+30318	灵弦长弓
 30321	设计图：守护者腰带
 30322	设计图：红色战斗腰带
 30323	设计图：保卫者战靴
@@ -63073,6 +66896,8 @@ local packed = {
 30358	欧鲁诺克的敏捷薯块
 30359	欧鲁诺克的力量薯块
 30361	欧鲁诺克的法术能量薯块
+30436	蓝色锯齿水晶
+30437	红色锯齿水晶
 30446	索兰莉安的蓝宝石
 30447	炽热救赎圣典
 30448	奥之爪
@@ -63167,6 +66992,7 @@ local packed = {
 30710	血卫士的狂野项链
 30720	盘蛇饰带
 30808	恶魔名册
+30809	萨格拉斯印记
 30827	魔语辞典
 30828	水下洞穴的沃土
 30829	大地之母的眼泪
@@ -63290,6 +67116,7 @@ local packed = {
 31562	天行者外套
 31570	尘雾外套
 31578	岩钢胸甲
+31716	未使用的刽子手之斧
 31721	卡利瑟里斯的三叉戟
 31722	摩摩尔的精华
 31744	植物学家的指南
@@ -63478,6 +67305,7 @@ local packed = {
 33055	邪恶侵犯指环
 33058	警醒指环
 33102	祖尔金之血
+33154	邪恶的南瓜娃娃
 33191	丛林践踏者
 33203	神圣意志长袍
 33206	原始怒火肩甲
@@ -63485,10 +67313,13 @@ local packed = {
 33214	埃基尔松的爪刃
 33215	浸血的精灵战衣
 33216	隐秘意图胸甲
+33226	奶糖
+33277	托马斯·汤姆森之书
 33281	自然怜悯胸针
 33283	阿曼尼惩戒者
 33285	巨熊之怒
 33286	魔精医师的面具
+33292	万圣节头盔
 33293	上古魔法徽记
 33297	蛮族项圈
 33298	徘徊者的利刃
@@ -63502,6 +67333,7 @@ local packed = {
 33327	反省面具
 33328	箭雨胸甲
 33329	影牙巨魔皮甲
+33330	因格瓦尔的徽记
 33332	魔精瓷盘
 33354	瓦布的妖术诅咒之刃
 33356	天然恢复头盔
@@ -63519,6 +67351,7 @@ local packed = {
 33467	扭曲预言之刃
 33468	黑暗祝福
 33469	帝国勇士的锁甲
+33470	霜纹布
 33471	双趾拖鞋
 33473	督军胸甲
 33474	上古阿曼尼长弓
@@ -63541,6 +67374,7 @@ local packed = {
 33499	末日防御者徽记
 33500	永恒生命徽记
 33533	雪崩护腿
+33568	北地皮
 33590	邪魔披风
 33591	暗影法师斗篷
 33592	上古仪祭披风
@@ -63565,8 +67399,14 @@ local packed = {
 33860	帕萨雷恩的投影仪
 33861	斯克瑞斯的卷轴
 33971	艾露恩宝石护腿
+33977	迅捷美酒节赛羊
+34000	劣质女性血精灵面具
+34001	劣质女性德莱尼面具
+34002	劣质男性血精灵面具
+34003	劣质男性德莱尼面具
 34029	小巫毒面具
 34067	破烂的巫术布袋
+34068	沉重的南瓜灯
 34140	黑铁大酒杯
 34157	凯尔萨斯的徽记
 34160	凯尔萨斯王子的徽记之戒
@@ -63744,6 +67584,7 @@ local packed = {
 35218	图样：烈日暗影甲胄
 35219	图样：炙日鳞片胸甲
 35273	高级熔炼教程
+35275	辛多雷宝珠
 35279	夏日天空战袍
 35280	夏日烈焰战袍
 35282	辛多雷统御指环
@@ -63752,7 +67593,11 @@ local packed = {
 35290	辛多雷征服坠饰
 35291	辛多雷拯救坠饰
 35292	辛多雷胜利坠饰
+35294	配方：强化药剂
+35295	配方：加速药水
+35296	设计图：精金武器链
 35297	公式：附魔靴子 - 野猪之速
+35298	公式：附魔靴子 - 活力
 35299	公式：附魔靴子 - 豹之迅捷
 35300	图样：风击手套
 35301	图样：虚空幼龙手套
@@ -63854,6 +67699,7 @@ local packed = {
 35678	塑铁者的腿铠
 35679	静电兜帽
 35680	意志护符
+35720	冰霜之王的私藏佳酿
 35723	埃霍恩的碎片
 35756	公式：附魔披风 - 钢纹
 35807	荆棘巨杖
@@ -63866,6 +67712,12 @@ local packed = {
 35815	骨线外套
 35817	蛛魔内壳
 36739	古树精华宝石
+36918	血玉石
+36921	秋色石
+36924	天蓝石
+36927	曙光猫眼石
+36930	帝黄晶
+36933	森林翡翠
 36943	伊特努斯的永恒念珠
 36944	贝加里斯塔兹的生命之刃
 36945	沃尔蒂萨的梦境护腕
@@ -63902,6 +67754,8 @@ local packed = {
 36994	抛物弹射器
 36995	洛肯之拳
 36996	隐秘刺客兜帽
+37011	魔法扫帚
+37012	无头骑士的缰绳
 37037	仪祭短剑
 37038	火盆点燃棒
 37040	席瓦拉的染血镣铐
@@ -64043,11 +67897,17 @@ local packed = {
 37456	灼烧链甲护腿
 37562	红龙之怒
 37564	缀鳞烈焰披风
+37582	炎爆肉桂球
+37583	侏儒营养美味糖
+37584	欢乐薄荷糖
+37585	魔能奶糖
 37591	蛛魔盾牌之戒
 37592	虫群天灾头盔
 37593	疾奔护肩
 37594	长者头饰
 37595	塔达拉姆的项链
+37604	牙签
+37606	小钱包
 37612	碾骨胸铠
 37613	烈焰宝珠护腕
 37614	掠夺恶鬼护手
@@ -64114,6 +67974,11 @@ local packed = {
 37694	狡诈指环
 37695	自然力量护腿
 37696	疫病侵蚀护腕
+37700	空气结晶
+37701	土之结晶
+37702	火焰结晶
+37704	生命结晶
+37705	水之结晶
 37712	平台卫士之靴
 37714	蝙蝠骑兵腰带
 37715	恐怖巨魔兜帽
@@ -64159,6 +68024,7 @@ local packed = {
 37820	狼人新生之戒
 37825	传统染色护手
 37826	将军的钢铁束带
+37828	大型美酒节科多兽
 37835	耶塞的铃铛
 37840	回响斗篷
 37841	熔渣之靴
@@ -64178,6 +68044,7 @@ local packed = {
 37855	大地之倾听腰带
 37861	奥法宝珠项链
 37862	水之亡魂的护手
+37863	烈酒的遥控器
 37867	传送裹足
 37868	虚灵束带
 37869	水珠徽记之戒
@@ -64200,6 +68067,7 @@ local packed = {
 38276	流浪乐队宽边帽
 38280	科林的烈酒
 38281	科林的烈酒
+38558	蛛魔几丁质
 38611	休眠指环
 38613	火热珠串
 38614	悲伤之拥
@@ -64227,6 +68095,7 @@ local packed = {
 39141	偏斜指环
 39142	奴隶之锤
 39146	腐朽项圈
+39152	手册：厚霜纹布绷带
 39188	武士胸甲
 39189	坚持之靴
 39190	垂死苦痛腰带
@@ -65104,6 +68973,7 @@ local packed = {
 42080	无情角斗士的解救披风
 42081	无情角斗士的凯旋披风
 42082	无情角斗士的胜利披风
+42107	元素护甲片
 42114	致命角斗士的支配指环
 42115	致命角斗士的胜利指环
 42116	狂怒角斗士的统御指环
@@ -65119,6 +68989,7 @@ local packed = {
 42766	变异刺靴
 42767	充沛之靴
 42768	不屈保卫者之靴
+42780	奥杜尔的圣物
 42792	丹尼芬雷外衣
 42793	雪羽坠链
 42805	亚米尔德的护肩
@@ -65158,8 +69029,11 @@ local packed = {
 42890	始祖龙鳞短裤
 42891	布伦希尔达踏雪靴
 42893	土灵力量护肩
+43013	冰冷的肉
 43085	洛丹伦皇家徽记之盾
 43102	冰冻宝珠
+43151	洛肯的信物
+43158	达卡莱巨像的碎片
 43164	狡诈魔精腰带
 43165	奇怪的巫毒腰带
 43167	覆灭帝国的游侠腰带
@@ -65228,11 +69102,13 @@ local packed = {
 43408	反射光棱宝石
 43409	唾液腐蚀之刺
 43410	摩拉格的胸甲
+43411	阿努巴拉克的破损甲壳
 43500	支撑腿铠
 43573	悲苦之泪
 43876	北地布匹清洁指南
 43951	青铜幼龙的缰绳
 43952	碧蓝幼龙的缰绳
+43953	蓝色幼龙的缰绳
 43954	暮光幼龙的缰绳
 43959	重型黑色猛犸战象的缰绳
 43986	黑色幼龙的缰绳
@@ -65320,6 +69196,8 @@ local packed = {
 44577	英雄聚焦之虹的钥匙
 44581	英雄聚焦之虹的钥匙
 44582	聚焦之虹的钥匙
+44650	魔法精华
+44651	魔法精华
 44657	红龙军团颈链
 44658	上古巨龙锁链
 44659	龙人坠饰
@@ -65328,6 +69206,7 @@ local packed = {
 44662	生命誓缚者颈饰
 44664	巨龙女王的恩赐
 44665	魔枢战争勇士珠串
+44731	一束黑玫瑰
 44956	地精的源质熔炼指南
 44990	冠军的徽记
 45038	瓦兰奈尔的碎片
@@ -65561,6 +69440,7 @@ local packed = {
 45452	霜板胫甲
 45453	严冬之拥
 45454	冰箍锁链护腕
+45455	水晶之树腰带
 45456	敏捷之环
 45457	无尽寒冬法杖
 45458	雷暴
@@ -65652,6 +69532,36 @@ local packed = {
 45618	阳光披风
 45619	观星者的护腕
 45620	星辰碎片之刃
+45632	固执征服者的胸甲
+45633	固执保卫者的胸甲
+45634	固执胜利者的胸甲
+45635	固执征服者的护胸
+45636	固执保卫者的护胸
+45637	固执胜利者的护胸
+45638	固执征服者的头冠
+45639	固执保卫者的头冠
+45640	固执胜利者的头冠
+45641	固执征服者的护手
+45642	固执保卫者的护手
+45643	固执胜利者的护手
+45644	固执征服者的手套
+45645	固执保卫者的手套
+45646	固执胜利者的手套
+45647	固执征服者的头盔
+45648	固执保卫者的头盔
+45649	固执胜利者的头盔
+45650	固执征服者的护腿
+45651	固执保卫者的护腿
+45652	固执胜利者的护腿
+45653	固执征服者的腿甲
+45654	固执保卫者的腿甲
+45655	固执胜利者的腿甲
+45656	固执征服者的衬肩
+45657	固执保卫者的衬肩
+45658	固执胜利者的衬肩
+45659	固执征服者的护肩
+45660	固执保卫者的护肩
+45661	固执胜利者的护肩
 45663	疯乱臂甲
 45665	灯塔手套
 45675	能量强化指环
@@ -65681,8 +69591,16 @@ local packed = {
 45711	艾隆纳亚的遗弃衬肩
 45712	泰坦愤怒胸甲
 45713	培育之触
+45784	托里姆的徽记
+45786	霍迪尔的徽记
+45787	米米尔隆的徽记
+45788	弗蕾亚的徽记
 45796	天文台钥匙
 45798	英雄天文台钥匙
+45814	弗蕾亚的徽记
+45815	霍迪尔的徽记
+45816	米米尔隆的徽记
+45817	托里姆的徽记
 45832	保护者的衬肩
 45857	档案馆数据圆盘
 45864	守护者的罩帽
@@ -65708,6 +69626,7 @@ local packed = {
 45894	偿还护腿
 45895	血池腰带
 45897	重铸的远古王者之锤
+45912	雕文精通之书
 45927	共鸣裹手
 45928	雷神护手
 45929	西芙的记忆
@@ -66237,6 +70156,7 @@ local packed = {
 47552	吉安娜的光辉
 47553	伯瓦尔的虔诚
 47554	莉亚德琳的信仰
+47556	十字军宝珠
 47557	无上征服者的圣装
 47558	无上保卫者的圣装
 47559	无上胜利者的圣装
@@ -66694,6 +70614,7 @@ local packed = {
 48655	莉亚德琳的征服护腿
 48658	莉亚德琳的凯旋手甲
 48660	莉亚德琳的凯旋护腿
+48663	恐怖酒杯
 48666	夺日者斗篷
 48667	虔诚十字军披风
 48668	锯齿利刃披风
@@ -66726,6 +70647,12 @@ local packed = {
 49080	打斗者的纪念品
 49116	黑暗苦酒咒符
 49118	光明汽酒咒符
+49120	烈酒凶器2.0
+49121	食尸鬼欢愉指环
+49123	无头骑士的印记
+49124	邪恶巫术指环
+49126	无头骑士的恐惧头盔
+49128	无头骑士的凶神战刃
 49205	小卷轴
 49231	哀魂长靴
 49232	哀魂便鞋
@@ -66815,6 +70742,8 @@ local packed = {
 49643	奥妮克希亚的头颅
 49644	奥妮克希亚的头颅
 49682	黑骑士的挽歌之刃
+49715	永远娇艳的玫瑰
+49723	熔炉之主的巨锤
 49783	幸运之阳
 49784	王臣的首席腿甲
 49785	迷乱肩甲
@@ -66884,6 +70813,7 @@ local packed = {
 49888	影锋
 49908	源生萨隆邪铁
 49919	掘墓者
+49927	爱情信物
 49949	白骨巨人指环
 49950	结霜皮靴
 49951	军兵胸胄
@@ -67032,6 +70962,7 @@ local packed = {
 50235	伊克的烂指
 50240	黑巫手套
 50242	黑巫护腿
+50250	爱情火箭
 50259	永冻冰晶
 50260	消融之雪
 50262	邪冰重弩
@@ -67141,12 +71072,14 @@ local packed = {
 50428	泰瑞纳斯二世的皇家权杖
 50429	亚库斯，安东尼达斯的圣杖
 50444	洛万的银弹步枪
+50446	毒毒
 50447	预言者的骨戒
 50449	僵尸肩垫
 50450	暧昧诱惑护腿
 50451	孤王腰带
 50452	伍迪的幸运项链
 50453	腐肌指环
+50471	裂心者
 50472	梦魇终结者
 50603	掘墓者
 50604	白骨巨人指环
@@ -67278,6 +71211,7 @@ local packed = {
 50736	天堂陨落，大谎言之刃
 50737	浩劫的召唤，洛丹伦王权之斧
 50738	米瑟里奥斯，铜须的遗产
+50741	邪恶的消毒面具
 50759	白骨护卫的利斧
 50760	断骨权杖
 50761	堡垒卫士的巨剑
@@ -67384,6 +71318,8 @@ local packed = {
 51023	塔达拉姆的软鞋
 51024	三牙饰物
 51025	女武神护腿
+51026	辛达苟萨的晶魄
+51027	辛达苟萨的晶魄
 51126	神圣天灾领主腿铠
 51128	神圣天灾领主护手
 51131	神圣天灾领主腿甲
@@ -67713,6 +71649,7 @@ local packed = {
 52570	汹涌力量之灰烬指环
 52571	无上力量之灰烬指环
 52572	永恒力量之灰烬指环
+52676	魔网守护者的珍宝
 53103	巴尔萨鲁斯的礼物
 53110	萨瑞瑟里安的祭品
 53111	皇裔护靴
@@ -67737,6 +71674,11 @@ local packed = {
 53488	形影分离护带
 53489	暮色蒸腾披风
 53490	定相恢复之戒
+53641	冰片
+54516	塞满战利品的南瓜
+54535	桶型宝箱
+54536	结冰的袋子
+54537	心型护匣
 54556	诱导之帽
 54557	巴尔萨鲁斯的礼物
 54558	分裂长靴
@@ -67774,17 +71716,27 @@ local packed = {
 54803	冰霜之王的战斗披风
 54804	冬寒披风
 54805	冰风斗篷
+54806	埃霍恩的冰霜之镰
 ]===],
     zhTW = [===[
+414	達拉然乳酪
+422	矮人乳酪
 720	打鬥手套
+730	魚人的眼球
 754	復仇短劍
+765	銀葉草
 774	孔雀石
 776	仇殺
+785	魔皇草
 791	灰燼法杖
+804	藍色布袋
 809	血剃刃
 810	北風之錘
 812	亮木法杖
 818	虎眼石
+856	藍色皮包
+857	紅色布袋
+858	次級治療藥水
 862	符文之戒
 867	聖力手套
 868	熱情監護者
@@ -67792,14 +71744,22 @@ local packed = {
 872	切石者
 888	納迦軍用手套
 918	變異皮包
+929	治療藥水
 940	洞察長袍
 943	典獄官法杖
 944	元素法杖
+955	智力卷軸
+1015	狼肋排
 1155	夢遊者魔棒
 1156	豪華珠寶戒指
 1168	骨火
 1169	黑顱
+1177	奧拉夫的油
+1179	冰鎮牛奶
+1180	耐力卷軸
+1181	精神卷軸
 1203	暴風城聖禦盾
+1205	果汁
 1206	綠瑪瑙
 1210	暗影石
 1263	碎靈
@@ -67811,6 +71771,9 @@ local packed = {
 1443	凱威恩的珠寶護符
 1447	救世之戒
 1454	執行者黑斧
+1468	魚人的鰭
+1470	魚人皮包
+1478	保護卷軸 II
 1481	冷酷之爪
 1482	暗影之牙
 1483	碎臉者
@@ -67821,7 +71784,12 @@ local packed = {
 1490	守護咒符
 1491	精確之戒
 1529	碧玉
+1645	月莓汁
+1685	食人妖皮包
 1705	次級月亮石
+1708	蜂蜜飲料
+1711	耐力卷軸 II
+1712	精神卷軸 II
 1713	生命十字章
 1714	卡莉希的項鍊
 1715	拋光護甲
@@ -67868,18 +71836,33 @@ local packed = {
 2271	神佑先知法杖
 2278	森林追蹤者肩冑
 2280	黑鐵步行杖
+2287	肉排
+2289	力量卷軸 II
+2290	智力卷軸 II
 2291	斬首者康恩
 2292	死者之袍
 2299	燃燒戰斧
+2304	輕型護甲片
+2313	中型護甲片
 2407	圖樣:白色皮上衣
 2408	圖樣:優質皮手套
 2409	圖樣:黑皮外套
+2447	寧神花
+2449	地根草
+2450	石南草
+2452	雨燕草
+2453	跌打草
+2455	初級法力藥水
+2459	迅捷藥水
 2549	陰影法杖
 2555	配方:迅捷藥水
 2564	幽魂熊爪
+2589	亞麻布
+2592	毛料
 2601	圖樣:灰色毛紡長袍
 2662	雷布里的箭袋
 2663	雷布里的油布包
+2677	豬排
 2721	神聖綸巾
 2800	黑天鵝絨長袍
 2801	漢娜之刃
@@ -67899,15 +71882,21 @@ local packed = {
 2926	巴基爾·斯瑞德的頭顱
 2941	監獄骨片
 2942	鐵指虎
+3013	保護卷軸
 3020	耐久軟帽
 3075	烈焰之眼
 3078	納迦穿心者
+3172	豬大腸
 3191	曲刃戰斧
 3194	黑暗怨念
 3203	緻密三角錘
 3228	彎曲腕輪
 3230	黑狼護腕
+3311	典禮皮護足
 3324	鬼魅披肩
+3385	次級法力藥水
+3393	配方:初級抗魔藥水
+3394	配方:治癒藥水
 3395	配方:有限無敵藥水
 3396	配方:次級敏捷藥劑
 3400	磷鋁長劍
@@ -67916,6 +71905,7 @@ local packed = {
 3415	修士法杖
 3416	殉難者鍊甲
 3417	黑瑪瑙巨刃劍
+3456	狗哨
 3475	烈焰披風
 3562	辯護腰帶
 3608	設計圖:巨型鐵錘
@@ -67924,22 +71914,34 @@ local packed = {
 3630	塔高爾的頭顱
 3637	范克里夫的頭顱
 3640	卡姆·深怒的頭顱
+3712	海龜肉
 3748	獵豹披肩
+3770	羊排
+3771	野豬火腿
+3830	配方:堅韌藥劑
+3857	煤塊
 3864	黃水晶
 3869	設計圖:暗影月牙斧
 3871	設計圖:金鱗護肩
 3872	設計圖:金鱗護腿
 3874	設計圖:拋光鋼鐵長靴
 3875	設計圖:金鱗長靴
+3914	旅者背包
+3927	陳年乾酪
 3928	超強治療藥水
 4090	地精碎果器
 4091	寡婦製造者
 4197	碧晶肩墊
+4265	重型護甲片
 4292	圖樣:綠色毛紡包
 4293	圖樣:山地皮外衣
 4296	圖樣:黑皮護肩
 4297	圖樣:野人手套
 4300	圖樣:守護皮甲護腕
+4301	圖樣:野人腰帶
+4306	絲綢
+4337	粗蜘蛛絲
+4338	魔紋布
 4345	圖樣:紅色毛紡靴
 4346	圖樣:重型毛紡披風
 4347	圖樣:強化毛紡護肩
@@ -67947,6 +71949,11 @@ local packed = {
 4349	圖樣:鳳凰束褲
 4350	圖樣:蛛絲軟靴
 4352	圖樣:附魔師之靴
+4359	一把螺栓
+4363	銅質調節器
+4364	粗製火藥粉
+4377	烈性火藥粉
+4382	青銅框架
 4409	結構圖:小型爆鹽炸藥
 4410	結構圖:暗影護目鏡
 4411	結構圖:火焰偏折器
@@ -67956,14 +71963,33 @@ local packed = {
 4415	結構圖:工匠的單邊鏡片
 4416	結構圖:哥布林地雷
 4417	結構圖:大型爆鹽炸藥
+4419	智力卷軸 III
+4421	保護卷軸 III
+4422	耐力卷軸 III
+4424	精神卷軸 III
+4425	敏捷卷軸 III
+4426	力量卷軸 III
 4438	拳王護腕
 4500	旅人的背包
 4534	鋼釘護腕
+4537	泰拉比姆香蕉
+4538	多汁的西瓜
+4539	金皮蘋果
+4541	剛出爐的麵包
+4542	玉米麵包
+4595	密林葡萄酒
+4599	燻肉
+4601	軟香蕉麵包
+4603	生鮮的斑點黃尾魚
+4605	紅斑蘑菇
+4606	多孔蘑菇
+4607	美味的洞穴菇
 4633	厚重青銅帶鎖箱
 4637	鋼質帶鎖箱
 4638	強化鋼質帶鎖箱
 4643	十字軍斗篷
 4696	無盡酒杯
+4791	附魔水
 4987	矮人隊長之劍
 5187	拉克佐之錘
 5191	殘酷倒鉤
@@ -67982,25 +72008,46 @@ local packed = {
 5254	粗厚肩甲
 5266	阿代古斯之眼
 5267	血色波刃劍
+5339	毒蛇花
 5342	龍血酒
 5343	酒吧老闆的披風
+5359	洛迦里斯手稿
 5404	堅硬的護肩
 5442	阿魯高的頭顱
 5443	鍍金圓盾
 5444	礦工斗篷
+5470	雷霆蜥蜴的尾巴
 5498	有光澤的小珍珠
 5500	彩色珍珠
+5523	小蚌殼
+5524	厚蚌殼
+5535	墮落者綱要
+5536	泰坦神話
 5543	設計圖:彩虹之錘
+5573	綠色皮包
+5574	白色皮包
+5575	綠色布袋
+5576	棕色布袋
 5616	斬腰者
+5635	鋒利的爪子
+5637	大牙齒
+5740	紅色煙花火箭
 5756	薄刃劍
 5758	秘銀帶鎖箱
 5759	瑟銀帶鎖箱
 5774	圖樣:綠色絲質包
+5784	粘糊糊的魚人鱗片
+5786	圖樣:魚人鱗片腰帶
+5787	圖樣:魚人鱗片胸甲
 5792	卡爾加·刺肋的勳章
 5793	卡爾加·刺肋的心臟
 5805	狂熱之心
 5819	烈焰罩盔
+5824	意志石板
 5825	塔莎拉的墜飾
+5833	精鐵礦石
+5861	亡靈的起源
+5876	藍葉薯
 5881	克爾里斯的頭顱
 5952	墮落者的腦幹
 5970	毒蛇手套
@@ -68011,10 +72058,15 @@ local packed = {
 6094	破甲之斧
 6149	強效法力藥水
 6181	哈卡神像
+6211	配方:巨魔力量藥劑
 6212	迦瑪蘭的頭顱
 6220	隕石裂片
 6226	鮮血外衣
 6271	圖樣:紅色亞麻外衣
+6283	烏爾之書
+6289	生鮮的長嘴泥鰍
+6299	病怏怏的魚
+6308	生鮮的刺鬚鯰魚
 6314	狼王斗篷
 6318	奧杜之杖
 6319	盲者束腰
@@ -68024,10 +72076,12 @@ local packed = {
 6324	阿魯高長袍
 6335	灰色長靴
 6340	芬魯斯的外皮
+6341	怪異的獸欄燈籠
 6342	公式:附魔胸甲 - 初級法力
 6344	公式:附魔護腕 - 初級精神
 6347	公式:附魔護腕 - 初級力量
 6348	公式:附魔武器 - 初級屠獸
+6361	生鮮的彩鰭魚
 6375	公式:附魔護腕 - 次級精神
 6390	圖樣:時髦藍襯衣
 6391	圖樣:時髦綠襯衣
@@ -68040,12 +72094,15 @@ local packed = {
 6448	尾釘
 6449	發光的蜥蜴披風
 6454	手冊:強力抗毒藥劑
+6458	滑膩的魚
 6459	野蠻重靴
 6460	考布萊恩之握
 6461	粘液覆蓋的墊肩
 6463	深淵之戒
 6465	水蛇長袍
 6469	毒蛇
+6470	飛蛇鱗片
+6471	完美的飛蛇鱗片
 6472	毒蛇之刺
 6473	尖牙鎧甲
 6476	圖樣:蛇鱗腰帶
@@ -68053,6 +72110,7 @@ local packed = {
 6481	達格米爾護手
 6504	翼刃
 6505	新月法杖
+6530	夜色蟲
 6622	狂熱之劍
 6627	穆坦努斯的胸甲
 6629	蜘蛛斗篷
@@ -68062,6 +72120,7 @@ local packed = {
 6633	屠夫的分割刃
 6641	冤魂之刃
 6642	魅影之甲
+6679	刺甲之矛
 6681	棘刺
 6682	亡語者長袍
 6685	亡語者披肩
@@ -68094,6 +72153,8 @@ local packed = {
 6830	咬骨之斧
 6831	黑暗威脅
 6841	燃素
+6893	工坊鑰匙
+6895	喬丹的鐵錘
 6898	索蘭魯克寶珠
 6901	發光的蛇頸龍斗篷
 6902	瑟拉吉斯手環
@@ -68113,21 +72174,35 @@ local packed = {
 7002	寒地圓盾
 7003	蟲殼護腕
 7004	教士斗篷
+7068	元素火焰
+7070	元素之水
+7072	納迦鱗片
+7075	大地之核
+7076	大地精華
+7077	火焰之心
+7078	火焰精華
+7079	純水之球
+7080	水之精華
 7085	圖樣:蒼藍護肩
 7086	圖樣:土靈絲質腰帶
 7090	圖樣:綠色絲甲
 7091	圖樣:真誠手套
 7120	魯迦壁壘
 7230	重拳先生的大錘
+7274	能量儀式
 7360	圖樣:黑皮手套
 7363	圖樣:竊賊手套
 7364	圖樣:重型土靈手套
 7365	小型高能發動機
 7449	圖樣:暗色皮護腿
 7450	圖樣:綠色幼龍護甲
+7452	圖樣:暗色長靴
 7606	極地護手
 7607	紫貂魔杖
+7666	破碎的項鍊
+7669	破碎項鍊上的紅寶石
 7670	破碎項鍊上的藍寶石
+7671	破碎項鍊上的黃寶石
 7672	破碎項鍊的能量源
 7682	烙鐵棍
 7683	染血的黃銅指虎
@@ -68161,7 +72236,9 @@ local packed = {
 7731	鬼魂裂片咒符
 7734	六魔包
 7736	搏擊棍棒
+7740	尼基夫勳章
 7741	索爾之杖
+7742	結構圖:地精隱形裝置
 7746	探險者協會的獎狀
 7747	邪惡保衛者
 7749	終結寶珠
@@ -68178,6 +72255,9 @@ local packed = {
 7761	鋼爪掠刃
 7909	青綠石
 7910	紅寶石
+7912	堅固的石頭
+7972	亡靈腐液
+7973	巨口蚌殼
 7975	設計圖:秘銀束褲
 7976	設計圖:秘銀盾刺
 7989	設計圖:秘銀馬刺
@@ -68187,12 +72267,18 @@ local packed = {
 7993	設計圖:秘銀細劍
 8028	設計圖:秘銀符文戰錘
 8029	設計圖:秘銀魔刃
+8047	紫色蘑菇
 8053	黑曜石能量源
 8071	燒灼手杖
+8150	石中鹽
+8151	瓶裝魔精
+8152	瓶裝大魔精
 8170	硬甲皮
 8171	硬甲毛皮
+8173	厚重護甲片
 8225	污穢穿刺者
 8384	圖樣:舒適的皮帽
+8385	圖樣:龜殼手套
 8386	圖樣:巫毒長袍
 8387	圖樣:巫毒面具
 8389	圖樣:巫毒束褲
@@ -68201,14 +72287,23 @@ local packed = {
 8548	探水棒
 8623	OOX-17/TN定位器
 8707	加茲瑞拉的鱗片
+8766	晨露酒
+8932	奧特蘭克冷酪
+8948	曬乾的牛肝菌
+8950	自製櫻桃餡餅
+8952	烤鵪鶉
+9153	鑽探設備藍圖
 9224	屠魔藥劑
 9234	深淵冠冕
 9243	乾枯的心臟
+9278	基礎模組
 9293	配方:抗魔藥水
 9295	配方:隱形藥水
 9298	配方:巨人藥劑
 9299	麥克尼爾的保險箱密碼
+9308	髒兮兮的東西
 9309	機械內膽
+9326	髒兮兮的戒指
 9327	秘密資料存取卡
 9359	維特的第三條腿
 9363	被清潔器包裝過的盒子
@@ -68259,6 +72354,7 @@ local packed = {
 9448	蜘蛛坦克油布
 9449	手動懲戒錘
 9450	地精機械人操作靴
+9451	泡沫水
 9452	水藤
 9453	劇毒復仇者
 9454	酸性步靴
@@ -68288,6 +72384,7 @@ local packed = {
 9486	增壓戰鬥斧
 9487	高科技步槍
 9488	震盪動力戰錘
+9489	地精製冰器
 9490	高能機械切割器
 9491	駕駛員手套
 9492	電磁熔合啟動器
@@ -68322,9 +72419,19 @@ local packed = {
 9739	安娜科德拉寶石
 9740	皮薩斯寶石
 9741	瑟芬迪斯寶石
+10285	暗影蛛絲
+10286	野性之心
+10298	諾姆瑞根指環
+10299	諾姆瑞根護符
 10300	圖樣:紅色魔紋外衣
 10301	圖樣:白色強盜面罩
 10302	圖樣:紅色魔紋束褲
+10305	保護卷軸 IV
+10306	精神卷軸 IV
+10307	耐力卷軸 IV
+10308	智力卷軸 IV
+10309	敏捷卷軸 IV
+10310	力量卷軸 IV
 10312	圖樣:紅色魔紋手套
 10315	圖樣:紅色魔紋護肩
 10316	圖樣:多彩褶裙
@@ -68340,6 +72447,7 @@ local packed = {
 10401	黑暗迪菲亞手套
 10402	黑暗迪菲亞長靴
 10403	黑暗迪菲亞腰帶
+10407	劫掠者肩墊
 10410	尖牙護腿
 10411	尖牙薄靴
 10412	尖牙腰帶
@@ -68444,6 +72552,7 @@ local packed = {
 10999	鐵膽之錘
 11000	影爐鑰匙
 11039	公式:附魔披風 - 初級敏捷
+11078	古物寶庫鑰匙
 11081	公式:附魔盾牌 - 次級防護
 11086	保衛者迦薩斯
 11098	公式:附魔披風 - 次級暗影抗性
@@ -68453,8 +72562,10 @@ local packed = {
 11124	流放者頭盔
 11126	庫爾尼亞石板
 11129	元素精華
+11140	監獄牢房鑰匙
 11164	公式:附魔武器 - 次級屠獸
 11165	公式:附魔武器 - 次級元素殺手
+11168	公式:附魔盾牌 - 次級格擋
 11202	公式:附魔盾牌 - 耐力
 11204	公式:附魔護腕 - 強效精神
 11207	公式:附魔武器 - 灼熱武器
@@ -68464,16 +72575,24 @@ local packed = {
 11262	洛瑞卡寶珠
 11268	阿格曼奇的頭顱
 11302	烏瑟的力量
+11309	山脈之心
 11310	烈焰先知披肩
 11311	燼鱗斗篷
 11312	遺失的雷酒秘方
 11313	雷布里的頭顱
 11325	黑鐵麥芽酒杯
+11370	黑鐵礦石
+11382	山脈之血
+11404	邪惡的蝙蝠眼
+11446	弄皺的便箋
 11464	溫德索爾元帥遺失的情報
 11465	溫德索爾元帥遺失的情報
 11468	黑鐵挎包
 11610	設計圖:黑鐵粉碎者
+11611	設計圖:黑鐵斬碎者
 11612	設計圖:黑鐵鎧甲
+11614	設計圖:黑鐵鎖甲
+11615	設計圖:黑鐵護肩
 11623	靈法斗篷
 11624	肯提克襯肩
 11625	奴役之球
@@ -68518,6 +72637,9 @@ local packed = {
 11748	燃燒節杖
 11749	灼鱗護腿
 11750	引火護杖
+11751	燃燒精華
+11752	被折磨者的血液
+11753	卡加爾之眼
 11754	黑鑽石
 11755	維雷克的鐐銬
 11764	灰鱗臂套
@@ -68553,6 +72675,7 @@ local packed = {
 11828	結構圖:炸彈寵物
 11832	博學墜飾
 11839	大石匠的單邊鏡片
+11840	主建築師的襯衣
 11841	主設計師的窄褲
 11842	首席測量員的披肩
 11865	怨恨長靴
@@ -68574,12 +72697,14 @@ local packed = {
 11933	帝王寶石
 11934	大帝的徽印
 11935	瑪格姆斯之石
+11945	黑鐵戒指
 11946	火焰蛋白石項鍊
 11962	鐐銬腕輪
 11963	懺悔肩甲
 11964	迅擊鬥棍
 12000	截肢斬斧
 12003	矮人黑啤酒
+12033	索瑞森家族寶石
 12038	拉格雷的徽印
 12049	鋼條護甲
 12059	征服者勳章
@@ -68597,6 +72722,10 @@ local packed = {
 12114	夜暮手套
 12115	堅實之攫
 12144	龍蛋冷凍器
+12203	紅狼肉
+12205	白蜘蛛肉
+12208	嫩狼肉
+12219	原始晉升徽印
 12243	煙燻之爪
 12264	座狼籠
 12335	燃棘寶鑽
@@ -68620,6 +72749,7 @@ local packed = {
 12530	尖塔蜘蛛卵
 12531	灼熱之針
 12532	塑石法杖
+12534	歐莫克的頭顱
 12535	厄運長刀
 12542	火葬法衣
 12543	鐵爐堡歌唱石
@@ -68662,6 +72792,7 @@ local packed = {
 12651	黑鴉
 12653	撕裂之鉤
 12654	末日之擊
+12662	惡魔符文
 12682	設計圖:瑟銀護甲
 12683	設計圖:瑟銀腰帶
 12684	設計圖:瑟銀護腕
@@ -68686,7 +72817,9 @@ local packed = {
 12727	設計圖:附魔瑟銀胸甲
 12728	設計圖:免傷鎖甲
 12731	比斯巨獸的皮
+12734	附魔血色絲線
 12735	磨損的憎惡體縫合線
+12736	萊斯·霜語的防腐液
 12740	第五塊摩沙魯石板
 12741	第六塊摩沙魯石板
 12752	血色學者軟帽
@@ -68696,18 +72829,24 @@ local packed = {
 12780	達基薩斯將軍的命令
 12791	酒吧兇器
 12793	調酒師的外套
+12804	特強魔精油
 12806	未鑄造的符文覆飾胸甲
+12811	正義寶珠
 12812	未淬火的鎧甲護手
 12821	設計圖:黎明之鋒
 12824	設計圖:附魔鬥錘
 12825	設計圖:熾亮細劍
+12827	設計圖:平靜
+12830	設計圖:腐蝕
 12833	設計圖:泰坦之錘
 12834	設計圖:奧金勇士劍
 12835	設計圖:殲滅者
 12837	設計圖:精工風暴戰錘
 12838	設計圖:奧金收割斧
 12839	設計圖:尋心者
+12841	侵略者的天譴石
 12843	墮落者的天譴石
+12845	信仰勳章
 12849	魔吻背包
 12871	炫彩龍鱗
 12895	炫彩巨龍胸甲
@@ -68848,9 +72987,11 @@ local packed = {
 13172	格里姆的特級煙草
 13174	瘟疫肉塊
 13175	沃恩的迅捷弓
+13176	天譴軍團檔案
 13177	閃避咒符
 13178	紅木之環
 13179	焰心臂甲
+13180	斯坦索姆聖水
 13181	魔皮手套
 13182	相位之刃
 13183	噴毒者
@@ -68942,13 +73083,23 @@ local packed = {
 13405	哀嚎肩鎧
 13408	破靈者
 13409	淚泉護腕
+13443	超強法力藥水
+13444	極效法力藥水
 13446	極效治療藥水
+13448	凱爾達隆地契
+13450	南海鎮地契
+13451	塔倫米爾地契
+13471	布瑞爾地契
 13490	配方:強效石盾藥水
 13492	配方:淨化藥水
+13494	配方:強效火焰防護藥水
 13498	手工精製護腿
 13501	配方:極效法力藥水
 13502	手工精製束腰
 13505	瑞文戴爾之符文刃
+13508	蛛魔之眼
+13509	預知之攫
+13514	女妖之嚎
 13515	拉姆斯登的閃電釘
 13519	配方:泰坦精鍊藥劑
 13520	配方:智慧精鍊藥劑
@@ -68973,7 +73124,9 @@ local packed = {
 13544	鬼靈精華
 13626	萊斯·霜語的頭顱
 13725	卡斯迪諾夫的恐懼之袋
+13873	觀察室鑰匙
 13874	沉重的木箱
+13920	健康的龍鱗
 13937	院長之杖
 13938	噬骨鐵針
 13944	墓碑胸甲
@@ -69003,12 +73156,14 @@ local packed = {
 13986	凱爾達隆之冠
 14002	達隆郡之盾
 14024	驚駭之爪
+14047	符文布
 14145	被詛咒的魔刃
 14147	穴居護腕
 14148	結晶腕輪
 14149	地下斗篷
 14150	招魂長袍
 14151	聖歌之刃
+14227	鐵網蛛絲
 14340	寒冰巫妖長袍
 14466	圖樣:霜紋外套
 14467	圖樣:霜紋長袍
@@ -69023,6 +73178,7 @@ local packed = {
 14491	圖樣:符文布束褲
 14492	圖樣:惡魔布靴
 14494	圖樣:亮布束褲
+14495	圖樣:鬼紋束褲
 14496	圖樣:惡魔布兜帽
 14498	圖樣:符文布頭帶
 14499	圖樣:月布包
@@ -69036,6 +73192,7 @@ local packed = {
 14510	圖樣:無底之包
 14511	圖樣:精通法術手套
 14512	圖樣:真誠法衣
+14513	圖樣:大法師之袍
 14514	圖樣:虛無長袍
 14522	漩渦護腿
 14525	骨節護手
@@ -69063,6 +73220,7 @@ local packed = {
 14614	血鏈腰帶
 14615	血鏈護手
 14616	血鏈長靴
+14617	外科醫生襯衣
 14620	亡骨束腰
 14621	亡骨脛甲
 14622	亡骨護手
@@ -69078,6 +73236,7 @@ local packed = {
 14638	蒼白護腿
 14640	蒼白手套
 14641	蒼白步靴
+14679	愛與家庭
 15109	索拉魯克法杖
 15449	蒼白長褲
 15450	泥濘護腿
@@ -69086,12 +73245,21 @@ local packed = {
 15453	草原獅護腕
 15730	圖樣:紅龍鱗片胸甲
 15731	圖樣:符刻皮甲護手
+15733	圖樣:綠龍鱗片護腿
 15737	圖樣:奇美拉長靴
 15743	圖樣:重型蠍殼腰帶
 15745	圖樣:符刻皮甲腰帶
 15746	圖樣:奇美拉護腿
+15749	圖樣:火山胸甲
 15757	圖樣:邪惡皮甲束褲
 15765	圖樣:符刻皮甲束褲
+15768	圖樣:邪惡皮甲腰帶
+15770	圖樣:黑色龍鱗護肩
+15773	圖樣:邪惡皮甲
+15775	圖樣:火山護肩
+15776	圖樣:符刻皮甲護甲
+15777	圖樣:符刻皮甲護肩
+15781	圖樣:黑色龍鱗護腿
 15805	波尼的玫瑰
 15806	米拉之歌
 15824	阿斯托里長袍
@@ -69109,12 +73277,24 @@ local packed = {
 15873	約翰的無盡之杯
 15880	『暴食者』拉姆斯登的頭顱
 16043	結構圖:瑟銀步槍
+16048	結構圖:黑鐵步槍
+16049	結構圖:黑鐵炸彈
 16051	結構圖:瑟銀彈
+16052	結構圖:語音增強模組
+16053	結構圖:工程大師護目鏡
 16215	公式:附魔靴子 - 強效耐力
+16216	公式:附魔披風 - 強效抗性
 16218	公式:附魔護腕 - 超強精神
 16220	公式:附魔靴子 - 精神
+16244	公式:附魔手套 - 強效力量
 16245	公式:附魔靴子 - 強效敏捷
+16247	公式:附魔雙手武器 - 超強衝擊
+16248	公式:附魔武器 - 邪能
+16249	公式:附魔雙手武器 - 極效智力
+16250	公式:附魔武器 - 超強打擊
 16251	公式:附魔護腕 - 超強耐力
+16254	公式:附魔武器 - 生命偷取
+16255	公式:附魔雙手武器 - 極效精神
 16309	龍火護符
 16663	黑龍勇士之血
 16666	元素外衣
@@ -69176,6 +73356,7 @@ local packed = {
 16734	勇氣之靴
 16735	勇氣護腕
 16737	勇氣護手
+16762	深淵之核
 16782	奇怪的水球
 16786	黑色龍裔的眼球
 16795	秘法師之冠
@@ -69326,6 +73507,9 @@ local packed = {
 16995	暗翼披肩
 17001	元素之環
 17007	碎石護手
+17010	熾熱之核
+17011	熔岩之核
+17012	熔核犬皮
 17039	破顱者
 17042	釘槍
 17043	狂熱長袍
@@ -69396,6 +73580,7 @@ local packed = {
 17744	諾克賽恩之心
 17745	諾克賽恩魔杖
 17746	諾克賽恩的鐐銬
+17747	銳刺鞭笞者之根
 17748	腐藤便鞋
 17749	樹皮肩甲
 17750	綠瘤束腰
@@ -69429,10 +73614,12 @@ local packed = {
 18103	沉思指環
 18104	野性之潮束腰
 18203	艾斯卡達爾的右爪
+18240	巨魔鞣酸
 18249	月牙鑰匙
 18250	戈多克鐐銬鑰匙
 18252	圖樣:熔核護甲片
 18253	極效活力藥水
+18255	洛恩塔姆地薯
 18257	配方:極效活力藥水
 18258	戈多克巨魔裝
 18259	公式:附魔武器 - 法術能量
@@ -69441,6 +73628,7 @@ local packed = {
 18264	設計圖:元素磨刀石
 18265	圖樣:光核裹帶
 18267	食譜:洛恩塔姆薯塊
+18268	戈多克內門鑰匙
 18269	戈多克綠酒
 18284	克雷格的烈酒
 18290	結構圖:比茲尼克247x128精準瞄準鏡
@@ -69478,6 +73666,7 @@ local packed = {
 18333	專注聖典
 18334	防護聖典
 18335	原始黑鑽石
+18336	戈多克力量護手
 18345	低語戒指
 18346	無絲長褲
 18347	精衡戰斧
@@ -69531,6 +73720,7 @@ local packed = {
 18401	諾斯卓的屠龍技術綱要
 18410	奔行者之劍
 18411	活躍之靴
+18412	熔核碎片
 18414	圖樣:大法師腰帶
 18415	圖樣:惡魔布手套
 18416	圖樣:煉獄手套
@@ -69558,6 +73748,14 @@ local packed = {
 18471	埃德薩拉斯皇家徽印
 18472	埃德薩拉斯皇家徽印
 18473	埃德薩拉斯皇家徽印
+18475	古怪的魔法腰帶
+18476	沾泥的靴子
+18477	粗糙的護腿
+18478	土狼皮上衣
+18479	腐蠍頭盔
+18480	板殼頭盔
+18481	碎骨釘錘
+18482	巨魔牙籤發射器
 18483	法力引導魔杖
 18484	克魯什之刃
 18485	觀察者盾牌
@@ -69598,14 +73796,19 @@ local packed = {
 18534	巨魔法師魔棒
 18537	反擊磁石
 18538	古樹天敵
+18562	源質礦石
 18563	逐風者禁錮之顱
 18564	逐風者禁錮之顱
 18592	設計圖:薩弗隆戰錘
 18600	秘典:秘法光輝
+18640	趣味石塊
 18646	神聖之眼
 18653	結構圖:哥布林起搏器XL型
+18654	結構圖:地精警報機器人
 18655	結構圖:極效淨化器
 18657	結構圖:高輻射烈焰反射器
+18658	結構圖:快速暗影反射器
+18661	結構圖:世界放大器
 18680	上古骨弓
 18681	葬禮披巾
 18682	食屍鬼皮護腿
@@ -69648,6 +73851,10 @@ local packed = {
 18744	瘟疫蝙蝠皮手套
 18745	神聖布質護腿
 18749	失落的戰騎之魂
+18754	魔能護腕
+18755	克索諾斯火棍
+18756	恐怖保衛者之盾
+18757	惡魔披肩
 18758	冤靈之刃
 18759	惡毒戰斧
 18760	妖術指環
@@ -69685,6 +73892,7 @@ local packed = {
 18878	巫術匕首
 18879	沉重的黑鐵戒指
 18880	達克雷爾的頭顱
+18945	黑鐵殘油
 19002	奈法利安的頭顱
 19003	奈法利安的頭顱
 19017	炎魔的精華
@@ -69731,11 +73939,14 @@ local packed = {
 19351	瑪拉達斯，黑龍軍團的符文之刃
 19352	炫彩淬鍛之劍
 19353	龍爪斬斧
+19354	巨龍復仇者
 19355	暗影之翼
 19356	暗影烈焰法杖
 19357	悲哀信使
+19358	龍人之槌
 19360	洛卡米爾·伊洛曼希斯
 19361	埃瑟利蘇爾，懲戒之弩
+19362	末日之鋒
 19363	克盧梭洛克恩，混沌之鋒
 19364	阿什坎迪，兄弟會之劍
 19365	黑龍之爪
@@ -69781,6 +73992,12 @@ local packed = {
 19431	斯泰林的甲蟲殼
 19432	源力之環
 19433	灰燼護腿
+19434	黑暗統轄指環
+19435	精華收集者
+19436	飛龍披風
+19437	純淨思想之靴
+19438	林格的暴風雪長靴
+19439	交織暗影上衣
 19507	審判官披巾
 19508	烙印皮護腕
 19509	生銹的鎖甲長靴
@@ -69820,6 +74037,24 @@ local packed = {
 19619	漩渦之藤
 19620	漩渦之藤
 19621	漩渦之怒
+19698	祖利安硬幣
+19699	拉札希硬幣
+19700	哈卡萊錢幣
+19701	古拉巴什硬幣
+19702	邪枝硬幣
+19703	枯木硬幣
+19704	沙怒硬幣
+19705	劈顱硬幣
+19706	血頂硬幣
+19707	紅色哈卡萊寶石
+19708	藍色哈卡萊寶石
+19709	黃色哈卡萊寶石
+19710	橘色哈卡萊寶石
+19711	綠色哈卡萊寶石
+19712	紫色哈卡萊寶石
+19713	青銅哈卡萊寶石
+19714	銀色哈卡萊寶石
+19715	金色哈卡萊寶石
 19716	原始哈卡萊束腕
 19717	原始哈卡萊護臂
 19718	原始哈卡萊直柱
@@ -69829,6 +74064,9 @@ local packed = {
 19722	原始哈卡萊徽章
 19723	原始哈卡萊套索
 19724	原始哈卡萊聖禦盾
+19727	血鐮刀
+19767	原始蝙蝠皮
+19768	原始虎皮
 19782	力量的證明
 19783	調和的徽記
 19784	死亡的擁抱
@@ -69944,6 +74182,7 @@ local packed = {
 19940	雷納塔基之牙
 19941	烏蘇雷之鬃
 19942	哈札拉爾的夢境之絲
+19943	極效魔精
 19944	納特·帕格的魚類終結者
 19945	蜥蜴鱗片眼罩
 19946	提古勒的魚叉
@@ -69958,6 +74197,7 @@ local packed = {
 19965	烏蘇雷的火鉗
 19967	心智凋零者
 19968	烈焰懲戒者
+19975	祖利安臭泥魚
 19982	暗色蝠披氅
 19984	黑檀面具
 19990	受祝福的祈禱珠串
@@ -69995,22 +74235,51 @@ local packed = {
 20257	海怒護手
 20260	海怒護腿
 20262	海怒長靴
+20263	古拉巴什頭盔
 20264	保安官護手
 20265	保安官長靴
 20266	保安官護腿
 20369	藍銅拳甲
 20383	幼龍領主勒西雷爾的頭顱
+20388	棒棒糖
+20389	糖球
+20390	糖果棒
+20391	劣質男性地精面具
+20392	劣質女性地精面具
+20397	萬鬼節魔杖 - 海賊
+20398	萬鬼節魔杖 - 忍者
+20399	萬鬼節魔杖 - 麻瘋地精
 20403	諾茲多姆的代理人
+20409	萬鬼節魔杖 - 鬼魂
+20410	萬鬼節魔杖 - 蝙蝠
+20411	萬鬼節魔杖 - 骷髏
+20413	萬鬼節魔杖 - 隨機
+20414	萬鬼節魔杖 - 幽光
 20503	被迷惑的水之靈
 20504	光鑄利刃
 20505	禮節徽記
 20512	神聖寶珠
 20517	刺鋼護肩
+20520	黑暗符文
 20521	烈怒面甲
 20530	束縛長袍
 20534	深淵裂片
 20536	靈魂收割者
 20556	荒野之杖
+20561	劣質男性矮人面具
+20562	劣質女性矮人面具
+20563	劣質女性夜精靈面具
+20564	劣質男性夜精靈面具
+20565	劣質女性人類面具
+20566	劣質男性人類面具
+20567	劣質女性食人妖面具
+20568	劣質男性食人妖面具
+20569	劣質女性獸人面具
+20570	劣質男性獸人面具
+20571	劣質女性牛頭人面具
+20572	劣質男性牛頭人面具
+20573	劣質男性不死族面具
+20574	劣質女性不死族面具
 20606	琥珀巫毒羽毛
 20607	藍色巫毒羽毛
 20608	綠色巫毒羽毛
@@ -70065,14 +74334,20 @@ local packed = {
 20951	納里安的占卜眼鏡
 20976	設計圖:治療之黃水晶墜飾
 21100	先祖硬幣
+21108	龍語傻瓜教程
+21110	龍語傻瓜教程
 21126	死亡之釘
 21128	其拉預言者法杖
 21134	瘋狂黑暗之鋒
 21138	紅色權杖裂片
 21142	維克多·奈法利斯領主桌上的物品
+21156	聖甲蟲袋
 21214	秘典:寒冰箭 XI
+21218	藍色其拉共鳴水晶
 21220	『無疤者』奧斯里安的頭顱
 21221	克蘇恩之眼
+21229	其拉領主徽記
+21230	上古其拉神器
 21232	其拉帝王武器
 21237	其拉帝王標誌
 21242	其拉祝福戰斧
@@ -70106,6 +74381,9 @@ local packed = {
 21304	指南:多重射擊 V
 21306	指南:毒蛇釘刺 IX
 21307	指南:雄鷹守護 VII
+21321	紅色其拉共鳴水晶
+21323	綠色其拉共鳴水晶
+21324	黃色其拉共鳴水晶
 21329	征服者之冠
 21330	征服者的肩甲
 21331	征服者的胸甲
@@ -70234,6 +74512,8 @@ local packed = {
 21505	流沙頸飾
 21506	流沙墜飾
 21507	流沙護符
+21524	紅色冬帽
+21525	綠色冬帽
 21529	暗影遮罩護符
 21530	黑瑪瑙鑲飾護腿
 21579	克蘇恩的觸鬚
@@ -70329,6 +74609,8 @@ local packed = {
 21710	墮落之神披風
 21712	墮落之神護符
 21715	砂磨戰錘
+21761	聖甲蟲箱鑰匙
+21762	大型聖甲蟲箱鑰匙
 21800	異種蠍殼啟動器
 21801	精力旺盛觸角
 21802	齊德遺失的波刃劍
@@ -70339,10 +74621,18 @@ local packed = {
 21809	遺忘蟲群的憤怒
 21810	流浪者的足靴
 21814	殲滅胸甲
+21837	阿努比薩斯戰錘
+21838	皇家晉升裝束
 21839	虛妄先知權杖
+21856	納瑞茲克，飲血者
+21881	幽網蜘蛛絲
+21888	不朽手套
+21889	救贖預言手套
+21891	殞星裂片
 21903	圖樣:靈魂布護肩
 21904	圖樣:靈魂布外衣
 21907	圖樣:奧紋長袍
+21910	圖樣:魔焰長袍
 21955	設計圖:黑鑽石蟹
 21956	設計圖:黑鐵蠍
 21982	巨魔戰爭串珠
@@ -70412,8 +74702,11 @@ local packed = {
 22150	巨魔力量串珠
 22192	血巨藻閃躲精華
 22193	血巨藻抗性精華
+22202	小塊黑曜石裂片
+22203	大塊黑曜石裂片
 22204	名聲腕甲
 22205	黑鋼束腕
+22206	紅玫瑰花束
 22207	雄偉狩獵束帶
 22208	火山岩石錘
 22212	魔像合身肩鎧
@@ -70445,6 +74738,7 @@ local packed = {
 22272	森林的擁抱
 22274	灰色毛皮
 22275	火苔長靴
+22301	鐵織長袍
 22302	鐵織風帽
 22303	鐵織束褲
 22304	鐵織手套
@@ -70463,10 +74757,14 @@ local packed = {
 22322	破顎
 22325	詐欺者腰帶
 22326	融合指環
+22327	救贖護符
+22328	警惕腿鎧
+22329	無盡聚焦權杖
 22330	精通秘法罩氅
 22331	堅定英雄指環
 22332	死靈術之刃
 22333	神力之錘
+22334	修補指環
 22335	瓦薩拉克領主的命令法杖
 22336	軍團的龍人聖禦盾
 22337	統御罩氅
@@ -70509,6 +74807,11 @@ local packed = {
 22444	腐爛的藤蔓
 22458	月影護杖
 22472	兇殘之靴
+22525	地穴惡魔部位
+22526	骨頭碎片
+22527	元素之核
+22528	黑鐵碎塊
+22529	野性藻葉
 22559	公式:附魔武器 - 貓鼬
 22560	公式:附魔武器 - 烈日火焰
 22561	公式:附魔武器 - 靈魂冰霜
@@ -70578,6 +74881,7 @@ local packed = {
 24094	心火戰錘
 24096	心血祈禱珠串
 24101	書卷:兇猛撕咬 V
+24102	手冊:剃骨 IX
 24139	微弱的秘法精華
 24150	摩克納薩爾迷霧披風
 24151	摩克納薩爾之戒
@@ -70585,6 +74889,8 @@ local packed = {
 24155	厄索之爪
 24160	設計圖:克銀煉獄指環
 24173	設計圖:秘法之力頭環
+24224	血鑄錠木箱
+24246	血紅木槿
 24248	黑色潛獵者的大腦
 24308	圖樣:白癒束褲
 24309	圖樣:法擊束褲
@@ -70643,7 +74949,10 @@ local packed = {
 24465	搖晃之皮護胸
 24466	鑿顱者護腿
 24481	占兆師長袍
+24487	第二塊鑰匙碎片
+24488	第三塊鑰匙碎片
 24490	大師之鑰
+24514	第一塊鑰匙碎片
 25461	遺忘之名魔典
 25462	黑暗之書
 25540	沼澤暗色披風
@@ -71545,6 +75854,13 @@ local packed = {
 30306	圖樣:絕對黑暗之靴
 30307	圖樣:紅鷹之靴
 30308	圖樣:颶風長靴
+30311	扭曲分割刃
+30312	無限之刃
+30313	瓦解之杖
+30314	相位壁壘
+30316	毀滅
+30317	宇宙灌溉者
+30318	虛空之絃長弓
 30321	設計圖:守衛者腰帶
 30322	設計圖:紅色戰鬥腰帶
 30323	設計圖:保衛者之靴
@@ -71553,6 +75869,8 @@ local packed = {
 30358	歐朗諾克的敏捷之薯
 30359	歐朗諾克的力量之薯
 30361	歐朗諾克的法術能量之薯
+30436	藍色鋸齒水晶
+30437	紅色鋸齒水晶
 30446	索拉瑞恩藍寶石
 30447	火焰救贖寶典
 30448	歐爾之爪
@@ -71647,6 +75965,7 @@ local packed = {
 30710	血衛士兇殘項鍊
 30720	蛇圍繩帶
 30808	惡魔之名寶典
+30809	薩格拉斯印記
 30827	惡魔詞典
 30828	瓶裝幽界土壤
 30829	大地之母的眼淚
@@ -71770,6 +76089,7 @@ local packed = {
 31562	天巡者外套
 31570	霧幕外套
 31578	岩鋼胸甲
+31716	劊子手的廢棄之斧
 31721	卡利斯瑞的三叉戟
 31722	莫爾墨的精華
 31744	植物學家的野地指南
@@ -71958,6 +76278,7 @@ local packed = {
 33055	惡意侵略指環
 33058	警覺指環
 33102	祖爾金之血
+33154	邪惡小南瓜
 33191	叢林踏靴
 33203	天堂意志之袍
 33206	原初烈怒肩鎧
@@ -71965,10 +76286,13 @@ local packed = {
 33214	阿奇爾森的爪刃
 33215	血染精靈戰鬥外衣
 33216	隱匿意圖護胸
+33226	搗蛋糖果
+33277	湯瑪斯·托姆森的聖典
 33281	自然仁慈胸針
 33283	阿曼尼懲處錘
 33285	熊族之怒
 33286	魔精修補者面具
+33292	巨型南瓜燈籠
 33293	上古魔法徽記
 33297	野蠻頸飾
 33298	徘徊者擊刃
@@ -71982,6 +76306,7 @@ local packed = {
 33327	反省面具
 33328	箭墜護胸
 33329	影牙食人妖皮胸衣
+33330	因格瓦的頭顱
 33332	魔精琺瑯碟
 33354	烏伯的詛咒妖術刃
 33356	自然再生頭盔
@@ -71999,6 +76324,7 @@ local packed = {
 33467	扭曲幻象之刃
 33468	黑暗祝福
 33469	帝國勇士鍊衫
+33470	霜紋布
 33471	兩趾便鞋
 33473	督軍護胸
 33474	上古阿曼尼長弓
@@ -72021,6 +76347,7 @@ local packed = {
 33499	最終防衛者的徽記
 33500	永恆生命的徽記
 33533	雪崩護腿
+33568	北風皮革
 33590	惡魔披風
 33591	暗影施法者披氅
 33592	遠古儀式披風
@@ -72045,8 +76372,14 @@ local packed = {
 33860	帕薩里歐的投映器
 33861	史蓋力司卷軸
 33971	月神韌化護腿
+33977	迅捷啤酒節山羊
+34000	劣質女性血精靈面具
+34001	劣質女性德萊尼面具
+34002	劣質男性血精靈面具
+34003	劣質男性德萊尼面具
 34029	小巫毒面具
 34067	破爛的邪化布袋
+34068	增重的南瓜燈籠
 34140	黑鐵酒杯
 34157	凱爾薩斯的頭顱
 34160	凱爾薩斯王子璽戒
@@ -72224,6 +76557,7 @@ local packed = {
 35218	圖樣:日與影之殼
 35219	圖樣:沁日鱗甲護胸
 35273	高級熔煉論文
+35275	辛多雷寶珠
 35279	夏日晴空外袍
 35280	夏日烈焰外袍
 35282	辛多雷支配指環
@@ -72232,7 +76566,11 @@ local packed = {
 35290	辛多雷征服墜飾
 35291	辛多雷拯救墜飾
 35292	辛多雷凱旋墜飾
+35294	配方:活效藥劑
+35295	配方:急速藥水
+35296	設計圖:堅鋼武器鍊
 35297	公式:附魔靴子 - 野豬之速
+35298	公式:附魔靴子 - 活力
 35299	公式:附魔靴子 - 貓之迅捷
 35300	圖樣:風擊手套
 35301	圖樣:虛空龍手套
@@ -72334,6 +76672,7 @@ local packed = {
 35678	塑鐵者腿鎧
 35679	靜態風帽
 35680	意志護符
+35720	冰霜領主的私釀
 35723	艾胡恩裂片
 35756	公式:附魔披風 - 鋼紋
 35807	刺藤荊巨杖
@@ -72346,6 +76685,12 @@ local packed = {
 35815	白骨螺紋背心
 35817	奈幽蟲族內殼
 36739	先祖之心
+36918	血色紅寶石
+36921	秋輝石
+36924	青空藍寶石
+36927	暮光蛋白石
+36930	君王黃寶石
+36933	森之翡翠
 36943	伊特諾斯的無時珠串
 36944	貝加瑞斯塔茲的生命之刃
 36945	薇爾迪莎的夢境腕輪
@@ -72382,6 +76727,8 @@ local packed = {
 36994	拋射激化槍
 36995	洛肯之拳
 36996	狡猾刺客兜帽
+37011	魔法掃帚
+37012	無頭騎士韁繩
 37037	儀式典刃
 37038	祭火點燃器
 37040	絲瓦拉染血鐐銬
@@ -72523,11 +76870,17 @@ local packed = {
 37456	燒灼鍊甲護腿
 37562	赤紅龍的烈怒
 37564	綴鱗火焰披風
+37582	炎爆肉桂球
+37583	G.N.E.R.D.S.
+37584	鎮靜薄荷糖
+37585	軟黏魔化太妃糖
 37591	奈幽蟲族盾戒
 37592	孵育瘟疫盔帽
 37593	衝刺肩墊
 37594	長老首盔
 37595	泰爾達朗項鍊
+37604	牙籤
+37606	零錢袋
 37612	磨骨者胸甲
 37613	火焰球體束腕
 37614	盜掠魂屍護手
@@ -72594,6 +76947,11 @@ local packed = {
 37694	狡詐指環
 37695	自然之力腿甲
 37696	瘟疫感染護腕
+37700	晶化空氣
+37701	晶化大地
+37702	晶化之火
+37704	晶化生命
+37705	晶化之水
 37712	殿堂防禦長靴
 37714	蝙蝠騎士之索
 37715	兇暴食人妖風帽
@@ -72639,6 +76997,7 @@ local packed = {
 37820	狼人的復興戒指
 37825	古法染色手甲
 37826	將軍的鋼鐵束腰
+37828	大型啤酒節科多獸
 37835	哲提茲之鈴
 37840	返響罩氅
 37841	熔渣護足
@@ -72658,6 +77017,7 @@ local packed = {
 37855	大地傾聽鎖甲束腰
 37861	秘法之球項鍊
 37862	原水亡魄護手
+37863	恐酒遙控器
 37867	傳送裹足
 37868	以太束腰
 37869	水滴璽戒
@@ -72680,6 +77040,7 @@ local packed = {
 38276	哈里斯康有邊帽
 38280	恐酒的恐懼啤酒
 38281	恐酒的恐懼啤酒
+38558	奈幽蟲族甲殼質
 38611	安寧尾戒
 38613	熾熱寶珠之鍊
 38614	悲傷之擁
@@ -72707,6 +77068,7 @@ local packed = {
 39141	偏斜指環
 39142	奴役釘錘
 39146	崩解項圈
+39152	手冊:厚霜紋繃帶
 39188	俠義護胸
 39189	持久長靴
 39190	臨終痛苦束帶
@@ -73584,6 +77946,7 @@ local packed = {
 42080	無情鬥士判決披風
 42081	無情鬥士凱旋披風
 42082	無情鬥士勝利披風
+42107	元素護甲碎塊
 42114	致命鬥士權勢指環
 42115	致命鬥士勝利指環
 42116	狂烈鬥士支配指環
@@ -73599,6 +77962,7 @@ local packed = {
 42766	異變尖刺足靴
 42767	鼓舞脛甲
 42768	不屈保衛者長靴
+42780	奧杜亞聖物
 42792	丹尼弗蘭法衣
 42793	雪頂墜盒
 42805	尼約梅爾德肩鎧
@@ -73638,8 +78002,11 @@ local packed = {
 42890	元鱗束褲
 42891	布倫希爾達雪地蹬靴
 42893	土靈之力護肩
+43013	冷肉塊
 43085	羅德隆皇家紋章盾
 43102	冰凍寶珠
+43151	洛肯之舌
+43158	德拉克瑞巨像碎片
 43164	詭詐魔精束帶
 43165	奇怪巫毒腰帶
 43167	殞落帝國遊俠腰帶
@@ -73708,11 +78075,13 @@ local packed = {
 43408	光束反射單戒
 43409	涎蝕長槍
 43410	摩拉革的護胸
+43411	阿努巴拉克的裂殼
 43500	加固腿鎧
 43573	艱澀苦痛之淚
 43876	北方布料搜掠指南
 43951	青銅龍韁繩
 43952	蒼藍龍韁繩
+43953	藍龍韁繩
 43954	暮光龍韁繩
 43959	巨大黑色戰爭長毛象韁繩
 43986	黑龍韁繩
@@ -73800,6 +78169,8 @@ local packed = {
 44577	聚源虹膜英雄之鑰
 44581	聚源虹膜英雄之鑰
 44582	聚源虹膜之鑰
+44650	魔法之心
+44651	魔法之心
 44657	紅龍軍團頸環
 44658	上古巨龍之鍊
 44659	龍誓墜飾
@@ -73808,6 +78179,7 @@ local packed = {
 44662	生命守縛者墜盒
 44664	龍后恩典
 44665	奧核戰爭勇士珠串
+44731	黯黑薔薇花束
 44956	哥布林的源質礦指南
 44990	勇士徽印
 45038	瓦蘭尼珥碎片
@@ -74041,6 +78413,7 @@ local packed = {
 45452	霜鎧護脛
 45453	冬之冰擁
 45454	霜縛鍊甲護腕
+45455	水晶樹腰帶
 45456	捷巧戒環
 45457	無盡凜冬法杖
 45458	颶鋒
@@ -74132,6 +78505,36 @@ local packed = {
 45618	日微披風
 45619	星之看守者束帶
 45620	星裂之鋒
+45632	無定征服者胸甲
+45633	無定保衛者胸甲
+45634	無定鎮壓者胸甲
+45635	無定征服者護胸
+45636	無定保衛者護胸
+45637	無定鎮壓者護胸
+45638	無定征服者之冠
+45639	無定保衛者之冠
+45640	無定鎮壓者之冠
+45641	無定征服者護手
+45642	無定保衛者護手
+45643	無定鎮壓者護手
+45644	無定征服者手套
+45645	無定保衛者手套
+45646	無定鎮壓者手套
+45647	無定征服者頭盔
+45648	無定保衛者頭盔
+45649	無定鎮壓者頭盔
+45650	無定征服者護腿
+45651	無定保衛者護腿
+45652	無定鎮壓者護腿
+45653	無定征服者腿鎧
+45654	無定保衛者腿鎧
+45655	無定鎮壓者腿鎧
+45656	無定征服者披肩
+45657	無定保衛者披肩
+45658	無定鎮壓者披肩
+45659	無定征服者肩甲
+45660	無定保衛者肩甲
+45661	無定鎮壓者肩甲
 45663	喧鬧之地臂環
 45665	航標手套
 45675	力能強化戒環
@@ -74161,8 +78564,16 @@ local packed = {
 45711	艾隆納亞的毀棄披肩
 45712	泰坦烈怒胸鎧
 45713	培養之觸
+45784	索林姆的符印
+45786	霍迪爾的符印
+45787	彌米倫的符印
+45788	芙蕾雅的符印
 45796	星穹渾天儀之鑰
 45798	英雄星穹渾天儀之鑰
+45814	芙蕾雅的符印
+45815	霍迪爾的符印
+45816	彌米倫的符印
+45817	索林姆的符印
 45832	保衛者披肩
 45857	大資料庫史紀圓盤
 45864	守衛者頭罩
@@ -74188,6 +78599,7 @@ local packed = {
 45894	不穩定釋放護腿
 45895	血淵腰帶
 45897	重鑄的遠古諸王之錘
+45912	雕紋精通之書
 45927	返響裹手
 45928	雷神護手
 45929	希芙的憶往
@@ -74717,6 +79129,7 @@ local packed = {
 47552	珍娜之光輝
 47553	伯瓦爾之獻祈
 47554	莉雅德倫女士之信念
+47556	十字軍寶珠
 47557	崇高征服者戰衣
 47558	崇高保衛者戰衣
 47559	崇高鎮壓者戰衣
@@ -75174,6 +79587,7 @@ local packed = {
 48655	莉雅德倫的征服腿甲
 48658	莉雅德倫的凱旋手甲
 48660	莉雅德倫的凱旋腿甲
+48663	恐懼酒杯
 48666	奪日者披氅
 48667	虔誠十字軍披巾
 48668	鋸狀刃披風
@@ -75206,6 +79620,12 @@ local packed = {
 49080	打鬥者紀念品
 49116	苦澀大酒符咒
 49118	發泡亮酒符咒
+49120	恐酒的血腥凶器
+49121	屍鬼之歡戒指
+49123	無頭騎士徽印
+49124	邪惡女巫指環
+49126	無頭騎士恐怖盔帽
+49128	無頭騎士不幸之刃
 49205	小卷軸
 49231	悲悼靈魂長靴
 49232	悲悼靈魂便鞋
@@ -75295,6 +79715,8 @@ local packed = {
 49643	奧妮克希亞的頭顱
 49644	奧妮克希亞的頭顱
 49682	黑騎士的圓柄短劍
+49715	永遠可愛的玫瑰
+49723	鍛造大師之錘
 49783	幸運古陽
 49784	大臣首選腿鎧
 49785	迷亂肩墊
@@ -75364,6 +79786,7 @@ local packed = {
 49888	暗影之鋒
 49908	原始薩鋼
 49919	墓穴築者
+49927	愛之硬幣
 49949	骸骨巨像指環
 49950	霜害毛皮長靴
 49951	武裝紳士胸衣
@@ -75512,6 +79935,7 @@ local packed = {
 50235	艾克的腐爛拇指
 50240	黑暗巫會手套
 50242	黑暗巫會護腿
+50250	大型愛心火箭
 50259	永不融化的冰晶
 50260	轉瞬即逝雪華
 50262	魔化冰川矢擊
@@ -75621,12 +80045,14 @@ local packed = {
 50428	泰瑞納斯二世的皇家權杖
 50429	阿庫司，安東尼達斯的巨杖
 50444	洛溫的銀彈步槍
+50446	有毒小廢泥
 50447	先驅者的骸骨指環
 50449	僵直屍體肩墊
 50450	曖昧符咒護腿
 50451	寂寞貴族腰帶
 50452	烏丁的幸運項鍊
 50453	腐爛肌腱戒指
+50471	心碎者
 50472	夢魘終結
 50603	墓穴築者
 50604	骸骨巨像指環
@@ -75758,6 +80184,7 @@ local packed = {
 50736	天堂殞落，萬言千謊之匕
 50737	浩劫呼喚，羅德隆諸王之刃
 50738	米斯瑞歐，銅鬚的遺產
+50741	邪惡燻蒸者面具
 50759	骸骨守望者裂斧
 50760	斷骨權杖
 50761	城塞執行者巨刃劍
@@ -75864,6 +80291,8 @@ local packed = {
 51023	泰爾達朗軟靴
 51024	三倍尖牙徽記
 51025	戰鬥侍女腿甲
+51026	辛德拉苟莎的結晶精華
+51027	辛德拉苟莎的結晶精華
 51126	沐聖天譴領主腿鎧
 51128	沐聖天譴領主護手
 51131	沐聖天譴領主腿甲
@@ -76193,6 +80622,7 @@ local packed = {
 52570	強效力量灰燼指環
 52571	無比力量灰燼指環
 52572	無盡力量灰燼指環
+52676	地脈守護者寶箱
 53103	巴爾薩魯斯的禮物
 53110	扎里斯利安的祭品
 53111	後裔足靴
@@ -76217,6 +80647,11 @@ local packed = {
 53488	分形腰帶
 53489	燃暮披風
 53490	定相再生之戒
+53641	冰屑
+54516	塞滿戰利品的南瓜
+54535	桶型寶箱
+54536	冰寒寶物袋
+54537	心型盒
 54556	誘拐頭罩
 54557	巴爾薩魯斯的禮物
 54558	分生長靴
@@ -76254,6 +80689,7 @@ local packed = {
 54803	冰霜領主的戰爭罩氅
 54804	深冬之寒罩氅
 54805	嚴寒之風披風
+54806	艾胡恩的冰霜鐮刀
 ]===],
 }
 

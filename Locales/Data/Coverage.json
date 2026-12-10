@@ -33,53 +33,53 @@
   "totals": {
     "quests": 1365,
     "questsWithGiver": 1361,
-    "items": 8478
+    "items": 8971
   },
   "locales": {
     "enUS": {
       "questTitles": 1365,
       "questGivers": 1358,
-      "items": 8478
+      "items": 8971
     },
     "frFR": {
       "questTitles": 1365,
       "questGivers": 1361,
-      "items": 8452
+      "items": 8945
     },
     "deDE": {
       "questTitles": 1365,
       "questGivers": 1074,
-      "items": 8461
+      "items": 8953
     },
     "esES": {
       "questTitles": 1365,
       "questGivers": 1085,
-      "items": 8466
+      "items": 8959
     },
     "esMX": {
       "questTitles": 1365,
       "questGivers": 1086,
-      "items": 8466
+      "items": 8959
     },
     "ruRU": {
       "questTitles": 1365,
       "questGivers": 1358,
-      "items": 8478
+      "items": 8971
     },
     "koKR": {
       "questTitles": 0,
       "questGivers": 1358,
-      "items": 8478
+      "items": 8971
     },
     "zhCN": {
       "questTitles": 1365,
       "questGivers": 1358,
-      "items": 8478
+      "items": 8971
     },
     "zhTW": {
       "questTitles": 1365,
       "questGivers": 1358,
-      "items": 8478
+      "items": 8971
     }
   }
 }
