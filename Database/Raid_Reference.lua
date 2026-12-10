@@ -128,6 +128,7 @@ ref.items = {
     [10608] = {"Schéma : Lunette de sniper", "Autre", 0, 0},
     [11302] = {"Force d'Uther", "INVTYPE_TRINKET", 0, 52},
     [11382] = {"Sang de la montagne", "Autre", 0, 0},
+    [11404] = {"Œil de chauve-souris maléfique", "Autre", 0, 0},
     [12694] = {"Plans : Heaume en thorium", "Autre", 0, 0},
     [12698] = {"Plans : Epaulières du point du jour", "Autre", 0, 0},
     [12704] = {"Plans : Jambières en thorium", "Autre", 0, 0},
@@ -899,6 +900,7 @@ ref.items = {
     [21838] = {"Atours d'ascension royale", "INVTYPE_ROBE", 4, 71},
     [21839] = {"Sceptre du faux prophète", "INVTYPE_WEAPONMAINHAND", 6, 84},
     [21856] = {"Neretzek, le Buveur de sang", "INVTYPE_2HWEAPON", 4, 71},
+    [21881] = {"Soie d'araignée toile-néant", "Autre", 0, 0},
     [21888] = {"Gants de l'immortel", "INVTYPE_HAND", 6, 71},
     [21889] = {"Gants de la prophétie rachetée", "INVTYPE_HAND", 4, 75},
     [21891] = {"Fragment de l'étoile tombée", "INVTYPE_TRINKET", 0, 75},
@@ -1243,6 +1245,13 @@ ref.items = {
     [30306] = {"Patron : Bottes de l'obscurité totale", "Autre", 0, 0},
     [30307] = {"Patron : Bottes du faucon écarlate", "Autre", 0, 0},
     [30308] = {"Patron : Bottes de l'ouragan", "Autre", 0, 0},
+    [30311] = {"Tranchoir dimensionnel", "INVTYPE_WEAPON", 4, 175},
+    [30312] = {"Lame d'infini", "INVTYPE_WEAPON", 4, 175},
+    [30313] = {"Bâton de désintégration", "INVTYPE_2HWEAPON", 6, 175},
+    [30314] = {"Rempart de déphasage", "INVTYPE_SHIELD", 1, 175},
+    [30316] = {"Dévastation", "INVTYPE_2HWEAPON", 4, 175},
+    [30317] = {"Masse d'infusion cosmique", "INVTYPE_WEAPONMAINHAND", 6, 175},
+    [30318] = {"Arc long brins-de-Néant", "INVTYPE_RANGED", 4, 175},
     [30321] = {"Plans : Ceinture du gardien", "Autre", 0, 0},
     [30322] = {"Plans : Ceinture de bataille rouge", "Autre", 0, 0},
     [30323] = {"Plans : Bottes du protecteur", "Autre", 0, 0},
@@ -3128,9 +3137,7 @@ ref.encounters = {
         [16152] = {
             displayID = 16040,
             loot = {
-                {22903, 1},
                 {23809, 1},
-                {23884, 1},
                 {28453, 1},
                 {28454, 1},
                 {28477, 1},
@@ -3149,8 +3156,6 @@ ref.encounters = {
         [16179] = {
             displayID = 15938,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {30675, 1},
                 {30676, 1},
                 {30677, 1},
@@ -3160,8 +3165,6 @@ ref.encounters = {
         [16180] = {
             displayID = 16053,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {30680, 1},
                 {30681, 1},
                 {30682, 1},
@@ -3171,8 +3174,6 @@ ref.encounters = {
         [16181] = {
             displayID = 16054,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {30684, 1},
                 {30685, 1},
                 {30686, 1},
@@ -3183,8 +3184,6 @@ ref.encounters = {
             displayID = 16540,
             loot = {
                 {22559, 1},
-                {22903, 1},
-                {23884, 1},
                 {28524, 1},
                 {28525, 1},
                 {28528, 1},
@@ -3203,8 +3202,6 @@ ref.encounters = {
         [16457] = {
             displayID = 16198,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28511, 1},
                 {28512, 1},
                 {28514, 1},
@@ -3223,8 +3220,6 @@ ref.encounters = {
         [17521] = {
             displayID = 17053,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28581, 1},
                 {28582, 1},
                 {28583, 1},
@@ -3241,8 +3236,6 @@ ref.encounters = {
         [18168] = {
             displayID = 17550,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28585, 1},
                 {28586, 1},
                 {28587, 1},
@@ -3259,8 +3252,6 @@ ref.encounters = {
         [17534] = {
             displayID = 17068,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28572, 1},
                 {28573, 1},
                 {28578, 1},
@@ -3277,8 +3268,6 @@ ref.encounters = {
         [15691] = {
             displayID = 16958,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28612, 1},
                 {28621, 1},
                 {28631, 1},
@@ -3295,8 +3284,6 @@ ref.encounters = {
             displayID = 11343,
             loot = {
                 {22561, 1},
-                {22903, 1},
-                {23884, 1},
                 {28652, 1},
                 {28653, 1},
                 {28654, 1},
@@ -3316,8 +3303,6 @@ ref.encounters = {
             displayID = 16621,
             loot = {
                 {22560, 1},
-                {22903, 1},
-                {23884, 1},
                 {23933, 1, "Objet de quête"},
                 {28663, 1},
                 {28666, 1},
@@ -3337,8 +3322,6 @@ ref.encounters = {
         [15689] = {
             displayID = 15363,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28729, 1},
                 {28730, 1},
                 {28731, 1},
@@ -3357,26 +3340,24 @@ ref.encounters = {
         [16816] = {
             displayID = 18720,
             loot = {
-                {28745, 1},
-                {28746, 1},
-                {28747, 1},
-                {28748, 1},
-                {28749, 1},
-                {28750, 1},
-                {28751, 1},
-                {28752, 1},
-                {28753, 1},
-                {28754, 1},
-                {28755, 1},
-                {28756, 1},
-                {29434, 1},
+                {28745, 1, sourceKind = "chest"},
+                {28746, 1, sourceKind = "chest"},
+                {28747, 1, sourceKind = "chest"},
+                {28748, 1, sourceKind = "chest"},
+                {28749, 1, sourceKind = "chest"},
+                {28750, 1, sourceKind = "chest"},
+                {28751, 1, sourceKind = "chest"},
+                {28752, 1, sourceKind = "chest"},
+                {28753, 1, sourceKind = "chest"},
+                {28754, 1, sourceKind = "chest"},
+                {28755, 1, sourceKind = "chest"},
+                {28756, 1, sourceKind = "chest"},
+                {29434, 1, sourceKind = "chest"},
             },
         },
         [15690] = {
             displayID = 19274,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {28757, 1},
                 {28762, 1},
                 {28763, 1},
@@ -3398,8 +3379,6 @@ ref.encounters = {
         [17225] = {
             displayID = 18062,
             loot = {
-                {22903, 1},
-                {23884, 1},
                 {24139, 1, "Objet de quête"},
                 {28597, 1},
                 {28599, 1},
@@ -3420,9 +3399,9 @@ ref.encounters = {
         [28194] = {
             displayID = 25541,
             loot = {
-                {29434, 1},
-                {38658, 1},
-                {39769, 1},
+                {29434, 1, "Invasion du Fléau", sourceKind = "event"},
+                {38658, 1, "Invasion du Fléau", sourceKind = "event"},
+                {39769, 1, "Invasion du Fléau", sourceKind = "event"},
             },
         },
     },
@@ -3503,7 +3482,6 @@ ref.encounters = {
         [21216] = {
             displayID = 20162,
             loot = {
-                {22903, 1},
                 {23884, 1},
                 {29434, 1},
                 {30047, 1},
@@ -3541,7 +3519,6 @@ ref.encounters = {
         [21217] = {
             displayID = 20216,
             loot = {
-                {22903, 1},
                 {23884, 1},
                 {29434, 1},
                 {30057, 1},
@@ -3578,7 +3555,6 @@ ref.encounters = {
         [21215] = {
             displayID = 20514,
             loot = {
-                {22903, 1},
                 {23884, 1},
                 {29434, 1},
                 {30091, 1},
@@ -3611,7 +3587,6 @@ ref.encounters = {
         [21214] = {
             displayID = 20662,
             loot = {
-                {22903, 1},
                 {23884, 1},
                 {29434, 1},
                 {30090, 1},
@@ -3644,7 +3619,6 @@ ref.encounters = {
         [21213] = {
             displayID = 20739,
             loot = {
-                {22903, 1},
                 {23884, 1},
                 {29434, 1},
                 {30008, 1},
@@ -3681,7 +3655,6 @@ ref.encounters = {
         [21212] = {
             displayID = 20748,
             loot = {
-                {22903, 1},
                 {23884, 1},
                 {29434, 1},
                 {29906, 1, "Objet de quête"},
@@ -3864,6 +3837,13 @@ ref.encounters = {
                 {30306, 1},
                 {30307, 1},
                 {30308, 1},
+                {30311, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
+                {30312, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
+                {30313, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
+                {30314, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
+                {30316, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
+                {30317, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
+                {30318, 1, "Sur l’arme animée pendant le combat", sourceKind = "event", temporary = true},
                 {30321, 1},
                 {30322, 1},
                 {30323, 1},
@@ -4478,38 +4458,38 @@ ref.encounters = {
         [25166] = {
             displayID = 23334,
             loot = {
-                {29434, 1},
-                {34189, 1},
-                {34190, 1},
-                {34192, 1},
-                {34193, 1},
-                {34194, 1},
-                {34195, 1},
-                {34196, 1},
-                {34197, 1},
-                {34198, 1},
-                {34199, 1},
-                {34202, 1},
-                {34203, 1},
-                {34204, 1},
-                {34205, 1},
-                {34206, 1},
-                {34208, 1},
-                {34209, 1},
-                {34210, 1},
-                {34664, 1},
-                {34848, 1},
-                {34851, 1},
-                {34852, 1},
-                {34853, 1},
-                {34854, 1},
-                {34855, 1},
-                {34856, 1},
-                {34857, 1},
-                {34858, 1},
-                {35290, 1},
-                {35291, 1},
-                {35292, 1},
+                {29434, 1, "Sur la dernière jumelle vaincue"},
+                {34189, 1, "Sur la dernière jumelle vaincue"},
+                {34190, 1, "Sur la dernière jumelle vaincue"},
+                {34192, 1, "Sur la dernière jumelle vaincue"},
+                {34193, 1, "Sur la dernière jumelle vaincue"},
+                {34194, 1, "Sur la dernière jumelle vaincue"},
+                {34195, 1, "Sur la dernière jumelle vaincue"},
+                {34196, 1, "Sur la dernière jumelle vaincue"},
+                {34197, 1, "Sur la dernière jumelle vaincue"},
+                {34198, 1, "Sur la dernière jumelle vaincue"},
+                {34199, 1, "Sur la dernière jumelle vaincue"},
+                {34202, 1, "Sur la dernière jumelle vaincue"},
+                {34203, 1, "Sur la dernière jumelle vaincue"},
+                {34204, 1, "Sur la dernière jumelle vaincue"},
+                {34205, 1, "Sur la dernière jumelle vaincue"},
+                {34206, 1, "Sur la dernière jumelle vaincue"},
+                {34208, 1, "Sur la dernière jumelle vaincue"},
+                {34209, 1, "Sur la dernière jumelle vaincue"},
+                {34210, 1, "Sur la dernière jumelle vaincue"},
+                {34664, 1, "Sur la dernière jumelle vaincue"},
+                {34848, 1, "Sur la dernière jumelle vaincue"},
+                {34851, 1, "Sur la dernière jumelle vaincue"},
+                {34852, 1, "Sur la dernière jumelle vaincue"},
+                {34853, 1, "Sur la dernière jumelle vaincue"},
+                {34854, 1, "Sur la dernière jumelle vaincue"},
+                {34855, 1, "Sur la dernière jumelle vaincue"},
+                {34856, 1, "Sur la dernière jumelle vaincue"},
+                {34857, 1, "Sur la dernière jumelle vaincue"},
+                {34858, 1, "Sur la dernière jumelle vaincue"},
+                {35290, 1, "Sur la dernière jumelle vaincue"},
+                {35291, 1, "Sur la dernière jumelle vaincue"},
+                {35292, 1, "Sur la dernière jumelle vaincue"},
             },
         },
         [25741] = {
@@ -4735,8 +4715,12 @@ ref.instanceLoot = {
         {22203, 1, "Extrait des gisements d’obsidienne"},
     },
     [532] = { -- Karazhan
+        {11404, 1, "Sur les créatures de l’instance"},
+        {21881, 1, "Sur les créatures de l’instance"},
         {21903, 1},
         {21904, 1},
+        {22903, 1, "Sur les créatures de l’instance"},
+        {23884, 1, "Sur les créatures de l’instance"},
     },
     [534] = { -- The Battle for Mount Hyjal
         {32428, 1},
@@ -4754,25 +4738,26 @@ ref.instanceLoot = {
         {32428, 1},
     },
     [568] = { -- Zul'Aman
-        {33480, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33481, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33483, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33489, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33490, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés"},
-        {33491, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés"},
-        {33492, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés"},
-        {33493, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés"},
-        {33494, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés"},
-        {33495, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés"},
-        {33496, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés"},
-        {33497, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés"},
-        {33498, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés"},
-        {33499, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés"},
-        {33500, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés"},
-        {33590, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33591, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33805, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
-        {33971, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé"},
+        {23884, 1, "Sur les créatures de l’instance"},
+        {33480, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33481, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33483, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33489, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33490, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés", sourceKind = "chest"},
+        {33491, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés", sourceKind = "chest"},
+        {33492, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés", sourceKind = "chest"},
+        {33493, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés", sourceKind = "chest"},
+        {33494, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés", sourceKind = "chest"},
+        {33495, 1, "Objectif chronométré de Zul’Aman · 2 prisonniers sauvés", sourceKind = "chest"},
+        {33496, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés", sourceKind = "chest"},
+        {33497, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés", sourceKind = "chest"},
+        {33498, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés", sourceKind = "chest"},
+        {33499, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés", sourceKind = "chest"},
+        {33500, 1, "Objectif chronométré de Zul’Aman · 3 prisonniers sauvés", sourceKind = "chest"},
+        {33590, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33591, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33805, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
+        {33971, 1, "Objectif chronométré de Zul’Aman · 1 prisonnier sauvé", sourceKind = "chest"},
     },
     [580] = { -- The Sunwell
         {35186, 1},
@@ -4809,6 +4794,9 @@ ref.instanceLoot = {
         {35218, 1},
         {35219, 1},
         {35273, 1},
+    },
+    [548] = {
+        {22903, 1, "Sur les créatures de l’instance"},
     },
 }
 
