@@ -6,7 +6,7 @@ La base de comparaison est `v1.3.0-beta.1` (`dad6d1298e9db0d0d9ab670bfe425e0c49b
 | --- | --- | --- | --- |
 | 1 | Donjons Classic | Stratholme, baron Vaillefendre (10440), normal 5. Toutes les lignes de donjon relues, Cavalier sans tête, Hel’nurath et récompenses saisonnières compris | Recoupement terminé, essais en jeu ouverts |
 | 2 | Raids Classic | Temple d’Ahn’Qiraj, C’Thun (15727), normal 40. Coffres, dépeçage et sources générales recoupés | Recoupement terminé, essais en jeu ouverts |
-| 3 | Donjons Burning Crusade | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 3 | Donjons Burning Crusade | Terrasse des Magistères, Kael’thas (24664), normal et héroïque 5. Gardiens, caches et Ahune recoupés | Recoupement terminé, essais en jeu ouverts |
 | 4 | Raids Burning Crusade | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
 | 5 | Donjons Wrath | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
 | 6 | Raids Wrath | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
