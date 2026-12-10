@@ -9,7 +9,7 @@ La base de comparaison est `v1.3.0-beta.1` (`dad6d1298e9db0d0d9ab670bfe425e0c49b
 | 3 | Donjons Burning Crusade | Terrasse des Magistères, Kael’thas (24664), normal et héroïque 5. Gardiens, caches et Ahune recoupés | Recoupement terminé, essais en jeu ouverts |
 | 4 | Raids Burning Crusade | Plateau du Puits de soleil, Kil’jaeden (25315), normal 25. Armes temporaires et sources générales recoupées | Recoupement terminé, essais en jeu ouverts |
 | 5 | Donjons Wrath | Salles des Reflets, Fuite du roi-liche (36954), normal et héroïque 5. Coffres et récompenses de recherche vérifiés en source | Recoupement terminé, essais en jeu ouverts |
-| 6 | Raids Wrath | Inventaire chargé, comparaison par PNJ et difficulté en cours | En cours |
+| 6 | Raids Wrath | Sanctum Rubis, Halion (39863), quatre modes. Jetons, sceaux et modes difficiles d’Ulduar recoupés | Recoupement terminé, essais en jeu ouverts |
 | 7 | Onglet Butin | Contrôle du rendu et du cache sur le catalogue de départ | En cours |
 
 ## Sources de reprise
